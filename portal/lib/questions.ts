@@ -6,25 +6,43 @@ export type Difficulty = (typeof DIFFICULTIES)[number];
 
 export type Question = {
   id: string;
+  subject?: string; // e.g. "Abstract Reasoning", "VARC", "DI and Quant"
+  origin?: string; // "CET PYQ" | "CMAT PYQ" | "Self-made" | "PDF notes"
+  year?: number; // exam year for previous-year questions
+  slot?: number; // slot number for previous-year questions
+  set?: string; // label built from subject, origin, year and slot
   topic: string;
   subtopic?: string;
   difficulty: Difficulty;
   question: string;
   options: string[];
-  answer: number; // index 0-3 of the correct option
+  answer: number; // index of the correct option
   solution: string;
   tricks?: string;
   source?: string;
-  set?: string; // which set the question belongs to, e.g. "CET 2026 Slot 1 - Abstract Reasoning"
+  image?: string;
+  imageContinued?: string;
 };
 
-export type Filters = { topics?: string[]; difficulties?: Difficulty[]; sets?: string[] };
+export type Filters = {
+  subjects?: string[];
+  origins?: string[];
+  years?: string[];
+  slots?: string[];
+  sets?: string[];
+  topics?: string[];
+  difficulties?: Difficulty[];
+};
 
-export function buildQuestionFilter(filters: Filters): Filter<Document> {
+export function buildQuestionFilter(f: Filters): Filter<Document> {
   const q: Filter<Document> = {};
-  if (filters.topics?.length) q.topic = { $in: filters.topics };
-  if (filters.difficulties?.length) q.difficulty = { $in: filters.difficulties };
-  if (filters.sets?.length) q.set = { $in: filters.sets };
+  if (f.subjects?.length) q.subject = { $in: f.subjects };
+  if (f.origins?.length) q.origin = { $in: f.origins };
+  if (f.years?.length) q.year = { $in: f.years.map(Number) };
+  if (f.slots?.length) q.slot = { $in: f.slots.map(Number) };
+  if (f.sets?.length) q.set = { $in: f.sets };
+  if (f.topics?.length) q.topic = { $in: f.topics };
+  if (f.difficulties?.length) q.difficulty = { $in: f.difficulties };
   return q;
 }
 
@@ -33,7 +51,7 @@ export async function findQuestions(filters: Filters): Promise<Question[]> {
   const docs = await db
     .collection("questions")
     .find(buildQuestionFilter(filters), { projection: { _id: 0, sourceFile: 0, updatedAt: 0 } })
-    .sort({ topic: 1, difficulty: 1, id: 1 })
+    .sort({ subject: 1, origin: 1, year: 1, slot: 1, topic: 1, difficulty: 1, id: 1 })
     .toArray();
   return docs as unknown as Question[];
 }

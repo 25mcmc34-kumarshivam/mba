@@ -2,24 +2,33 @@ import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
 import { DIFFICULTIES, findQuestions, type Difficulty } from "@/lib/questions";
 
-// Browse questions with filters: ?set=a,b&topic=x,y&difficulty=easy,moderate.
+// Browse questions: ?subjects=&origins=&years=&slots=&sets=&topics=&difficulties= (comma-separated).
 // Answers and solutions are NOT returned here; they appear in tests and the PDF.
 export async function GET(req: Request) {
   const session = await getSession();
   if (!session) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
 
   const url = new URL(req.url);
-  const sets = (url.searchParams.get("set") ?? "").split(",").filter(Boolean);
-  const topics = (url.searchParams.get("topic") ?? "").split(",").filter(Boolean);
-  const difficulties = (url.searchParams.get("difficulty") ?? "")
-    .split(",")
-    .filter((d): d is Difficulty => (DIFFICULTIES as readonly string[]).includes(d));
+  const list = (k: string) => (url.searchParams.get(k) ?? "").split(",").filter(Boolean);
+  const difficulties = list("difficulties").filter((d): d is Difficulty => (DIFFICULTIES as readonly string[]).includes(d));
 
-  const all = await findQuestions({ sets, topics, difficulties });
+  const all = await findQuestions({
+    subjects: list("subjects"),
+    origins: list("origins"),
+    years: list("years"),
+    slots: list("slots"),
+    sets: list("sets"),
+    topics: list("topics"),
+    difficulties,
+  });
   return NextResponse.json({
     count: all.length,
     questions: all.slice(0, 500).map((q) => ({
       id: q.id,
+      subject: q.subject ?? "Unlabelled",
+      origin: q.origin ?? "Unlabelled",
+      year: q.year ? String(q.year) : "",
+      slot: q.slot ? String(q.slot) : "",
       set: q.set ?? "Unlabelled",
       topic: q.topic,
       subtopic: q.subtopic,

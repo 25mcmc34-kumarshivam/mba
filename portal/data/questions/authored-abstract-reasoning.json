@@ -16,7 +16,9 @@
     "tricks": "Find the difference between neighbouring terms first. If it is constant, add it again.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E02",
@@ -35,7 +37,9 @@
     "tricks": "Check the ratio between terms. If it is the same each time, multiply by it.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E03",
@@ -54,7 +58,9 @@
     "tricks": "Look for the times table the series belongs to (here, 5 times 1, 2, 3, 4, 5).",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E04",
@@ -73,7 +79,9 @@
     "tricks": "Test whether each term is a square (1, 4, 9, 16, 25, 36, ...) before trying other rules.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E05",
@@ -92,7 +100,9 @@
     "tricks": "Read the series from right to left as well, to see whether it goes up or down by the same step.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E06",
@@ -111,7 +121,9 @@
     "tricks": "Write the differences underneath the series. If they form a simple pattern, extend that pattern.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E07",
@@ -130,7 +142,9 @@
     "tricks": "Write the alphabet with numbers (A=1, B=2, ...). Then the gaps between numbers are easy to see.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E08",
@@ -149,7 +163,9 @@
     "tricks": "Write the alphabet with numbers (A=1, B=2, ...). Then the gaps between numbers are easy to see.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E09",
@@ -168,7 +184,9 @@
     "tricks": "Test each number against a rule (square, prime, even, multiple of 3) and find the one that fails.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E10",
@@ -187,7 +205,9 @@
     "tricks": "Name the category of each item. The one from a different category is the answer.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E11",
@@ -206,7 +226,9 @@
     "tricks": "Check for primes first. Any number with a factor other than 1 and itself breaks the group.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E12",
@@ -225,7 +247,9 @@
     "tricks": "Ask whether each item is flat or solid, and whether it has sides or curves.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E13",
@@ -244,7 +268,9 @@
     "tricks": "Say the relation as a sentence: 'X covers Y'. Then apply the same sentence to the new pair.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E14",
@@ -263,7 +289,9 @@
     "tricks": "Ask how the first item moves or works, then find the matching action for the second.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E15",
@@ -282,7 +310,9 @@
     "tricks": "The second item is the person who uses the first item.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E16",
@@ -301,7 +331,9 @@
     "tricks": "Shift the first letter, then check the code on the second and third letters to confirm the rule.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E17",
@@ -320,7 +352,9 @@
     "tricks": "Compare the first and last number in each row. Find the multiplier and apply it to the last row.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E18",
@@ -339,7 +373,9 @@
     "tricks": "Add the numbers in each group and compare the sums. Look for a pattern in the results.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E19",
@@ -358,7 +394,9 @@
     "tricks": "Remove full weeks (multiples of 7) and count forward the remaining days.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-E20",
@@ -377,7 +415,9 @@
     "tricks": "Add the turns clockwise from north: 90 faces east, 180 faces south, 270 faces west. Here the total is 270°.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M01",
@@ -396,7 +436,9 @@
     "tricks": "Check the differences first. If they increase by 2 each time, the terms are products of two consecutive numbers.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M02",
@@ -415,7 +457,9 @@
     "tricks": "Write the differences in a second row. A steady increase there means the series grows by one more each step.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M03",
@@ -434,7 +478,9 @@
     "tricks": "Add the two previous terms first. If that works for one step, it works for the next.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M04",
@@ -453,7 +499,9 @@
     "tricks": "Check whether each term divides into the one before it by the same number.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M05",
@@ -472,7 +520,9 @@
     "tricks": "Test the rule 'double, then add a constant' against the first two steps before using it.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M06",
@@ -491,7 +541,9 @@
     "tricks": "Convert the letters to positions (A=1). Then the gaps are simple numbers.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M07",
@@ -510,7 +562,9 @@
     "tricks": "Convert the letters to positions. Then find the steps, which here grow by one each time.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M08",
@@ -529,7 +583,9 @@
     "tricks": "Test each number for the rule (cube, square, prime). Check the cube roots of the numbers first.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M09",
@@ -548,7 +604,9 @@
     "tricks": "Estimate the square root of each number. A whole-number root confirms the square.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M10",
@@ -567,7 +625,9 @@
     "tricks": "Test the common operation (square, cube, double, add) on the first pair, then apply it to the second.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M11",
@@ -586,7 +646,9 @@
     "tricks": "Check whether the second number is a square or a cube of the first.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M12",
@@ -605,7 +667,9 @@
     "tricks": "Reverse the relation: is the second number the square of the first, or the square root?",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M13",
@@ -624,7 +688,9 @@
     "tricks": "Apply the shift to every letter, including repeated ones. Repeated letters stay repeated.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M14",
@@ -643,7 +709,9 @@
     "tricks": "Add the rows, not the columns, when the sums follow a simple rise.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M15",
@@ -662,7 +730,9 @@
     "tricks": "Write both ages in terms of one unknown, then check the answer in both situations.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "DI and Quant · Self-made",
+    "subject": "DI and Quant",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M16",
@@ -681,7 +751,9 @@
     "tricks": "Check whether each group is three consecutive letters. The one that skips a letter is the answer.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M17",
@@ -700,7 +772,9 @@
     "tricks": "Say the relation as a sentence: 'X satisfies Y'. Then apply it to the second pair.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M18",
@@ -719,7 +793,9 @@
     "tricks": "Add the last two terms. This series is the Fibonacci series.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M19",
@@ -738,7 +814,9 @@
     "tricks": "Split the series into odd-position and even-position terms. Each part usually follows a simple rule.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-M20",
@@ -757,7 +835,9 @@
     "tricks": "Remember: 1 minute = 6°, and 1 hour = 30° for the hour hand.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D01",
@@ -776,7 +856,9 @@
     "tricks": "Write the differences. Once they double, extend them as powers of 2.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D02",
@@ -795,7 +877,9 @@
     "tricks": "Test 'double, then add a constant' on the first two steps. The constant is the same at each step.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D03",
@@ -814,7 +898,9 @@
     "tricks": "Split the series into odd and even positions and find each rule separately.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D04",
@@ -833,7 +919,9 @@
     "tricks": "Look at the differences (7, 19, 37) and also the cubes of 1, 2, 3, 4. Check which rule fits all terms.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D05",
@@ -852,7 +940,9 @@
     "tricks": "Look for the one number in a long list that breaks a simple rule. Check the square roots quickly.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D06",
@@ -871,7 +961,9 @@
     "tricks": "Test n² + 1 and n² − 1 on each term. The one that fails both is the answer.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D07",
@@ -890,7 +982,9 @@
     "tricks": "Convert each letter to its position first, then add. Check your method on the first pair.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D08",
@@ -909,7 +1003,9 @@
     "tricks": "Add each row. Find the step between row sums, then find the missing entry from the target sum.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D09",
@@ -928,7 +1024,9 @@
     "tricks": "Write both ages as multiples of the son's age, then add them to the given total.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "DI and Quant · Self-made",
+    "subject": "DI and Quant",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D10",
@@ -947,7 +1045,9 @@
     "tricks": "Write the differences. When they double, the next difference is double the last one.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D11",
@@ -966,7 +1066,9 @@
     "tricks": "Add 1 to each term. The results are powers of 2 (2, 4, 8, 16, 32, 64).",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D12",
@@ -985,7 +1087,9 @@
     "tricks": "Compare the first letters of each group, then check the rule on every letter.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D13",
@@ -1004,7 +1108,9 @@
     "tricks": "Split into odd and even positions. Each part follows a simple rule (+1 and ×2).",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D14",
@@ -1023,7 +1129,9 @@
     "tricks": "Test the product rule first. A row that fails it means another rule applies.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D15",
@@ -1042,7 +1150,9 @@
     "tricks": "Minute hand = 6° per minute. Hour hand = 30° per hour + 0.5° per minute. Subtract the two positions.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D16",
@@ -1061,7 +1171,9 @@
     "tricks": "Find the shift from the example, then apply the same shift to every letter of the new word.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D17",
@@ -1080,7 +1192,9 @@
     "tricks": "Check the exact category (planet, satellite, mineral). Items that look alike may sit in different categories.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D18",
@@ -1099,7 +1213,9 @@
     "tricks": "Write both conditions as equations. Check the answer in both the past and the present.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "DI and Quant · Self-made",
+    "subject": "DI and Quant",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D19",
@@ -1118,7 +1234,9 @@
     "tricks": "Write the differences. If they rise by a constant amount, extend them by that amount.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   },
   {
     "id": "AR-GEN-D20",
@@ -1137,6 +1255,8 @@
     "tricks": "Look at each step (the difference between neighbouring terms). If the steps alternate, apply them in turn.",
     "source": "Authored (text only), re-solved",
     "reDerived": true,
-    "set": "Self-made - Abstract Reasoning"
+    "set": "Abstract Reasoning · Self-made",
+    "subject": "Abstract Reasoning",
+    "origin": "Self-made"
   }
 ]

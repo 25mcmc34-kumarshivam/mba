@@ -19,9 +19,14 @@ export async function POST(req: Request) {
   const mode = body?.mode === "timed" ? "timed" : "practice";
   const timeLimitMin = mode === "timed" ? Math.min(Math.max(Number(body?.timeLimitMin) || 30, 1), 300) : null;
   const unseenFirst = Boolean(body?.unseenFirst);
-  const sets: string[] = Array.isArray(body?.sets) ? body.sets : [];
+  const pick = (k: string): string[] => (Array.isArray(body?.[k]) ? body[k].map(String) : []);
+  const sets = pick("sets");
+  const subjects = pick("subjects");
+  const origins = pick("origins");
+  const years = pick("years");
+  const slots = pick("slots");
 
-  const pool = await findQuestions({ topics, difficulties, sets });
+  const pool = await findQuestions({ topics, difficulties, sets, subjects, origins, years, slots });
   if (pool.length === 0) {
     return NextResponse.json({ error: "No questions match these filters yet." }, { status: 400 });
   }
@@ -48,7 +53,7 @@ export async function POST(req: Request) {
     title,
     mode,
     timeLimitMin,
-    filters: { topics, difficulties, sets },
+    filters: { topics, difficulties, sets, subjects, origins, years, slots },
     questionIds: picked.map((q) => q.id),
     draft: {},
     status: "in_progress",

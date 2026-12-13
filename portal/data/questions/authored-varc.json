@@ -4,7 +4,7 @@
     "topic": "Vocabulary",
     "subtopic": "Synonym",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the word most nearly the same in meaning as ABUNDANT.",
     "options": [
       "Scarce",
@@ -16,14 +16,16 @@
     "solution": "Abundant means present in large quantity, which is plentiful.",
     "tricks": "Replace the word in the sentence with each option. The one that keeps the meaning is the synonym.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E02",
     "topic": "Vocabulary",
     "subtopic": "Antonym",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the word most OPPOSITE in meaning to FRUGAL.",
     "options": [
       "Modest",
@@ -35,14 +37,16 @@
     "solution": "Frugal means careful with money and resources. Its opposite is wasteful.",
     "tricks": "For antonyms, first decide the core meaning, then pick the option with the reverse meaning. Thrifty is a synonym, not an antonym.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E03",
     "topic": "Vocabulary",
     "subtopic": "Synonym",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the word most nearly the same in meaning as BRIEF.",
     "options": [
       "Heavy",
@@ -54,14 +58,16 @@
     "solution": "Brief means short in duration or length.",
     "tricks": "Look for the option that describes length or time, since brief is about duration.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E04",
     "topic": "Vocabulary",
     "subtopic": "Antonym",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the word most OPPOSITE in meaning to ANCIENT.",
     "options": [
       "Modern",
@@ -73,14 +79,16 @@
     "solution": "Ancient means very old. Its opposite is modern.",
     "tricks": "Old, historic and past are close in meaning to ancient, so they are not opposites.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E05",
     "topic": "Vocabulary",
     "subtopic": "One-word substitute",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "A person who believes that God exists is called a:",
     "options": [
       "Atheist",
@@ -92,14 +100,16 @@
     "solution": "A theist believes in the existence of God. An atheist does not.",
     "tricks": "Look at the prefix: 'a-' means without, so an atheist is without belief. 'Theo' relates to God.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E06",
     "topic": "Vocabulary",
     "subtopic": "One-word substitute",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "A person who speaks several languages fluently is called a:",
     "options": [
       "Poet",
@@ -111,14 +121,16 @@
     "solution": "A polyglot knows and speaks several languages. Monolingual means speaking only one.",
     "tricks": "'Poly' means many, and 'glot' relates to tongue or language.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E07",
     "topic": "Vocabulary",
     "subtopic": "One-word substitute",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "A place where books are kept for reading or borrowing is called a:",
     "options": [
       "Archive",
@@ -130,14 +142,16 @@
     "solution": "A library is a collection of books for reading and borrowing.",
     "tricks": "Match the place to the thing it holds: books go in a library, objects go in a museum.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E08",
     "topic": "Grammar",
     "subtopic": "Articles",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Fill in the blank: She is ___ honest person.",
     "options": [
       "an",
@@ -149,14 +163,16 @@
     "solution": "Honest begins with a vowel sound (the h is silent), so 'an' is correct: an honest person.",
     "tricks": "Choose 'an' before a vowel sound, not a vowel letter. Silent h is a common trap.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E09",
     "topic": "Grammar",
     "subtopic": "Prepositions",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "He has lived in this city ___ 2010.",
     "options": [
       "since",
@@ -168,14 +184,16 @@
     "solution": "'Since' is used with a starting point in time, here 2010.",
     "tricks": "Use 'since' with a specific point in time (2010, Monday). Use 'for' with a length of time (three years).",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E10",
     "topic": "Grammar",
     "subtopic": "Prepositions",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The meeting is scheduled ___ Monday.",
     "options": [
       "by",
@@ -187,14 +205,16 @@
     "solution": "We use 'on' with days of the week: on Monday.",
     "tricks": "Days take 'on', months and years take 'in', and clock times take 'at'.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E11",
     "topic": "Grammar",
     "subtopic": "Tenses",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "By the time we arrived, the film ___.",
     "options": [
       "already starts",
@@ -206,14 +226,16 @@
     "solution": "Two past events: the film started before we arrived. Past perfect 'had already started' is correct.",
     "tricks": "When one past action happened before another, use the past perfect (had + past participle) for the earlier one.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E12",
     "topic": "Grammar",
     "subtopic": "Subject-verb agreement",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Neither the manager nor the employees ___ aware of the change.",
     "options": [
       "were",
@@ -225,14 +247,16 @@
     "solution": "With 'neither...nor', the verb agrees with the nearer subject. 'Employees' is plural, so 'were' is correct.",
     "tricks": "With 'neither...nor' or 'either...or', match the verb to the subject closest to it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E13",
     "topic": "Sentence Correction",
     "subtopic": "Agreement",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the correct sentence.",
     "options": [
       "He don't know the answer.",
@@ -244,14 +268,16 @@
     "solution": "With third-person singular 'he', use 'doesn't' with the base verb 'know'.",
     "tricks": "After 'doesn't' or 'didn't', the main verb is always in its base form (no -s, no -ed).",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E14",
     "topic": "Idioms",
     "subtopic": "Meaning",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The phrase 'to beat around the bush' means:",
     "options": [
       "To clear the land",
@@ -263,14 +289,16 @@
     "solution": "The idiom means avoiding the main point or speaking indirectly.",
     "tricks": "Idioms are rarely literal. Think about what a speaker means by the whole phrase.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E15",
     "topic": "Idioms",
     "subtopic": "Meaning",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The phrase 'to break the ice' means:",
     "options": [
       "To cool a drink",
@@ -282,14 +310,16 @@
     "solution": "'Break the ice' means to make people feel comfortable and start talking.",
     "tricks": "Learn idioms in pairs with a simple meaning, such as 'break the ice' = start a friendly talk.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E16",
     "topic": "Vocabulary",
     "subtopic": "Word in context",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The students were ___ when the teacher announced a surprise test.",
     "options": [
       "alarmed",
@@ -301,14 +331,16 @@
     "solution": "A surprise test would worry or startle students, so 'alarmed' fits best.",
     "tricks": "Read the sentence with each option. Choose the feeling that a surprise test would cause.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E17",
     "topic": "Vocabulary",
     "subtopic": "Spelling",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the correctly spelt word.",
     "options": [
       "Accomodate",
@@ -320,14 +352,16 @@
     "solution": "The correct spelling is 'accommodate', with two c's and two m's.",
     "tricks": "Remember 'two cs and two ms' for accommodate, and check each option against it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E18",
     "topic": "Vocabulary",
     "subtopic": "Antonym",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the word OPPOSITE to VICTORY.",
     "options": [
       "Success",
@@ -339,14 +373,16 @@
     "solution": "Victory is winning a contest. Its opposite is defeat.",
     "tricks": "Win, triumph and success are related to victory, so they cannot be its opposite.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E19",
     "topic": "Vocabulary",
     "subtopic": "Synonym",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the word nearest in meaning to CANDID.",
     "options": [
       "Shy",
@@ -358,14 +394,16 @@
     "solution": "Candid means honest and direct, which is frank.",
     "tricks": "Candid is about honesty in speech, so look for the option about speaking openly.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-E20",
     "topic": "Vocabulary",
     "subtopic": "Word in context",
     "difficulty": "easy",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The scientist's findings were ___ by further experiments.",
     "options": [
       "confused",
@@ -377,14 +415,16 @@
     "solution": "Further experiments would support or prove findings, so 'confirmed' fits.",
     "tricks": "Ask what would logically happen to findings after repeated tests. Choose the option that matches.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M01",
     "topic": "Reading Comprehension",
     "subtopic": "Correlation and causation",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Many people believe that reading fiction makes a person more empathetic. Researchers found that readers of literary stories scored higher on tests of understanding others' feelings. However, the study did not show that reading causes this change; empathetic people may simply be drawn to such books. Question: What does the author conclude about fiction and empathy?",
     "options": [
       "Fiction causes empathy",
@@ -396,14 +436,16 @@
     "solution": "The passage says a link was found but the study did not prove that reading causes empathy.",
     "tricks": "Look for words like 'however' and 'did not show'. They usually reveal the author's real conclusion.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M02",
     "topic": "Reading Comprehension",
     "subtopic": "Main idea",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: A city that plans its trees carefully can reduce summer temperatures. Shaded streets stay cooler, and people walk more when it is comfortable. Yet trees also need water, and cities that ignore this often lose their trees within a few years. Question: What is the main idea?",
     "options": [
       "Shade makes streets dangerous",
@@ -415,14 +457,16 @@
     "solution": "The passage says trees help cool cities, but only if their water needs are met and they are maintained.",
     "tricks": "The main idea usually appears in the first sentence or is restated in the final sentence. Check both.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M03",
     "topic": "Odd Sentence Out",
     "subtopic": "Paragraph coherence",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Which sentence does not belong in the paragraph? (1) The river flooded the nearby villages last August. (2) Farmers lost crops worth thousands of rupees. (3) The government later built new embankments. (4) My grandmother has a fondness for mangoes.",
     "options": [
       "3",
@@ -434,14 +478,16 @@
     "solution": "Sentences 1 to 3 are about the flood and its effects. Sentence 4 is unrelated.",
     "tricks": "Find the topic in the first sentence, then check each sentence for a link to it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M04",
     "topic": "Odd Sentence Out",
     "subtopic": "Paragraph coherence",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Which sentence does not belong in the paragraph? (1) Honeybees communicate the location of flowers through a dance. (2) The dance shows direction and distance. (3) Ants also leave chemical trails for each other. (4) Many people enjoy watching birds in the park.",
     "options": [
       "2",
@@ -453,14 +499,16 @@
     "solution": "Sentences 1 to 3 are about animal communication. Sentence 4 is about people watching birds.",
     "tricks": "Sentences that repeat the same topic word (communication) belong together. The one that changes the topic is the answer.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M05",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. As a result, many species are now endangered. B. Forests are being cut down faster than they can regrow. C. Scientists warn that this trend must be reversed. D. This loss of habitat is the main cause of decline.",
     "options": [
       "BDAC",
@@ -472,14 +520,16 @@
     "solution": "B introduces the cause. D says this loss is the main cause. A gives the result. C gives the warning. Order: B, D, A, C.",
     "tricks": "Find the opening sentence (a general cause or background), then link pronouns like 'this' and 'as a result' to their referents.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M06",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. Therefore, she decided to learn coding at night. B. Priya worked as an accountant during the day. C. Her job, however, offered no chance to build software. D. She had always wanted to create apps.",
     "options": [
       "BCAD",
@@ -491,14 +541,16 @@
     "solution": "B gives her job, C gives the problem with it, D gives her wish, and A gives the decision that follows from D. Order: B, C, D, A.",
     "tricks": "'Therefore' and 'however' signal the sentence order. The sentence with 'therefore' comes after its reason.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M07",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Bird migration is guided by the Earth's magnetic field, the position of the sun and the stars. Young birds, which have never made the journey, rely mainly on inherited instructions. Experienced adults use landmarks learned over many years. Question: According to the passage, which birds depend most on learned knowledge?",
     "options": [
       "Birds in cities",
@@ -510,14 +562,16 @@
     "solution": "Experienced adults use landmarks learned over many years, so they depend on learned knowledge. Young birds rely on inherited instructions.",
     "tricks": "Match the question's keyword ('learned') to the passage's words. Here, 'learned' appears only with adults.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M08",
     "topic": "Vocabulary",
     "subtopic": "Word in context",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The critic called the film 'derivative', noting that its plot copied familiar stories without adding anything new. In this context, 'derivative' means:",
     "options": [
       "Imitative",
@@ -529,14 +583,16 @@
     "solution": "The sentence says the plot copied familiar stories, so derivative means imitative.",
     "tricks": "Use the clause after the word to find its meaning. Here the explanation is the copying.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M09",
     "topic": "Grammar",
     "subtopic": "Conditionals",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the correct sentence.",
     "options": [
       "Had I known about the delay, I would have informed you.",
@@ -548,14 +604,16 @@
     "solution": "Third conditional: 'Had + past participle' in the if-part, and 'would have + past participle' in the result.",
     "tricks": "For past unreal conditions, use 'had + past participle' in the if-clause and 'would have + past participle' in the main clause.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M10",
     "topic": "Sentence Correction",
     "subtopic": "Agreement",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Choose the correct verb for the underlined part: 'The team, along with its coaches, ___ travelling tomorrow.'",
     "options": [
       "have been travelling",
@@ -567,14 +625,16 @@
     "solution": "'Along with' phrases do not change the subject. 'Team' is singular, so the verb is 'is'.",
     "tricks": "Ignore phrases such as 'along with' or 'as well as' when finding the subject of the verb.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M11",
     "topic": "Sentence Correction",
     "subtopic": "Word order",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the words to form a correct sentence: 'the / sun / rises / east / in / the'",
     "options": [
       "Rises the sun in the east the.",
@@ -586,14 +646,16 @@
     "solution": "Subject 'the sun', verb 'rises', then the place 'in the east'.",
     "tricks": "Find the subject and the verb first. Place phrases like 'in the east' at the end.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M12",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Dr. Mehta has published forty papers, yet she still reads every new study in her field each morning before her first meeting. Colleagues say she never considers her work finished. Question: What quality does the passage mainly highlight?",
     "options": [
       "Dedication",
@@ -605,14 +667,16 @@
     "solution": "Reading new studies every morning and never considering work finished shows dedication.",
     "tricks": "Look at what the person does repeatedly, not just what is said about them.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M13",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. The most valuable thing a student can learn is how to learn. B. Facts change quickly, but the ability to find and test new information lasts. C. Schools often focus on memorising facts. D. A student who knows how to learn adapts to any subject.",
     "options": [
       "CBAD",
@@ -624,14 +688,16 @@
     "solution": "C describes the school focus, B contrasts facts with the lasting ability, A gives the conclusion, and D follows from A. Order: C, B, A, D.",
     "tricks": "Look for the sentence that sets up a contrast ('but') and the one that states a conclusion ('the most valuable').",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M14",
     "topic": "Odd Sentence Out",
     "subtopic": "Paragraph coherence",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Which sentence does not belong in the paragraph? (1) Bees pollinate most flowering plants. (2) Without them, many crops would produce far less fruit. (3) Some beekeepers now sell honey directly online. (4) Pollination is therefore essential for food supply.",
     "options": [
       "4",
@@ -643,14 +709,16 @@
     "solution": "Sentences 1, 2 and 4 are about pollination and food. Sentence 3 is about selling honey.",
     "tricks": "Check the link between each sentence and the central idea (pollination). The one about selling is the outsider.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M15",
     "topic": "Reading Comprehension",
     "subtopic": "Claim",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Language shapes thought. Speakers of languages that mark time carefully tend to remember when events happened more precisely. This does not mean language limits what people can think, but it does direct their attention. Question: What does the passage claim about language?",
     "options": [
       "It has no effect on memory",
@@ -662,14 +730,16 @@
     "solution": "The passage says language directs attention but does not limit thought.",
     "tricks": "Look for a negative ('does not mean') followed by a positive ('but'). The answer is in the positive part.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M16",
     "topic": "Vocabulary",
     "subtopic": "Word in context",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The politician's speech was so ___ that many listeners were moved to tears.",
     "options": [
       "eloquent",
@@ -681,14 +751,16 @@
     "solution": "Moving listeners to tears needs a powerful, expressive speech, which is 'eloquent'.",
     "tricks": "The effect in the sentence ('moved to tears') tells you the quality of the speech.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M17",
     "topic": "Grammar",
     "subtopic": "Contrast",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Although the plan seemed ___, the team carried it out with great care.",
     "options": [
       "sensible",
@@ -700,14 +772,16 @@
     "solution": "'Although' sets up a contrast. Carrying out the plan with great care contrasts with a reckless plan.",
     "tricks": "Words like 'although' and 'but' signal a contrast. The blank should contrast with the rest of the sentence.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M18",
     "topic": "Vocabulary",
     "subtopic": "Synonym in context",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The committee's decision was final and could not be appealed. Which word is closest in meaning to 'final'?",
     "options": [
       "Debatable",
@@ -719,14 +793,16 @@
     "solution": "A final decision that cannot be appealed is conclusive.",
     "tricks": "Use the rest of the sentence ('could not be appealed') to choose the synonym.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M19",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Coffee is one of the most traded commodities in the world, and most of it is grown in developing countries. Yet many growers earn only a small share of the final price. Question: The passage suggests that:",
     "options": [
       "Coffee is not traded",
@@ -738,14 +814,16 @@
     "solution": "Growers earn only a small share of the final price, so most of the profit goes to others.",
     "tricks": "'Only a small share' is the key phrase. Infer who gets the rest.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-M20",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "moderate",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. In the end, the storm passed without damage. B. Before dawn, the wind began to rise. C. Villagers spent the night in the school building. D. The fishermen had already moored their boats safely.",
     "options": [
       "BCDA",
@@ -757,14 +835,16 @@
     "solution": "B starts the storm. D is background (boats were already secured). C tells what villagers did. A gives the outcome. Order: B, D, C, A.",
     "tricks": "'Had already' sentences are background, so they come after the opening event and before the main action.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D01",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: For most of the twentieth century, economists treated consumer preferences as fixed and given. The discipline assumed people knew what they wanted and acted rationally to get it. Behavioural researchers later challenged this view, showing that choices depend on how options are framed, and that people often act against their own long-term interests. Critics responded that these findings, while interesting, do not overturn the core model; they merely add exceptions to it. Question: The critics' response, as described, is best characterised as:",
     "options": [
       "Complete rejection of behavioural findings",
@@ -776,14 +856,16 @@
     "solution": "Critics accept the findings as interesting and as exceptions, but say they do not overturn the core model. That is partial acceptance with the core intact.",
     "tricks": "Look for 'while' and 'merely'. They show a concession that stops short of a full change.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D02",
     "topic": "Reading Comprehension",
     "subtopic": "Argument",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: The museum's new wing has been praised by critics for its bold use of glass and steel. Visitors, however, complain that the galleries are difficult to navigate and that the labels are too small to read. The architect argues that the building was designed for an art form that rewards slow looking, and that visitors should simply adjust their pace. Question: The architect's main argument is that:",
     "options": [
       "critics are wrong about glass",
@@ -795,14 +877,16 @@
     "solution": "The architect says the building suits slow looking and visitors should adjust their pace, which means slowing down.",
     "tricks": "Restate the defence in your own words. Then match it to the option with the same meaning.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D03",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Historians once assumed that the printing press alone spread the ideas of the Reformation. Recent work shows that letters, sermons and cheap pamphlets circulated widely before printers could reproduce them, and that many printed works were read aloud to people who could not read. The printing press thus amplified an existing web of communication rather than creating it. Question: Which statement is best supported by the passage?",
     "options": [
       "Oral reading and handwritten letters also carried reformist ideas",
@@ -814,14 +898,16 @@
     "solution": "The passage says letters and sermons circulated and that printed works were read aloud, so oral and handwritten forms also carried the ideas.",
     "tricks": "A 'best supported' answer must follow directly from the text. Reject options that go beyond it, such as claims about literacy rates.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D04",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. For this reason, the company now trains managers to listen before deciding. B. Early in its history, the firm made every decision at the top. C. However, the founders found that good ideas often came from junior staff. D. Over time, this habit slowed progress and reduced morale. E. The change has since spread to other divisions.",
     "options": [
       "BCDAE",
@@ -833,14 +919,16 @@
     "solution": "B sets up top-down decisions. D says this habit slowed progress. C gives the founders' discovery. A is the result, and E says the change spread. Order: B, D, C, A, E.",
     "tricks": "'This habit' points back to the previous sentence. 'For this reason' follows the reason it explains.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D05",
     "topic": "Odd Sentence Out",
     "subtopic": "Paragraph coherence",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Which sentence does not belong in the paragraph? (1) Coral reefs shelter a quarter of all marine species. (2) Their decline threatens fisheries that millions depend on. (3) Warming seas cause corals to lose the algae that give them colour. (4) The average salary of teachers rose sharply last decade.",
     "options": [
       "1",
@@ -852,14 +940,16 @@
     "solution": "Sentences 1 to 3 are about coral reefs and their decline. Sentence 4 is about teachers' pay.",
     "tricks": "Find the subject of the paragraph (coral reefs). Each sentence must relate to it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D06",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: A growing number of companies now measure success by factors beyond profit, such as employee wellbeing and environmental impact. Supporters argue that these measures reflect long-term value. Critics respond that such measures are hard to compare, and that managers may use them to hide poor financial results. Question: The critics' main concern is that:",
     "options": [
       "Companies never consider the environment",
@@ -871,14 +961,16 @@
     "solution": "Critics say the measures are hard to compare and may hide poor results, which is the same as being difficult to compare and open to misuse.",
     "tricks": "Find the sentence beginning 'Critics respond' and restate its two claims.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D07",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: The term 'hard news' describes reports about events that are important and immediate, such as elections or disasters. 'Soft news', by contrast, covers lighter topics like celebrity or lifestyle. Some editors argue that soft news attracts readers who would otherwise ignore public affairs, and that this gives them a foothold for more serious content. Question: According to the passage, editors who favour soft news believe that it:",
     "options": [
       "Is more important than hard news",
@@ -890,14 +982,16 @@
     "solution": "The editors say soft news attracts readers who would otherwise ignore public affairs and gives them a foothold for serious content.",
     "tricks": "Identify whose view the question asks about ('editors who favour'), then find that view in the passage.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D08",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. Yet the crop failed in three consecutive years, leaving the region dependent on aid. B. In the 1950s, the government encouraged farmers to switch to a single high-yield variety of rice. C. The variety was vulnerable to a common fungus, which spread quickly through the fields. D. Initially, yields rose dramatically and the policy was declared a triumph. E. Agricultural planners now stress the value of diverse crops.",
     "options": [
       "BCDAE",
@@ -909,14 +1003,16 @@
     "solution": "B introduces the policy, D its early success, C the weakness, A the failure, and E the lesson. Order: B, D, C, A, E.",
     "tricks": "'Initially' marks an early stage, and 'yet' marks a reversal of the earlier success.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D09",
     "topic": "Odd Sentence Out",
     "subtopic": "Paragraph coherence",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Which sentence does not belong in the paragraph? (1) Language learning is strongly influenced by childhood exposure. (2) Children who hear a second language daily often speak it without an accent. (3) Adults can learn languages too, though they usually need more structured study. (4) Some bridges in Europe were designed to last over two hundred years.",
     "options": [
       "1",
@@ -928,14 +1024,16 @@
     "solution": "Sentences 1 to 3 are about learning languages. Sentence 4 is about bridges.",
     "tricks": "Look for the topic word shared by most sentences (language learning). The outsider has none of it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D10",
     "topic": "Reading Comprehension",
     "subtopic": "Conclusion",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Economists disagree about whether a minimum wage raises unemployment. Some studies find that modest increases have little effect on jobs, while others find clear losses, especially among young workers. The evidence therefore suggests that the outcome depends on the size of the increase and local conditions. Question: The passage concludes that the effect of a minimum wage:",
     "options": [
       "is the same everywhere",
@@ -947,14 +1045,16 @@
     "solution": "The passage ends by saying the outcome depends on the size of the increase and local conditions.",
     "tricks": "The conclusion often follows 'therefore' or 'the evidence suggests'. Check that sentence first.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D11",
     "topic": "Reading Comprehension",
     "subtopic": "Author's argument",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Ancient maps were rarely drawn to scale. Cartographers placed important cities and religious sites at the centre, enlarged them, and reduced distant regions to outlines. Modern readers may dismiss these maps as inaccurate, but they encoded a different kind of truth: what mattered to the people who made and used them. Question: The author's main argument is that ancient maps:",
     "options": [
       "were drawn to scale for trade",
@@ -966,14 +1066,16 @@
     "solution": "The author says the maps encoded what mattered to their makers, a truth about values rather than only geography.",
     "tricks": "Look for a phrase like 'a different kind of truth'. It names the author's main point.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D12",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. This is why the study concluded that the dispute was about values rather than facts. B. The two sides agreed on the data about river pollution. C. Yet they reached opposite conclusions about what should be done. D. Each group weighted the same facts differently according to its priorities.",
     "options": [
       "BDCA",
@@ -985,14 +1087,16 @@
     "solution": "B gives the agreement, C the disagreement, D the reason for it, and A the conclusion. Order: B, C, D, A.",
     "tricks": "'Yet' signals a contrast with the agreement. 'This is why' must follow the reason it explains.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D13",
     "topic": "Vocabulary",
     "subtopic": "Word in context",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "The senator's remarks were deliberately ambiguous, allowing each faction to hear what it wished. The word 'ambiguous' here means:",
     "options": [
       "Clear and direct",
@@ -1004,14 +1108,16 @@
     "solution": "Remarks that let each group hear what it wants are open to several interpretations.",
     "tricks": "The clause after the word ('allowing each faction...') explains its meaning.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D14",
     "topic": "Grammar",
     "subtopic": "Implied meaning",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Had the committee considered the minority report more carefully, it would have revised its recommendation. Which statement is implied?",
     "options": [
       "The recommendation was revised",
@@ -1023,14 +1129,16 @@
     "solution": "The third conditional implies that the committee did not consider the report carefully, and so did not revise.",
     "tricks": "A 'had + past participle' clause describes what did not happen. Its result describes what also did not happen.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D15",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Rivers are often described as natural boundaries, but historians note that many borders were drawn along them only after long disputes. Before that, the river was often a shared resource: a route for trade, a source of fish, and a common place for festivals. Drawing a line down the middle changed its meaning. Question: According to the passage, a river becoming a border:",
     "options": [
       "ended all trade",
@@ -1042,14 +1150,16 @@
     "solution": "The passage says drawing a line changed what the river meant, from a shared resource to a boundary.",
     "tricks": "Watch for 'before that' and 'changed'. They show the before and after of the change.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D16",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. Only when the satellite data were compared with ground measurements did the error become clear. B. In the early 2000s, a team of climate scientists began using satellite data to measure sea levels. C. Their first results showed a steady rise that matched earlier estimates. D. The correction altered the figures by nearly a centimetre a decade. E. The team then reanalysed the instruments and corrected a calibration mistake.",
     "options": [
       "BAECD",
@@ -1061,14 +1171,16 @@
     "solution": "B starts the project, C gives the early results, A says the error was found by comparing with ground data, E says the team corrected the mistake, and D gives the effect. Order: B, C, A, E, D.",
     "tricks": "'Only when...did' introduces the discovery. The 'then' sentence follows the discovery and the correction comes after it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D17",
     "topic": "Odd Sentence Out",
     "subtopic": "Paragraph coherence",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Which sentence does not belong in the paragraph? (1) Music therapy can reduce anxiety in hospital patients. (2) Several studies report lower heart rates after sessions. (3) Many patients find that familiar songs help them remember their childhood. (4) The annual harvest festival attracts thousands of visitors.",
     "options": [
       "1",
@@ -1080,14 +1192,16 @@
     "solution": "Sentences 1 to 3 are about music therapy for patients. Sentence 4 is about a festival.",
     "tricks": "Sentences 1 to 3 share the subject of music therapy. The outsider shifts to a different subject.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D18",
     "topic": "Reading Comprehension",
     "subtopic": "Inference",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Passage: Every society has words that cannot be translated neatly. Their absence from other languages often reveals what a culture emphasises. Languages with many words for snow, for example, usually belong to communities that live with snow. The word, in other words, tells us less about the weather than about attention. Question: The author suggests that the vocabulary of a language:",
     "options": [
       "is identical across societies",
@@ -1099,14 +1213,16 @@
     "solution": "The author says vocabulary tells us about attention, meaning what a community focuses on.",
     "tricks": "The phrase 'in other words' restates the main point. Read it carefully.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D19",
     "topic": "Vocabulary",
     "subtopic": "Synonym",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Her prose was lucid, spare and devoid of ornament. Which word best describes her style?",
     "options": [
       "Confused",
@@ -1118,14 +1234,16 @@
     "solution": "'Lucid' means clear, 'spare' means plain, and 'devoid of ornament' means without decoration.",
     "tricks": "Read each adjective in the list. Lucid, spare and devoid of ornament all describe plainness and clarity.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   },
   {
     "id": "VARC-GEN-D20",
     "topic": "Para Jumble",
     "subtopic": "Sentence order",
     "difficulty": "difficult",
-    "set": "Self-made - VARC",
+    "set": "VARC · Self-made",
     "question": "Arrange the sentences in the correct order. A. Its supporters say this shows the policy is working. B. The central bank raised interest rates for the third time this year. C. Critics warn that borrowing will become harder for small businesses. D. Inflation, however, has fallen only slightly. E. The decision divided economists.",
     "options": [
       "BADCE",
@@ -1137,6 +1255,8 @@
     "solution": "B gives the decision, D the result of it (inflation fell only slightly, 'however'), A the supporters' view, C the critics' view, and E the division. Order: B, D, A, C, E.",
     "tricks": "'However' contrasts with the expectation set up before it. The 'supporters' and 'critics' sentences come as a pair after the facts.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "subject": "VARC",
+    "origin": "Self-made"
   }
 ]

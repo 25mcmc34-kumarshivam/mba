@@ -3,21 +3,72 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 
-type Row = { set: string; topic: string; difficulty: string; count: number };
+type Row = {
+  subject: string;
+  origin: string;
+  year: string;
+  slot: string;
+  set: string;
+  topic: string;
+  difficulty: string;
+  count: number;
+};
 type Stats = {
   total: number;
   byTopic: Record<string, { easy: number; moderate: number; difficult: number; total: number }>;
   rows: Row[];
   sets: string[];
 };
-const DIFFS = ["easy", "moderate", "difficult"] as const;
+type Sel = {
+  subjects: string[];
+  origins: string[];
+  years: string[];
+  slots: string[];
+  topics: string[];
+  difficulties: string[];
+};
+type Dim = keyof Sel;
+
+const FIELD: Record<Dim, keyof Row> = {
+  subjects: "subject",
+  origins: "origin",
+  years: "year",
+  slots: "slot",
+  topics: "topic",
+  difficulties: "difficulty",
+};
+const ORDER: Dim[] = ["subjects", "origins", "years", "slots", "topics", "difficulties"];
+const EMPTY: Sel = { subjects: [], origins: [], years: [], slots: [], topics: [], difficulties: [] };
+
+// A row passes if it matches every selected filter, except the filter named in `skip`.
+function passes(r: Row, s: Sel, skip?: Dim) {
+  return ORDER.every((d) => d === skip || s[d].length === 0 || s[d].includes(r[FIELD[d]] as string));
+}
+
+// Options for one filter with counts, computed from rows that match the other filters.
+function optionsFor(rows: Row[], s: Sel, dim: Dim) {
+  const counts = new Map<string, number>();
+  for (const r of rows) {
+    if (!passes(r, s, dim)) continue;
+    const v = r[FIELD[dim]] as string;
+    counts.set(v, (counts.get(v) ?? 0) + r.count);
+  }
+  return [...counts.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+}
+
+const LABEL: Record<Dim, string> = {
+  subjects: "Subject",
+  origins: "Source",
+  years: "Year",
+  slots: "Slot",
+  topics: "Topic",
+  difficulties: "Level",
+};
 
 export default function PracticePage() {
   const router = useRouter();
   const [stats, setStats] = useState<Stats | null>(null);
-  const [sets, setSets] = useState<string[]>([]);
-  const [topics, setTopics] = useState<string[]>([]);
-  const [difficulties, setDifficulties] = useState<string[]>([]);
+  const [sel, setSel] = useState<Sel>(EMPTY);
   const [count, setCount] = useState(20);
   const [mode, setMode] = useState<"practice" | "timed">("practice");
   const [timeLimitMin, setTimeLimitMin] = useState(30);
@@ -29,35 +80,27 @@ export default function PracticePage() {
     fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
   }, []);
 
-  function toggle(list: string[], value: string, set: (v: string[]) => void) {
-    set(list.includes(value) ? list.filter((v) => v !== value) : [...list, value]);
+  const rows = useMemo(() => stats?.rows ?? [], [stats]);
+
+  function toggle(dim: Dim, value: string) {
+    setSel((prev) => ({
+      ...prev,
+      [dim]: prev[dim].includes(value) ? prev[dim].filter((v) => v !== value) : [...prev[dim], value],
+    }));
   }
 
-  // Topics and counts respect the chosen sets, so every number on screen matches what a test will use.
-  const setRows = useMemo(
-    () => (stats ? stats.rows.filter((r) => sets.length === 0 || sets.includes(r.set)) : []),
-    [stats, sets],
-  );
-  const topicCounts = useMemo(() => {
-    const map: Record<string, number> = {};
-    for (const r of setRows) map[r.topic] = (map[r.topic] ?? 0) + r.count;
-    return map;
-  }, [setRows]);
-  const allTopics = useMemo(() => Object.keys(topicCounts).sort(), [topicCounts]);
-
   const matching = useMemo(
-    () =>
-      setRows
-        .filter((r) => topics.length === 0 || topics.includes(r.topic))
-        .filter((r) => difficulties.length === 0 || difficulties.includes(r.difficulty))
-        .reduce((sum, r) => sum + r.count, 0),
-    [setRows, topics, difficulties],
+    () => rows.filter((r) => passes(r, sel)).reduce((sum, r) => sum + r.count, 0),
+    [rows, sel],
   );
 
   const query = new URLSearchParams({
-    sets: sets.join(","),
-    topics: topics.join(","),
-    difficulties: difficulties.join(","),
+    subjects: sel.subjects.join(","),
+    origins: sel.origins.join(","),
+    years: sel.years.join(","),
+    slots: sel.slots.join(","),
+    topics: sel.topics.join(","),
+    difficulties: sel.difficulties.join(","),
     limit: String(count),
   }).toString();
 
@@ -67,7 +110,18 @@ export default function PracticePage() {
     const res = await fetch("/api/tests/generate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sets, topics, difficulties, count, mode, timeLimitMin, unseenFirst }),
+      body: JSON.stringify({
+        subjects: sel.subjects,
+        origins: sel.origins,
+        years: sel.years,
+        slots: sel.slots,
+        topics: sel.topics,
+        difficulties: sel.difficulties,
+        count,
+        mode,
+        timeLimitMin,
+        unseenFirst,
+      }),
     });
     const data = await res.json();
     setBusy(false);
@@ -79,53 +133,39 @@ export default function PracticePage() {
     <div className="space-y-6">
       <h1 className="text-2xl font-semibold">Create a test</h1>
       <p className="text-sm text-slate-600">
-        Every test is new and saved to your history. Leave a filter empty to include everything.
+        Pick a subject, then a source, year, slot, topic and level. Each option shows how many questions match.
+        Leave a filter empty to include everything.
       </p>
 
       <div className="grid gap-6 md:grid-cols-2">
-        <section className="space-y-4 rounded-xl bg-white p-5 shadow-sm">
-          <h2 className="font-semibold">Set</h2>
+        <section className="space-y-5 rounded-xl bg-white p-5 shadow-sm">
           {!stats ? (
             <p className="text-slate-500">Loading...</p>
-          ) : stats.sets.length === 0 ? (
+          ) : rows.length === 0 ? (
             <p className="text-slate-500">No questions yet. Import questions first.</p>
           ) : (
-            <div className="grid grid-cols-1 gap-2">
-              {stats.sets.map((s) => {
-                const n = stats.rows.filter((r) => r.set === s).reduce((sum, r) => sum + r.count, 0);
-                return (
-                  <label key={s} className="flex items-center gap-2 text-sm">
-                    <input type="checkbox" checked={sets.includes(s)} onChange={() => toggle(sets, s, setSets)} />
-                    {s} <span className="text-slate-400">({n})</span>
-                  </label>
-                );
-              })}
-            </div>
+            ORDER.map((dim) => {
+              const opts = optionsFor(rows, sel, dim);
+              return (
+                <div key={dim}>
+                  <h2 className="mb-2 font-semibold">{LABEL[dim]}</h2>
+                  {opts.length === 0 ? (
+                    <p className="text-sm text-slate-400">None match the other filters.</p>
+                  ) : (
+                    <div className={`grid grid-cols-1 gap-2 ${dim === "topics" ? "sm:grid-cols-2" : ""}`}>
+                      {opts.map(([value, n]) => (
+                        <label key={value || "none"} className="flex items-center gap-2 text-sm">
+                          <input type="checkbox" checked={sel[dim].includes(value)} onChange={() => toggle(dim, value)} />
+                          <span className={dim === "difficulties" ? "capitalize" : ""}>{value || "—"}</span>
+                          <span className="text-slate-400">({n})</span>
+                        </label>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              );
+            })
           )}
-
-          <h2 className="font-semibold">Topics</h2>
-          {!stats ? null : allTopics.length === 0 ? (
-            <p className="text-slate-500">No topics in the chosen set.</p>
-          ) : (
-            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {allTopics.map((t) => (
-                <label key={t} className="flex items-center gap-2 text-sm">
-                  <input type="checkbox" checked={topics.includes(t)} onChange={() => toggle(topics, t, setTopics)} />
-                  {t} <span className="text-slate-400">({topicCounts[t]})</span>
-                </label>
-              ))}
-            </div>
-          )}
-
-          <h2 className="font-semibold">Level</h2>
-          <div className="flex flex-wrap gap-4">
-            {DIFFS.map((d) => (
-              <label key={d} className="flex items-center gap-2 text-sm capitalize">
-                <input type="checkbox" checked={difficulties.includes(d)} onChange={() => toggle(difficulties, d, setDifficulties)} />
-                {d}
-              </label>
-            ))}
-          </div>
         </section>
 
         <section className="space-y-4 rounded-xl bg-white p-5 shadow-sm">
@@ -165,7 +205,7 @@ export default function PracticePage() {
             </button>
             <a href={`/api/pdf?${query}`}
               className="rounded border border-slate-300 px-4 py-2 font-medium text-slate-700 hover:bg-slate-50">
-              Download this set as PDF
+              Download this selection as PDF
             </a>
           </div>
         </section>

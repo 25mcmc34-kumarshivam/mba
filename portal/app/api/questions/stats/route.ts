@@ -2,26 +2,44 @@ import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 
-// Question bank totals. rows = every (set, topic, difficulty) count, so the screens can filter by set.
-// byTopic = totals per topic across all sets. sets = the set names that exist.
+// Question bank counts. rows = one entry per (subject, source, year, slot, set, topic, level) with its count.
+// Missing year or slot comes back as "" so the screens can filter on every level.
 export async function GET() {
   const session = await getSession();
   if (!session) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
 
   const db = await getDb();
+  type Key = { subject: string; origin: string; year: number | null; slot: number | null; set: string; topic: string; difficulty: string };
   const groups = await db
     .collection("questions")
-    .aggregate<{ _id: { set: string; topic: string; difficulty: string }; count: number }>([
+    .aggregate<{ _id: Key; count: number }>([
       {
         $group: {
-          _id: { set: { $ifNull: ["$set", "Unlabelled"] }, topic: "$topic", difficulty: "$difficulty" },
+          _id: {
+            subject: { $ifNull: ["$subject", "Unlabelled"] },
+            origin: { $ifNull: ["$origin", "Unlabelled"] },
+            year: { $ifNull: ["$year", null] },
+            slot: { $ifNull: ["$slot", null] },
+            set: { $ifNull: ["$set", "Unlabelled"] },
+            topic: "$topic",
+            difficulty: "$difficulty",
+          },
           count: { $sum: 1 },
         },
       },
     ])
     .toArray();
 
-  const rows = groups.map((g) => ({ set: g._id.set, topic: g._id.topic, difficulty: g._id.difficulty, count: g.count }));
+  const rows = groups.map((g) => ({
+    subject: g._id.subject,
+    origin: g._id.origin,
+    year: g._id.year ? String(g._id.year) : "",
+    slot: g._id.slot ? String(g._id.slot) : "",
+    set: g._id.set,
+    topic: g._id.topic,
+    difficulty: g._id.difficulty,
+    count: g.count,
+  }));
 
   const byTopic: Record<string, { easy: number; moderate: number; difficult: number; total: number }> = {};
   for (const row of rows) {
