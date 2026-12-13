@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "CM19-001",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "How much time does Mr.Surya take to cover a distance of 500 m if he runs at a speed of 25 km/hr?",
+    "options": [
+      "35 sec",
+      "80 sec",
+      "60 sec",
+      "72 sec"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Given Speed of surya = 25 km/hr = m/s. Time taken(T) = Distance Travelled/ Speed sec Hence the time taken by Mr. Surya is '72 sec' or '1.2 min'.",
+    "source": "CMAT 2019, Q1"
+  },
+  {
+    "id": "CM19-002",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "What is the area covered by a bell-shaped curve from —6 sigma to +6 sigma in normal distribution?",
+    "options": [
+      "99.73%",
+      "99.99%",
+      "99.999666%",
+      "99.9999%"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. As per the empirical rule, approximately 99.7% of the data in a bell-shaped distribution lies within three standard deviations of the mean, or . will have approximately 99.99967% of the data. Hence, option C.",
+    "source": "CMAT 2019, Q2"
+  },
+  {
+    "id": "CM19-003",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The following table lists the marks of seven students(rows) of a class across six subjects(columns). The Numbers in the Parenthesis indicate the maximum marks of the subject concerned. Use the data in the table to answer the question that follows : Who is the topper of the class?  VIDEO SOLUTION",
+    "options": [
+      "Maya",
+      "Arya",
+      "Roopesh",
+      "Riya"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The topper of the class is the one who gets a highest overall score. Let us check the options, who has got the overall score. Option A: The overall score of Maya = 90 + 50 + 90 + 60 + 70 + 80 = 440 marks Option B: The overall score of Arya = 100 + 80 + 88 + 60 + 80 + 70 = 478 marks Option C: The overall score of Rupesh = 80 + 55 + 85 + 95 + 50 + 90 = 455 marks Option D: The overall score of Riya = 90 + 72 + 70 + 72 + 91 + 70 = 465 marks So, the topper of the class is Arya, with a overall score of 478 marks.",
+    "source": "CMAT 2019, Q3"
+  },
+  {
+    "id": "CM19-004",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Rajesh can check the quality of 1000 items in 5 hours and Rakesh can complete 75% of the same job in 3 hours. How much time is required for both of them to check 1300 items, if Rakesh stops checking after 2 hours ?",
+    "options": [
+      "1 hour",
+      "2 hours",
+      "4 hours",
+      "3 hours  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Given, Rajesh can check the quality of 1000 items in 5 hours Efficiency of Rajesh = 200 items/hr. Also given, Rakesh can complete the 75% of same job in 3 hours time taken by Rakesh to complete 100% of the job = = 4 hours. Efficiency of Rakesh = 250 items/hr. Given in the process of checking 1300 items, Rakesh spends only 2 hours. Let say time spent by Rajesh be 't' hours, which is also the total time taken. Total Work = Efficiency time taken Hence the time taken in the process of checking 1300 items is 4 hours. 25 × ​ = 18 5 ​ 18 125 ⇒T = ​ = ​ 18 125 500 72  VIDEO SOLUTION μ ± 3σ μ ± 6σ  VIDEO SOLUTION ⇒ ⇒ ​ × 75 100 3 ⇒ × ⇒1300 = 250 × 2 + 200 × t ⇒200t = 800 ⇒t = 4",
+    "source": "CMAT 2019, Q4"
+  },
+  {
+    "id": "CM19-005",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Two oranges, three bananas and four apples cost Rs. 15. Three oranges, two bananas and one apple cost Rs. 10. I bought 3 oranges, 3 bananas and 3 apples. How much did I pay ?",
+    "options": [
+      "Rs. 10",
+      "Rs. 8",
+      "Rs. 15",
+      "Cannot be determined"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let the cost of each orange, banana and apple be Rs. 'o' , 'b' , and 'a' respectively. Given, Two oranges, three bananas and four apples cost Rs. 15 2o + 3b + 4a = 15..........(1) Also given, Three oranges, two bananas and one apple cost Rs. 10 3o + 2b + a = 10............(2) Adding (1) and (2), we get, 5o + 5b + 5a = 25 o + b + a = 5 Then the cost of three oranges, three bananas and three apples is given as 3o + 3b + 3a = 3 [o + b + a] = 3 5 = Rs. 15",
+    "source": "CMAT 2019, Q5"
+  },
+  {
+    "id": "CM19-006",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "What value should come in place of question mark(?) in the following equation? + 4500 = 19700 - 9800",
+    "options": [
+      "395",
+      "295",
+      "225",
+      "215"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. + 4500 = 19700 - 9800",
+    "source": "CMAT 2019, Q6"
+  },
+  {
+    "id": "CM19-007",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In a building there are 30 cylindrical pillars. The radius of each pillar is 35 cm and height is 5 m. Find out the cost of painting the curved surface of half the number of pillars. The rate of painting is Rs. 10 per .  VIDEO SOLUTION 360 ​?  VIDEO SOLUTION m2",
+    "options": [
+      "Rs. 16,500",
+      "Rs. 8250",
+      "Rs. 1650",
+      "Rs. 4125"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Curved surface area of cylindrical pillar is given as A = 2 rh, where 'r' is base radius and 'h' is height of the cylinder. So curved surface area of each pillar A = Given there are 30 cylindrical pillars. The curved surface area of half the number of pillars = 15 * A = 165 . Given rate of painting is Rs. 10 per The cost of painting curved surface of half the number of pillars = Curved surface area * rate of painting = = Rs. 1650.",
+    "source": "CMAT 2019, Q7"
+  },
+  {
+    "id": "CM19-008",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "A management institute has 6 senior professors and 4 junior professors, 3 professors are selected at random for a government project. The probability that at least one of the junior professors would get selected is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C.  VIDEO SOLUTION ⇒ ⇒ ⇒ ×  VIDEO SOLUTION 360 ​? ⇒ 360 ​ + ? 4500 = 9900 ⇒ 360 ​ = ? 5400 ⇒ ​ = ? 15 ⇒? = 152 ⇒? = 225  VIDEO SOLUTION π 2 × π × 0.35 × 5 = 11m2 m2 m2 165 × 10  VIDEO SOLUTION Probability = Expected number of outcomes/ Total number of outcomes. Total number of outcomes = The number of ways of selecting 3 professors at random from a total of 10 professors. = 10C3 = 120 ways. Expected number of outcomes = Selecting 3 professors so that at least one of the junior professor is selected. The possible cases are, Case(1): Selecting 1 junior professor out of 4 and Selecting 2 senior professor out of 6 = 4C1 * 6C2. Case(2): Selecting 2 junior professor out of 4 and Selecting 1 senior professor out of 6 = 4C2 * 6C1. Case (3): Selecting 3 junior professor out of 4 = 4C3. So Expected number of outcomes = 4C1 * 6C2 + 4C2 * 6C1 + 4C3 = = 100 ways. Probability =",
+    "source": "CMAT 2019, Q8"
+  },
+  {
+    "id": "CM19-009",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The angle created by two hands of a clock when the clock shows 5.20 P.M. is :  VIDEO SOLUTION  VIDEO SOLUTION",
+    "options": [
+      "40°",
+      "60°",
+      "35°",
+      "45°"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. In a clock, In one revolution the minute hand covers 60° 60 minutes = 360° 1 minute = 6°. for every minute the minute hand covers 6°. Similarly In one revolution the hour hand covers 12 hours. 12 hours = 360° 1 hour = 30°. for every hour, the hour hand covers 30°. So at 5.20 P.M. the hour hand must have covered 5 * 30° = 150° + 20*1/2 = 160 and minute hand must have covered 20 * 6° = 120°. So the angle created by two hands of the clock when the time is 5.20 P.M. = 160 - 120 = 40°.",
+    "source": "CMAT 2019, Q9"
+  },
+  {
+    "id": "CM19-010",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The total volume of soaps sold is 680 lakhs units. The volume of Lux sold is 136 lakh units. If the percentage of Lifebuoy sold is 30%, Camay 10%, Liril 15% and Mysore Sandal 10%, answer the following questions. What is the market share of others in percentage points?",
+    "options": [
+      "15",
+      "13.5",
+      "16.8",
+      "16  VIDEO SOLUTION"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Given, Total volume of soaps sold = 680 lakh units. Volume of Lux sold = 136 lakh units. Percentage of Lux sold = = 20% Also given, percentage of Lifebuoy sold is 30%, percentage of Camay 10%, percentage of Liril 15% and percentage of Mysore Sandal 10% From the pie chart The percentage of Lux + Lifeboy + Camay + Liril + Mysore Sandal + Others sold = 100% 4 × 15 + 6 × 6 + 4 ​ = 120 100 ​6 5  VIDEO SOLUTION ⇒ ⇒ ⇒ ⇒ ⇒ ⇒  VIDEO SOLUTION ⇒ ​ × 680 136 100 The market share of others = 100 - 20 - 30 - 10 - 15 - 10 = 15%",
+    "source": "CMAT 2019, Q10"
+  },
+  {
+    "id": "CM19-011",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In a triangle ABC, AD is the bisector of angle A. If AC =4.2 cm, DC = 6 cm, BC =10 cm, find AB.",
+    "options": [
+      "2.7 cm",
+      "2.9 cm",
+      "2.8 cm",
+      "3.4 cm"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. In a triangle, the angular bisector divides the side which it intersects in the ratio of other two sides. So, In the triangle ABC, the angular bisector AD divides the side BC in the ration of AB and AC BD : DC = AB : AC Given BC = 10 cm and DC = 6 cm BD = BC - DC = 10 - 6 = 4 cm Then cm",
+    "source": "CMAT 2019, Q11"
+  },
+  {
+    "id": "CM19-012",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "There are 6 tasks and 6 persons. Task 1 cannot be assigned either to person 1 or person 2. Task 2 must be assigned to either person 3 or person 4. Every person is to be assigned one task. In how many ways can the assignment be done ?",
+    "options": [
+      "360",
+      "192",
+      "144",
+      "180  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Based on the given constraints, there will be two cases in which task 1 is either assigned to one among person 3 or 4 or to one among person 5 or 6 Case 1: Assigning Task 1 to either Person 3 or 4. No. of ways of assigning task 1 = 2 ways No. of ways of assigning task 2 = 1 way Remaining 4 tasks can be assigned among the remaining 4 persons in 4! ways. Therefore, Total number of ways = 2 x 1 x 4! = 48 Case 2: Assigning Task 2 to either Person 5 or 6. No. of ways of assigning task 1 = 2 ways No. of ways of assigning task 2 = 2 ways Remaining 4 tasks can be assigned among the remaining 4 persons in 4! ways. Therefore, Total number of ways = 2 x 2 x 4! = 96 Hence, total number of possible arrangements= 48 + 96 = 144",
+    "source": "CMAT 2019, Q12"
+  },
+  {
+    "id": "CM19-013",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The maximum value of 3 is",
+    "options": [
+      "15",
+      "3",
+      "13",
+      "7"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let us consider the fucntion f(x) = The range of f(x) if given as Then the maximum value of 3 is = 8 + = 8 + 5 = 13",
+    "source": "CMAT 2019, Q13"
+  },
+  {
+    "id": "CM19-014",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "If one third of one-fourth of a number is 15, then three-tenth of that number is",
+    "options": [
+      "61",
+      "54",
+      "46",
+      "38  VIDEO SOLUTION cosx + 4sinx + 8  VIDEO SOLUTION"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. ⇒  VIDEO SOLUTION ⇒ ⇒ AB = ​ × DC BD AC = ​ × 6 4 4.2 = 2 × 1.4 = 2.8  VIDEO SOLUTION  VIDEO SOLUTION a cos x + b sin x + c c − ​ ≤ a + b 2 2 f(x) ≤c + ​ a + b 2 2 cosx + 4sinx + 8 ​ 3 + 4 2 2  VIDEO SOLUTION Let the number be 'x' one-fourth of the number = one-third of one-fourth of the number = Given, one-third of one-fourth of the number is = 15 Hence the number is 180. Then three-tenth of the number =",
+    "source": "CMAT 2019, Q14"
+  },
+  {
+    "id": "CM19-015",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Students in a commerce class took a test. The average score of men is 70 and of women is 83. The class average is 76. What is the ratio of men to women in the class?",
+    "options": [
+      "8:7",
+      "7:8",
+      "7:6",
+      "6:7"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let the number of men be 'm' and number of women be 'w' in the class. Given Average score of men = 70 Total score of men number of men = 70 Total score of men = 70 m Also, Average score of women = 83 Total score of women number of women = 83 Total score of women = 83 w Given the class average = 76 (Total score of men + Total score of women) (number of men + number of women) = 76 Let the ratio of number of men to women 70k + 83 = 76k + 76 6k = 7 k = 7 : 6. Hence the ratio of men to women in the class is 7 : 6.",
+    "source": "CMAT 2019, Q15"
+  },
+  {
+    "id": "CM19-016",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "What is the probability of drawing a king or a heart from a deck of cards ?",
+    "options": [
+      "",
+      "",
+      "",
+      " VIDEO SOLUTION  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Probability of A or B = Probability of A + Probability of B - Probability of A and B. Probability of drawing king or heart = Probability of drawing king + Probability of drawing heart - Probability of drawing kings which are hearts from the deck of cards. A deck of cards contain 52 cards, of which there are 4 kings and 13 hearts and 1 king which is heart also. Probability of drawing a king = Probability of drawing a heart = Probability of drawing a king which are heart also = ​ × 4 1 x = ​4 x ​ × 3 1 ​ = 4 x ​ 12 x ⇒ = 12 x 15 ⇒x = 180 ​ × 10 3 x = ​ × 10 3 180 = 54  VIDEO SOLUTION ⇒ ÷ ⇒ × ⇒ ÷ ⇒ × ⇒ ÷ ⇒ ​ = m+w 70×m+83×w 76 ​ = w m k ⇒ ⇒ ⇒  VIDEO SOLUTION ⇒ ​ 52 4 ​ 52 13 ​ 52 1 Probability of drawing king or heart = = =",
+    "source": "CMAT 2019, Q16"
+  },
+  {
+    "id": "CM19-017",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The sum of three consecutive odd numbers is 20 more than the first number. What is the middle number ?",
+    "options": [
+      "7",
+      "Data inadequate",
+      "11",
+      "9"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let the three consecutive odd numbers be 'x-2', 'x' and 'x+2' Given the sum of three consecutive odd numbers is 20 more than the first number x-2 + x + x+2 = 20 + x-2 2x = 18 x = 9 Therefore the three consecutive odd numbers are 7,9 and 11. The middle number is 9.",
+    "source": "CMAT 2019, Q17"
+  },
+  {
+    "id": "CM19-018",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In a simultaneous throw of a pair of dice, find the probability of getting a total of 9 or more.",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. When a pair of dice are thrown simultaneously the maximum sum possible is 12. The possible cases of getting a sum of 9 are: dice 1 dice 2 four five.....................(1) five four.....................(2) six three....................(3) three six.......................(4) So a total of 4 cases are possible The possible cases of getting a sum of 10 are: dice 1 dice 2 four six......................(1) six four.....................(2) five five.....................(3) So a total of 3 cases are possible The possible cases of getting a sum of 11 are: dice 1 dice 2 five six...................(1) six five..................(2) So a total of 2 cases are possible The possible cases of getting a sum of 12 are: dice 1 dice 2 six six.....................(1) So a total of 1 case is possible. Total number ways of getting a sum of 9 or more = 4 + 3 + 2 + 1 = 10 ways ⇒ ​ + 52 4 ​ − 52 13 ​ 52 1 ​ 52 16 ​ 13 4  VIDEO SOLUTION ⇒ ⇒ ⇒  VIDEO SOLUTION Total outcomes when two dice are rolled simultaneously = 6 * 6 = 36 ways Probability of getting a sum of 9 or more = Expected number of outcomes/ Total outcomes = =",
+    "source": "CMAT 2019, Q18"
+  },
+  {
+    "id": "CM19-019",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The length, breadth and height of a rectangular cuboid are in the ratio 1: 2 : 3. If the length, breadth and height are increased by 100% each then what would be the increase in the volume of the cuboid ?  VIDEO SOLUTION  VIDEO SOLUTION",
+    "options": [
+      "3 times",
+      "7 times",
+      "10 times",
+      "9 times"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Given the length, breadth and height of a rectangular cuboid are in the ratio 1: 2 : 3. Let the length, breadth and height be k, 2k, and 3k units where 'k' is a constant. Volume of the cuboid(V') = units = = units Given the length, breadth and height are increased by 100% each . Then the new length, breadth and height will be doubled. So new length, breadth and height of the rectangular cuboid are 2k, 4k, and 6k units. New Volume of the cuboid (V') = units. Increase in the volume of the cuboid = V' - V = Therefore the volume has increased 7 times the initial volume.",
+    "source": "CMAT 2019, Q19"
+  },
+  {
+    "id": "CM19-020",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "It costs Rs. 6000/- and Rs. 6,100- respectively to paint the 4 walls of 2 square halls, of the same height. If the length of one hall exceeds the length of the other by 1 m and the cost of painting is Rs. 5 per sq.m., what is the height of the two walls ?",
+    "options": [
+      "10 m",
+      "7.5 m",
+      "3 m",
+      "5 m"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. let the length of the halls be 'a' and 'a+1' m respectively and height of the halls be 'h' m. Area of 4 walls of first square hall (A1) = Given, cost of painting is Rs. 5 per sq.m cost of painting 4 walls of the first square hall = A1 * 5 = . Given that this cost of painting = Rs. 6000 20*a*h = 6000...........(1) Similarly, Area of 4 walls of second square hall (A2) = cost of painting 4 walls of the second square hall = A2 * 5 = . Given that this cost of painting = Rs. 6100 20*(a+1)*h = 6100............(2) Dividing (2) with (1), we get Substituting this value in equation (1), we get 20*60*h = 6000 h = 5 m. So, the height of the two walls is 5 m. ​ 36 10 ​ 18 5  VIDEO SOLUTION l × b × h k × 2k × 3k 6k3 2k × 4k × 6k = 48k3 48k − 3 6k = 3 42k = 3 7[6k ] = 3 7V  VIDEO SOLUTION (4 × a × h)m2 ⇒ 4 × a × h × 5 = Rs.20 ∗a ∗h ⇒ (4 × a + 1 × h)m2 ⇒ 4 × a + 1 × h × 5 = Rs.20 ∗(a + 1) ∗h ⇒ ​ = a a+1 ​ 6000 6100 ⇒1 + = a 1 ​ 60 61 ⇒a = 60 ⇒",
+    "source": "CMAT 2019, Q20"
+  },
+  {
+    "id": "CM19-021",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "A rectangular box of width(a), length(b), and height(c) has a solid cylinder of height 'c' and of diameter 'a' placed within it. If a= 6, b =8 and c =10, how much volume is left in the rectangular box ?  VIDEO SOLUTION  VIDEO SOLUTION",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Volume left out in the rectangular box = Total volume of the rectangular box - Volume of the cylinder placed within it. Total volume of the rectangular box of width(a), length(b), and height(c) is given as (V) = cubic units. = = 480 cubic units. Volume of the solid cylinder of height 'c' and of diameter 'a' is given by (V') = cubic units. = = 90 cubic units. Therefore left out volume = 480 - 90 cubic units.",
+    "source": "CMAT 2019, Q21"
+  },
+  {
+    "id": "CM19-022",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "If f(x) = and f(0) and f(1) are of opposite signs, Which one of the following is neccessarily true?",
+    "options": [
+      "-1 < p < 2",
+      "0 < p < 3",
+      "-2 < p < 1",
+      "-3 < p < 0"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Given f(x) = and f(0) and f(1) are of opposite signs. .",
+    "source": "CMAT 2019, Q22"
+  },
+  {
+    "id": "CM19-023",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The speed of a boat in still water is 5 km/hr. If it takes thrice as much time in going 20 km upstream as in going the same distance downstream, find the speed of the stream. 480 −180π 240 −96π 380 −90π 480 −90π  VIDEO SOLUTION x − 3 4x + p  VIDEO SOLUTION",
+    "options": [
+      "5.5 km/hr",
+      "2.5 km/hr",
+      "3.5 km/hr",
+      "4.5 km/hr"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Given, speed of a boat in still water (V) = 5 km/hr Let speed of the stream be V' km/hr. time taken to go 20km downstream (t) = distance travelled relative speed of the boat = = hours time taken to go 20 km upstream (t') = distance travelled relative speed of the boat = = hours Given that t' = 3*t km/hr.  VIDEO SOLUTION a × b × c 6 × 8 × 10 ​ ∗ 4 π a ∗ 2 c ​ ∗ 4 π 6 ∗ 2 10 π π  VIDEO SOLUTION x − 3 4x + p ⇒f(0) × f(1) < 0 f(0) = 0 − 3 4 ∗0 + p = p f(1) = 1 − 3 4 ∗1 + p = p −3 ⇒(p)(p −3) < 0 ⇒0 < p < 3  VIDEO SOLUTION ÷ ​ V +V ′ 20 ​ 5+V ′ 20 ÷ ​ V −V ′ 20 ​ 5−V ′ 20 ⇒ ​ = 5−V ′ 20 3 × 5+V ′ 20 ⇒4V = ′ 10 ⇒V = ′ 2.5 So the speed of the stream is 2.5 km/hr.",
+    "source": "CMAT 2019, Q23"
+  },
+  {
+    "id": "CM19-024",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Three solid cubes of sides 1 cm, 6 cm and 8 cm are melted to form a new cube. Find the surface area of the cube so formed.",
+    "options": [
+      "729",
+      "486",
+      "125",
+      "529"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Whenever some cubes are melted to form a single larger cube, the total volume always remains constant. So, Sum of the volumes of three small cubes = Volume of the larger cube. Let the side of the lager cube so formed be 'a' cm. Then cm. Surface area of cube so formed = 6* =",
+    "source": "CMAT 2019, Q24"
+  },
+  {
+    "id": "CM19-025",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The speeds of 3 cars in the ratio 5:4:6. The ratio between the time taken by them to travel same distance is",
+    "options": [
+      "12 :15 :10",
+      "12 :10 :13  VIDEO SOLUTION cm2 cm2 cm2 cm2  VIDEO SOLUTION",
+      "10 :20 :30",
+      "15 :12 :11 Reasoning"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Speed = Distance travelled time taken So, for the same distance travelled, Speed is inversely proportional to time taken. Given ratio of speeds of three cars is 5 : 4 : 6. So, ratio of the time taken to travel same distance is = 12 : 15 : 10 Reasoning",
+    "source": "CMAT 2019, Q25"
+  },
+  {
+    "id": "CM19-026",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In the following question a statement is given followed by two arguments choose the correct option. Statement : Should the political parties be banned Argument I : Yes, It is necessary to teach a lesson to the politicians Argument II : No, it will lead to an end of democracy",
+    "options": [
+      "Both the arguments are strong",
+      "Only II is strong",
+      "Neither I, nor II is strong",
+      "Only I is strong"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The given statement indicates a question about the ban of political parties, the first argument is weak as there is no context about teaching the lesson to the political parties. But the second argument is strong, because if the parties are banned, it will definitely lead to an end of democracy. Hence, only II is strong. => Ans - (B)",
+    "source": "CMAT 2019, Q26"
+  },
+  {
+    "id": "CM19-027",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In the given figure, if the centres of all the circles are joined by horizontal and vertical lines, then find the number of squares that can be formed.",
+    "options": [
+      "1  VIDEO SOLUTION",
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C.  VIDEO SOLUTION 1 + 3 6 + 3 8 = 3 a3 ⇒a = 3 729 ⇒a = 9 a2 6 × 9 = 2 6 × 81 = 486 cm2  VIDEO SOLUTION ÷ Speed ∝ ​ timetaken 1 ​ : 5 1 ​ : 4 1 ​6 1  VIDEO SOLUTION Small squares = 6 (ABKD, BCEK, DKLF, KEGL, FLIH, LGJI) Big squares = 2 (ACGF, DEJH) Total squares = 8 => Ans - (C)",
+    "source": "CMAT 2019, Q27"
+  },
+  {
+    "id": "CM19-028",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In analogy, you are required to guess the function relation between the two given words and find the similar relation between the words given in any of the option. CUP : LIP :: BIRD : .............",
+    "options": [
+      "GRASS",
+      "BUSH",
+      "BEAK",
+      "FOREST"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Cup is used to drink something with the help of lips. Similarly birds collects grass with the help of beak to make her nest. => Ans - (C)",
+    "source": "CMAT 2019, Q28"
+  },
+  {
+    "id": "CM19-029",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Direction : In the following question a statement is given followed by two conclusions. Choose the correct option. Statement : Any student who follow un-ethical practices in examination disqualifies himself from examinations Conclusion : I. Those who involve in un-ethical practices in examination shall be debarred II. Examination system should be improved",
+    "options": [
+      "Only Conclusion (I) follows",
+      "Both Condusion (I) and (II) follow",
+      "Neither Condusion (I) or (II) follows",
+      "Only Conclusion (II) follows"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The given statement indicates that if any student is found to use unfair or unethical means in an exam will be disqualified, hence the first conclusion follows since it also debars the student from using unfair means in the exam. But second conclusion does not follow since there is no context about the examination system. Thus, only conclusion I follows. => Ans - (A)",
+    "source": "CMAT 2019, Q29"
+  },
+  {
+    "id": "CM19-030",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "There are four Trees - Lemon, Coconut, Mango and Neem each at a different corner of a rectangular plot. A well is located at one corner and a cabin at another corner. Lemon and Coconut trees are on either side of the gate, which is located at the centre of side, opposite to the side, extremes of which the well and cabin  VIDEO SOLUTION are located. The mango tree is not at the corner where the cabin is located. Which of the following pairs can be diagonally opposite to each other in the plot ?",
+    "options": [
+      "Cabin and Neem tree",
+      "Coconut tree and Lemon tree",
+      "Mango tree and Well",
+      "Neem tree and Lemon tree"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. A well is located at one corner and a cabin at another corner opposite to the gate. Lemon and Coconut trees are on either side of the gate The mango tree is not at the corner where the cabin is located, => Mango Tree and Well are at the same corners, also Neem Tree and Cabin are at same corners Thus, only possible combination at diagonally opposite ends is Neem Tree and Lemon Tree. => Ans - (D)",
+    "source": "CMAT 2019, Q30"
+  },
+  {
+    "id": "CM19-031",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "If JAPAN is coded KCSES, then the code of CASTLE will be",
+    "options": [
+      "DIJOBT",
+      "DJKRDP",
+      "DCVXQK",
+      "DKMSGR"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. JAPAN is coded KCSES  VIDEO SOLUTION Similarly, for Castle : => Ans - (C)",
+    "source": "CMAT 2019, Q31"
+  },
+  {
+    "id": "CM19-032",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In the following question below, 3 statements I, II and III are given. You are required to find out which of the given statement(s) is/are sufficient to answer the question. How old was Deepa on October 2018 ? I. Deepa is 6 yrs older than her sister Prabha II. Prabha is 29 yrs younger than her mother III. Deepa's mother celebrated her birthday on July 2018",
+    "options": [
+      "I and III",
+      "All I, II and III",
+      "I and II",
+      "II and III"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Clearly, each statement alone is not sufficient to find Deepa's age as on 30th October 2018. Now, if we combine last two statement, we can find Prabha's age and if we add it to first statement, then we can also find Deepa's age. Thus, all the three statements are required. => Ans - (B)",
+    "source": "CMAT 2019, Q32"
+  },
+  {
+    "id": "CM19-033",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Find the missing number in the series below : 24, 28, 30, 34, .....  VIDEO SOLUTION 30th 45th 27th",
+    "options": [
+      "40",
+      "38",
+      "35",
+      "36"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The pattern followed is that '4' and '2' are alternatively added. 24 + 4 = 28 28 + 2 = 30 30 + 4 = 34 34 + 2 = 36 => Ans - (D)",
+    "source": "CMAT 2019, Q33"
+  },
+  {
+    "id": "CM19-034",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "which word does not belong with the others?",
+    "options": [
+      "Vision",
+      "Retina",
+      "Cornea",
+      "Pupil"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Retina, cornea and pupil are parts of a human eye, while vision is a functionality of an eye, hence it does not belong with others. => Ans - (A)",
+    "source": "CMAT 2019, Q34"
+  },
+  {
+    "id": "CM19-035",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "which word does not belong with the others?",
+    "options": [
+      "Violin",
+      "Flute",
+      "Cello",
+      "Guitar"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Though all are musical instruments, but violin, cello and guitar are played with hands while a flute is used with mouth hence it is the odd one. => Ans - (B)",
+    "source": "CMAT 2019, Q35"
+  },
+  {
+    "id": "CM19-036",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "For the Assertion A and Reason R given below choose the correct alternative from the following A : Copper is used to make electric wire R : Copper has very low electric resistance",
+    "options": [
+      "A is true, R is false",
+      "A is false, R is true",
+      "Both A and R are true and R is not the correct explanation of A",
+      "Both A and R are true and R is the correct explanation of A"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. It is a known fact that Copper has a very low electric resistance, and that's why it is used to make electric wires. Thus, R is the correct explanation of A. => Ans - (D)",
+    "source": "CMAT 2019, Q36"
+  },
+  {
+    "id": "CM19-037",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "In the following question, a group of four figures following certain sequence is given as problem figures. Problem figures are followed by another group of four figures known as answer figures marked (1), (2), (3), (4). Find out the figure from the answer figures which when placed next to the problem figures will continue the sequence of the problem figures. Problem figure: Answer figure:",
+    "options": [
+      "(3)",
+      "(4)",
+      "(2)",
+      "(1)"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Alternatively, the arrows are facing downwards, and towards the right. Also, it gets decrease by 1 in each alternate figure. Thus, in the fifth figure, there will be 3 arrows facing downwards as shown in 3rd figure. => Ans - (A)",
+    "source": "CMAT 2019, Q37"
+  },
+  {
+    "id": "CM19-038",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Vasishta started walking positioning his back towards the sun. After sometime, Vasishta turned left, then turned right, and then towards left again. Which is the direction Vasishta is going now ?",
+    "options": [
+      "South or West",
+      "North or West",
+      "East or West",
+      "North or South"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D.  VIDEO SOLUTION Let us assume that vashista is walking in morning so, sun would be in east positioning back to sun means he was walking towards west from there he turned left, then turned right, and then towards left again. so he is now walking towards south. Let us now assume that he is walking in evening. so, sun will be on west side. positioning back to sun means he was walking towards east. from there he turned left, then turned right, and then towards left again. so he is now walking towards North. Therefore the answer is north or south. Hence answer is option D",
+    "source": "CMAT 2019, Q38"
+  },
+  {
+    "id": "CM19-039",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "The missing term in the series 2,1, 1/2,1/4, is",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The numbers are of the form where is in decreasing order starting from 1. => Ans - (B)",
+    "source": "CMAT 2019, Q39"
+  },
+  {
+    "id": "CM19-040",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Pointing at Ankit, Shruti said, \"his father is the only son of my grandfather.\" How is Ankit related to Shruti?  VIDEO SOLUTION",
+    "options": [
+      "Sister",
+      "Daughter",
+      "Mother",
+      "Brother"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Only son of her grandfather = Shruti's father Now, Ankit's father is also Shruti's father, => Ankit is Shruti's brother. => Ans - (D)",
+    "source": "CMAT 2019, Q40"
+  },
+  {
+    "id": "CM19-041",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Find the odd one out of given combinations :",
+    "options": [
+      "TUWY",
+      "GHJM",
+      "ABDF",
+      "NOQS"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. (A) : T (+1) = U (+2) = W (+2) = Y (B) : G (+1) = H (+2) = J (+3) = M (C) : A (+1) = B (+2) = D (+2) = F (D) : N (+1) = O (+2) = Q (+2) = S => Ans - (B)",
+    "source": "CMAT 2019, Q41"
+  },
+  {
+    "id": "CM19-042",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "In the following question, the main statement is followed by four sentences. Select the pair of sentences that relate logically to the given statement. Either the employees have no confidence in the management or they are hostile by nature. A. They are hostile by nature B. They are not hostile by nature C. They have confidence in the management D. They have no confidence in the management",
+    "options": [
+      "DA",
+      "BD",
+      "CB",
+      "BA"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. If the employees have confidence in the management, it follows that they are hostile. => Ans - (C)",
+    "source": "CMAT 2019, Q42"
+  },
+  {
+    "id": "CM19-043",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "In some way 123 means \"he is talented\", 3456 means \"talented people earn more\", 45678 means \"people earn more to enjoy\". Then what is equal to \"earn\" ?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "Cant be determined."
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Given that 123 means \"he is talented\"----(a) 3456 means \"talented people earn more\"------(b) 45678 means \"people earn more to enjoy\".------(c) 2n n 2 = 1 2 2 = 0 1 2 = −1 ​2 1 2 = −2 ​4 1 2 = −3 ​8 1  VIDEO SOLUTION Now we will decode what number means what word. 1---- He 2---- is 3---- the number 3 is in sentence a and b , so from these two sentences, the number 3 is common and the word Talented is common so 3 is talented. But 456 in sentence b and c implies the same sentence people earn more so we cant determine the particular code for earn. so, the answer will be cant be determined.",
+    "source": "CMAT 2019, Q43"
+  },
+  {
+    "id": "CM19-044",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "If Xis the brother of Y and P, Z is the mother of Y and Q is the father of X, which one of the following statement is not definitely true ?",
+    "options": [
+      "Y is the brother of P",
+      "Z is the wife of Q",
+      "X is the father of P",
+      "Xis the son of Z"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. X(m), Y and P are siblings. Z is their mother and Q is father, => Z is wife of Q. Hence, second and fourth are definitely true. First can be true if Y is a male. But third option can never be true, since X is brother of P. => Ans - (C)",
+    "source": "CMAT 2019, Q44"
+  },
+  {
+    "id": "CM19-045",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Read the following information carefully to answer the questions given below it. (a) 'A +B' means that 'A' is the father of 'B' (b) 'A — B' means that 'A' is the wife of 'B' (c) 'A x B' means that 'A' is the brother of 'B' (d) 'A =B' means that 'A' is the daughter of 'B' If it is given 'P = R + S + Q', then which of the following is true ?",
+    "options": [
+      "Q is the aunt of P",
+      "P is the aunt of Q",
+      "P is the Dauter of Q",
+      "P is the Mother of Q"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. R is the father of S, S is the father Q, which implies R is the grand father of Q P is the daughter of R Thus P is the aunt of Q",
+    "source": "CMAT 2019, Q45"
+  },
+  {
+    "id": "CM19-046",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Choose the neccessary for the given word \"Swimming\"",
+    "options": [
+      "Lifejacket",
+      "Suit",
+      "Pool",
+      "Water"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Swimming is the practice that is done only in water, hence water is absolute necessary to perform swimming. => Ans - (D)",
+    "source": "CMAT 2019, Q46"
+  },
+  {
+    "id": "CM19-047",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "In analogy, you are required to guess the relation between the two given words and fill in the blank after finding the similar relationship by choosing any word from the options given below: Hen :Chick :: Frog : .......",
+    "options": [
+      "Tadpole",
+      "Fawn",
+      "Puppy",
+      "Kitten"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The little one of a hen is called chick, similarly amphibian of a frog is called tadpole. => Ans - (A)",
+    "source": "CMAT 2019, Q47"
+  },
+  {
+    "id": "CM19-048",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Akshay and Ajay are friends studying in same class. Ajay could not score as much marks as Akshay scored and hence Ajay's father took Ajay into task. Ajay replied that there are so many like me in the class. Based on the information findout the answer to the question : Akshay ranks 13th in the class where 33 students are studying. There are 5 students below Ajay rankwise. How many students are there between Akshay and Ajay?",
+    "options": [
+      "12",
+      "16",
+      "14",
+      "15"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Total students = 33 Akshay's rank in the class = 13th Ajay's rank (5 students below him) = 28th Number of students between them = => Ans - (C)",
+    "source": "CMAT 2019, Q48"
+  },
+  {
+    "id": "CM19-049",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "In a certain code RIPPLE is written as 613382 and LIFE is written as 8192. How is PILLER written in that code?",
+    "options": [
+      "318826",
+      "618826",
+      "312688",
+      "318286"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Code for each letter is given as : P -> 3 I -> 1 L -> 8 L -> 8 E -> 2 R -> 6 (28 −13) −1 = 14 => PILLER : 318826 => Ans - (A)",
+    "source": "CMAT 2019, Q49"
+  },
+  {
+    "id": "CM19-051",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 53 ] Read the following passage and answer the question that follows : An endangered language is one that is likely to become extinct in the near future. Many languages are falling out of use and being replaced by others that are more widely used in the region or nation, such as English in the U.S. or Spanish in Mexico. Unless current trends are reversed, these endangered languages will become extinct within the next century. Many other languages are no longer being learned by new generations of children or by new adult speakers ; these languages will become extinct when their last speaker dies. Infact, dozens of languages today have only one native speaker still living, and that person's death will mean the extinction of the language : It will no longer be spoken, or known, by anyone. Ancient Greek and Latin languages are considered dead because they are no longer spoken in the form in which we find them in ancient writings. But they weren't abruptly replaced by other languages ; instead, Ancient Greek slowly evolved into modem Greek, and Latin slowly evolved into modem Italian, Spanish, French, Romanian, and other languages. In the same way, the Middle English of Chauceis day is no longer spoken, but it has evolved into Modern English\n\n\"These languages will become extinct ....\" In the above sentence \"these\" refers to :",
+    "options": [
+      "Middle English",
+      "Other languages",
+      "Endangered languages",
+      "Spanish in Mexico"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The author in the paragraph talks about endangered languages. In the first line of the passage, he defines an endangered language as one \" that is likely to become extinct in the near future\". Thus, the \"these\" mentioned in the given sentence refers to \"endangered languages\". Hence, option C is the correct answer.",
+    "source": "CMAT 2019, Q51"
+  },
+  {
+    "id": "CM19-052",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 53 ] Read the following passage and answer the question that follows : An endangered language is one that is likely to become extinct in the near future. Many languages are falling out of use and being replaced by others that are more widely used in the region or nation, such as English in the U.S. or Spanish in Mexico. Unless current trends are reversed, these endangered languages will become extinct within the next century. Many other languages are no longer being learned by new generations of children or by new adult speakers ; these languages will become extinct when their last speaker dies. Infact, dozens of languages today have only one native speaker still living, and that person's death will mean the extinction of the language : It will no longer be spoken, or known, by anyone. Ancient Greek and Latin languages are considered dead because they are no longer spoken in the form in which we find them in ancient writings. But they weren't abruptly replaced by other languages ; instead, Ancient Greek slowly evolved into modem Greek, and Latin slowly evolved into modem Italian, Spanish, French, Romanian, and other languages. In the same way, the Middle English of Chauceis day is no longer spoken, but it has evolved into Modern English\n\nSpanish language evolved out of",
+    "options": [
+      "English",
+      "Greek",
+      "French",
+      "Latin"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. In the second last line of the passage, the author states that \"Latin slowly evolved into modem Italian, Spanish, French, Romanian, and other languages.\" Thus, the Spanish language evolved out of Latin and hence, option D is the correct answer.",
+    "source": "CMAT 2019, Q52"
+  },
+  {
+    "id": "CM19-053",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [54 - 56 ] Read the following passage and answer the question that follows. There are no World Trade Organisation (WTO) definitions of \"developed\" and \"developing\" countries. Members announce for themselves whether they are \"developed\" or \"developing\" countries. However, other members can challenge the decision of a member to make use of provisions available to developing countries. Developing country status in the WTO brings certain rights. There are for example provisions in some WTO Agreements which provide developing countries with longer transaction periods before they are required to fully implement the agreement and developing countries can receive technical assistance. That a WTO member announces itself as a developing country does not automatically mean that it will benefit from the unilateral preference schemes of some of the developed country members such as the Generalized System of Preferences (GSP). In practice, it is the preference giving country which decides the list of developing countries.\n\nWhat is endangered language ?",
+    "options": [
+      "The language that is spoken by many people",
+      "A language that is most likely to die in the near future",
+      "The language that is not spoken by anyone at all",
+      "A language that is most likely to expand in the near future Instructions [54 - 56 ] Read the following passage and answer the question that follows. There are no World Trade Organisation (WTO) definitions of \"developed\" and \"developing\" countries. Members announce for themselves whether they are \"developed\" or \"developing\" countries. However, other members can challenge the decision of a member to make use of provisions available to developing countries. Developing country status in the WTO brings certain rights. There are for example provisions in some WTO Agreements which provide developing countries with longer transaction periods before they are required to fully implement the agreement and developing countries can receive technical assistance. That a WTO member announces itself as a developing country does not automatically mean that it will benefit from the unilateral preference schemes of some of the developed country members such as the Generalized System of Preferences (GSP). In practice, it is the preference giving country which decides the list of developing countries."
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The first line of the paragraph defines an endangered language as \"An endangered language is one that is likely to become extinct in the near future.\". Hence, the answer is option B.",
+    "source": "CMAT 2019, Q53"
+  },
+  {
+    "id": "CM19-054",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [54 - 56 ] Read the following passage and answer the question that follows. There are no World Trade Organisation (WTO) definitions of \"developed\" and \"developing\" countries. Members announce for themselves whether they are \"developed\" or \"developing\" countries. However, other members can challenge the decision of a member to make use of provisions available to developing countries. Developing country status in the WTO brings certain rights. There are for example provisions in some WTO Agreements which provide developing countries with longer transaction periods before they are required to fully implement the agreement and developing countries can receive technical assistance. That a WTO member announces itself as a developing country does not automatically mean that it will benefit from the unilateral preference schemes of some of the developed country members such as the Generalized System of Preferences (GSP). In practice, it is the preference giving country which decides the list of developing countries.\n\nWho can change the decision of a country to make use of provisions available to developing countries ?",
+    "options": [
+      "Any neighbouring country",
+      "Any member country of WTO",
+      "The World Trade Organization",
+      "The preference giving country"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The third sentence of the paragraph states, \"However, other members can challenge the decision of a member to make use of provisions available to developing countries.\" Hence, the answer is option B.",
+    "source": "CMAT 2019, Q54"
+  },
+  {
+    "id": "CM19-055",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [54 - 56 ] Read the following passage and answer the question that follows. There are no World Trade Organisation (WTO) definitions of \"developed\" and \"developing\" countries. Members announce for themselves whether they are \"developed\" or \"developing\" countries. However, other members can challenge the decision of a member to make use of provisions available to developing countries. Developing country status in the WTO brings certain rights. There are for example provisions in some WTO Agreements which provide developing countries with longer transaction periods before they are required to fully implement the agreement and developing countries can receive technical assistance. That a WTO member announces itself as a developing country does not automatically mean that it will benefit from the unilateral preference schemes of some of the developed country members such as the Generalized System of Preferences (GSP). In practice, it is the preference giving country which decides the list of developing countries.\n\nWho decides whether one country is developing or developed ?",
+    "options": [
+      "The neighbouring countries",
+      "The preference giving country",
+      "The World Trade Organization",
+      "The country itself"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The second sentence of the paragraph states, \"Members announce for themselves whether they are \"developed\" or \"developing\" countries.\" Hence, the answer is option D.",
+    "source": "CMAT 2019, Q55"
+  },
+  {
+    "id": "CM19-056",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [57 - 59 ] Read the following passage and answer the question that follows. When a child is born, her first connection to the world is established through her mother, or in a broader sense, her parents. An infant sees the world through her parent's eyes ; she tries to imbibe everything she recognises in her parents. Thus, a parent-child relationship lays the foundation of the 'building of her life'. Parenting is the bringing up of a child. It is like the nourishment that is necessary for a sapling to grow into a big and fruitful tree. Hence, for a child to grow into a wonderful human being, good parenting is essential. Parenting styles vary from culture to culture. The world is a big place comprising of a variety of people having different ways of living. Although culture is the key ingredient, the economic situation and standard of living also have an impact on parenting. While there are a common set of values in different cultures like honesty and integrity, the value system stands divided on some of the major facets of parenting, exemplified by the comparison of the Indian style with that of the West.\n\nWhy would a country like to announce itself as a developing country ?",
+    "options": [
+      "So that it gets some relaxation of time in implemenation WTO agreements",
+      "So that it need implement WTO agreements",
+      "So that it can become member of WTO",
+      "So that it can become the preference giving country Instructions [57 - 59 ] Read the following passage and answer the question that follows. When a child is born, her first connection to the world is established through her mother, or in a broader sense, her parents. An infant sees the world through her parent's eyes ; she tries to imbibe everything she recognises in her parents. Thus, a parent-child relationship lays the foundation of the 'building of her life'. Parenting is the bringing up of a child. It is like the nourishment that is necessary for a sapling to grow into a big and fruitful tree. Hence, for a child to grow into a wonderful human being, good parenting is essential. Parenting styles vary from culture to culture. The world is a big place comprising of a variety of people having different ways of living. Although culture is the key ingredient, the economic situation and standard of living also have an impact on parenting. While there are a common set of values in different cultures like honesty and integrity, the value system stands divided on some of the major facets of parenting, exemplified by the comparison of the Indian style with that of the West."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. \"Developing country status in the WTO brings certain rights. There are for example provisions in some WTO Agreements which provide developing countries with longer transaction periods before they are required to fully implement the agreement and developing countries can receive technical assistance.\" From the above-mentioned sentences from the passage, we can infer that option A is the required answer to this question.  VIDEO SOLUTION",
+    "source": "CMAT 2019, Q56"
+  },
+  {
+    "id": "CM19-057",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [57 - 59 ] Read the following passage and answer the question that follows. When a child is born, her first connection to the world is established through her mother, or in a broader sense, her parents. An infant sees the world through her parent's eyes ; she tries to imbibe everything she recognises in her parents. Thus, a parent-child relationship lays the foundation of the 'building of her life'. Parenting is the bringing up of a child. It is like the nourishment that is necessary for a sapling to grow into a big and fruitful tree. Hence, for a child to grow into a wonderful human being, good parenting is essential. Parenting styles vary from culture to culture. The world is a big place comprising of a variety of people having different ways of living. Although culture is the key ingredient, the economic situation and standard of living also have an impact on parenting. While there are a common set of values in different cultures like honesty and integrity, the value system stands divided on some of the major facets of parenting, exemplified by the comparison of the Indian style with that of the West.\n\nParenting here is compared to :",
+    "options": [
+      "Maintaining a relationship",
+      "Maintaining a vehicle",
+      "Nourishing a plant",
+      "Looking after a pet"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The fifth sentence of the passage states, \" It is like the nourishment that is necessary for a sapling to grow into a big and fruitful tree.\". Thus, parenting is compared with \"nourishing a plant\". Hence, the answer is option C.",
+    "source": "CMAT 2019, Q57"
+  },
+  {
+    "id": "CM19-058",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [57 - 59 ] Read the following passage and answer the question that follows. When a child is born, her first connection to the world is established through her mother, or in a broader sense, her parents. An infant sees the world through her parent's eyes ; she tries to imbibe everything she recognises in her parents. Thus, a parent-child relationship lays the foundation of the 'building of her life'. Parenting is the bringing up of a child. It is like the nourishment that is necessary for a sapling to grow into a big and fruitful tree. Hence, for a child to grow into a wonderful human being, good parenting is essential. Parenting styles vary from culture to culture. The world is a big place comprising of a variety of people having different ways of living. Although culture is the key ingredient, the economic situation and standard of living also have an impact on parenting. While there are a common set of values in different cultures like honesty and integrity, the value system stands divided on some of the major facets of parenting, exemplified by the comparison of the Indian style with that of the West.\n\nWhich of the following is a major differentiator on some of the major facets of parenting ?",
+    "options": [
+      "Value system",
+      "Love",
+      "Honesty",
+      "intregrity"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The second-last line of the passage states, \"the value system stands divided on some of the major facets of parenting\". Hence, option A is the answer to this question.",
+    "source": "CMAT 2019, Q58"
+  },
+  {
+    "id": "CM19-059",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nParenting is basically :",
+    "options": [
+      "Culture independent",
+      "Common across all cultures",
+      "Culture dependent",
+      "Country independent Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\""
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The passage mentions, \"Parenting styles vary from culture to culture. The world is a big place comprising of a variety of people having different ways of living. Although culture is the key ingredient...\". From this, we can infer that parenting is dependent on the culture of a region and varies with it. Hence, the answer is option C.",
+    "source": "CMAT 2019, Q59"
+  },
+  {
+    "id": "CM19-060",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\n\"Remembering that you are going to die, is the best way I know ....\" I in this line is:",
+    "options": [
+      "The author of the article",
+      "Steve Jobs",
+      "Any manager",
+      "The narrator in the article"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. In the passage, the author quotes Steve jobs in the lines \"Remembering that I'll be dead soon, ... what is truly important\" Jobs, used to say. Hence, the \"I\" in the above-mentioned sentence refers to Steve Jobs and thus, option B is the answer.",
+    "source": "CMAT 2019, Q60"
+  },
+  {
+    "id": "CM19-061",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nIn the passage which one of the following in not true ?",
+    "options": [
+      "Look for death",
+      "Death is the destination",
+      "Death is the single best invention",
+      "No one escapes the death"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. \"And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life.\" From the above-mentioned lines from the passage, we can observe that options B, C and D are true. Option A is not mentioned in the passage and hence, is the answer.",
+    "source": "CMAT 2019, Q61"
+  },
+  {
+    "id": "CM19-062",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nSteve Jobs believed in",
+    "options": [
+      "Altruism",
+      "Normatism",
+      "Materialism",
+      "Perfectionism"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The author mentions, \"He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy\". From this line, we can infer that Steve Jobs believed in perfectionism. Hence, the answer is option D.",
+    "source": "CMAT 2019, Q62"
+  },
+  {
+    "id": "CM19-063",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhich of the following statement is false ? Steve Jobs had no furniture at his house because :",
+    "options": [
+      "He wanted to buy the perfect furniture",
+      "He had no money",
+      "He was a perfectionist",
+      "He could not decide what to buy"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The passage talking bout Steve Jobs mentions that Jobs was an ardent perfectionist. On several occasions, his house had no furniture because he could not decide what to buy. Option A: Jobs could not find the perfect furniture for his house. Option B: This is the correct answer. The passage does not mention anything about Jobs not having money to purchase furniture. Option C and D: Jobs was a perfectionist, and due to this reason, he could not decide what to buy.",
+    "source": "CMAT 2019, Q63"
+  },
+  {
+    "id": "CM19-064",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe passage is written in :",
+    "options": [
+      "Third person narrative",
+      "Multiple person narrative",
+      "First person narrative",
+      "Second person narrative"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. From the statement mentioned by the author ', I would like to share a few little known facts about the man who pretty much changed the world with one small technological device', we can say that the paragraph is in first- person narrative.",
+    "source": "CMAT 2019, Q64"
+  },
+  {
+    "id": "CM19-065",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThis passage tells us :",
+    "options": [
+      "Some not very well known facts.",
+      "Steve Job's business management skills",
+      "Steve Job's life story",
+      "Very well known facts about Steve Jobs."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. In the third line of the passage, the author mentions ' I would like to share a few little known facts about the man...\". The passage provides lesser-known facts about Steve Jobs, such as his habit of working barefoot, his strict dietary choices, his fascination with Zen Buddhism, and his perfectionism in selecting furniture. It does not primarily emphasize his business management skills (option B) or provide his complete life story (option C). Moreover, as the passage highlights \"little known facts,\" option D is also incorrect.",
+    "source": "CMAT 2019, Q65"
+  },
+  {
+    "id": "CM19-066",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "moderate",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nSelect the grammatically correct sentence from the following Statements :",
+    "options": [
+      "Although he failed in that Mathematics, but he received a degree in Engineering.",
+      "Although he had failed in Mathematics, he received a degree in Engineering.",
+      "Although that he failed in Mathematics, but he received a degree in Engineering.",
+      "Although he had failed in Mathematics, that he received a degree in Engineering."
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. A: Incorrect due to the redundant \"but,\" awkward \"that Mathematics\". B. It is grammatically correct and the required answer. C. Incorrect due to the incorrect use of \"that\" after \"although\" and the redundant \"but.\" D. Incorrect due to the improper use of \"that\" in the main clause. Hence, the answer is option B.",
+    "source": "CMAT 2019, Q66"
+  },
+  {
+    "id": "CM19-067",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe following are jumbled up parts of a sentence. Rearrange them in a proper sequence : P : did he realize Q : helped by a man R : that he had been S : he never respected",
+    "options": [
+      "PRQS",
+      "QRPS",
+      "SRQP",
+      "PQRS"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The correct sentence is \"did he realize / that he had been / helped by a man / he never respected\" Thus, the correct order of sentences is PRQS. Hence, the answer is option A.",
+    "source": "CMAT 2019, Q67"
+  },
+  {
+    "id": "CM19-068",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nIn the following sentence, what does the underlined phrase mean? A good teacher is one who sees to it that a student does not waste time in reinventing the wheel?",
+    "options": [
+      "waste time on unnecessary details",
+      "repeating oneself",
+      "waste time in imaginary things",
+      "doing something that has already been done"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The phrase \"reinventing the wheel\" means to engage your time in finding/doing something that is already known/done. Hence, the correct answer is option D.",
+    "source": "CMAT 2019, Q68"
+  },
+  {
+    "id": "CM19-069",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nFrom the options given below choose the correct substitute for the underlined word : Democracy is of the people, by the people and for the people. However, a government run by a few is dangerous for a republic like India.",
+    "options": [
+      "Oligarchy",
+      "Aristocracy",
+      "Monarchy",
+      "Autocracy"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Oligarchy: Small group people having control of a country. Aristocracy: Government by a privileged noble class. Monarchy: Rule by a single king, queen, or similar royal figure. Autocracy: Absolute rule by one person with unrestricted power. Therefore, Option A is the correct answer.",
+    "source": "CMAT 2019, Q69"
+  },
+  {
+    "id": "CM19-070",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nChoose the word that is closest in meaning to the word : ABRIDGE",
+    "options": [
+      "Join",
+      "Shorten",
+      "Understand",
+      "To fill the gap"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Abridging means to shorten or reduce the length of something Of the given options, only option B is the one that comes close to it in meaning. Hence, Option B is the correct answer.",
+    "source": "CMAT 2019, Q70"
+  },
+  {
+    "id": "CM19-071",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nChoose the correct part of words to fill in the blanks The instructor asked the students to work ......... the given sum in the note book and hand it.......to him for correction.",
+    "options": [
+      "away, in",
+      "out, away",
+      "on, over",
+      "out, over"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The correct phrases are \"to work something out\" and \"to hand something over\". Hence, the answer is option D.",
+    "source": "CMAT 2019, Q71"
+  },
+  {
+    "id": "CM19-073",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nChoose the correct word that is opposite in meaning to the word : PACIFY",
+    "options": [
+      "Aggravate",
+      "Discourage",
+      "Slow down",
+      "Encourage"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Pacify means to calm, soothe, or bring peace. Aggravate means to worsen, intensify, or provoke, which is the opposite of pacify. Therefore, Option A is the correct answer. Discourage: Means to dishearten, but not necessarily the opposite of pacify. Slow down: Refers to reducing speed, which is unrelated to pacifying. Encourage: Means to motivate, which is not the opposite of pacify.",
+    "source": "CMAT 2019, Q73"
+  },
+  {
+    "id": "CM19-074",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nChoose the closest meaning of the proverb/idiom : To leave someone in the lurch.",
+    "options": [
+      "To help someone in difficulties",
+      "To respect someone",
+      "To leave someone to his/her fate",
+      "To make someone comfortable"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. \"Leaving in a lurch\" means to \"leave without help\". Among the options, option C is the correct answer.",
+    "source": "CMAT 2019, Q74"
+  },
+  {
+    "id": "CM19-075",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT · CMAT PYQ 2019",
+    "topic": "CMAT",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nA prima facie case is :",
+    "options": [
+      "As it seems at first sight",
+      "As it turns out to be at the end",
+      "As it seems to the court after a number of hearings",
+      "As it is made to seem at first sight General Awareness"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. prima facie - based on the first impression Answer is option A.",
+    "source": "CMAT 2019, Q75"
+  },
+  {
+    "id": "CM19-076",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe New institution that is now playing the role akin to erst while planning commission of India is:",
+    "options": [
+      "Swacch Bharath Mission",
+      "Strategic Policy Group",
+      "NITI Aayog",
+      "National Security Council"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q76"
+  },
+  {
+    "id": "CM19-077",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe major nation that announced the withdrawal from Paris climate change accord in 2017 was:",
+    "options": [
+      "Spain",
+      "United States of America",
+      "Germany",
+      "Srilanka"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q77"
+  },
+  {
+    "id": "CM19-078",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhich of the following is not mode of online money transfer in India through online banking ?",
+    "options": [
+      "IFSC",
+      "NEFT",
+      "IMPS",
+      "RTGS"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q78"
+  },
+  {
+    "id": "CM19-079",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe foundation of modem education system in India was laid by",
+    "options": [
+      "Macaulay's Minutes of 1835",
+      "The Hunter Commission of 1882",
+      "The Charter Act of 1813",
+      "Wood's Despatch of 1854"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q79"
+  },
+  {
+    "id": "CM19-080",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWho among the following heads GST council in India ?",
+    "options": [
+      "The Trade Minister",
+      "The Finance Minister",
+      "The Prime Minister",
+      "The Commerce Minister"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q80"
+  },
+  {
+    "id": "CM19-081",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nFor which novel did Indian novelist Aravind Adiga win the prestigious Man Booker Prize?",
+    "options": [
+      "The Inheritance of Loss",
+      "The God of Small Things",
+      "The White Tiger",
+      "Midnight's Children"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q81"
+  },
+  {
+    "id": "CM19-082",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe responsibilities of establishing and maintaining astound and efficient Accounting and Financial Reporting system in India is vested in the hands of:",
+    "options": [
+      "Finance Ministry",
+      "NITI AYOG",
+      "The Comptroller General of Accounts",
+      "RBI"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q82"
+  },
+  {
+    "id": "CM19-083",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nConsider the following statements regarding ocean currents. 1. The heat fishing grounds of the world exit mainly in the mixing zones of warm and cold ocean current 2. Gravity is one of factor influencing ocean currents Identify the correct statements :",
+    "options": [
+      "1 only",
+      "Both 1 and 2 are correct",
+      "2only",
+      "Both 1 and 2 are incorrect"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q83"
+  },
+  {
+    "id": "CM19-084",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe term 'double fault' is associated with:",
+    "options": [
+      "Rugby",
+      "Long jump",
+      "Squash",
+      "Tennis"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q84"
+  },
+  {
+    "id": "CM19-085",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhich one of the following is credit rating agencies in india?",
+    "options": [
+      "MIX",
+      "CARE",
+      "SEBI",
+      "BARC"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q85"
+  },
+  {
+    "id": "CM19-086",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe first indian I.T company to reach 100 billion dollar market capitalization is :",
+    "options": [
+      "Wipro",
+      "TCS",
+      "Cognizant",
+      "Infosys"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q86"
+  },
+  {
+    "id": "CM19-087",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWho among the following is not conferred Bharath Ratna ?",
+    "options": [
+      "Nelson Mandela",
+      "Sachin Tendulkar",
+      "Atal Bihari Vajpayee",
+      "Kapil Dev"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q87"
+  },
+  {
+    "id": "CM19-088",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhich one of the following waves/rays are used in common T.V. Remote control ?",
+    "options": [
+      "Ultrasonic",
+      "Infrared",
+      "Laser",
+      "Radio waves"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q88"
+  },
+  {
+    "id": "CM19-089",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhich of the following countries is not a member of SAARAC?",
+    "options": [
+      "Afghanistan",
+      "Bhutan",
+      "Maldives",
+      "myanmar"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q89"
+  },
+  {
+    "id": "CM19-090",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWho among the following is not associated with billiarda in india?",
+    "options": [
+      "Subash Agarwal",
+      "Mihir sen",
+      "Ashok Shadilya",
+      "Manoj Kothari"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q90"
+  },
+  {
+    "id": "CM19-091",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe train accident that killed 61 people watching Dussera Celebrations in 2018 happened at which place :",
+    "options": [
+      "Chennai",
+      "Amritsar",
+      "Bangalore",
+      "Patiala"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q91"
+  },
+  {
+    "id": "CM19-092",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe Chabahar port being developed by India to gain access to Central Asia is located in which of the following countries ?",
+    "options": [
+      "Iraq",
+      "Iran",
+      "Oman",
+      "Saudi Arabia"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q92"
+  },
+  {
+    "id": "CM19-093",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe Person behind a wonderful concept 'Van Mahotsav':",
+    "options": [
+      "K.M. Munshi",
+      "A.K. Munshi",
+      "K.M. Upadhaya",
+      "A.K. Simba"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q93"
+  },
+  {
+    "id": "CM19-094",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nConsider the following statements regarding HEATING AND COOLING OF ATMOSPIILIU: 1. Convention is important in heating the lower layers of the atmosphere. 2. The convention transfer of energy is confined only to the troposphere. 3. 'Ioo' is the outcome of advection process. Identify the correct statements :",
+    "options": [
+      "All 1,2 and 3 are correct",
+      "2 and 3 only",
+      "All 1,2 and 3 are incorrect",
+      "1 and 2 only"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q94"
+  },
+  {
+    "id": "CM19-095",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nIndia and which country have agreed to undertake the Indus Water Treaty tours in the Indus basin on both sides to resolve issues on the various hydroelectric projects ?",
+    "options": [
+      "China",
+      "Pakistan",
+      "Bangladesh",
+      "Afghanistan"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q95"
+  },
+  {
+    "id": "CM19-096",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhere is the world's highest altitude Post office located?",
+    "options": [
+      "New Hampshire",
+      "Port Lockroy",
+      "Bern",
+      "Sikkim"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q96"
+  },
+  {
+    "id": "CM19-097",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhat is the full form of NPCI?",
+    "options": [
+      "Nano Center for Political Integration",
+      "National Payments Corporation of India",
+      "National Public Control of India",
+      "National Council Process Interaction"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q97"
+  },
+  {
+    "id": "CM19-098",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nDebenture holders of a company are its :",
+    "options": [
+      "Share holders",
+      "Directors",
+      "Creditors",
+      "Debtors"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q98"
+  },
+  {
+    "id": "CM19-099",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nThe CRR in banking parlance means the following :",
+    "options": [
+      "Corporate Reserve Ratio",
+      "Current Reserve Ratio",
+      "Cash Reserve Ratio",
+      "Custom Reserve Ratio"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q99"
+  },
+  {
+    "id": "CM19-100",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2019,
+    "set": "CMAT General Awareness · CMAT PYQ 2019",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [60 - 65 ] Read the following passage and answer the question that follows. Steve Jobs was an enigma. He was quirky. I would like to share a few little known facts about the man who pretty much changed the world with one small technological device. Steve Jobs liked to work bare foot (even while in corporate environments and during million dollar negotiations). He was vegan and often went on diets where he would only eat orange things. He was a Zen Buddhist and extensively travelled India during his youth. He was such a perfectionist that there was a period when he had no furniture in his house at all, because he could not decide what to buy. He used to read his favourite book of all time, every single year 'Autobiography of a yogi, by Paramhansa Yogananda. This man was not affraid to be himself. \"Remembering that I'll be dead soon, is the most imporatant tool, I've ever encountered to help me make the big choices in life. Almost everything ... all external expectations, all pride, all fear of embarrasment or failure ... these things just fall away in the face of death, leaving only what is truely important\" Jobs, used to say \"Remenbering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason, not to follow your heart. No one wants to die. Even people who wants to go to heaven, do not want to die to get there. And yet, death is the destination, we all share. No one has ever escaped it, and that is how it should be, because death is very likely the single best invention of life. It is life's change agent It clears out the old to make way for the new.\"\n\nWhich country has secured member one spot in the latest FIFA's world rankings released on , Oct, 2018 ?",
+    "options": [
+      "Brazil",
+      "Belgium",
+      "France",
+      "Argentina 25th Answers Quant"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2019, Q100"
+  }
+]

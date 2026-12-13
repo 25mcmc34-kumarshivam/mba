@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "CM20-001",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "In how many ways a committee consisting of 5 men and 6 women can be formed from 8 men and 10 women ?",
+    "options": [
+      "5041",
+      "5040",
+      "11670",
+      "11760"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Number of ways a committee consisting of 5 men and 6 women can be formed from 8 men and 10 women = = = = = => Ans - (D)",
+    "source": "CMAT 2020, Q1"
+  },
+  {
+    "id": "CM20-002",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "What is the farthest distance between two points on a cylinder of: HEIGHT 8 and RADIUS 8 ?",
+    "options": [
+      "",
+      "",
+      "",
+      " VIDEO SOLUTION 8 ​5 16 ​5 8 ​2 8 ​3"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Height of cylinder = 8 units and radius = 8 units => Farthest distance = hypotenuse = = units => Ans - (A)",
+    "source": "CMAT 2020, Q2"
+  },
+  {
+    "id": "CM20-003",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Find the smallest number by which 2400 should be divided to make it a perfect cube.",
+    "options": [
+      "220",
+      "385",
+      "260",
+      "300"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Prime factorization of : Now, to make it a perfect cube, we need to make the powers multiple of 3, and thus we need to divide it by = => Ans - (D)",
+    "source": "CMAT 2020, Q3"
+  },
+  {
+    "id": "CM20-004",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "In a certain town, 40% of people have brown hair, 30% of people have brown eyes and 12% have both brown hair and brown eyes. How many people in town have neither brown hair nor brown eyes ?",
+    "options": [
+      "44%",
+      "43%",
+      "41%",
+      "42%  VIDEO SOLUTION  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. C ​ × 6 10 C ​5 8 C ​ × 4 10 C ​3 8 ​ × 1×2×3×4 10×9×8×7 ​ 1×2×3 8×7×6 (10 × 3 × 7) × (8 × 7) 210 × 56 = 11760  VIDEO SOLUTION ​ (8) + (16) 2 2 8 ​5  VIDEO SOLUTION 2400 = (2) × 5 (3) × (5)2 (2) × 2 3 × (5) = 2 300  VIDEO SOLUTION Let total number of people in the town = People who have both brown hair and eyes = => People who have brown hair = => Similarly, People who have neither brown hair nor brown eyes = => Ans - (D)",
+    "source": "CMAT 2020, Q4"
+  },
+  {
+    "id": "CM20-005",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "A company publishes to its customers that at a certain compound interest rate, a sum of money deposited by anyone will become 8 times in 3 years. If the same amount is deposited at the same compound rate of interest, then in how many years will it become 16 times ?",
+    "options": [
+      "4 years",
+      "3.5 years",
+      "3 years",
+      "4.5 years"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. If a sum of money becomes times in years, it will become times in years => Similarly, => => => years => Ans - (A)",
+    "source": "CMAT 2020, Q5"
+  },
+  {
+    "id": "CM20-006",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "The sum of two numbers is 135 and their HCF is 9. How many such pairs of numbers can be formed ?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let the two numbers be and , where and are co prime numbers. => => Now, pairs of natural numbers having sum 15 and co prime are = (1,14), (2,13), (4,11), (7,8) Thus, 4 such pairs can be formed. => Ans - (C)",
+    "source": "CMAT 2020, Q6"
+  },
+  {
+    "id": "CM20-007",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Simplify the following:  VIDEO SOLUTION  VIDEO SOLUTION ​ 0.54 0.3×0.3+0.03×0.03−0.6×0.03",
+    "options": [
+      "0.03",
+      "0.135",
+      "0.982",
+      "9.37"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. According to BODMAS, first Multiply the given numbers 0.3 x0.3= 0.09 0.03 x0.03=0.0009 0.6 x 0.03=0.018 simplifying this according to the given question, 0.09-0.0009-0.018=0.0729 100x b = 12x a + b = 40x a = 28x c = 18x ∴ 100x −(12x + 18x + 28x) = 42%  VIDEO SOLUTION x a y b (x) = ​a 1 (y) ​b 1 (8) = ​3 1 (16) ​t 1 (2) = ​3 3 (2) ​t 4 1 = ​t 4 t = 4  VIDEO SOLUTION 9x 9y x y 9x + 9y = 135 x + y = ​ = 9 135 15  VIDEO SOLUTION now => 0.135 Therefore answer is option b",
+    "source": "CMAT 2020, Q7"
+  },
+  {
+    "id": "CM20-008",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "The LCM and HCF of two numbers are 84 and 21 respectively. If the ratio of two numbers is 1 : 4, then the larger among two numbers is:",
+    "options": [
+      "28",
+      "48",
+      "88",
+      "84"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let the two numbers be and => => => Larger number = => Ans - (D)",
+    "source": "CMAT 2020, Q8"
+  },
+  {
+    "id": "CM20-009",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "If x : y = 2 : 3, the value of (3x + 2y) : (2x + 5y) is:  VIDEO SOLUTION  VIDEO SOLUTION",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let and To find : = = => Ans - (D)",
+    "source": "CMAT 2020, Q9"
+  },
+  {
+    "id": "CM20-010",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "The work done by a man, woman and child are in the ratio 3: 2:1. If daily wages of 20 men, 30 women and 36 children amount to 78/-, what will be the wages of 15 men, 21 women and 30 children for 18 weeks ?",
+    "options": [
+      "7371/-",
+      "8645/-",
+      "7532/-",
+      "9000/- ​ 25 12 ​ 27 11 ​ 15 11 ​ 19 12  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Let the efficiency of a man, woman and child be espectively. Thus, 1 day wage = => => Wages of 15 men, 21 women and 30 children for 18 weeks = = = => Ans - (A)",
+    "source": "CMAT 2020, Q10"
+  },
+  {
+    "id": "CM20-011",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "X and Y are running towards each other from their houses. X can reach Y’s house in 25 minutes which is half the time taken by Y to run from his house to X’s house. If the two start to run towards each otherat the same time, then how much more time it will be required by Y to reach the middle of houses ?",
+    "options": [
+      "18 min.",
+      "25 min.",
+      "50 min.",
+      "12.5 min."
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Time taken by X to reach Y's house = 25 minutes and by Y to reach X's house = 50 min ​ 0.54 0.0729  VIDEO SOLUTION x 4x x × 4x = 84 × 21 x = 2 (21)2 x = 21 ∴ 4 × 21 = 84  VIDEO SOLUTION x = 2 y = 3 ​ 2x+5y 3x+2y ​ 2(2)+5(3) 3(2)+2(3) ​ 19 12  VIDEO SOLUTION 3x, 2x, x (3x × 20) + (2x × 30) + (x × 36) = 78 156x = 78 x = ​2 1 ∴ [(15 × 3x) + (21 × 2x) + (30 × x)] × 18 × 7 117 × ​ × 2 1 126 117 × 63 = Rs. 7, 371  VIDEO SOLUTION Ratio of time taken = speed is inversely proportional to time, let speed of X = km/min and speed of Y = km/min and distance between their houses = km Using, speed = distance/time => => -------------(i) Now, time taken by Y to travel km, i.e. mid way = = minutes Now, time taken by X to travel km, i.e. mid way = = minutes So, the correct answer is minutes => Ans - (D)",
+    "source": "CMAT 2020, Q11"
+  },
+  {
+    "id": "CM20-012",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "25,000/- is borrowed at compound interest at the rate of 3% for first year, 4% for year and 5% for year. Find the amount to be paid after 3 years.",
+    "options": [
+      "28,117/-",
+      "28,118/-",
+      "28,120/-",
+      "28,119/-"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Principal sum to be borrower = Rs. 25,000 Amount when compounded annually = => Amount to be paid after 3 years = = = => Ans - (D)",
+    "source": "CMAT 2020, Q12"
+  },
+  {
+    "id": "CM20-013",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Two successive discounts of 8% and 12% are equal to a single discount of:",
+    "options": [
+      "22%  VIDEO SOLUTION 2nd 3rd  VIDEO SOLUTION",
+      "19.04%",
+      "20%",
+      "20.96%"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Two successive discounts of and = = => Ans - (B)",
+    "source": "CMAT 2020, Q13"
+  },
+  {
+    "id": "CM20-014",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "A shopkeeper marks his books at 25% above the cost price. Due to slump in the market, his cost reduces by 5%. And then,to boost his sale, he offered a discount of 8% due to which sales goes up by 25%. Compute the change in the shopkeepers profit.",
+    "options": [
+      "No change",
+      "7% change",
+      "2.5% change",
+      "8% change"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Let cost price of each article = Rs. 100 and number of articles sold be => Original selling price price = Rs. 125 => Original profit = Rs. After offering discount of 8%, => New selling price = Also, new cost price = Sale increases by 25%, => Number of articles now sold = => New profit = Rs. There is no change in profit. 1 : 2 ∵ 2x x 2d x = ​ = 50 2d ​ 25 d ​ = x d 25 d ​x d 25 d ​ 2x d 12.5 25 −12.5 = 12.5  VIDEO SOLUTION P(1 + ​) 100 R T 25, 000(1 + ​) 100 3 (1 + ​) 100 4 (1 + ​) 100 5 250 × 103 × ​ × 25 26 ​ 20 21 103 × 13 × 21 = Rs. 28, 119  VIDEO SOLUTION x y ≡x + y − ​ 100 xy 12 + 8 − 100 12×8 20 −0.96 = 19.04%  VIDEO SOLUTION x (125 −100)x = Rs. 25x ​ × 100 92 125 = Rs. 115 ​ × 100 95 100 = Rs. 95 ∵ 1.25x (115 −95) × 1.25x = Rs. 25x ∴ => Ans - (A)",
+    "source": "CMAT 2020, Q14"
+  },
+  {
+    "id": "CM20-015",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Brother and sister both appear for an interview. The probability of the selection of brother is while the probability of rejection of sister is What is the probability that only one of them is selected ?  VIDEO SOLUTION  VIDEO SOLUTION ​8 1 ​5 4",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Probability of brother's selection = and probability of brother's rejection = Probability of sister's selection = and probability of sister's rejection = Probability that only one of them is selected = (prob. that brother is selected) × (prob. that sister is not selected) + (Prob. that brother is not selected) × (Prob. that sister is selected) = = => Ans - (A)",
+    "source": "CMAT 2020, Q15"
+  },
+  {
+    "id": "CM20-016",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Tom's salary is 150% of John’s salary. John’s salary is 80% of Steve’s salary. What is the ratio of Steve's salary to Tom’s salary ?",
+    "options": [
+      "4 : 5",
+      "5 : 4",
+      "6 : 5",
+      "5 : 6 ​ 40 11 ​ 40 7 ​ 13 5 ​ 10 1  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let Steve's salary = => John's salary = => Tom's salary = Ratio of Steve's salary to Tom’s salary = => Ans - (D)",
+    "source": "CMAT 2020, Q16"
+  },
+  {
+    "id": "CM20-017",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "There are six teachers. Out of them, two teach physics, other two teach Chemistry and the rest two teach Mathematics. They have to stand in a row such that Physics, Chemistry and Mathematics teachers are always in a set. The numberof ways in which they can do, is :",
+    "options": [
+      "24",
+      "48",
+      "36",
+      "12"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. There are 2 physics teacher.They can stand in a row in ways Similarly, the two Chemistry and Mathematics teacher can stand in 2 ways each. These three sets can be arranged in themselves in ways => Required number of ways = => Ans - (B)",
+    "source": "CMAT 2020, Q17"
+  },
+  {
+    "id": "CM20-018",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Five years ago, the average age of A,B,C and D was 45 years. By including X in the present lot their present average changes to 49 years. What is the present age of X?",
+    "options": [
+      "40 years",
+      "45 years",
+      "49 years",
+      "48 years"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Sum of ages of A, B, C and D five years ago = Sum of their present ages = Sum of present ages of all five (including X) = => Present age of X = years => Ans - (B)  VIDEO SOLUTION ​8 1 ​8 7 ​5 1 ​5 4 ( ​)( ​) + 8 1 5 4 ( ​)( ​) 8 7 5 1 ​ + 40 4 ​ = 40 7 ​ 40 11  VIDEO SOLUTION Rs. 10 ​ × 100 80 10 = Rs. 8 × 100 150 8 = Rs. 12 ∴ ​ = 12 10 5 : 6  VIDEO SOLUTION P(2, 2) = 2! = 2 × 1 = 2 3! = 3 × 2 × 1 = 6 2 × 2 × 2 × 6 = 48  VIDEO SOLUTION 45 × 4 = 180 180 + (5 × 4) = 200 49 × 5 = 245 245 −200 = 45  VIDEO SOLUTION",
+    "source": "CMAT 2020, Q18"
+  },
+  {
+    "id": "CM20-019",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Which of the following sets of numbers can be used as the lengths of the sides of a triangle ?",
+    "options": [
+      "[5, 7, 12]  VIDEO SOLUTION  VIDEO SOLUTION",
+      "[5, 7, 9]",
+      "[7, 9, 17]",
+      "[2, 4, 10]"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. In a triangle, the sum of two sides is always greater than the third side. In the last two options, sum of first two sides is less than third side, and in first two options sum is equal to third side, hence these three are not possible. Thus, possible lengths of triangle = [5,7,9] => Ans - (B)",
+    "source": "CMAT 2020, Q19"
+  },
+  {
+    "id": "CM20-020",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "In how many different ways, can the letters of the words EXTRA be arranged so that the vowels are never together ?",
+    "options": [
+      "168",
+      "48",
+      "120",
+      "72"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Taking the vowels (EA) as one letter, the given word has the letters XTR (EA), i.e., 4 letters. These letters can be arranged in ways The letters EA may be arranged amongst themselves in ways. Number of arrangements having vowels together = ways Total arrangements of all letters = ways => Number of arrangements not having vowels together = ways => Ans - (D)",
+    "source": "CMAT 2020, Q20"
+  },
+  {
+    "id": "CM20-021",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nA city has an average demand of water of 33,000 Lts. of water which lasts for 50 days. But if some people enter the city, then the demand increases to 37,000 Lts. of water for which supply will lasts 35 days. Give an estimation of how much minimum water should be used daily so that it could last 50 days ?  VIDEO SOLUTION  VIDEO SOLUTION",
+    "options": [
+      "24,253.00 Lts.",
+      "23,666.66 Lts.",
+      "23,662.34 Lts.",
+      "24,123.72 Lts. Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Water capacity for 50 days is 33000 x 50= 1650000.-----------(1) water capacity for 35 days is 37000 x 35= 1295000------------(2) Let the minimum water to be used is K litres so, K x15=355000 K= K= 23666.66litres. Therefore, estimation of how much minimum water should be used daily so that it could last 50 days is 23666.66liters.",
+    "source": "CMAT 2020, Q21"
+  },
+  {
+    "id": "CM20-022",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nWhat is the approximate percentage decrease in the number of boys in school D in the year 2017 as compared to the previous year ?",
+    "options": [
+      "17%",
+      "5%",
+      "9%",
+      "12%"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Number of boys in school D in the year 2017 = 530 Number of boys in school D in the year 2016 = 640 => Required percent decrease = = => Ans - (A)",
+    "source": "CMAT 2020, Q22"
+  },
+  {
+    "id": "CM20-023",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nThe number of girls in school B in the year 2018 is approximately what percent of the total number of students in school E in the year 2015 ?",
+    "options": [
+      "52%",
+      "65%  VIDEO SOLUTION",
+      "58%",
+      "46%"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B.  VIDEO SOLUTION 4! = 24 2! = 2 (24 × 2) = 48 5! = 120 (120 −48) = 72  VIDEO SOLUTION ​ 15 355000 ​ × 640 640−530 100 ​ ≈ 64 1100 17%  VIDEO SOLUTION The number of girls in school B in the year 2018 = 590 Total number of students in school E in the year 2015 = 550+360 = 910 => Required % = => Ans - (B)",
+    "source": "CMAT 2020, Q23"
+  },
+  {
+    "id": "CM20-024",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nWhat is the average number of girls in school A in all years taken together ?",
+    "options": [
+      "860",
+      "600",
+      "760",
+      "800"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Total number of girls in school A in all years taken together = 360+420+690+960+1290+1440 = 5160 => Required average = => Ans - (A)",
+    "source": "CMAT 2020, Q24"
+  },
+  {
+    "id": "CM20-025",
+    "subject": "CMAT Quant and DI",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Quant and DI · CMAT PYQ 2020",
+    "topic": "Quant and DI",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nWhat is the ratio of the number of boys in school C in the year 2018 to the number of girls in school A in the year 2018 ?",
+    "options": [
+      "29 : 43",
+      "36 : 11",
+      "36 : 13",
+      "29 : 41  VIDEO SOLUTION  VIDEO SOLUTION Logical Reasoning"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Number of boys in school C in the year 2018 = 870 Number of girls in school A in the year 2018 = 1290 => Required ratio = => Ans - (A)",
+    "source": "CMAT 2020, Q25"
+  },
+  {
+    "id": "CM20-026",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nIn the following, choose the pair/ group of words having same relationship as given in question. Elevated : Exalted :: .......... : ...........",
+    "options": [
+      "Disorderly : Unfaithful",
+      "Raise : Commensurate",
+      "Promoted : Excellence",
+      "Dirty : Filthy"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The two words given are synonyms, meaning at a higher level, similarly only pairs of synonyms in the options are Dirty : Filthy => Ans - (D)",
+    "source": "CMAT 2020, Q26"
+  },
+  {
+    "id": "CM20-027",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nThe question given below consists of a statement, followed by 3 arguments numbered I, II and III. You should decide which of the arguments is/are ‘strong’ argument(s) and which is/are ‘weak’ argument(s) and accordingly choose your answer from given options. Statement: Should religion be taught in schools ? Arguments: I. No, ours is a secular state. II. Yes, teaching religion helps inculcate moral values among children. III. No, how can one dream of such a step when we want the young generation to fulfill its role in the 21% century.",
+    "options": [
+      "All are strong",
+      "Only I and III are strong",
+      "Only II is strong",
+      "Only I is strong  VIDEO SOLUTION"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The statement is Should religion be taught in schools ? of the options only argument in II Presents a strong case in favor of teaching religion , rest options are not very strong to consider teaching or not . So C is the correct answer.",
+    "source": "CMAT 2020, Q27"
+  },
+  {
+    "id": "CM20-028",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nFind the missing letters. _ _ a b a _ _ b a _ a b",
+    "options": [
+      "a b b a b",
+      "b a a b b",
+      "a b b a",
+      "b b a b a"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The pattern followed after filling all the blanks. (A) : a b ab a b a b a b a b (B) : b a a b a a b b a b a b (D) : b b a b a a b b a a a b If we look carefully, we can find only first option making a pattern, ab/ab/ab/ab/ab/ab => Ans - (A)",
+    "source": "CMAT 2020, Q28"
+  },
+  {
+    "id": "CM20-029",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nWhat comes next ? 3, 12, 27, 48, 75, 108, .....",
+    "options": [
+      "183",
+      "147",
+      "192",
+      "162"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The pattern followed is that odd multiples of 3 (starting from 9 are added). 3 + 9 = 12 ​ × 910 590 100 ≈65%  VIDEO SOLUTION ​ = 6 5160 860  VIDEO SOLUTION ​ = 1290 870 29 : 43  VIDEO SOLUTION 12 + 15 = 27 27 + 21 = 48 48 + 27 = 75 75 + 33 = 108 108 + 39 = 147 => Ans - (B)",
+    "source": "CMAT 2020, Q29"
+  },
+  {
+    "id": "CM20-030",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nFrom the given alternatives find the correct relationship that holds between two terms : FJUL : BOQQ :: LHRX : ......",
+    "options": [
+      "HCMM",
+      "HMNC",
+      "HMCM",
+      "HMCC"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Expression = FJUL : BOQQ :: LHRX : The pattern followed is : Similarly, LHRX : HMNC => Ans - (B)",
+    "source": "CMAT 2020, Q30"
+  },
+  {
+    "id": "CM20-031",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nShould all the factories in the cities be shifted to outskirts far away from the main city ? Arguments: I. Yes, this is essential step for controlling pollution in the city. II. No, such step will lead to lot of inconvenience to the employees of the factories and their families as well.",
+    "options": [
+      "If both I and II are strong.",
+      "If neither I nor II is strong.",
+      "If only II is strong.",
+      "If only argument I is strong."
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The given statement begs a question whether the factories should be shifted to outskirts away from the main crowded cities, if we look at the hindsight, it will definitely help curb the pollution. Hence, I is strong because pollution control is highly desirable. II is weak. There may be some inconvenience initially but in fact their families would live better lives in the outskirts. => Ans - (D)",
+    "source": "CMAT 2020, Q31"
+  },
+  {
+    "id": "CM20-032",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nA man wears gloves of two colours - Red and Green. Hehas altogether 30 Red Gloves and 10 Green Gloves. Supposing he has to take out Gloves in dark, how many musthetake out to be sure that he has a matching pair ?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. There are 30 red gloves and 10 green gloves, so he needs to take atleast two socks, to get a pair, now there can be one sock of each colour, so to be definite sure about a matching pair, he should once again pull out a sock, and the resulting sock will definitely match with either of the earlier ones, and he will get a pair. Thus, he needs to take 3 to be sure for a matching pair. => Ans - (D)",
+    "source": "CMAT 2020, Q32"
+  },
+  {
+    "id": "CM20-033",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nIn a certain code language, RUSTICATE is written as QTTUIDBSD. How would STATISTIC be written in that code ?",
+    "options": [
+      "RSBUITUHB",
+      "RSBUJTUHB",
+      "TUBUITUMB",
+      "RSBUIRSJD"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. RUSTICATE is written as QTTUIDBSD The pattern followed is : Similarly, STATISTIC : => Ans - (A)",
+    "source": "CMAT 2020, Q33"
+  },
+  {
+    "id": "CM20-034",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nThe following question is given by 2 statements and 2 conclusions numbered I and II. Choose the right answer from given option. Statements: All huts are bunglows. All bunglows are churches. Conclusions: I. Some churches are huts. II. Some churches are bunglows.",
+    "options": [
+      "If only conclusion II follows.",
+      "If either conclusion I or II follows.",
+      "If only conclusion I follows.",
+      "If both conclusion I and II follow."
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Venn diagram for above statements is : Conclusions: I. Some churches are huts = true II. Some churches are bunglows = true Thus, both conclusion I and II follow. => Ans - (D)",
+    "source": "CMAT 2020, Q34"
+  },
+  {
+    "id": "CM20-035",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nChoose the right answer, based on the relationship given in question. Clasp: Bracelet",
+    "options": [
+      "Hook : Coat",
+      "Cuff : Trousers",
+      "Wrist : Watch",
+      "Buckle : Belt"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. A clasp is one which holds a bracelet, similarly relationship is observed in buckle : belt. => Ans - (D)",
+    "source": "CMAT 2020, Q35"
+  },
+  {
+    "id": "CM20-036",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [22 - 25 ] Number of Boys and Girls (in hundreds) in six different years in 5 different schools data is given below :\n\nIdentify the odd man out.",
+    "options": [
+      "Brinjal",
+      "Cabbage",
+      "Papaya",
+      "Cucumber"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Brinjal,Papaya and cucumber have seeds but Cabbage does not have seeds. so, Answer is option B",
+    "source": "CMAT 2020, Q36"
+  },
+  {
+    "id": "CM20-037",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nIn the following question, select one alternative in which the third statement is implied by the first two statements.",
+    "options": [
+      "All wolve’s are wild. All tiger’s are wild. So,all tigers are wolves.",
+      "All buses are boxes. All hens are buses. So, all boxes are hens.",
+      "All POR can run. All ABC are POR. So, all ABC can run.",
+      "All oranges are red. Somepeaches are strawberries. So, all peaches are red. Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun."
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. (A) : From the first two statements, we cannot conclude any relation between tigers and wolves. (B) : All hens are buses, and all buses are boxes, thus all hens are boxes, and not the other way around. (C) : The first two statements matches with the conclusion that all ABC can run. (D) : There is no defined relation between peaches and red. => Ans - (C)",
+    "source": "CMAT 2020, Q37"
+  },
+  {
+    "id": "CM20-038",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nWhat is the surname of Rohini ?",
+    "options": [
+      "Arora",
+      "Reddy",
+      "Chowdhry",
+      "Patel"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The above statements when represented in pictorial graph is : Thus, Surname of Rohini is Patel. => Ans - (D)",
+    "source": "CMAT 2020, Q38"
+  },
+  {
+    "id": "CM20-039",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nHow is Sameer related to Madhuri’s father ?",
+    "options": [
+      "Grandson",
+      "Son-in-Law",
+      "Son",
+      "Father-in-Law"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The above statements when represented in pictorial graph is : Thus, Sameer is grandson of Madhuri's father. => Ans - (A)",
+    "source": "CMAT 2020, Q39"
+  },
+  {
+    "id": "CM20-040",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nWhat is the surname of Sameer ?",
+    "options": [
+      "Chowdhry",
+      "Cannot be determined",
+      "Patel",
+      "Reddy"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The above statements when represented in pictorial graph is : Thus, Surname of Sameer is Reddy. => Ans - (D)",
+    "source": "CMAT 2020, Q40"
+  },
+  {
+    "id": "CM20-041",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nHow is Mrs. Chowdhry related to Avinash ?",
+    "options": [
+      "Aunt",
+      "Sister-in-Law",
+      "Mother-in-Law",
+      "Mother"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The above statements when represented in pictorial graph is : Thus, Mrs. Chowdhry is mother-in-law of Avinash. => Ans - (C)",
+    "source": "CMAT 2020, Q41"
+  },
+  {
+    "id": "CM20-042",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nIn the following alphabets, which letter is eight to the right of the fourteenth letter from the right end ? ZABCDEFGHIJKLMNOPQRSTUVWXY",
+    "options": [
+      "S",
+      "H",
+      "R",
+      "T"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. ZABCDEFGHIJKLMNOPQRSTUVWXY Eighth to the right of the fourteenth letter from the right end = 6th letter from right end = T => Ans - (D)",
+    "source": "CMAT 2020, Q42"
+  },
+  {
+    "id": "CM20-043",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nSaritha went 15 km to the West from her house, then turned left and walked 20 km. She then turned East and walked 25 km and finally turning left covered 20 km. Howfar is she from her house ?",
+    "options": [
+      "80 km",
+      "40 km",
+      "5 km",
+      "10 km"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let Saritha starts from point A and went 15 km to the West from her house to reach B, then turned left and walked 20 km southwards to reach C. She then turned East and walked 25 km to go to D and finally turning left covered 20 km to finally stop at E. Thus, she is 10 km east of her house. => Ans - (D)",
+    "source": "CMAT 2020, Q43"
+  },
+  {
+    "id": "CM20-044",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nChoose the correct order. (A) Yarn (B) Silkworm (C) Saree (D) Silk (E) Cloth",
+    "options": [
+      "(C), (D), (A), (B), (E)",
+      "(B), (D), (A), (E), (C)",
+      "(B), (D), (E), (A), (C)",
+      "(B), (D), (C), (E), (A)"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The correct order as silkworm produces silk and then after yarn, in the end saree is made : Silkworm -> Silk -> Yarn -> cloth -> Saree => Ans - (B)",
+    "source": "CMAT 2020, Q44"
+  },
+  {
+    "id": "CM20-045",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nWhat comes next ?",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. In the first pair of pictures, a triangle is formed by joining two hypotenuse triangles, and the second picture shows left side triangle with a shade, similarly, for the two semi circles, we need one on the left side, i.e. curve on left with grey shade, as shown in first figure. => Ans - (A)",
+    "source": "CMAT 2020, Q45"
+  },
+  {
+    "id": "CM20-046",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nStanding near a bus stop, Ayush told Smitha that Koti was more than ten kilometres but less than 15 kilometres from there. Smitha know that it was more than 12 kilometres but less than fourteen kilometres from there. If both of them were correct, which of the following could be the distance to Koti from the bus stop ?",
+    "options": [
+      "14 km",
+      "12 km",
+      "11 km",
+      "13 km"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. According to Ayushman : Koti was more than ten kilometres but less than 15 kilometres from there => Possible values = [11,12,13,14] Similarly, According to Smitha, it was more than 12 kilometres but less than fourteen kilometres from there. => Possible values = [13] If both of them were correct, combining above sets, we get the require distance = 13 km => Ans - (D)",
+    "source": "CMAT 2020, Q46"
+  },
+  {
+    "id": "CM20-047",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nWhat comes next ?",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. As per the pattern will be the next figure .",
+    "source": "CMAT 2020, Q47"
+  },
+  {
+    "id": "CM20-048",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nIdentify the missing numbers.",
+    "options": [
+      "22, 20",
+      "14, 18",
+      "12, 13",
+      "18, 15"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. In each row, the pattern followed is there are consecutive even or odd numbers as (9,11,13), (13,15,17), (10,12,14) Similarly, the missing series will be : 14,16,18 and 11,13,15 Thus, missing values = 18, 15 => Ans - (D)",
+    "source": "CMAT 2020, Q48"
+  },
+  {
+    "id": "CM20-049",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [38 - 41 ] Comprehension: Mr. Ravi Reddyhas three children - Swarna, Kamal and Avinash. Avinash married Madhuri, the eldest daughter of Mr. and Mrs. Chowdhry. The Chowdhry’s married their youngest daughter to the eldest son of Mr. and Mrs. Patel, and they had two children named Arun and Sharada. The Chowdhry’s have two more children Ratan and Varsha, both elder to Veeksha. Sameer and Ajay are sons of Avinash and Madhuri. Rohini is the daughter of Arun.\n\nHow is this represented using a Venn diagram ? Shirt, Collar, Pocket",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Generally, every shirt has a collar and a pocket, but these two are different from each other, thus the venn diagram that best describes above relation is : => Ans - (C)",
+    "source": "CMAT 2020, Q49"
+  },
+  {
+    "id": "CM20-050",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2020",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn the following question, different letters stand for various symbols as indicated below : R: Addition S: Subtraction T: Multiplication U: Division V : Equal to W: Greater than X: Less than Out of the four alternatives given only oneis correct according to the aboveletter symbols. Identify the correct one.",
+    "options": [
+      "16T2R4U6X8",
+      "16U2R4S6W8",
+      "16R2S4V6R8",
+      "16T2U4V6R8 Language Comprehension Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”."
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. (A) : 16T2R4U6X8 L.H.S. = which is greater than 8, hence it is not correct. (B) : 16U2R4S6W8 L.H.S. = which is less than 8, hence it is also not correct. (C) : 16R2S4V6R8 L.H.S. = R.H.S. = L.H.S. = R.H.S., hence it is correct. => Ans - (C)",
+    "source": "CMAT 2020, Q50"
+  },
+  {
+    "id": "CM20-051",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nComplete the following sentence: Tilak’s messages were most effective ...........",
+    "options": [
+      "when he delivered them through editorials",
+      "after his death",
+      "before his imprisonment",
+      "when delivered in speeches"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. From the lines of the passage, \"...His influence was multiplied a thousandfold by his imprisonment, and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment...\", it can be inferred that it was Tilak's speech and the news of his imprisonment, which increased his influence in big proportions. Options A, B and C do not reflect the main reason for Tilak's unprecedented increase in influence and hence are not the most appropriate choices. Option D mentions one of the two aspects of Tilak's increased influence and hence, is the correct answer.",
+    "source": "CMAT 2020, Q51"
+  },
+  {
+    "id": "CM20-052",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich of the following is the result of Lokmanya Tilak’s exemplary life ?",
+    "options": [
+      "People resolved to fulfil his life’s dreams",
+      "The newspapers edited by him did not incur monetary loss",
+      "He was put in jail at Mandalay",
+      "The books written by him are useful"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Option A is the direct inference from the ending lines of the passage; \"...Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives.\". ≡16 × 2 + 4 ÷ 6 < 8 32 + ​ = 3 2 32.67 ≡16 ÷ 2 + 4 −6 > 8 8 −2 = 6 ≡16 + 2 −4 = 6 + 8 18 −4 = 14 6 + 8 = 18 ∵ Thus, the correct answer is option A. No other option really captures the question's ask, 'which of the following is the result of Tilak's exemplary life?'",
+    "source": "CMAT 2020, Q52"
+  },
+  {
+    "id": "CM20-053",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich of the following is the general tendency of critics according to the passage ?",
+    "options": [
+      "To condemn one and all the reformer writers",
+      "To justify their criticism",
+      "To praise only those writers who they like",
+      "To find fault with one or the other expression of a writer"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. From the lines of the last paragraph, \"...Critics like me would perhaps be still finding fault in the expression of this or that..\", it can be inferred that generally, critics find a reason to condemn the reform writers on any random interpretation of their writings or speeches. Option A aptly captures this idea. Options B and C are nowhere mentioned in the passage. Although option D can be potentially misunderstood as a possible inference from the last paragraph, it is a distorted inference. The reason behind the critics finding faults in a reform writer's composition is to condemn them. Thus, the correct answer is option A.",
+    "source": "CMAT 2020, Q53"
+  },
+  {
+    "id": "CM20-054",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn the context of the passage, a reformer becomes effective if :",
+    "options": [
+      "he is a journalist with an objective view point",
+      "he is an author with an excellent style of writing",
+      "he is good critic of social practices",
+      "he is a person with consistency in his writing and life style"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. From the first paragraph, it can be inferred that for a reformer to be effective, their writing should be the extension of their exemplary lives. Since option D aptly captures this idea, The correct answer is option D.",
+    "source": "CMAT 2020, Q54"
+  },
+  {
+    "id": "CM20-055",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich of the following types of writers can be moral in their personal life and lack in public life ?",
+    "options": [
+      "Those who want to reform people",
+      "Those whose writing is an extension of their exemplary lives",
+      "Those who lead an authentic life",
+      "Those who want to entertain people"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The passage suggests that a writer who is merely entertaining his readers can afford to have a duality in their life, being moral in their personal life but lacking in public life. This is because their main goal is entertainment, not social reform or influencing public life. Therefore, Option D is the correct answer.",
+    "source": "CMAT 2020, Q55"
+  },
+  {
+    "id": "CM20-056",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn the context of the passage, which of the following statements about Tilak and the reformers is true ?",
+    "options": [
+      "They were moral in private life but lack in public life",
+      "Very few people used to read the newspapers even from inside the jail",
+      "They were allowed to edit their newspapers even from inside the jail",
+      "Their influence on people was negligible"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. From the first paragraph of the passage, we get that Tilak and reformers lead exemplary lives. They were lacking in their public life, but moral in their personal lives. Their writing was an extension of their lives. Hence, the answer is option A.",
+    "source": "CMAT 2020, Q56"
+  },
+  {
+    "id": "CM20-057",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nChoose the correctly spelt word.",
+    "options": [
+      "Foreign",
+      "Fariegn",
+      "Foriegn",
+      "Forein"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Foreign is the correctly spelt word. Answer is option A.",
+    "source": "CMAT 2020, Q57"
+  },
+  {
+    "id": "CM20-058",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn the following sentence, choose the nearest similar meaning word so that the meaning of sentence may not change. Ritu asked Rashmi not a meddle in her affairs.",
+    "options": [
+      "enthuse",
+      "impose",
+      "interfere",
+      "cross"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. meddle is to interfere in something without permission. Answer is option C.",
+    "source": "CMAT 2020, Q58"
+  },
+  {
+    "id": "CM20-059",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nRadha keeps an open house every weekend to teach yoga. What does the underlined word mean ?",
+    "options": [
+      "Welcomes all those who are interested",
+      "Keeps the doors of her house open",
+      "Welcomes selected group of people",
+      "Welcomes yoga practioners"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The phrase \"keeps an open house\" means Radha welcomes anyone who wants to join without restrictions or invitations. \"Radha keeps an open house every weekend to teach yoga.\" → This means Radha Welcomes all those who are interested. In this question, option A is the most appropriate answer.",
+    "source": "CMAT 2020, Q59"
+  },
+  {
+    "id": "CM20-060",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe appropriate meaning of stir up a hornet’s nest would be ..........",
+    "options": [
+      "to create trouble",
+      "to quicken an action",
+      "to destroy homes and settlements",
+      "to mix the good and the bad"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The phrase \"stir up a hornet’s nest\" means to provoke trouble, cause a disturbance, or create a difficult situation. Option A is the correct answer.",
+    "source": "CMAT 2020, Q60"
+  },
+  {
+    "id": "CM20-061",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nNew Metro Rail Project was commissioned yesterday at Hyderabad by the State Railway Minister. What is the opposite of the underlined word ?",
+    "options": [
+      "Closed",
+      "Started",
+      "Finished",
+      "Terminated"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. commissioned - started, sanctioned Terminated is the opposite of the given word. Answer is option D.",
+    "source": "CMAT 2020, Q61"
+  },
+  {
+    "id": "CM20-062",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nFill in the blank with appropriate word(s). One who believes in no Government and the refore incites disorder in a state is called .........",
+    "options": [
+      "a Naxalite",
+      "an Autocrate",
+      "a Monarchist",
+      "an Anarchist"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. An Anarchist is the one who believes in no Government and the refore incites disorder in a state. Answer is option D.",
+    "source": "CMAT 2020, Q62"
+  },
+  {
+    "id": "CM20-063",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nFill in the blank(s) with appropriate word/ words. Confused and ........ Shyam fumbled to make sense of seemingly inconsistent statements, ............ the impatience of his listeners.",
+    "options": [
+      "prostrate, listening to",
+      "philosophical, overlooking",
+      "incoherent, oblivious to",
+      "tired, hearing"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Out of the given options, \"incoherent\" is the best choice for the first blank. The word \"incoherent\" means lacking clarity or logical connection, often used to describe speech or thought that is jumbled or unclear. In this context, Shyam is struggling to make sense of inconsistent statements, so \"incoherent\" fits perfectly to describe his confused state of mind or speech. The phrase \"oblivious to\" means unaware of or not noticing something. Here, Shyam is so caught up in his confusion that he doesn’t notice the impatience of his listeners, making \"oblivious to\" the best fit. Making Option C the correct answer.",
+    "source": "CMAT 2020, Q63"
+  },
+  {
+    "id": "CM20-064",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn this question, a word is underlined in the given sentence. For the underlined word, four words are listed below. Choose the word nearest in meaning to the underlined word. The football coach had a sympathetic presence, albeit a commanding one.",
+    "options": [
+      "Although",
+      "Further more",
+      "Because",
+      "Not only"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Albeit - though, although, even-though Answer is option A.",
+    "source": "CMAT 2020, Q64"
+  },
+  {
+    "id": "CM20-065",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn this question, you are given a sentence, a part of which is underlined. This is followed by four waysof phrasing the underlined part. Select the version that best rephrases the underlined part. We want the teacher to be him who has the best rapport with the students.",
+    "options": [
+      "We want him to be the teacher.",
+      "We want the teacherto be he.",
+      "We anticipate the teacher to be him.",
+      "We desire the teacher to be him."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. B: \"to be he\" is grammatically incorrect. C: \"anticipate\" is a wrong choice to replace \"want\" D: \"desire\" is also the wrong word to replace \"want\" Option A is the correct answer.",
+    "source": "CMAT 2020, Q65"
+  },
+  {
+    "id": "CM20-066",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe question has parts marked A, B, C, D and E. Arrange these parts to form a coherent sentence. (A) but there is some merit in it (B) as distinct from consumption (C) the bifurcation of plan and non-plan funds (D) in so far as it focuses attention on development expenses (E) in the budget is artificial",
+    "options": [
+      "(D), (C), (A), (B), (E)",
+      "(D), (E), (A), (C), (B)",
+      "(C), (E), (A), (D), (B)",
+      "(C), (D), (B), (E), (A)"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The sentence talks about the bifurcation (or classification) of the budget into two parts (plan and non-plan funds) as being purely artificial. It then goes on to describe that the classification is still useful (merit), because it allows us to describe development expenses as different from consumption. Thus the correct sequence is as follows: The bifurcation of plan and non-plan funds\\ in the budget is artificial\\ but there is some merit in it\\ in so far as it focuses attention on development expenses\\ as distinct from consumption. And the correct arrangement will be (C), (E), (A), (D), (B).",
+    "source": "CMAT 2020, Q66"
+  },
+  {
+    "id": "CM20-067",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nRajiv's utopian idea was entertaining, but not acceptable. What does the underlined word mean ?",
+    "options": [
+      "imaginary idea",
+      "classic idea",
+      "big idea",
+      "unworthy idea"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. utopia - imagined place or things Similarly, utopian idea is an imaginary idea. Answer is option A.",
+    "source": "CMAT 2020, Q67"
+  },
+  {
+    "id": "CM20-068",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nForm a meaningful sentence from the given sentences. (A) It results from a carefully revised plan (B) Men work together for a cause or purpose (C) Team work does not just happen (D) It must be clearly known to them",
+    "options": [
+      "(C), (A), (B), (D)",
+      "(B), (C), (D), (A)",
+      "(B), (C), (A), (D)",
+      "(C), (B), (D), (A)"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. C and A form a logical pair as the \"It\" in A refers to \"Team work\" in C. Similarly, B and D form a logical pair as the \"It\" in D refers to the \"cause or purpose\" mentioned in B. As C mentions \"Team Work\", it is a better opening statement than B. Hence, the correct order is CABD.",
+    "source": "CMAT 2020, Q68"
+  },
+  {
+    "id": "CM20-069",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhat do you understand by - FRATRICIDE ?",
+    "options": [
+      "murder of a foetus",
+      "murder of oneself",
+      "murder of father",
+      "murder of brother"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. fratricide - killing of one's brother or sister Answer is option D.",
+    "source": "CMAT 2020, Q69"
+  },
+  {
+    "id": "CM20-070",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nSelect the word or phrase which is closest to the opposite in meaning to the underlined word. You are advised to show clemency to the defeated enemy.",
+    "options": [
+      "Mercy",
+      "Cruelty",
+      "Kindness",
+      "Leniency"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Clemency means Kindness, Mercy The opposite of Clemency is cruelty, brutality Therefore answer is option b.",
+    "source": "CMAT 2020, Q70"
+  },
+  {
+    "id": "CM20-071",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nFill in the blank(s) with appropriate word/ words. As ......... head of the organisation, he attended social functions and civil meetings, but had no ........ in the formulation of company policy.",
+    "options": [
+      "hypothetical, vote",
+      "former, pride",
+      "nominal, competition",
+      "titular, voice"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let' see the meaning of the given words: While ‘titular’, ‘former’ and ‘nominal’ are possible options for the first blank, ‘competition’ is totally out of context for the second blank. Now we are down to two choices, (B) or (D). One does not ‘have pride’ but ‘takes pride’ in the formulation of company policy. Moreover, the sentence subtly indicates a non-appreciative tone in reference to the head of the organization. Hence, option (D) would fit the blank.",
+    "source": "CMAT 2020, Q71"
+  },
+  {
+    "id": "CM20-072",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nChoose the most suitable word for the given expression. One who cannot die.",
+    "options": [
+      "Invulnerable",
+      "Perpetual",
+      "Mortal",
+      "Immortal"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Immortal - living forever, one who cannot die Answer is option D.",
+    "source": "CMAT 2020, Q72"
+  },
+  {
+    "id": "CM20-073",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nFill in the blank with appropriate word/words. Harris ....... thirteen pages when his laptop crashed.",
+    "options": [
+      "is typing",
+      "had already typed",
+      "has typed",
+      "typed"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The last part of the sentence, \"when his laptop crashed\", indicates that the event took place in the past perfect tense. Out of the given options, only option B satisfies.",
+    "source": "CMAT 2020, Q73"
+  },
+  {
+    "id": "CM20-074",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nRajni is a Voracious reader. The meaning of the underlined word is:",
+    "options": [
+      "tenacious",
+      "truthful",
+      "spacious",
+      "ravenous"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. voracious - having a huge appetite, excessively eager Tenacious means something that is persistent and not easily deterred. Spacious means something open, or which has a lot of space. Ravenous means extremely hungry and would be the correct answer.",
+    "source": "CMAT 2020, Q74"
+  },
+  {
+    "id": "CM20-075",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2020",
+    "topic": "Language Comprehension",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nChoose an appropriate synonym for the given word: WREAK",
+    "options": [
+      "to sweat",
+      "to sting",
+      "to twist",
+      "to inflict General Awareness"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The appropriate synonym for \"wreak\" is \"inflict.\" \"Wreak\" means to cause something, especially something harmful or destructive, like wreaking havoc. \"Inflict\" carries a similar meaning, indicating the imposition or causing of something, often damage or harm.",
+    "source": "CMAT 2020, Q75"
+  },
+  {
+    "id": "CM20-076",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWho wrote the book “The Paradoxical Prime Minister” ?",
+    "options": [
+      "Khushwant Singh",
+      "Shashi Tharoor",
+      "Arundhati Roy",
+      "Vikram Seth"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The Paradoxical Prime Minister: Narendra Modi And His India is a 2018 non-fiction book written by senior leader of the Indian National Congress, Shashi Tharoor, about the Prime Minister of India, Narendra Modi.",
+    "source": "CMAT 2020, Q76"
+  },
+  {
+    "id": "CM20-077",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nVAIO is the product of which company ?",
+    "options": [
+      "Dell",
+      "Verizon Associates",
+      "Sony",
+      "Compac"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. VAIO was originally a brand of Sony, introduced in 1996",
+    "source": "CMAT 2020, Q77"
+  },
+  {
+    "id": "CM20-078",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nHow many overs were allowed persidein the inaugural 1975 Cricket World Cup ?",
+    "options": [
+      "60",
+      "50",
+      "25",
+      "40"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q78"
+  },
+  {
+    "id": "CM20-079",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWho is the founding member of Muslim League?",
+    "options": [
+      "Md.Ali Jinnah",
+      "Aga Khan",
+      "Shaukat Ali",
+      "Nawab Khwaja Salimullah"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q79"
+  },
+  {
+    "id": "CM20-080",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nIn India, how many banks were nationalised during Second Round of Nationalization in 1980 ?",
+    "options": [
+      "7 Banks",
+      "6 Banks",
+      "8 Banks",
+      "5 Banks"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q80"
+  },
+  {
+    "id": "CM20-081",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nEXIM Policy of India is prepared by ..........",
+    "options": [
+      "SEBI",
+      "Ministry of Finance",
+      "Ministry of Commerce",
+      "RBI"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q81"
+  },
+  {
+    "id": "CM20-082",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich Indian has becomethe first woman in the world to be awarded with the International Maritime Organisation (IMO) award for Exceptional Bravery at sea ?",
+    "options": [
+      "P.V. Sindhu",
+      "Radhika Menon",
+      "Bhawana Kanth",
+      "Avani Chaturvedi"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q82"
+  },
+  {
+    "id": "CM20-083",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhat do you call the study of inscriptions ?",
+    "options": [
+      "Palaeography",
+      "Archaeology",
+      "Numismatics",
+      "Epigraphy"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Epigraphy (Ancient Greek: ἐπιγραφή), \"inscription\", is the study of inscriptions",
+    "source": "CMAT 2020, Q83"
+  },
+  {
+    "id": "CM20-084",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\n‘Grapevine’ is the term used in relation to ..........",
+    "options": [
+      "E-mail Communication",
+      "Group Communication",
+      "Formal Communication",
+      "Informal Communication"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q84"
+  },
+  {
+    "id": "CM20-085",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nBirla Industrial and Technological Museum is located in the state ........",
+    "options": [
+      "Maharashtra",
+      "West-Bengal",
+      "Bihar",
+      "Karnataka"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q85"
+  },
+  {
+    "id": "CM20-086",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe length of the longest railway platform in India is ..........",
+    "options": [
+      "4481.6 ft.",
+      "4412 ft.",
+      "4492 ft.",
+      "4432 ft."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The world's longest station platform is at Gorakhpur Junction in India at 1,355.40 metres (4481.627ft)",
+    "source": "CMAT 2020, Q86"
+  },
+  {
+    "id": "CM20-087",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nMDMK is Political Party, what does it stand for ?",
+    "options": [
+      "Makkal Dravida Munnetra Kazhagam",
+      "Munnetra Dravida Marumalarchi Kazhagam",
+      "Marumalarchi Dravida Munnetra Kazhagam",
+      "Madras Dravida Munnetra Kazhagam"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q87"
+  },
+  {
+    "id": "CM20-088",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich city houses the headquarters of International Atomic Energy Agency (IAEA), the World’s ‘Atoms for Peace’ organisation set-up in 1957 within the United Nations family ?",
+    "options": [
+      "Vienna (Austria)",
+      "NewYork (USA)",
+      "Tokyo (Japan)",
+      "Geneva (Switzerland)"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q88"
+  },
+  {
+    "id": "CM20-089",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe country which is also known as Persia is ......",
+    "options": [
+      "Iran",
+      "Iraq",
+      "Qatar",
+      "Kuwait"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q89"
+  },
+  {
+    "id": "CM20-090",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich is the oldest Veda ?",
+    "options": [
+      "Atharveda",
+      "Samveda",
+      "Rigveda",
+      "Yajurveda"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The Rigveda Samhita is the oldest extant Indic text. It is a collection of 1,028 Vedic Sanskrit hymns and 10,600 verses in all, organized into ten books",
+    "source": "CMAT 2020, Q90"
+  },
+  {
+    "id": "CM20-091",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWho is the only batsman to score five centuries in a single edition of ICC World Cup ?",
+    "options": [
+      "Rohit Sharma",
+      "Hardik Pandya",
+      "Clive Loyd",
+      "Virat Kohli"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q91"
+  },
+  {
+    "id": "CM20-092",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nTo which field of literature is the ‘Booker Prize’ awarded every year ?",
+    "options": [
+      "Fiction",
+      "Autobiography",
+      "Religion",
+      "Philosophy"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. The International Booker Prize is awarded annually for a single work of fiction, translated into English and published in the UK by a registered imprint. Both works of long form fiction and collections of short stories are eligible.",
+    "source": "CMAT 2020, Q92"
+  },
+  {
+    "id": "CM20-093",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe bank which merged with Capital First was ........",
+    "options": [
+      "IDBI",
+      "ICICI",
+      "IDFC",
+      "SBI"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q93"
+  },
+  {
+    "id": "CM20-094",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhich city is known for its ‘Chicken embroidery’ ?",
+    "options": [
+      "Surat",
+      "Pune",
+      "Indore",
+      "Lucknow"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Chikan embroidery is produced in the city of Lucknow, the capital of the state of Uttar Pradesh, India.",
+    "source": "CMAT 2020, Q94"
+  },
+  {
+    "id": "CM20-095",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\n......... is gained whena bulletis fired upwards vertically.",
+    "options": [
+      "Synergy",
+      "Kinetic Energy",
+      "Energy",
+      "Potential Energy"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. If you fire a bullet vertically upwards, it may rise as high as 10000 feet or around 2.7 km. When the bullet is fired it has Kinetic energy and the direction is vertically upward. The bullet continues to loose Kinetic energy and gains potential energy at higher heights. Therefore answer is option D",
+    "source": "CMAT 2020, Q95"
+  },
+  {
+    "id": "CM20-096",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe famous hill station ‘Kodaikanal’ is in .........",
+    "options": [
+      "Nilgiri Hills",
+      "Palani Hills",
+      "Javadi Hills",
+      "Cardomom Hills"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Kodaikanal is one of the very popular holiday destination hill resorts in South India. This hill station stands 7200 feet above sea level and situated in upper palani hills of the westernghats near Madurai in Tamil Nadu. Kodaikanal is also popularly known as the princes of Hill Stations.",
+    "source": "CMAT 2020, Q96"
+  },
+  {
+    "id": "CM20-097",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWhat strait divides Moracco and Spain ?",
+    "options": [
+      "Strait of Malacca",
+      "Strait of Hormuz",
+      "Strait of Bosporus",
+      "Strait of Gibraltar"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q97"
+  },
+  {
+    "id": "CM20-098",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nWho won the Miss Universe Australia title in 2019 ?",
+    "options": [
+      "Sushmitha Rao",
+      "Preethi Lamba",
+      "Priya Serrao",
+      "Kalpana Chawla"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q98"
+  },
+  {
+    "id": "CM20-099",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\nThe longest circle which can be drawn onthe Earth’s surface passes through :",
+    "options": [
+      "Tropic of Capricorn",
+      "Tropic of Cancer",
+      "Arctic circle",
+      "Equator"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The equator is the circle that is equidistant from the North Pole and South Pole. It divides the Earth into the Northern Hemisphere and the Southern Hemisphere. Of the parallels or circles of latitude, it is the longest, and the only 'great circle' (a circle on the surface of the Earth, centered on Earth's center).",
+    "source": "CMAT 2020, Q99"
+  },
+  {
+    "id": "CM20-100",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2020,
+    "set": "CMAT General Awareness · CMAT PYQ 2020",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [51 - 56 ] Read the following passage and answer the questions that follow: The reformer must know that what moves people is the authentic life, not mere writing. The newspaper and journals that Tilak and other reformers ran, the books they wrote, sold little, but had an enormous effect. Their writing was known to reflect and be just an extension of, their exemplary lives. It was the authenticity of their lives which lent weight to their message, to their example. All knew that their lives were an integral whole - they were not moral in public life and lacking in private, or vice versa. They were not full of pious thoughts and sacred resolutions within the walls of a temple. A writer who is merely entertaining his readers, even one who is merely informing them, can do what he wants with the rest of his life. But the writer, who sets out to use his pen to reform public life, can not afford such dualities. Here is the testimony of one great man - about the influence of another, Lokmanya Tilak. “I believe that an editor who has anything worth saying and who commands a clientele cannot easily be hushed. He delivered his finished message as soon as he is put under duress. Tilak spoke more eloquently from the Mandalay fortress than through columns of the printed Kesari. His influence was multiplied a thousandfold by his imprisonment and his speech and his pen had acquired much greater power after he was discharged than before his imprisonment. By his death we have been editing his paper without pen and speech through the sacred resolution of the people to realize his life’s dream. He could possibly have done more if he were today in flesh preaching his view. Critics like me would perhaps be still finding fault in the expression of this or that. Today, his message rules millions of hearts which are determined to raise permanent a living memorial by the fulfilment of his ambition in their lives”.\n\n‘Siamese Fighting Fish’is the national aquatic animal of which country ?",
+    "options": [
+      "Australia",
+      "New Zealand",
+      "Thailand",
+      "Singapore Answers Quantitative Techniques and Data Interpretation"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2020, Q100"
+  }
+]

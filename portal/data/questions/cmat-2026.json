@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "CM26-001",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "What is the ratio of the total number of cars sold by dealer P in February, April and May to the total number of cars sold by dealer S in March, May and June?",
+    "options": [
+      "15 : 13",
+      "20 : 27",
+      "6 : 5",
+      "10 : 9"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Number of cars sold by P in February, April and May = 94 + 108 + 98 = 300. Number of cars sold by S in March, May and June = 90 + 89 + 91 = 270. The required ratio = 300 : 270 = 10:9 i.e. Option D.",
+    "source": "CMAT 2026, Q1"
+  },
+  {
+    "id": "CM26-002",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The total number of cars sold by dealer P during February to June is what percent(%) more than the total cars sold by all the dealers in June?",
+    "options": [
+      "17.5",
+      "25.3",
+      "24.4",
+      "21.2"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Total number of cars sold by Dealer P from Feb to June = 94 + 85 + 108 + 98 + 95 = 480. Total cars sold by all the dealers in June = 396. The required percentage = .",
+    "source": "CMAT 2026, Q2"
+  },
+  {
+    "id": "CM26-003",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The total number of cars sold by dealer Q in Apri l, May and June is what percent of the total number of cars sold by all dealers in February and April ?",
+    "options": [
+      "",
+      "50 ​8 7 43 ​7 6",
+      "",
+      ""
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The total number of cars sold by dealer Q in April, May and June = 97 + 102 + 108 = 307. the total number of cars sold by all dealers in February and April = 400 + 400 = 800. The required percentage = i.e. Option D.",
+    "source": "CMAT 2026, Q3"
+  },
+  {
+    "id": "CM26-004",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The digit in the unit's place of the resulting number of the expression is",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "0"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The unit digit of the expression will be equal to the unit digit of: . Odd powers of 4 gives 4 as the unit digit and even powers give 6. So, the unit digit will be the unit digit of 8*6 + 4 i.e. 2.",
+    "source": "CMAT 2026, Q4"
+  },
+  {
+    "id": "CM26-005",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": ", then the value of , is",
+    "options": [
+      "17",
+      "12",
+      "19",
+      "28"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. . Putting this value in the equation to get: . This means that B(C-9) + 1 = 5 ==> B(C-9) = 4. C- 9 can be 1 or 2 or 4. and, . 4*A + A + (C-9) = 29 5A + (C-9) = 29 C-9 has to be 4 which gives A = 5 and C = 13. B*(C-9) = 4 which means B = 1. A + B + C = 5 + 1 + 13 = 19.",
+    "source": "CMAT 2026, Q5"
+  },
+  {
+    "id": "CM26-006",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Consider the following figures (I, II and Ill) and the statements (A, B, C and D) regarding them. A. The areas of three figures are different B. The areas of three figures are equal C. The perimeters of three figures are equal D. Perimeters of figures (I) and (II) are equal Choose the correct answer from the options given below :",
+    "options": [
+      "A and C only",
+      "B and D only",
+      "B only",
+      "B and Conly 48 ​7 5 38 ​8 3 48 234 + ( )100 234 ( )101 A + ​ = B+ ​ C−9 1 1 5 29 A + B + C"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Area of (I) = Length * Breadth = 9*4 = 36 sq cm. Perimeter of (I) = 2*(Length + Breadth) = 2*(9+4) = 26 cm. Area of (II) = Square of side = 6^2 = 36 sq cm. Perimeter of (II) = 4*side = 4*6 = 24 cm. Area of (III) = half of Perpendicular * Base = half of 9*8 = 36 sq cm. Perimeter of (III) = sum of sides = 9 + 8 + . Only statement B is correct i.e. The areas of three figures are equal.",
+    "source": "CMAT 2026, Q6"
+  },
+  {
+    "id": "CM26-007",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Even after reducing the marked price of an item, by Rs. 32, a shopkeeper makes a profit of 15%. If the cost price is Rs. 320, what percentage of profit would he have made, if he had sold the item at the marked price?",
+    "options": [
+      "25%",
+      "30%",
+      "27%",
+      "28%"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. ​ × 396 480−396 100 ≈ 21.2% ​ × 800 307 100 = 38 ​% 8 3 48 × 4 + 100 4101 B + ​ = C−9 1 ​ C−9 B C−9 +1 ( ) ​ = B+ ​ C−9 1 1 ​ B C−9 +1 ( ) C−9 A + ​ = B C−9 +1 ( ) C−9 ​ = B⋅C−9 +1 ( ) A⋅B⋅C−9 +A+ C−9 ( ) ( ) ​ 5 29 A ⋅B ⋅C −9 + ( ) A + C −9 = ( ) 29 ​ = 9 + 8 2 2 17 + ​ 145 Cost Price = 320 and he earned a profit of 15% which makes the Selling Price = 1.15*320 ==> 368. This Selling Price is attained by giving a discount of 32 on the Marked Price which gives: Marked Price = 368 + 32 = 400. Profit earned after he sold it at Marked Price = .",
+    "source": "CMAT 2026, Q7"
+  },
+  {
+    "id": "CM26-008",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Raman can do a piece of work in 16 days. Satish can do the same work in 8 days while Ashok can do it in 32 days. All of them worked together when they started, but Satish left after 2 days. Raman left 3 days before the completion of work. How long did it take to complete the entire work?",
+    "options": [
+      "8 days",
+      "10 days",
+      "12 days",
+      "14 days"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Let us assume that the work to be done is 32 units i.e. the LCM of 8, 16 and 32. Efficiencies of Raman, Satish and Ashok are 2, 4 and 1 units per day respectively. Let us assume that they completed the work in X days. Satish worked for 2 days, Raman worked for X-3 days and Ashok worked for X days which led to the completing of work in X days. Total work done: 2*4 + (X-3)*2 + X*1 = 3X + 2. This is equal to Total work = 32. 3X + 2 = 32 ==> X = 10 days.",
+    "source": "CMAT 2026, Q8"
+  },
+  {
+    "id": "CM26-009",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Four different electronic devices make a beep after every 30 minutes, 1 hour, 1½ hour and 1 hour 45 minutes, respectively. All these devices beeped together at 12 noon. They will again beep together at",
+    "options": [
+      "12 midnight",
+      "3 AM.",
+      "6 AM.",
+      "9 AM.  VIDEO SOLUTION"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. All the devices will again beep together after every N minutes where N is the LCM of 30 mis, 1hr, 1hr 30 mins and 1 hr 45 mins. We need to find the LCM of 30, 60, 90 and 105 mins. Their LCM will be 1260 mins i.e. 21 hrs. So, if they beeped together at 12 noon, next time, they will beep together at 12 noon + 21 hrs = 9 am.",
+    "source": "CMAT 2026, Q9"
+  },
+  {
+    "id": "CM26-010",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Sudhir purchased a chair with three successive discounts of 20%, 12.5% and 5%. The equivalent single discount is:",
+    "options": [
+      "33.5%",
+      "30%",
+      "32%",
+      "35%"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. We will use the successive discount formula to calculate the overall discount. Overall discount after giving a discount of 20% and 5% = . Now, we give another discount of 12.5% to get an overall discount of: i.e. Option A.",
+    "source": "CMAT 2026, Q10"
+  },
+  {
+    "id": "CM26-011",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In Kendriya Vidyalaya, Ujjain, 20 percent of students are athletes. In Navodaya Vidyalaya, Ujjain, 25 percent of students are athletes. If Navodaya Vidyalaya has 60% more students than Kendriya Vidyalaya, then the number of athletes in Navodaya Vidyalaya is what percent of the athletes of Kendriya Vidyalaya?",
+    "options": [
+      "50%",
+      "100%",
+      "200%",
+      "400%  VIDEO SOLUTION"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let us assume that the number of students in Kendriya Vidyalaya = 100. This means that the number of students in Navodaya Vidyalaya = 1.6*100 = 160. Athletes in Kendriya Vidyalaya = 20% of 100 = 20 and, Athletes in Navodaya Vidyalaya = 25% of 160 = 40. Required percentage =",
+    "source": "CMAT 2026, Q11"
+  },
+  {
+    "id": "CM26-012",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Consider the following statements about numbers. A. There exists a smallest natural number. B. There exists a largest natural number. C. Every rational number is also a real number. D. Between two consecutive natural numbers, there is always a natural number. Choose the correct answer from the options given below:",
+    "options": [
+      "A only",
+      "C only",
+      "B and D only",
+      "A and C only"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Only statements A and C are correct i.e. Option D.",
+    "source": "CMAT 2026, Q12"
+  },
+  {
+    "id": "CM26-013",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "If height and radius of right circular cylinder are equal and its volume is , then find the radius.",
+    "options": [
+      "4 cm",
+      "8 cm",
+      "2 cm",
+      "5 cm"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let us assume the height and radius to be R. Volume of the cylinder = ==> This gives R = 2 cm i.e. Option C.",
+    "source": "CMAT 2026, Q13"
+  },
+  {
+    "id": "CM26-014",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "In triangles and in the above figure, . Also, is units long and is units long. What is the length of ?",
+    "options": [
+      "8 units",
+      "10 units",
+      "units",
+      "units  VIDEO SOLUTION ​cm 7 176 3 ABC ADC ∠BAC = ∠ADC = 90∘ DC 2 AC 4 BC 6 ​3 12 ​3"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. ​ × 320 400−320 100 = 25%  VIDEO SOLUTION  VIDEO SOLUTION 20 + 5 − ​ = 100 20× 5 25 −1 = 24% 24 + 12.5 − ​ = 100 24× 12.5 33.5% ​ × 20 40 100 = 200%  VIDEO SOLUTION π × R × 2 height = π × R3 ​ × 7 22 R = 3 ​ 7 176 Triangle CDA will be similar to Triangle CAB with AAA similarity. This gives : ==> ==>BC = 8 units i.e. Option A.",
+    "source": "CMAT 2026, Q14"
+  },
+  {
+    "id": "CM26-015",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "A person buys two watches for a total sum of Rs. 1,000. He sells one watch at a loss of 5% and the other at a gain of 20% and on the whole, he gains Rs. 50. Th e cost prices of the two watches are:",
+    "options": [
+      "Rs. 700, Rs. 300",
+      "Rs. 500, Rs. 500",
+      "Rs. 600, Rs. 400",
+      "Rs. 450, Rs. 550"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Let us assume the cost of 2 watches to be 100a and 100b. 100a + 100b = 1000 ==> a + b = 10. Selling price of 1st watch after 5% loss = 0.95*100a = 95a. Selling price of 2nd watch after 20% gain = 1.20*100b = 120b. Total selling price => 95a + 120b = 1050. We will multiple the 1st equation with 95 and subtract it from the 2nd: 25b = 100 ==> b = 4 and a = 6. The Costs of the 2 watches come out to be 600 and 400 i.e. Option C.",
+    "source": "CMAT 2026, Q15"
+  },
+  {
+    "id": "CM26-016",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "85 litres of a mixture contain milk and water in the ratio 27:7. How much more water is required to be added in the mixture, so that the resulting mixture contains milk and water in the ratio 3:1?",
+    "options": [
+      "6 litres",
+      "8 litres",
+      "4 litres",
+      "5 litres  VIDEO SOLUTION  VIDEO SOLUTION"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Quantity of milk in the mixture = . Let us assume that X litres of water is added which makes the quantity of new solution = 85+X. Milk content remains the same which means that: . This gives X = 5 litres.",
+    "source": "CMAT 2026, Q16"
+  },
+  {
+    "id": "CM26-017",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The value of the following sum of terms",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The nth term of the series can be written as: . Now, 2n+1 can be written as: . This gives nth term to be: . Now, we put values of n from 2 to 7 and add them to get: . ==> .",
+    "source": "CMAT 2026, Q17"
+  },
+  {
+    "id": "CM26-018",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The sum of three consecutive odd numbers is always divisible by: A. 2 B. 3 C. 5 D. 6 Choose the correct answer from the options given below:",
+    "options": [
+      "A and B only",
+      "Band D only",
+      "A and C only",
+      "B only"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Let the odd numbers be: 2n+1, 2n+3, 2n+5. Their sum will be: 2n+1 + 2n+3 + 2n+5 = 6n+9 ==> 3*(2n+3). So, the sum is always divisible by 3 only i.e. Option D.",
+    "source": "CMAT 2026, Q18"
+  },
+  {
+    "id": "CM26-019",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "Four coins are tossed simultaneously. What is the probability that two consecutive heads never occur together?",
+    "options": [
+      "",
+      "",
+      "",
+      "​ + 2 ⋅3 2 2 5 ​ + 3 ⋅4 2 2 7 ​ + 4 ⋅5 2 2 9 ​ + 5 ⋅6 2 2 11 ​ + 6 ⋅7 2 2 13 ​ 7 ⋅8 2 2 15 ​ 64 1 ​ 64 15 ​ 16 15 ​ 64 7  VIDEO SOLUTION ​8 7 ​4 1 ​3 1 ​2 1"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Probability of 2 consecutive heads being never together = 1 - Probability of 2 consecutive heads being together. Cases where 2 heads are consecutive : HHHH = 1 case. THHH, HTHH, HHTH and HHHT = 4 cases. HHTT, THHT and TTHH = 3 cases. ​ = CA CD ​ CB CA ​ = 4 2 ​ BC 4  VIDEO SOLUTION ​ × 27+7 27 85 = 67.5 ​ × 3+1 3 × 85 + X = ( ) 67.5  VIDEO SOLUTION ​ n n+1 2( )2 2n+1 n + 1 − ( )2 n2 ​ = n × n+1 2 ( )2 n+1 −n (( )2 2) ​ − n2 1 ​ n+1 ( )2 1 ​ − ​ + ( 221 321 ) ​ − ​ + ( 321 421 ) ... ​ − ​ = ( 721 821 ) ​ − 221 ​ 821 ​ − 4 1 ​ = 64 1 ​ 64 15  VIDEO SOLUTION Total cases where 2 heads come consecutively = 8 cases. Total number of possible cases with 4 coins = 2*2*2*2 = 16. Probability of 2 consecutive heads = 8/16 = 1/2. Now, Probability of 2 consecutive heads being never together = 1 - 1/2 = 1/2 i.e. Option D.",
+    "source": "CMAT 2026, Q19"
+  },
+  {
+    "id": "CM26-020",
+    "subject": "CMAT",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT · CMAT PYQ 2026",
+    "topic": "CMAT",
+    "difficulty": "easy",
+    "question": "The value of expression is.",
+    "options": [
+      "1",
+      "",
+      "4",
+      "Logical Reasoning"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Let us assume . Squaring both sides: ==> and, i.e. Option B.",
+    "source": "CMAT 2026, Q20"
+  },
+  {
+    "id": "CM26-021",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "What will be the next term in the following series? C4X, F9U, I16R,",
+    "options": [
+      "L25O",
+      "L25P",
+      "K25P",
+      "A25Z"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. C + 3 = F ==> F + 3 = I. ==> ==> . X - 3 = U ==> U - 3 = R. Following this pattern, next term will be: I + 3 = L R - 3 = O ==> L25O i.e. Option A.",
+    "source": "CMAT 2026, Q21"
+  },
+  {
+    "id": "CM26-022",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "The number of pentagons in the adjoining figure are:  VIDEO SOLUTION ​ ​ ​+1 5 ​+ ​ ​+2 5 ​−2 5 sqrt2 sqrt5",
+    "options": [
+      "12",
+      "16",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. There are 4 pentagons similar to BHGED, each starting from B, H, F and D. Also, there are 4 pentagons similar to GHBDF, each starting from G, A, C and E. Thus, there are a total of 8 pentagons.",
+    "source": "CMAT 2026, Q22"
+  },
+  {
+    "id": "CM26-024",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Select from the options, the box that can be formed by folding the sheet shown in the following figure",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The box will look like Option D.",
+    "source": "CMAT 2026, Q24"
+  },
+  {
+    "id": "CM26-025",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "How many triangles does the following figure have?",
+    "options": [
+      "19",
+      "21",
+      "22",
+      "17"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. There are a total of 21 triangles. Thus, the correct answer is Option B.",
+    "source": "CMAT 2026, Q25"
+  },
+  {
+    "id": "CM26-027",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "If 'POND' is coded as 'RSTL', how 'HEAR' will be written in that code?",
+    "options": [
+      "ZGIJ",
+      "IJLZ",
+      "JILZ",
+      "JIGZ"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. P + 2 = R O + 4 = S N + 6 = T D + 8 = L. Following the same pattern, HEAR will be coded as: H + 2 = J E + 4 = I A + 6 = G R + 8 = Z Thus, the code will be JIGZ.",
+    "source": "CMAT 2026, Q27"
+  },
+  {
+    "id": "CM26-028",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "The following question consists of a statement followed by conclusions I, II and III. Statement: Some hills are rivers. Some rivers are deserts. All deserts are roads. Conclusions: I. Some roads are rivers. II. Some roads are hills. III. Some deserts are hills. Choose the correct answer from the options given below:",
+    "options": [
+      "Only I follows",
+      "Only I and II follow",
+      "Only II and III follow",
+      "Only III follows"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. As we can see that only Conclusion 1 follows, the answer will be Option A.",
+    "source": "CMAT 2026, Q28"
+  },
+  {
+    "id": "CM26-029",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Pointing to a photograph, Varun said, \"She is the mother of my son's wife's daughter.\" How ia Varun related to the lady?",
+    "options": [
+      "Uncle",
+      "Father",
+      "Daughter-in law",
+      "Father-in-law"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Varun's son's wife's daughter will be Varun's grand daughter. And his grand daughter's mother will be Varun's daughter-in-law. So, Varun is the father-in-law of that lady i.e. Option D.",
+    "source": "CMAT 2026, Q29"
+  },
+  {
+    "id": "CM26-030",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "A man is facing west. He turns in the clockwise direction and then another in the same direction and then in the anti-clockwise direction. Which direction is he facing now?",
+    "options": [
+      "South",
+      "North-West",
+      "West 45∘ 180∘ 270∘",
+      "South-West"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Varun is facing west and after turning 45 degrees in Clockwise direction, he will be facing North-West. After turning 180 degrees in the same direction i.e. clockwise, he will be facing South-East. After turning 270 degrees in the anti-clockwise direction, he will be facing South West.",
+    "source": "CMAT 2026, Q30"
+  },
+  {
+    "id": "CM26-031",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "In a queue, A is eighteenth from the front While B is sixteenth from end. If C is twenty fifth from the front and is exactly in the middle of A and B, then how many persons are there in the queue?",
+    "options": [
+      "47",
+      "42",
+      "51",
+      "64"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. A is 18th from the front and C is 25th from the front. It means that there are 6 people between A and C. As C is in the middle of A and B, there must be 6 people between B and C. This implies that B is 32nd from the front and 16th from the end which implies that there are 32 + 16 - 1 = 47 students in the row.",
+    "source": "CMAT 2026, Q31"
+  },
+  {
+    "id": "CM26-032",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Consider the following information and answer the question given below: . 'P # Q' means 'P is the father of Q'; . 'P + Q' means 'P is the mother of Q'; . 'P - Q'means 'P is the brother of Q'; . 'P * Q' means 'P is the sister of Q'. Given, A + B # C - D, then A is D's",
+    "options": [
+      "Sister",
+      "Grand son",
+      "Mother",
+      "Grand mother"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. A + B implies A is mother of B. B # C implies B is the father of C. This means that A is grandmother of C. C - D implies C is brother of D which means that A is the grandmother to D also.",
+    "source": "CMAT 2026, Q32"
+  },
+  {
+    "id": "CM26-033",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "easy",
+    "question": "Finding the missing number (?) in the following arrangement:",
+    "options": [
+      "75",
+      "130",
+      "120",
+      "50"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. half of (15 - 5) * (2 + 6) = 40 half of (9 - 4) * (7 + 5) = 30. Following the same pattern, the ? should be: half of (17 - 13) * (13 + 12) = 50 i.e. Option D.",
+    "source": "CMAT 2026, Q33"
+  },
+  {
+    "id": "CM26-034",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Consider the following information and answer the question given below: . 'P # Q' means 'P is the father of Q'; . 'P + Q' means 'P is the mother of Q'; . 'P - Q' means 'P is the brother of Q'; . 'P * Q' means 'P is the sister of Q'. Which of the following shows that A is the aunt of E?",
+    "options": [
+      "A - B + C # D * E",
+      "A * B # C * D - E",
+      "A # B * C + D - E",
+      "A + B - C * D # E"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Option B i.e. A * B # C * D - E implies that A is the aunt of E.",
+    "source": "CMAT 2026, Q34"
+  },
+  {
+    "id": "CM26-036",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "A pair of words is given below, which have a certain relationship with each other. Hope: Aspire Select a correct option that has the same relationship as the original pair of words.",
+    "options": [
+      "Fake : Ordinary",
+      "Fib : Lie",
+      "Love : Elevate",
+      "Film : Flam"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The original pair, Hope : Aspire, consists of synonyms (both words mean to desire or aim for something). Similarly, Fib and Lie are synonyms, as both refer to telling a falsehood, maintaining the same semantic relationship. Thus, the correct answer is Option B.",
+    "source": "CMAT 2026, Q36"
+  },
+  {
+    "id": "CM26-037",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "In the following figure, rectangle, square, circle and triangle represent the regions of apple, Orange, grapes and watermelon cultivation , respectively. Which area is cultivated by grapes and watermelon and nothing else?",
+    "options": [
+      "6",
+      "7",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The area cultivated by grapes and watermelon and nothing else is the area only common to only the circle and triangle. This area is marked by 4 i.e. Option C.",
+    "source": "CMAT 2026, Q37"
+  },
+  {
+    "id": "CM26-038",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "The following question consists of a statement followed by two arguments I and II. Statement: Should there be a complete ban on use of all types of chemical pesticides in India? Arguments: I. Yes, chemical pesticides used in agriculture pollute the underground water and thus they become a serious health hazard. II.No, the pests will destroy all the crops and farmers will have nothing to harvest. Choose the correct answer from the options given below:",
+    "options": [
+      "Only Argument I is strong",
+      "Only Argument II is strong",
+      "Neither Argument I or Argument II is strong",
+      "Both Argument I and II are strong"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The correct answer is D) Both Argument I and II are strong. Argument I is strong because it addresses a significant, evidence-based environmental and public health concern regarding groundwater contamination. Argument II is strong because it highlights the immediate, practical economic threat to food security and farmer livelihoods, as a total ban without alternatives would lead to massive crop failure. In critical reasoning, both arguments are considered \"strong\" because they provide valid, logical reasons for and against the statement from different but equally important perspectives (health vs. survival).",
+    "source": "CMAT 2026, Q38"
+  },
+  {
+    "id": "CM26-039",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Angle between two hands of the clock at 3.15 P.M. is",
+    "options": [
+      "10 degree and 45 minutes",
+      "7 degree and 45 minutes",
+      "8 degree and 45 minutes",
+      "7 degree and 30 minutes"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The angle between the 2 hands of a clock at 3 PM = 90 degrees where the hour hand is ahead of the minute hand. The distance between the hands will reduce by 5.5 degrees per minute. So, the angle between the hands at 3.15 PM = degrees or 7 degrees and 30 minutes.",
+    "source": "CMAT 2026, Q39"
+  },
+  {
+    "id": "CM26-040",
+    "subject": "CMAT Logical Reasoning",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Logical Reasoning · CMAT PYQ 2026",
+    "topic": "Logical Reasoning",
+    "difficulty": "moderate",
+    "question": "Given below are two statements: one is labelled as Assertion [A] and the other is labelled as Reason [R]. Assertion [A]: Pressure cookers are fitted with Ebonite handles. Reason [R]: Ebonite is a good conductor of heat. In the light of the above statements, choose the most appropriate answer from the options given below:",
+    "options": [
+      "Both [A] and [R] are correct and [R] is the correct explanation of [A]",
+      "Both [A] and [R] are correct and [R] is NOT the correct explanation of [A]",
+      "[A] is correct but [R] is not corrct",
+      "[A] is not correct but [R] is corrct Language Comprehension"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Assertion [A] is true because pressure cookers use Ebonite (a hard vulcanized rubber) for handles to prevent burns. Reason [R] is false because Ebonite is actually a poor conductor (insulator) of heat, which is precisely why it is used so it stays cool even while the metal pot is hot. thus, the correct answer is Option C. 90 −15 × 5.5 = 7.5  VIDEO SOLUTION",
+    "source": "CMAT 2026, Q40"
+  },
+  {
+    "id": "CM26-041",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Choose the alternative which best expresses the meaning of the underlined phrase in the following sentence. Satish cooked up a savoury tale.",
+    "options": [
+      "concocted",
+      "baked",
+      "roasted",
+      "boiled"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Concocted means to create, formulate, mix or invent something, usually in a deceptive way. Cooked up is an informal phrase that means the same thing. Hence, concocted is the best fit here.",
+    "source": "CMAT 2026, Q41"
+  },
+  {
+    "id": "CM26-042",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Which one of the following is grammatically incorrect?",
+    "options": [
+      "Mrs. Raphael ordered the naughty girl to get out of the class.",
+      "The beggar begged in God’s name for a handful of rice.",
+      "The teacher asked Amitav where he had been.",
+      "Veena inquired of Manorama why she had taken her pen?"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Veena inquired of Manorama why she had taken her pen? Is grammatically correct, but it is a sentence of indirect speech, and hence it should not end with a question mark. It should end with a period (full stop)",
+    "source": "CMAT 2026, Q42"
+  },
+  {
+    "id": "CM26-043",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Which one of the following is grammatically and logically correct?",
+    "options": [
+      "Milton is the Surdas of England.  VIDEO SOLUTION",
+      "Surdas is Milton of India.",
+      "The Surdas is Milton of India.",
+      "The Surdas is the Milton of India."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Milton is the Surdas of England This is the correct sentence, grammatically and logically, as it uses the article “the” appropriately, comparing Milton of England to Surdas of India and drawing a similarity between them.",
+    "source": "CMAT 2026, Q43"
+  },
+  {
+    "id": "CM26-044",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Click the correct option (preposition) to complete the following sentence. His folly has brought __________ his ruins.",
+    "options": [
+      "in",
+      "up",
+      "about",
+      "forward"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. “Brought about his ruin” is a common English idiom, meaning to cause someone’s downfall, destruction or failure, usually due to one’s own doing. So here, brought about ruin is the most appropriate choice.",
+    "source": "CMAT 2026, Q44"
+  },
+  {
+    "id": "CM26-045",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Choose the odd one out.",
+    "options": [
+      "That Shankar is clever is certain.",
+      "I do not know whether the Principal is in the office.",
+      "Her fear is that she may fall ill.",
+      "Rennie is not only kind but also devoted."
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Rennie is not only kind but also devoted is grammatically and logically correct, but it is the odd one out here, because out of all the sentences, this is the only sentence that uses connective conjunctions (not only…but also); all the other sentences use noun clauses (that, whether)",
+    "source": "CMAT 2026, Q45"
+  },
+  {
+    "id": "CM26-046",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nChoose the alternative which best expresses the meaning of the underlined phrase in the following sentence. The ship was cast away on the coast of Africa.",
+    "options": [
+      "wrecked",
+      "rowed",
+      "anchored",
+      "sailed Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Cast away Cast away means to discard, throw or be stranded after a shipwreck. So, here, wrecked (damaged, ruined) is the most appropriate choice.",
+    "source": "CMAT 2026, Q46"
+  },
+  {
+    "id": "CM26-047",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nPick the appropriate replacement for (III).",
+    "options": [
+      "affect",
+      "affects",
+      "affecting",
+      "have affected"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The land problem is the one that (__) crores of people. We have to fill in this blank appropriately. The correct choice here is affects, since it is a Simple present tense sentence.",
+    "source": "CMAT 2026, Q47"
+  },
+  {
+    "id": "CM26-048",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nPick the appropriate replacement for (II).",
+    "options": [
+      "has to be",
+      "have to be",
+      "had to be",
+      "have to"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. We have to fill in this blank with the appropriate option from the given options. We have to evaluate the grammar and singular/plural forms here to pick the right choice. Have to be is the correct grammatical choice, as the simple present tense is used throughout the paragraph, since the facts are presented in general terms. “ Has to be” is incorrect because “values of life” is plural, and “have” is used with plural forms, whereas “has” is used with singular forms.",
+    "source": "CMAT 2026, Q48"
+  },
+  {
+    "id": "CM26-049",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nPick the appropriate replacement for (I).",
+    "options": [
+      "to",
+      "be",
+      "to be",
+      "to been"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Here, “to be” is the correct choice, since the paragraph is in the simple present tense, and to be is the correct form of the simple present tense here.",
+    "source": "CMAT 2026, Q49"
+  },
+  {
+    "id": "CM26-050",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nGiven below are two statements: Statement I: A simple sentence is one which has only one subject and one predicate. Statement II: A simple sentence is one which has only one finite verb. In the light of the above statements, choose the correct answer from the option give below:",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true but Statement II is false",
+      "Statement I is false but Statement II is true"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. A simple sentence is, by definition, a sentence that has one subject and one predicate. Example- The cat (subject) sat on the mat (predicate). Hence, statement one is correct. A simple sentence also has only one finite verb. Like in ‘the cat sat on the mat’, sat is the only verb. Whereas, in a complex sentence “The cat sits on the mat when she feels bored,” there are two verbs- sit and feel. Hence, sentence two is also correct.",
+    "source": "CMAT 2026, Q50"
+  },
+  {
+    "id": "CM26-051",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\n“A person who is prejudiced in his views and intolerant of the opinions of others” is known as",
+    "options": [
+      "Orthodox",
+      "Traditional",
+      "Bigot",
+      "Ideologue"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Traditional: Someone or something that follows long-established customs, beliefs, or practices passed down from generation to generation. It simply means adherence to old ways. Example: a traditional wedding ceremony. Orthodox: Conforming strictly to established doctrines, beliefs, or practices — especially in religion. An orthodox person follows the accepted, standard, or conventional way without deviation. Example: an orthodox interpretation of the scripture. Bigot: A person who is intolerant of those who hold different opinions, belong to a different group, race, religion, or culture. A bigot is stubbornly and unreasonably attached to their own beliefs while being hostile to others. Example: a bigot who refuses to accept people of other faiths. Ideologue: A person who follows an ideology — a set of beliefs or ideas — very rigidly and dogmatically, often without being open to reason or evidence. Hence, bigot is the most appropriate choice here. Because a bigot is not just prejudiced but also intolerant of others’ views.",
+    "source": "CMAT 2026, Q51"
+  },
+  {
+    "id": "CM26-052",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nMatch List I with List II Choose the correct answer from the options given below:",
+    "options": [
+      "A - III, B - II, C - I, D - IV",
+      "A - I, B - II, C - III, D - IV",
+      "A - III, B - I, C - II, D - IV",
+      "A - II, B - III, C - IV, D - I"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Past Participle usually ends in -ed, -en, -d, -t, used in perfect tenses or passive voice. Example: He has broken the glass. / The work was finished. So, the selected paper was published is the past participle. To distinguish Gerund from Present Participle: Both end in -ing, but the gerund acts as a noun (Reading is fun) while the present participle acts as a verb or adjective (She is reading / a reading lamp).",
+    "source": "CMAT 2026, Q52"
+  },
+  {
+    "id": "CM26-053",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nRead the following sentences and choose the one belonging to the domain of compound sentences.",
+    "options": [
+      "Having first swept the room and then dusted the furniture, Philomena washed her hands.",
+      "Once there lived a farmer who had a goose which laid a golden egg every day.",
+      "Christ was hated by his persecutors, nonetheless, He loved them.",
+      "The sun having risen, the fog disappeared."
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. A compound sentence joins two or more independent clauses (each of which can stand alone as a sentence). These clauses are joined by coordinating conjunctions, semicolons, and adverbs, such as no, but, however, whereas, etc. Christ was hated by his persecutors; nonetheless, he loved them is a compound sentence because first it has a coordinating conjunction- nonetheless and second, because each of the two clauses (Christ was hated by his persecutors, he loved them) is an independent clause that can be used as a sentence of their own. All other sentences have clauses that cannot be used as sentences on their own, and therefore, they are not compound sentences.",
+    "source": "CMAT 2026, Q53"
+  },
+  {
+    "id": "CM26-054",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nWhich one of the following belongs to the domain of positive degree sentence?",
+    "options": [
+      "Kalidasa was a great poet in ancient India.",
+      "Marina is fatter than Clara.",
+      "Kashmir is one of the most beautiful places in the world.",
+      "Lead is the heaviest of all metals."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Positive degree is the base/plain form of an adjective or adverb with no comparison involved. It simply describes a quality without comparing it to anything. \"Kashmir is the most beautiful place in the world\" is a Superlative Degree sentence, not a positive degree, because of the word \"most beautiful.\" Similarly, lead is the heaviest of all metals, is superlative, and Marina is fatter than Clara is comparative. Hence, Kalidasa was a great poet in ancient India, which is the only positive degree sentence among the options.",
+    "source": "CMAT 2026, Q54"
+  },
+  {
+    "id": "CM26-055",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nRearrange the following components to get a meaningful sentence. A. to discuss questions such as whether B. you have to be clear about what a scientific theory is C. about the nature of the universe and D. it has a beginning or an end E. in order to talk",
+    "options": [
+      "A, B, E, C, D",
+      "B, C, D, E, A",
+      "E, B, C, D, A",
+      "E, C, A, D, B"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. E starts a sentence idea: In order to talk C continues the idea introduced in the opening sentence A introduces a new discussion/ question D is a follow-up pair of A because A ends with ‘whether’ and D follows with ‘it’ B is conclusive of what is needed to answer the question, introduced by A",
+    "source": "CMAT 2026, Q55"
+  },
+  {
+    "id": "CM26-056",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nGiven below are two statements: Assertion [A] and Reason [R]. Assertion [A]: The following sentence is an example of a compound sentence: “The moon was bright and we could see our way”. Reason [R]: A complex sentence consists of one main clause and one or more subordinate clauses. In the light of the above statement, choose the correct answer from the option given below:",
+    "options": [
+      "Both [A] and [R] are true and [R] is the correct explanation of [A]",
+      "Both [A] and [R] are true and [R] is NOT the correct explanation of [A]",
+      "[A] is true but [R] is false",
+      "[A] is false but [R] is true"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The moon was bright, and we could see our way in a compound sentence by definition, since it has two independent clauses that can stand as sentences of their own, connected by the adverb and. A complex sentence contains a main clause and one or more subordinate clauses, which is also the right definition of a complex clause. Hence, both sentences are correct.",
+    "source": "CMAT 2026, Q56"
+  },
+  {
+    "id": "CM26-057",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [47 - 49 ] Today our society abounds with persons who are mad after their own interest. In Sarvodaya, however, one has (I) solicitous of others’ interest. Man’s nature will have to be changed. Values of life will (II) re-valued. For, if the individual does not change even if exploitation is put out once, it will reappear afterwards. This is a high ideal no doubt, but is capable of being attained. That can be done by making a beginning somewhere. Bhoodan is the process whereby we can reach this goal. The land problem is a problem that (III) crores of people. Hence, the Bhoodan movement makes a direct appeal to the masses and would inevitably cast its influence on their approach and way of life. In the given passage there are blanks, each of which has been numbered. Find out the appropriate options in each case to replace the given number.\n\nIdentify the correct indirect speech of the below given direct speech from the given options. The prodigal son said, “I will arise and go to my father, and will say unto him: father, I have sinned against heaven and before thee, and am no more worthy to be called thy son; make me as one of thy hired servants”.",
+    "options": [
+      "The prodigal son told that he would arise and go to his father, and would confess that he had sinned against heaven and against him and was no more worthy to be called his son, and he would entreat his father to make him as one of his hired servants.",
+      "The prodigal son said that he would arise and go to his father, and would confess that he had sinned against heaven and against him and was no more worthy to be called his son, and that he would entreat his father to make him as one of his hired servants.",
+      "The prodigal son said to arise and to go to his father, and confess that he sinned against heaven and against him and was no more worthy to be called his son, and he would entreat his father to make him as one of his hired servants.",
+      "The prodigal son said that he will arise and go to his father, and will confess that he has sinned against heaven and against him and is no more worthy to be called his son, and that he will entreat his father to make him as one of his hired servants."
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. In indirect speech, \" will \" is replaced by \" would, After all the parts of the sentence are reported using commas + and, the last part starts with ‘and that’. Options A and C distort the structure slightly Option D is wrong because it uses will instead of would",
+    "source": "CMAT 2026, Q57"
+  },
+  {
+    "id": "CM26-058",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nRead the following sentence and identify its correct passive form from the given options: This book contains many meaningful lessons for the kids.",
+    "options": [
+      "Many meaningful lessons are contained by this book for the kids.",
+      "Many meaningful lessons are contained of this book for the kids.",
+      "Many meaningful lessons are contained in this book for the kids.",
+      "Many meaningful lessons are contained to this book for the kids. Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state."
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The correct passive form is: “Many meaningful lessons are contained in this book for kids.” Contained of/by/to are incorrect prepositions, correct preposition is contained in, which implies the presence of content inside something.",
+    "source": "CMAT 2026, Q58"
+  },
+  {
+    "id": "CM26-059",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhich of the following terms conveys the appropriate meaning of “start of universe”?",
+    "options": [
+      "Execution",
+      "Extension",
+      "Evolution",
+      "Genesis"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The word synonymous with 'start' is 'genesis,' which means 'the beginning of something.' The start/ genesis of the universe is hence appropriate. Since the passage also discusses the origin and theory of the universe, Genesis is an appropriate replacement for the start. Evolution refers to growing or development, so it is not a replacement for the start.",
+    "source": "CMAT 2026, Q59"
+  },
+  {
+    "id": "CM26-060",
+    "subject": "CMAT Language Comprehension",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT Language Comprehension · CMAT PYQ 2026",
+    "topic": "Language Comprehension",
+    "difficulty": "moderate",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhich of the following statements are true about the given passage? A. Science ultimately aims to provide a comprehensive theory of the universe. B. The scientists have tried to understand the metaphysics of the universe only. C. The scientists hold that God, being omnipotent, would have created the world in a completely arbitrary way. D. Since a pattern can be inferred in the way the universe changes with time, it can be held that even its origin would also have been regulated. Choose the correct answer from the options given below:",
+    "options": [
+      "A and B only",
+      "A and C only",
+      "A and D only",
+      "B and D only General Awareness"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Sentences A and D are correct as indicated by the passage. Sentence A: The eventual goal of science is to provide a single theory that describes the whole universe. From this extract, statement A is correct. Sentence B: Scientists have tried to understand metaphysics only. Only is an extreme word, and this deems the sentence incorrect. Also, the passage does not imply that scientists work only on metaphysical laws. Sentence C: Scientists do not have this opinion. According to the passage, some people have this opinion, not scientists specifically. Sentence D: As indicated by the last sentence of the passage- Yet it appears … the initial state. This line indicates a pattern in how the universe changes.",
+    "source": "CMAT 2026, Q60"
+  },
+  {
+    "id": "CM26-062",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "moderate",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhich of the following countries won ICC World Cup (Men), 2023?",
+    "options": [
+      "Australia",
+      "England",
+      "India",
+      "New Zealand"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Answer taken from the paper's answer key. The source paper gives no explanation for this question, so please confirm it on another platform.",
+    "source": "CMAT 2026, Q62"
+  },
+  {
+    "id": "CM26-081",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nFollowing Factors are essential for judging the adequacy of market for proposed business idea. A. Demand in Domestic Market B. Competitors and their market share C. Demand in Export Market D. Treasury bond yields E. Customer tastes and preferences Choose the correct answer from the options given below:",
+    "options": [
+      "C and D Only",
+      "A, C, D and E Only",
+      "A, B, C and E Only",
+      "B and C Only"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. To assess the adequacy of the market for a business, demand in domestic and international markets, competition analysis, and customer taste and preference analysis are important and directly relevant. But treasury bond yields are a macroeconomic factor used to judge financial markets, not specifically business markets, unless investor funding is directly taken into account. For example, setting up a sugar-free ice cream startup would not directly consider bond yields when assessing the ice cream market landscape.",
+    "source": "CMAT 2026, Q81"
+  },
+  {
+    "id": "CM26-082",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nIn case of entrepreneurial financing, which of the following is a correct sequence of stages from idea to exit? A. Growth B. Exit C. Validation D. Financing E. Ideation Choose the correct answer from the options given below:",
+    "options": [
+      "E, C, D, A, B",
+      "E, D, C, A, B",
+      "E, B, C, D, A",
+      "E, A, C, D, B"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Ideation -> Validation -> Financing -> Growth -> Exit is the correct sequence of stages from idea to exit in entrepreneurial financing. Ideation is the first step because it is the root of an endeavour; next, the idea needs to be validated by assessing its feasibility, demand, and other logistical metrics. Thereafter, financing comes into play, before anything can be implemented, because everything needs capital. After financing, growth will occur, followed by an exit (a premeditated sale, merger, or liquidation).",
+    "source": "CMAT 2026, Q82"
+  },
+  {
+    "id": "CM26-083",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhile conducting cost-benefit analysis for an entrepreneurial innovation, which of the following represents a non-monetary benefit that would be quantified if possible?",
+    "options": [
+      "Market Entry licensing costs",
+      "Brand equity enhancement and social impact",
+      "Depreciation of equipment",
+      "Patent Registration fees"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Market entry and licensing costs, depreciation, and patent registration fees are all directly quantifiable and tangible. Brand equity and social impact cannot be directly measured in monetary terms; they add long-term value but cannot be assigned a monetary value and are therefore intangible.",
+    "source": "CMAT 2026, Q83"
+  },
+  {
+    "id": "CM26-084",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\n____________financing allow the investors to release funds in phases based on milestone achievement, reducing exposure to failure risk while incentivizing entrepreneur to meet strategic goals.",
+    "options": [
+      "Mezzanine",
+      "Staged",
+      "Look-up",
+      "Look-down"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Mezzanine financing is a hybrid, subordinated debt-equity instrument that bridges the gap between senior debt and equity, typically used by mature, mid-to-late-stage companies for growth, acquisitions, or restructuring. Locking down financing involves securing specific terms on loans or investments to mitigate risk Staged Financing is known for the risk mitigation it offers because by releasing funds in stages (e.g., seed, Series A, B, C), VCs can stop funding if a project is underperforming, preventing further losses. Hence, it is the right answer. Look-up is not a type of financing.",
+    "source": "CMAT 2026, Q84"
+  },
+  {
+    "id": "CM26-085",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nMatch List I with List II Choose the correct answer from the options given below:",
+    "options": [
+      "A-II, B-III, C-I, D-IV",
+      "A-III, B-II, C-IV, D-I",
+      "A-IV, B-II, C-I, D-III",
+      "A-II, B-I, C-III, D-IV"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Ideation is about creating fresh ideas. Concept development involves defining value propositions and business models. Implementation involves translating ideas into prototypes and tangible items. Commercialisation is the launch of a product into the market. And, these steps are followed in the particular order given above.",
+    "source": "CMAT 2026, Q85"
+  },
+  {
+    "id": "CM26-086",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nAccording to schumpeter, the entrepreneur is primarily a-",
+    "options": [
+      "Capitalist",
+      "Manager",
+      "Innovator",
+      "Hedger"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Joseph Schumpeter defined the entrepreneur as an innovator and a \"disruptive force\" who drives economic development by carrying out \"new combinations\". Instead of just managing, the Schumpeterian entrepreneur breaks the stationary, circular flow of economic activity through creative destruction, introducing new products, methods, markets, or organisational structures. These attributes are those of an innovator; hence, innovator is the correct choice.",
+    "source": "CMAT 2026, Q86"
+  },
+  {
+    "id": "CM26-087",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nDesign thinking does involve the following A. Test B. Empathize C. Incubation D. Brain Storming E. Prototyping Choose the correct answer from the options given below:",
+    "options": [
+      "A, C and D Only",
+      "C, D and E Only",
+      "C and D Only",
+      "A and B Only"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The standard steps of the design thinking process, by definition, are- ideate, define, test, prototype and empathise. So here, brainstorming and incubation do not come. Brainstorming is part of the ideation process itself; hence, it is not a separate step. Incubation is a later stage of structured support to enable growth and is not part of the design thinking process.",
+    "source": "CMAT 2026, Q87"
+  },
+  {
+    "id": "CM26-088",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nEntrepreneurs are called as 'agents of change', because-",
+    "options": [
+      "They introduce innovation and modernization.",
+      "They avoid risk.",
+      "They follow global trends.",
+      "They follow government policies."
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Entrepreneurs identify a market need and take the associated risks to solve the problem. Hence, entrepreneurs are those who introduce modernisation and innovation. They do not specifically avoid risk or follow global trends.",
+    "source": "CMAT 2026, Q88"
+  },
+  {
+    "id": "CM26-089",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nGiven below are two statement: one is labelled as Assertion [A] and the other is labelled as Reason [R]. Assertion [A]: Entrepreneurs are innovators. Reason [R] : They convert new ideas into commercially viable products. In the light of above statements, choose the most appropriate answer from the option given below:",
+    "options": [
+      "Both [A] and [R] are correct and [R] is the correct explanation of [A]",
+      "Both [A] and [R] are correct and [R] is NOT the correct explanation of [A]",
+      "[A] is correct but [R] is not correct",
+      "[A] is not correct but [R] is correct"
+    ],
+    "answer": 0,
+    "solution": "Answer: Option A. Entrepreneurs are innovators, and innovation is a fresh idea that is developed into a viable product or service that can generate revenue. Hence, both the assertion and the reasons are correct, and the reason appropriately explains the assertion.",
+    "source": "CMAT 2026, Q89"
+  },
+  {
+    "id": "CM26-090",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nMatch List I with List II ​ not Choose the correct answer from the options given below:",
+    "options": [
+      "A-I, B-IV, C-II, D-III",
+      "A-III, B-II, C-IV, D-I",
+      "A-III, B-IV, C-II, D-I",
+      "A-II, B-III, C-I, D-IV"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. NABARD is the National Bank for Agricultural and Rural Development, and hence, the right match for NABARD is rural development. Atal Innovation Mission was launched to support grass-roots and social innovation and incubation. Entrepreneurial development programs are for self-employment and the growth of small-scale ventures. India permits 100% Foreign Direct Investment (FDI) in Single Brand Retail Trading (SBRT) under the automatic route, allowing foreign entities to own and operate stores without prior government approval.",
+    "source": "CMAT 2026, Q90"
+  },
+  {
+    "id": "CM26-091",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nSocial or environmental spillover effects beyond direct financial returns of a venture can be best termed as_________.",
+    "options": [
+      "ex-anti effects",
+      "synergies",
+      "margin pressures",
+      "externalities"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Externalities are costs or benefits arising from economic activity (production or consumption) that affect third parties who did not choose to be involved. Hence, social or environmental spillover effects can be termed as externalities. Ex ante analysis involves forecasting future synergies—such as cost savings from shared resources or revenue growth from cross-selling—before a merger or project begins. Startups face intense margin pressures due to rising production costs and fierce competition, forcing them to focus on optimising gross and operating margins. To combat this, they leverage synergies through strategic partnerships, collaborative ecosystems, and resource sharing.",
+    "source": "CMAT 2026, Q91"
+  },
+  {
+    "id": "CM26-092",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhich of the following entities is responsible for coordinating entrepreneurship policy in India?",
+    "options": [
+      "Ministry of finance",
+      "NITI Aayog",
+      "Department for promotion of industry and trade",
+      "Ministry of External Affairs"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. The Department for Promotion of Industry and Internal Trade (DPIIT), under the Ministry of Commerce and Industry, drives India's entrepreneurship policy primarily through the Startup India initiative launched in 2016.",
+    "source": "CMAT 2026, Q92"
+  },
+  {
+    "id": "CM26-093",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nThe quality of entrepreneur to recover quickly from failure can be discribed as _________.",
+    "options": [
+      "Avoidance",
+      "Resilience",
+      "Agility",
+      "Leadership"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Avoidance refers to the tendency to skip or ignore certain aspects to create a sense of comfort. Resilience refers to quickly recovering from setbacks and getting into action mode; hence, it is the correct choice. Agility refers to the ability to adjust, move or think quickly. Leadership involves motivating and guiding individuals toward a common goal.",
+    "source": "CMAT 2026, Q93"
+  },
+  {
+    "id": "CM26-094",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nThe strategic advantage of bootstrapping in entrepreneurial finance is-",
+    "options": [
+      "It increase in dilution of control.",
+      "it signals financial discipline and validates business potential before external funding.",
+      "It specifies the accounting standards for financial reporting.",
+      "It facilitates negotiation."
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Bootstrapping refers to launching and growing a business or project using only personal savings and operating revenue, without relying on external funding like venture capital or bank loans. It signifies self-sufficiency, financial discipline, and the retention of full control. Hence, it indicates financial discipline and validates the business before external funding. It decreases the control dilution, so A is incorrect. Bootstrapping is unrelated to accounting standards. Bootstrapping does not directly facilitate negotiation.",
+    "source": "CMAT 2026, Q94"
+  },
+  {
+    "id": "CM26-095",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\n\"Make in India\" focuses on:",
+    "options": [
+      "Tax Rationalisation",
+      "Economic Nationalism",
+      "Domestic Manufacturing Promotion",
+      "Currency Outflow Management"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. Make in India refers to the country’s focus on domestic manufacturing and the related incentives. Launched by Prime Minister Narendra Modi on September 25, 2014, Make in India is a major national initiative aimed at transforming India into a global design and manufacturing hub. The initiative aims to boost the manufacturing sector's contribution to GDP to 25%, create 100 million additional jobs, and encourage both domestic and foreign companies to produce in India.",
+    "source": "CMAT 2026, Q95"
+  },
+  {
+    "id": "CM26-096",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhich of the following pair of words given in options would, respectively, fill the blanks correctly in the statement given below. \"Ambidexterity theory in innovation strategy requires successful entrepreneurs to simultaneously explore __________ opportunities while exploiting __________ resources.\"",
+    "options": [
+      "new, human",
+      "new, existing",
+      "market, natural",
+      "market, free"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. Let’s understand the essence of the sentence to fill in the blanks. Ambidexterity refers to the ability to perform two different tasks simultaneously. Therefore, we can assess that the sentence must be talking about doing two different things simultaneously. Option B fits best here, exploring new opportunities while exploiting existing resources. Option A: Human resources is not a good fit. Market opportunities and exploiting natural resources is not something that a theory would recommend.",
+    "source": "CMAT 2026, Q96"
+  },
+  {
+    "id": "CM26-097",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nGiven below are two statements: Statement I: Venture capital funds should always specialize narrowly in a single sector to maximise returns. Statement II: Diversification across industries and stages helps venture capitalists to manage portfolio risk, while maintaining strategic focus. In light of the above statements, choose the most appropriate answer from the options given below:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect",
+      "Statement I is incorrect but Statement II is correct"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. To maximise returns, diversification is recommended, as it balances risk and exposure, whereas specialising in a narrow sector can increase risk and reduce returns. So statement 1 is incorrect. Diversification across industries and stages helps manage risk and returns, which is correct.",
+    "source": "CMAT 2026, Q97"
+  },
+  {
+    "id": "CM26-098",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nWhich of the following provides incubation support in India?",
+    "options": [
+      "Tilak Innovation Portal",
+      "Atal Innovation Mission",
+      "Gandhi Rojgar Yojna",
+      "Samriddhi Yojna"
+    ],
+    "answer": 1,
+    "solution": "Answer: Option B. The Atal Innovation Mission (AIM) provides extensive support for establishing and upgrading world-class incubators, offering up to INR 10 Crores in grant-in-aid over 3-5 years for capital and operational expenses. Key initiatives include Atal Incubation Centres (AICs) for new setups and Scale-up support for existing ones, aimed at fostering sector-specific startups in areas such as health, clean tech, and AI.",
+    "source": "CMAT 2026, Q98"
+  },
+  {
+    "id": "CM26-099",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nA startup in India in early stage funding under SIDBI SMILE scheme must primarily show",
+    "options": [
+      "Export Potential",
+      "Prospects of large industrialisation",
+      "Technological Innovation and job creation",
+      "High Collateral Security"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C. The SIDBI SMILE (Soft Loan Fund for Micro, Small, and Medium Enterprises) scheme supports MSMEs in manufacturing and service sectors, with a strong focus on 25 \"Make in India\" sectors. It targets new startups and existing businesses for expansion, modernisation, technology upgrades, and equipment finance. It is for new and small businesses, so there is no focus on industrialisation or export prospects, and high collateral security is not expected, as these are not extremely capital-intensive loans. The SMILE scheme offers quasi-loans.",
+    "source": "CMAT 2026, Q99"
+  },
+  {
+    "id": "CM26-100",
+    "subject": "CMAT General Awareness",
+    "origin": "CMAT PYQ",
+    "exam": "CMAT",
+    "year": 2026,
+    "set": "CMAT General Awareness · CMAT PYQ 2026",
+    "topic": "General Awareness",
+    "difficulty": "difficult",
+    "question": "Instructions [59 - 60 ] The eventual goal of science is to provide a single theory that describes the whole universe. However, the approach most scientists actually follow is to separate the problem into two parts. First, there are the laws that tell us how the universe changes with time. (If we know what the universe is like at any one time, these physical laws tell us how it will look at any later time.) Second, there is the question of the initial state of the universe. Some people feel that science should be concerned with only the first part; they regard the question of the initial situation as a matter for metaphysics or religion. They would say that God, being omnipotent, could have started the universe off any way he wanted. That may be so, but in that case he also could have made it develop in a completely arbitrary way. Yet it appears that he chose to make it evolve in a very regular way according to certain laws. It therefore seems equally reasonable to suppose that there are also laws governing the initial state.\n\nAn entrepreneur who can contribute to combine technologies, knowledge, market understanding and resource limitations to create new value demonstrates-",
+    "options": [
+      "Managerial efficiency",
+      "Strategic Intention",
+      "Innovative Cognition",
+      "Entrepreneurial Orientation Answers Quantitative Ability(QA) & Data Interpretation (DI)"
+    ],
+    "answer": 3,
+    "solution": "Answer: Option D. Entrepreneurial Orientation (EO) refers to the strategy-making processes, methods, and practices that companies use to act entrepreneurially, focusing on innovation, risk-taking, and proactiveness to create competitive advantages. Managerial efficiency is a quality specific to managers. Strategic intention refers to the intent to deploy a strategy to the tasks at hand. Innovative cognition refers to the application of fundamental mental processes (such as memory retrieval, conceptual combination, and analogical thinking) to existing knowledge structures in order to generate new, original, and valuable ideas or products. Hence, entrepreneurial orientation is the right choice.",
+    "source": "CMAT 2026, Q100"
+  }
+]
