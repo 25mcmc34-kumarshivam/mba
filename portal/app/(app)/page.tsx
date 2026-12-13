@@ -82,7 +82,7 @@ export default function DashboardPage() {
       </div>
       <div className="flex flex-wrap items-center justify-between gap-4">
         <h1 className="text-2xl font-semibold">Dashboard <span className="ml-2 rounded bg-slate-100 px-2 py-0.5 text-sm font-medium text-slate-600">{exam}</span></h1>
-        <Link href="/practice" className="rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-700">
+        <Link href="/practice" className={`rounded-lg px-4 py-2 font-semibold text-white shadow-sm ${exam === "CMAT" ? "bg-emerald-600 hover:bg-emerald-700" : "bg-indigo-600 hover:bg-indigo-700"}`}>
           Start a new test
         </Link>
       </div>
@@ -94,9 +94,9 @@ export default function DashboardPage() {
       )}
 
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-        <Card label="Tests taken" value={String(count)} />
-        <Card label="Average score" value={`${avg}%`} />
-        <Card label="Best score" value={`${best}%`} />
+        <Card label="Tests taken" value={String(count)} accent={exam === "CMAT" ? "emerald" : "indigo"} />
+        <Card label="Average score" value={`${avg}%`} accent={exam === "CMAT" ? "emerald" : "indigo"} />
+        <Card label="Best score" value={`${best}%`} accent={exam === "CMAT" ? "emerald" : "indigo"} />
         <Card label={`Questions in ${exam} bank`} value={String(stats?.total ?? "...")} />
       </div>
 
@@ -125,11 +125,11 @@ export default function DashboardPage() {
   );
 }
 
-function Card({ label, value }: { label: string; value: string }) {
+function Card({ label, value, accent = "indigo" }: { label: string; value: string; accent?: "indigo" | "emerald" }) {
   return (
-    <div className="rounded-xl bg-white p-5 shadow-sm">
+    <div className={`rounded-xl border-t-4 bg-white p-5 shadow-sm ${accent === "emerald" ? "border-emerald-500" : "border-indigo-500"}`}>
       <p className="text-sm text-slate-500">{label}</p>
-      <p className="mt-1 text-2xl font-semibold">{value}</p>
+      <p className={`mt-1 text-3xl font-bold ${accent === "emerald" ? "text-emerald-700" : "text-indigo-700"}`}>{value}</p>
     </div>
   );
 }
