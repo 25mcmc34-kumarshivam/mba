@@ -8,18 +8,18 @@
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
     "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which of the following is a prime number?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "517",
+      "559",
+      "571",
+      "533",
+      "539"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (571). 1. A number is prime if no prime up to its square root divides it. √571 ≈ 23.9, so test primes up to 23. 2. 571 is not divisible by 2, 3, 5, 7, 11, 13, 17, 19 or 23, so it is prime. 3. Others fail: 517 = 11×47, 559 = 13×43, 533 = 13×41, 539 = 7²×11.",
+    "solution": "Answer: Option C (571). 517 = 11 x 47, 559 = 13 x 43, 533 = 13 x 41 and 539 = 7^2 x 11. 571 has no prime factor up to 23, so it is prime.",
     "source": "CrossQ CET 2025 Slot 5, Q1",
-    "image": "/questions/cet-qa-25-s5/p01.jpg"
+    "subtopic": "Prime numbers"
   },
   {
     "id": "CQA25S5-02",
@@ -28,20 +28,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the sum of the first 90 even natural numbers.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8180",
+      "8190",
+      "9180",
+      "8100",
+      "8150"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (8190). 1. Sum of the first n even numbers = n(n + 1). 2. n = 90: 90 × 91 = 8190.",
+    "solution": "Answer: Option B (8190). The sum of the first n even numbers is n(n + 1) = 90 x 91 = 8190.",
     "source": "CrossQ CET 2025 Slot 5, Q2",
-    "image": "/questions/cet-qa-25-s5/p04.jpg"
+    "subtopic": "Sum of even numbers"
   },
   {
     "id": "CQA25S5-03",
@@ -52,18 +52,18 @@
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
     "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many distinct prime factors are there in 9900?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7",
+      "4",
+      "11",
+      "5",
+      "15"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4). 1. 9900 = 99 × 100 = (3² × 11) × (2² × 5²). 2. Distinct primes: 2, 3, 5, 11, so there are 4.",
+    "solution": "Answer: Option B (4). 9900 = 2^2 x 3^2 x 5^2 x 11, which has 4 distinct prime factors.",
     "source": "CrossQ CET 2025 Slot 5, Q3",
-    "image": "/questions/cet-qa-25-s5/p05.jpg"
+    "subtopic": "Prime factorisation"
   },
   {
     "id": "CQA25S5-04",
@@ -72,20 +72,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the HCF of 405, 585, 765 and 900.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35",
+      "45",
+      "55",
+      "65",
+      "25"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (45). 1. 405 = 45×9, 585 = 45×13, 765 = 45×17, 900 = 45×20. 2. 9, 13, 17, 20 have no common factor, so HCF = 45. 3. Shortcut: the HCF must divide the differences (180, 180, 135), and HCF(180, 135) = 45.",
+    "solution": "Answer: Option B (45). 405 = 3^4 x 5, 585 = 3^2 x 5 x 13, 765 = 3^2 x 5 x 17 and 900 = 2^2 x 3^2 x 5^2. HCF = 3^2 x 5 = 45.",
     "source": "CrossQ CET 2025 Slot 5, Q4",
-    "image": "/questions/cet-qa-25-s5/p05.jpg"
+    "subtopic": "HCF of several numbers"
   },
   {
     "id": "CQA25S5-05",
@@ -94,20 +94,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Ratio & proportion",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two numbers are in the ratio 4 : 5. Their LCM is 240. Find the sum of the numbers.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "108",
+      "180",
+      "120",
+      "105",
+      "125"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (108). 1. Numbers = 4k and 5k (co-prime ratio), so LCM = 20k. 2. 20k = 240 ⇒ k = 12. 3. Sum = 9k = 108.",
+    "solution": "Answer: Option A (108). Numbers are 4k and 5k, so LCM = 20k = 240 and k = 12. Numbers are 48 and 60, with sum 108.",
     "source": "CrossQ CET 2025 Slot 5, Q5",
-    "image": "/questions/cet-qa-25-s5/p05.jpg"
+    "subtopic": "Ratio and LCM"
   },
   {
     "id": "CQA25S5-06",
@@ -116,20 +116,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Raju got married 8 years ago. His present age is 6/5 times his age at the time of his marriage. Raju's sister was 10 years younger than him at the time of his marriage. The present age of Raju's sister is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "30 years",
+      "35 years",
+      "38 years",
+      "36 years",
+      "40 years"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (38 years). 1. Let Raju's present age be P. Then P = (6/5)(P − 8) ⇒ 5P = 6P − 48 ⇒ P = 48. 2. At marriage Raju was 40, so his sister was 40 − 10 = 30. 3. Sister's present age = 30 + 8 = 38 years.",
+    "solution": "Answer: Option C (38 years). Let Raju's age at marriage be m. Then m + 8 = 6m/5, so m = 40 and his present age is 48. The sister was 30 at marriage, so she is 38 now.",
     "source": "CrossQ CET 2025 Slot 5, Q6",
-    "image": "/questions/cet-qa-25-s5/p06.jpg"
+    "subtopic": "Age at marriage"
   },
   {
     "id": "CQA25S5-07",
@@ -138,20 +138,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "An employer engaged a servant with free boarding and lodging for one year with the condition that the servant will be given Rs. 15000 and a cycle at the end of the year. The servant served only for 9 months and received Rs. 11000 and a cycle. The price of the cycle is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1100",
+      "Rs. 1000",
+      "Rs. 1200",
+      "Rs. 1500",
+      "Rs. 1300"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Rs. 1000). 1. Full year's pay = 15000 + cycle (c). For 9 months he earns 3/4 of it. 2. (3/4)(15000 + c) = 11000 + c ⇒ 11250 + 0.75c = 11000 + c. 3. 0.25c = 250 ⇒ c = Rs. 1000. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (Rs. 1000). Let the cycle cost C. 9/12 (15000 + C) = 11000 + C gives 11250 + 0.75C = 11000 + C, so 0.25C = 250 and C = Rs. 1000.",
     "source": "CrossQ CET 2025 Slot 5, Q7",
-    "image": "/questions/cet-qa-25-s5/p06.jpg"
+    "subtopic": "Servant's pay"
   },
   {
     "id": "CQA25S5-08",
@@ -160,20 +160,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the length of a certain rectangle is decreased by 4 cm and the width is increased by 3 cm, a square with the same area as the original rectangle would result. Find the perimeter of the original rectangle.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "45 cm",
+      "50 cm",
+      "55 cm",
+      "53 cm",
+      "48 cm"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (50 cm). 1. Let the square's side be s: L − 4 = s and W + 3 = s, so L = s + 4, W = s − 3. 2. Equal areas: (s + 4)(s − 3) = s² ⇒ s² + s − 12 = s² ⇒ s = 12. 3. L = 16, W = 9. Perimeter = 2(16 + 9) = 50 cm.",
+    "solution": "Answer: Option B (50 cm). Let the square side be s. Then length = s + 4 and width = s - 3, and (s + 4)(s - 3) = s^2, so s = 12. Length 16 and width 9, perimeter = 2(16 + 9) = 50 cm.",
     "source": "CrossQ CET 2025 Slot 5, Q8",
-    "image": "/questions/cet-qa-25-s5/p07.jpg"
+    "subtopic": "Rectangle and square"
   },
   {
     "id": "CQA25S5-09",
@@ -182,20 +182,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Number system",
+    "topic": "Algebra",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which of the following is a factor of x^3 - 19x + 30?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "x + 2",
+      "x + 1",
+      "x - 2",
+      "x - 1",
+      "x - 7"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (x − 2). 1. Factor theorem: (x − a) is a factor if f(a) = 0. 2. f(2) = 8 − 38 + 30 = 0, so x − 2 is a factor. 3. Check: f(−2) = 60, f(1) = 12, f(−1) = 48, f(7) = 210, none of which is 0.",
+    "solution": "Answer: Option C (x - 2). Putting x = 2 gives 8 - 38 + 30 = 0, so (x - 2) is a factor.",
     "source": "CrossQ CET 2025 Slot 5, Q9",
-    "image": "/questions/cet-qa-25-s5/p07.jpg"
+    "subtopic": "Factor theorem"
   },
   {
     "id": "CQA25S5-10",
@@ -204,20 +204,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Number system",
+    "topic": "Algebra",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If x + 1 is a factor of 2x^3 + ax^2 + 2bx + 1, then find the values of a and b given that 2a - 3b = 4.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5, 3",
+      "5, 2",
+      "3, 4",
+      "2, 7",
+      "3, 6"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (a = 5, b = 2). 1. x + 1 is a factor ⇒ f(−1) = 0: −2 + a − 2b + 1 = 0 ⇒ a − 2b = 1. 2. Also 2a − 3b = 4. Substitute a = 1 + 2b: 2 + 4b − 3b = 4 ⇒ b = 2. 3. a = 1 + 4 = 5.",
+    "solution": "Answer: Option B (5, 2). Putting x = -1 gives -2 + a - 2b + 1 = 0, so a - 2b = 1. With 2a - 3b = 4, we get b = 2 and a = 5.",
     "source": "CrossQ CET 2025 Slot 5, Q10",
-    "image": "/questions/cet-qa-25-s5/p08.jpg"
+    "subtopic": "Factor theorem"
   },
   {
     "id": "CQA25S5-11",
@@ -226,20 +226,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In measuring the side of a square, an error of 5% in excess is made. The error % in the calculated area is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10.75%",
+      "10.25%",
+      "10.50%",
+      "10.00%",
+      "11.25%"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (10.25%). 1. Area ∝ side². Measured side = 1.05s, so area = 1.1025s². 2. Error = 10.25%. 3. Shortcut: a + b + ab/100 = 5 + 5 + 0.25 = 10.25%.",
+    "solution": "Answer: Option B (10.25%). Area error = (1.05)^2 - 1 = 0.1025 = 10.25%.",
     "source": "CrossQ CET 2025 Slot 5, Q11",
-    "image": "/questions/cet-qa-25-s5/p08.jpg"
+    "subtopic": "Error propagation"
   },
   {
     "id": "CQA25S5-12",
@@ -250,18 +250,18 @@
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
     "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a factory producing parts of an automobile, the parts pass through three quality checks. Only parts not rejected at one stage go to the next. If the average rejection rates at the three stages are 10%, 5% and 2%, what is the effective rejection rate for the whole plant?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17%",
+      "15.25%",
+      "16.21%",
+      "16.76%",
+      "17.2%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (16.21%). 1. Fraction passing all three checks = 0.90 × 0.95 × 0.98 = 0.8379. 2. Overall rejection = 1 − 0.8379 = 0.1621 = 16.21%.",
+    "solution": "Answer: Option C (16.21%). Parts surviving all stages = 0.90 x 0.95 x 0.98 = 0.8379. Effective rejection = 1 - 0.8379 = 16.21%.",
     "source": "CrossQ CET 2025 Slot 5, Q12",
-    "image": "/questions/cet-qa-25-s5/p10.jpg"
+    "subtopic": "Successive rejections"
   },
   {
     "id": "CQA25S5-13",
@@ -270,20 +270,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A shopkeeper bought 150 calculators at the rate of Rs. 250 per calculator. He spent Rs. 2500 on transportation and packing. If the marked price of a calculator is Rs. 320 and he gives a discount of 5% on the marked price, what will be the percentage profit gained by the shopkeeper?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12%",
+      "13%",
+      "14%",
+      "15%",
+      "16%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (14%). 1. Total cost = 150 × 250 + 2500 = Rs. 40,000. 2. Selling price = 150 × 320 × 0.95 = Rs. 45,600. 3. Profit = 5600, and 5600/40000 × 100 = 14%.",
+    "solution": "Answer: Option C (14%). Cost = 150 x 250 + 2500 = Rs. 40000. Selling price = 150 x 320 x 0.95 = Rs. 45600. Profit = 5600, which is 14% of the cost.",
     "source": "CrossQ CET 2025 Slot 5, Q13",
-    "image": "/questions/cet-qa-25-s5/p10.jpg"
+    "subtopic": "Discount and overheads"
   },
   {
     "id": "CQA25S5-14",
@@ -292,20 +292,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "An uneducated retailer marks all his goods at 50% above the cost price and, thinking that he will still make 25% profit, offers a discount of 25% on the marked price. What is his actual profit on the sales?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12%",
+      "12.5%",
+      "15%",
+      "10%",
+      "11%"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (12.5%). 1. Take CP = 100. Marked price = 150. 2. After 25% discount: SP = 150 × 0.75 = 112.5. 3. Profit = 12.5%. Shortcut: 50 − 25 − (50×25)/100 = 12.5%.",
+    "solution": "Answer: Option B (12.5%). Let CP = 100. Marked price = 150 and selling price = 0.75 x 150 = 112.5. Actual profit = 12.5%.",
     "source": "CrossQ CET 2025 Slot 5, Q14",
-    "image": "/questions/cet-qa-25-s5/p11.jpg"
+    "subtopic": "Marked price and discount"
   },
   {
     "id": "CQA25S5-15",
@@ -314,20 +314,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Algebra",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "On selling a pen at 5% loss and a book at 15% gain, Karim gains Rs. 7. If he sells the pen at 5% gain and the book at 10% gain, then he gains Rs. 13. The actual price of the book (in Rs.) is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "100",
+      "60",
+      "80",
+      "75",
+      "95"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 80). 1. Let pen = p, book = b. Case 1: −0.05p + 0.15b = 7. Case 2: 0.05p + 0.10b = 13. 2. Add the equations: 0.25b = 20 ⇒ b = 80. 3. The book costs Rs. 80. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (80). Let the pen cost p and the book cost b. 0.15b - 0.05p = 7 and 0.10b + 0.05p = 13. Adding gives 0.25b = 20, so b = Rs. 80.",
     "source": "CrossQ CET 2025 Slot 5, Q15",
-    "image": "/questions/cet-qa-25-s5/p11.jpg"
+    "subtopic": "Two items"
   },
   {
     "id": "CQA25S5-16",
@@ -336,20 +336,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man divides his property so that his son's share to his wife's and the wife's share to his daughter's are both in the ratio 3 : 1. If the daughter gets Rs. 10000 less than the son, find the total worth of the property.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20000",
+      "16000",
+      "15750",
+      "16250",
+      "20500"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs. 16,250). 1. Son : Wife = 3 : 1 and Wife : Daughter = 3 : 1 ⇒ Son : Wife : Daughter = 9 : 3 : 1. 2. Son − Daughter = 9 − 1 = 8 parts = 10,000 ⇒ 1 part = 1250. 3. Total = 13 parts = 13 × 1250 = Rs. 16,250.",
+    "solution": "Answer: Option D (16250). Son : wife : daughter = 9 : 3 : 1. Son - daughter = 8 units = 10000, so 1 unit = 1250. Total = 13 units = Rs. 16250.",
     "source": "CrossQ CET 2025 Slot 5, Q16",
-    "image": "/questions/cet-qa-25-s5/p12.jpg"
+    "subtopic": "Sharing property"
   },
   {
     "id": "CQA25S5-17",
@@ -358,20 +358,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A hostel has provisions for 250 students for 35 days. After 5 days, a fresh batch of 25 students was admitted to the hostel. Again after 10 days, a batch of 25 students left the hostel. How long will the remaining provisions survive?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17 days",
+      "19 days",
+      "21 days",
+      "15 days",
+      "25 days"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (19 days). 1. Total food = 250 × 35 = 8750 student-days. 2. After 5 days: 8750 − 1250 = 7500 left. Next 10 days with 275 students use 2750, leaving 4750. 3. Then 250 students remain: 4750 / 250 = 19 days.",
+    "solution": "Answer: Option B (19 days). Total = 250 x 35 = 8750 student-days. First 5 days use 1250. Next 10 days with 275 students use 2750. Remaining 4750 for 250 students lasts 19 days.",
     "source": "CrossQ CET 2025 Slot 5, Q17",
-    "image": "/questions/cet-qa-25-s5/p12.jpg"
+    "subtopic": "Provisions and students"
   },
   {
     "id": "CQA25S5-18",
@@ -380,20 +380,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a camp, there is a meal for 120 men or 200 children. If 150 children have taken the meal, how many men will be catered to with the remaining meal?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20",
+      "30",
+      "40",
+      "50",
+      "60"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (30). 1. 120 men = 200 children ⇒ 1 child = 0.6 man. 2. 150 children have eaten = 150 × 0.6 = 90 men's share. 3. Remaining = 120 − 90 = 30 men.",
+    "solution": "Answer: Option B (30). 150 children use 3/4 of the meal, so 1/4 remains. The remaining meal serves 120/4 = 30 men.",
     "source": "CrossQ CET 2025 Slot 5, Q18",
-    "image": "/questions/cet-qa-25-s5/p13.jpg"
+    "subtopic": "Meal for men and children"
   },
   {
     "id": "CQA25S5-19",
@@ -402,20 +402,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Time & work",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man and a boy working together can complete a work in 24 days. If for the last 6 days the man alone does the work, then it is completed in 26 days. How long will the boy take to complete the work alone?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "72 days",
+      "64 days",
+      "84 days",
+      "24 days",
+      "32 days"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (72 days). 1. Man + boy finish in 24 days ⇒ 1/24 per day. They work together for 26 − 6 = 20 days and do 20/24 = 5/6 of the work. 2. The man alone does the last 1/6 in 6 days ⇒ man = 1/36 per day. 3. Boy = 1/24 − 1/36 = 1/72 per day ⇒ 72 days.",
+    "solution": "Answer: Option A (72 days). Together for 20 days and the man alone for 6 days: 20(M + B) + 6M = 1 with M + B = 1/24. So M = 1/36 and B = 1/72. The boy alone takes 72 days.",
     "source": "CrossQ CET 2025 Slot 5, Q19",
-    "image": "/questions/cet-qa-25-s5/p13.jpg"
+    "subtopic": "Man and boy"
   },
   {
     "id": "CQA25S5-20",
@@ -424,20 +424,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Partnership",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two friends P and Q started a business investing in the ratio 5 : 6. R joined them after six months, investing an amount equal to that of Q. At the end of the year, 20% profit was earned, which was equal to Rs. 98000. What was the amount invested by R?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1,05,000",
+      "Rs. 1,55,000",
+      "Rs. 2,05,000",
+      "Rs. 2,10,000",
+      "Rs. 1,95,000"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs. 2,10,000). 1. P = 5x, Q = 6x for 12 months; R puts in 6x for 6 months, which equals 3x for a full year. 2. Year-equivalent capital = 5x + 6x + 3x = 14x. 20% of it = Rs. 98,000 ⇒ 14x = 4,90,000 ⇒ x = 35,000. 3. R invested 6x = Rs. 2,10,000.",
+    "solution": "Answer: Option D (Rs. 2,10,000). Let P = 5x, Q = 6x, R = 6x. Capital-months: 60x + 72x + 36x. Profit = 0.2 x (5x + 6x + 3x) = 2.8x = 98000, so x = 35000 and R = Rs. 2,10,000.",
     "source": "CrossQ CET 2025 Slot 5, Q20",
-    "image": "/questions/cet-qa-25-s5/p14.jpg"
+    "subtopic": "Partnership with late joiner"
   },
   {
     "id": "CQA25S5-21",
@@ -446,20 +446,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A and B rent a pasture for 10 months by contributing equal rent. A puts 80 cows for 7 months and leaves. How many cows can B put in for the remaining 3 months, if he pays half as much rent again as A?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "250",
+      "280",
+      "275",
+      "200",
+      "120"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (280). 1. A uses 80 cows × 7 months = 560 cow-months. 2. B pays 1.5 times A's rent ⇒ B's cow-months = 1.5 × 560 = 840. 3. Over 3 months: 840 / 3 = 280 cows.",
+    "solution": "Answer: Option B (280). A's rent share is 2 units and B's is 3 units (B pays 1.5 times A). A's cow-months 80 x 7 = 560 correspond to 2 units, so 1 unit = 280 cow-months and B gets 840 cow-months. Over 3 months that is 280 cows.",
     "source": "CrossQ CET 2025 Slot 5, Q21",
-    "image": "/questions/cet-qa-25-s5/p14.jpg"
+    "subtopic": "Pasture rent"
   },
   {
     "id": "CQA25S5-22",
@@ -468,20 +468,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Mixtures and alligations",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "An empty fuel tank of a car was filled with A type petrol. When the tank was half-empty, it was filled with B type petrol. Again when the tank was half-empty, it was filled with A type petrol. When the tank was half-empty again, it was filled with B type petrol. What is the percentage of A type petrol present in the tank?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35%",
+      "37%",
+      "40%",
+      "37.5%",
+      "32.5%"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (37.5%). 1. Tank full of A: A = 1. 2. Half emptied, filled with B: A = 1/2. Half emptied, filled with A: A = 1/4 + 1/2 = 3/4. 3. Half emptied, filled with B: A = 3/8 = 37.5%. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (37.5%). After step 1: A 1/2, B 1/2. After step 2 (half removed, A added): A 3/4, B 1/4. After step 3 (half removed, B added): A 3/8, B 5/8. A = 37.5%.",
     "source": "CrossQ CET 2025 Slot 5, Q22",
-    "image": "/questions/cet-qa-25-s5/p15.jpg"
+    "subtopic": "Repeated replacement"
   },
   {
     "id": "CQA25S5-23",
@@ -490,20 +490,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Mixtures",
+    "topic": "Mixtures and alligations",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Alcohol costs Rs. 3.50 per litre and kerosene oil costs Rs. 2.50 per litre. In what proportion should these be mixed so that the resulting mixture may be Rs. 2.75 per litre?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 : 2",
+      "1 : 4",
+      "1 : 5",
+      "1 : 3",
+      "1 : 1"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (1 : 3). 1. Alligation: Alcohol 3.50, Kerosene 2.50, mixture 2.75. 2. Alcohol : Kerosene = (2.75 − 2.50) : (3.50 − 2.75) = 0.25 : 0.75 = 1 : 3.",
+    "solution": "Answer: Option D (1 : 3). Alligation: alcohol : kerosene = (2.75 - 2.50) : (3.50 - 2.75) = 0.25 : 0.75 = 1 : 3.",
     "source": "CrossQ CET 2025 Slot 5, Q23",
-    "image": "/questions/cet-qa-25-s5/p15.jpg"
+    "subtopic": "Alligation"
   },
   {
     "id": "CQA25S5-24",
@@ -512,20 +512,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Geometry & mensuration",
+    "topic": "Mixtures and alligations",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three containers have their volumes in the ratio 3 : 4 : 5. They are full of mixtures of milk and water. The mixtures contain milk and water in the ratio 4 : 1, 3 : 1 and 5 : 2 respectively. The contents of all three containers are poured into a fourth container. What is the ratio of milk and water in the fourth container?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "89 : 71",
+      "191 : 72",
+      "157 : 71",
+      "157 : 53",
+      "151 : 48"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (157 : 53). 1. Volumes 3 : 4 : 5. Milk = 3×4/5 + 4×3/4 + 5×5/7 = 12/5 + 3 + 25/7. 2. Water = 3×1/5 + 4×1/4 + 5×2/7 = 3/5 + 1 + 10/7. 3. ×35: Milk = 84 + 105 + 125 = 314; Water = 21 + 35 + 50 = 106. 4. 314 : 106 = 157 : 53.",
+    "solution": "Answer: Option D (157 : 53). Take volumes 105, 140 and 175 (total 420). Milk = 84 + 105 + 125 = 314, water = 106. Ratio = 314 : 106 = 157 : 53.",
     "source": "CrossQ CET 2025 Slot 5, Q24",
-    "image": "/questions/cet-qa-25-s5/p16.jpg"
+    "subtopic": "Mixing containers"
   },
   {
     "id": "CQA25S5-25",
@@ -534,20 +534,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Simple interest",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man pays 40 times the annual rent to purchase a building. The rate per cent per annum he derives from his investment is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25%",
+      "2.5%",
+      "50%",
+      "5%",
+      "7.5%"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2.5%). 1. Price = 40 × annual rent ⇒ annual rent = price / 40. 2. Return = 1/40 × 100 = 2.5% per annum.",
+    "solution": "Answer: Option B (2.5%). Investment = 40 x annual rent, so the return = 1/40 = 2.5% per annum.",
     "source": "CrossQ CET 2025 Slot 5, Q25",
-    "image": "/questions/cet-qa-25-s5/p16.jpg"
+    "subtopic": "Return on investment"
   },
   {
     "id": "CQA25S5-26",
@@ -556,20 +556,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Percentage",
+    "topic": "Compound interest",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Mr. Dua invested money in two schemes, A and B, offering compound interest at 8% p.c.p.a. and 12% p.c.p.a. respectively. If the total interest accrued through the two schemes together in two years was Rs. 4538 and the total amount invested was Rs. 20000, what was the amount invested in Scheme A?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 6000",
+      "Rs. 6250",
+      "Rs. 6500",
+      "Rs. 16000",
+      "Rs. 16500"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Rs. 6250). 1. Interest for 2 years at CI: 8% ⇒ 0.1664x; 12% ⇒ 0.2544(20000 − x). 2. 0.1664x + 5088 − 0.2544x = 4538 ⇒ 0.088x = 550. 3. x = Rs. 6250 in scheme A.",
+    "solution": "Answer: Option B (Rs. 6250). Let A = P. Interest = P(1.1664 - 1) + (20000 - P)(1.2544 - 1) = 0.1664P + 5088 - 0.2544P = 4538. So P = 6250.",
     "source": "CrossQ CET 2025 Slot 5, Q26",
-    "image": "/questions/cet-qa-25-s5/p17.jpg"
+    "subtopic": "Two schemes"
   },
   {
     "id": "CQA25S5-27",
@@ -578,20 +578,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Compound interest",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A sum of money is borrowed and paid back in two annual installments of Rs. 882 each, allowing 5% compound interest. The sum borrowed was:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1600",
+      "Rs. 1620",
+      "Rs. 1640",
+      "Rs. 1680",
+      "Rs. 1650"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 1640). 1. Sum = present value of the two instalments = 882/1.05 + 882/1.05². 2. = 840 + 800 = Rs. 1640.",
+    "solution": "Answer: Option C (Rs. 1640). Sum = 882/1.05 + 882/1.05^2 = 840 + 800 = Rs. 1640.",
     "source": "CrossQ CET 2025 Slot 5, Q27",
-    "image": "/questions/cet-qa-25-s5/p17.jpg"
+    "subtopic": "Instalments"
   },
   {
     "id": "CQA25S5-28",
@@ -600,20 +600,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Time & work",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A can do a piece of work in 10 days, B in 15 days. They work together for 5 days, and the rest of the work is finished by C in two more days. If they get Rs. 3000 as wages for the whole work, what are the daily wages of A, B and C respectively (in Rs.)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "300, 200, 250",
+      "200, 300, 250",
+      "300, 200, 400",
+      "300, 250, 500",
+      "300, 400, 250"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (300, 200, 250). 1. A = 1/10, B = 1/15 per day. In 5 days A does 5/10 = 1/2 and B does 5/15 = 1/3. C does the rest = 1/6. 2. Wages by work share: A = 3000 × 1/2 = 1500, B = 1000, C = 500. 3. Daily: A = 1500/5 = 300, B = 1000/5 = 200, C = 500/2 = 250.",
+    "solution": "Answer: Option A (300, 200, 250). A and B together do 5/6 in 5 days, so C does 1/6 in 2 days (C takes 12 days alone). Work shares: A = 1/2, B = 1/3, C = 1/6, so wages are Rs. 1500, 1000 and 500. Daily wages: A = 1500/5 = Rs. 300, B = 1000/5 = Rs. 200, C = 500/2 = Rs. 250.",
     "source": "CrossQ CET 2025 Slot 5, Q28",
-    "image": "/questions/cet-qa-25-s5/p18.jpg"
+    "subtopic": "Wages for work"
   },
   {
     "id": "CQA25S5-29",
@@ -622,20 +622,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A is thrice as efficient as B. Working together, they complete the work in 3 days. If working alone, B takes 8 days more than A to finish the whole work. What is the number of days taken by A to finish the whole work alone?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "4",
+      "8",
+      "12",
+      "10"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4 days). 1. A is thrice as efficient, so if A takes x days, B takes 3x days. 2. 3x − x = 8 ⇒ x = 4. 3. Check: 1/4 + 1/12 = 1/3, i.e. 3 days together ✓.",
+    "solution": "Answer: Option B (4). Let B's rate be b, so A's rate is 3b. Together 4b x 3 = 1, so b = 1/12. B takes 12 days and A takes 4 days. The difference is 8 days, as stated.",
     "source": "CrossQ CET 2025 Slot 5, Q29",
-    "image": "/questions/cet-qa-25-s5/p18.jpg"
+    "subtopic": "Efficiency ratio"
   },
   {
     "id": "CQA25S5-30",
@@ -644,20 +644,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B and C are three taps connected to a tank. A and B together can fill the tank in 6 h, B and C together in 10 h, and A and C together in 7 1/2 h. In how much time would all three together fill the tank?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 h",
+      "5 h",
+      "10 h",
+      "12 h",
+      "8 h"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5 h). 1. (A+B) + (B+C) + (A+C) = 1/6 + 1/10 + 2/15 = (5 + 3 + 4)/30 = 12/30. 2. This is 2(A+B+C), so A + B + C = 6/30 = 1/5. 3. All three fill the tank in 5 hours. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (5 h). A + B = 1/6, B + C = 1/10, A + C = 2/15. Sum = 2(A + B + C) = 2/5, so A + B + C = 1/5 and the time is 5 hours.",
     "source": "CrossQ CET 2025 Slot 5, Q30",
-    "image": "/questions/cet-qa-25-s5/p19.jpg"
+    "subtopic": "Three taps"
   },
   {
     "id": "CQA25S5-31",
@@ -666,20 +666,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A pump can be operated both for filling a tank and for emptying it. The capacity of the tank is 2400 m^3. The emptying capacity of the pump is 10 m^3 per minute higher than its filling capacity. Consequently, the pump needs 8 minutes less to empty the tank than to fill it. Find the filling capacity of the pump.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "50 m^3/min",
+      "56 m^3/min",
+      "55 m^3/min",
+      "52 m^3/min",
+      "54 m^3/min"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (50 m³/min). 1. Filling rate x, emptying x + 10. 2400/x − 2400/(x + 10) = 8. 2. 24000 = 8x(x + 10) ⇒ x² + 10x − 3000 = 0 ⇒ (x + 60)(x − 50) = 0. 3. x = 50 m³/min.",
+    "solution": "Answer: Option A (50 m^3/min). Let the filling capacity be f. 2400/f - 2400/(f + 10) = 8, so f^2 + 10f - 3000 = 0 and f = 50 m^3/min.",
     "source": "CrossQ CET 2025 Slot 5, Q31",
-    "image": "/questions/cet-qa-25-s5/p19.jpg"
+    "subtopic": "Filling and emptying"
   },
   {
     "id": "CQA25S5-32",
@@ -688,20 +688,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A road from A to B is 11.5 km long. It first goes uphill, then crosses a plain, and then goes downhill. A person walking from A to B covered this road in 2 h 54 min, and the return journey took him 3 h 6 min. His speed uphill is 3 km/h, on the plain 4 km/h and downhill 5 km/h. What is the length of the plain part of the journey?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4.5 km",
+      "5 km",
+      "5.5 km",
+      "6 km",
+      "4 km"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (4 km). 1. Uphill x, plain y, downhill z; x + y + z = 11.5. 2. Going: x/3 + y/4 + z/5 = 2.9 h. Return: z/3 + y/4 + x/5 = 3.1 h. 3. Add: (x + z)(8/15) + y/2 = 6. Put x + z = 11.5 − y: 184 − 16y + 15y = 180 (×30). 4. y = 4 km.",
+    "solution": "Answer: Option E (4 km). Let uphill = x, plain = y, downhill = z. x + y + z = 11.5, x/3 + y/4 + z/5 = 2.9 and z/3 + y/4 + x/5 = 3.1. Subtracting gives z = x + 1.5, and then x = 3, z = 4.5 and y = 4 km.",
     "source": "CrossQ CET 2025 Slot 5, Q32",
-    "image": "/questions/cet-qa-25-s5/p20.jpg"
+    "subtopic": "Uphill, plain and downhill"
   },
   {
     "id": "CQA25S5-33",
@@ -710,20 +710,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Races",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a 100 m race, A beats B by 10 m and C by 13 m. In a race of 180 m, B will beat C by:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5.4 m",
+      "5 m",
+      "6 m",
+      "4 m",
+      "4.4 m"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (6 m). 1. When A runs 100: B runs 90, C runs 87 ⇒ B : C = 90 : 87. 2. When B runs 180, C runs 180 × 87/90 = 174. 3. B beats C by 6 m.",
+    "solution": "Answer: Option C (6 m). In 100 m: B covers 90 and C covers 87 when A finishes. So B : C = 90 : 87. In 180 m, C covers 180 x 87/90 = 174 m when B finishes, so B beats C by 6 m.",
     "source": "CrossQ CET 2025 Slot 5, Q33",
-    "image": "/questions/cet-qa-25-s5/p20.jpg"
+    "subtopic": "Beating distance"
   },
   {
     "id": "CQA25S5-34",
@@ -732,20 +732,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two trains 130 m and 110 m long are going in the same direction. The faster train takes one minute to pass the other completely. If they are moving in opposite directions, they pass each other completely in 3 seconds. Find the speed of each train.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "42 m/s, 38 m/s",
+      "36 m/s, 42 m/s",
+      "38 m/s, 36 m/s",
+      "40 m/s, 36 m/s",
+      "42 m/s, 36 m/s"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (42 m/s, 38 m/s). 1. Total length = 130 + 110 = 240 m. 2. Same direction: 240/(a − b) = 60 ⇒ a − b = 4. Opposite: 240/(a + b) = 3 ⇒ a + b = 80. 3. a = 42 m/s, b = 38 m/s.",
+    "solution": "Answer: Option A (42 m/s, 38 m/s). Same direction: (u - v) x 60 = 240, so u - v = 4. Opposite: (u + v) x 3 = 240, so u + v = 80. Hence u = 42 m/s and v = 38 m/s.",
     "source": "CrossQ CET 2025 Slot 5, Q34",
-    "image": "/questions/cet-qa-25-s5/p21.jpg"
+    "subtopic": "Same and opposite directions"
   },
   {
     "id": "CQA25S5-35",
@@ -754,20 +754,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Time, speed & distance",
+    "topic": "Boats and streams",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man rows to a place 48 km distant and comes back in 14 hours. He finds that he can row 4 km with the stream in the same time as 3 km against the stream. The rate of the stream is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 km/hr",
+      "1.5 km/hr",
+      "2 km/hr",
+      "3 km/hr",
+      "1.75 km/hr"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1 km/hr). 1. Same time for 4 km downstream and 3 km upstream ⇒ down : up = 4 : 3. Let them be 4k, 3k. 2. 48/4k + 48/3k = 14 ⇒ 12/k + 16/k = 14 ⇒ k = 2. So down = 8, up = 6 km/hr. 3. Stream = (8 − 6)/2 = 1 km/hr.",
+    "solution": "Answer: Option A (1 km/hr). Equal times give 4/(b + s) = 3/(b - s), so b = 7s. Then 48/(8s) + 48/(6s) = 14/s = 14, so s = 1 km/hr.",
     "source": "CrossQ CET 2025 Slot 5, Q35",
-    "image": "/questions/cet-qa-25-s5/p21.jpg"
+    "subtopic": "Equal time comparison"
   },
   {
     "id": "CQA25S5-36",
@@ -776,20 +776,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A ship 156 km from the shore springs a leak which admits 2 1/3 metric tons of water in 6 1/2 minutes. A quantity of 68 metric tons would suffice to sink it, but the pumps can throw out 15 metric tons in an hour. The average rate of sailing so that it just reaches the shore as it begins to sink should be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16 km/hr",
+      "18 km/hr",
+      "15 km/hr",
+      "14 km/hr",
+      "17 km/hr"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (15 km/hr). 1. Leak: 7/3 t in 13/2 min ⇒ (7/3)/(13/2) × 60 = 840/39 t per hour. 2. Net inflow = 840/39 − 15 = 255/39 t per hour. 3. Time to take in 68 t = 68 × 39/255 = 10.4 h. 4. Speed = 156 / 10.4 = 15 km/hr.",
+    "solution": "Answer: Option C (15 km/hr). Leak rate = (7/3)/(13/2) t per min = 280/13 t/hr. Net intake = 280/13 - 15 = 85/13 t/hr. Time to take in 68 t = 68 x 13/85 = 10.4 hr. Speed = 156 / 10.4 = 15 km/hr.",
     "source": "CrossQ CET 2025 Slot 5, Q36",
-    "image": "/questions/cet-qa-25-s5/p22.jpg"
+    "subtopic": "Leak and pumping"
   },
   {
     "id": "CQA25S5-37",
@@ -798,20 +798,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Geometry",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Instead of walking along two adjacent sides of a rectangular field, a boy took a short cut along the diagonal and saved the distance equal to half of the longer side. Then the ratio of the shorter side to the longer side is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2/3",
+      "3/4",
+      "1/5",
+      "1/4",
+      "2/5"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (3/4). 1. Shorter x, longer y: x + y − √(x² + y²) = y/2 ⇒ √(x² + y²) = x + y/2. 2. Square: x² + y² = x² + xy + y²/4 ⇒ 3y²/4 = xy. 3. x/y = 3/4. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (3/4). Let the sides be W (shorter) and L (longer). L + W - sqrt(L^2 + W^2) = L/2 gives (L/2 + W)^2 = L^2 + W^2, so LW = 3L^2/4 and W = 3L/4. Ratio = 3 : 4.",
     "source": "CrossQ CET 2025 Slot 5, Q37",
-    "image": "/questions/cet-qa-25-s5/p22.jpg"
+    "subtopic": "Shortcut across rectangle"
   },
   {
     "id": "CQA25S5-38",
@@ -820,20 +820,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Polygons",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The interior angle of a regular polygon exceeds the exterior angle by 132 degrees. Then the number of sides in the polygon is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15",
+      "18",
+      "20",
+      "12",
+      "25"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (15). 1. Interior + exterior = 180° and interior − exterior = 132°. 2. Exterior = (180 − 132)/2 = 24°. 3. Sides = 360/24 = 15.",
+    "solution": "Answer: Option A (15). Let the exterior angle be e. Then (180 - e) - e = 132, so e = 24 degrees. Number of sides = 360/24 = 15.",
     "source": "CrossQ CET 2025 Slot 5, Q38",
-    "image": "/questions/cet-qa-25-s5/p23.jpg"
+    "subtopic": "Interior and exterior angles"
   },
   {
     "id": "CQA25S5-39",
@@ -842,20 +842,21 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two sides of a plot measure 32 m and 24 m and the angle between them a perfect right angle. The other two sides measure 25 m each and the other three angles are not right angles. What is the area of the plot (in m^2)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "534",
+      "634",
+      "684",
+      "456",
+      "658"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (684 m²). 1. Split along the diagonal joining the ends of the 24 m and 32 m sides: diagonal = √(24² + 32²) = 40 m. 2. Right triangle area = ½ × 24 × 32 = 384. 3. Isosceles triangle 25, 25, 40: height = √(25² − 20²) = 15, area = ½ × 40 × 15 = 300. 4. Total = 384 + 300 = 684 m².",
+    "solution": "Answer: Option C (684). Place the right angle at the origin, with the 24 m and 32 m sides along the axes. The fourth vertex is (25, 24), since it is 25 m from both the top-left corner and the bottom-right corner. By the shoelace formula, the area = 684 m^2.",
     "source": "CrossQ CET 2025 Slot 5, Q39",
-    "image": "/questions/cet-qa-25-s5/p23.jpg"
+    "image": "/questions/cet-qa-25-s5/p23.jpg",
+    "subtopic": "Quadrilateral area"
   },
   {
     "id": "CQA25S5-40",
@@ -864,20 +865,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The length of a room is double its breadth. The cost of colouring the ceiling at Rs. 25 per sq. metre is Rs. 5000 and the cost of painting the four walls at Rs. 240 per sq. metre is Rs. 64800. Find the height of the room.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4 m",
+      "4.5 m",
+      "5 m",
+      "3.5 m",
+      "3 m"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4.5 m). 1. Ceiling area = 5000/25 = 200 = l × b = 2b² ⇒ b = 10, l = 20. 2. Wall area = 64800/240 = 270 = 2(l + b)h = 60h. 3. h = 4.5 m.",
+    "solution": "Answer: Option B (4.5 m). Ceiling area = 5000/25 = 200 = 2B^2, so B = 10 and L = 20. Wall area = 64800/240 = 270 = 2(L + B)h = 60h, so h = 4.5 m.",
     "source": "CrossQ CET 2025 Slot 5, Q40",
-    "image": "/questions/cet-qa-25-s5/p24.jpg"
+    "subtopic": "Room walls and ceiling"
   },
   {
     "id": "CQA25S5-41",
@@ -886,20 +887,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The trunk of a tree is a right cylinder 1.5 m in radius and 10 m high. What is the volume of the timber which remains when the trunk is trimmed just enough to reduce it to a rectangular parallelepiped on a square base?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "40 m^3",
+      "45 m^3",
+      "35 m^3",
+      "25 m^3",
+      "50 m^3"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (45 m³). 1. The largest square inside a circle of radius 1.5 has diagonal = 3 m. 2. Square area = d²/2 = 9/2 = 4.5 m². 3. Volume = 4.5 × 10 = 45 m³.",
+    "answer": 3,
+    "solution": "Answer: Option D (25 m^3). The largest square-base prism in the cylinder has base area 2r^2 = 4.5 m^2 and volume 45 m^3. Remaining timber = pi r^2 h - 45 = 70.7 - 45 = about 25.7 m^3, which is closest to 25 m^3.",
     "source": "CrossQ CET 2025 Slot 5, Q41",
-    "image": "/questions/cet-qa-25-s5/p24.jpg"
+    "subtopic": "Cylinder and prism"
   },
   {
     "id": "CQA25S5-42",
@@ -908,20 +909,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A garden is 24 m long and 14 m wide. There is a path 1 m wide outside the garden along its sides. If the path is to be constructed with square marble tiles of 20 cm x 20 cm, find the number of tiles required to cover the path.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1500",
+      "2000",
+      "1800",
+      "2200",
+      "2400"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2000). 1. Path area = (24+2)(14+2) − 24×14 = 416 − 336 = 80 m². 2. One tile = 0.2 × 0.2 = 0.04 m². 3. Tiles = 80 / 0.04 = 2000.",
+    "solution": "Answer: Option B (2000). Outer rectangle = 26 m x 16 m = 416 sq m. Path area = 416 - 336 = 80 sq m. Each tile is 0.04 sq m, so 80/0.04 = 2000 tiles.",
     "source": "CrossQ CET 2025 Slot 5, Q42",
-    "image": "/questions/cet-qa-25-s5/p25.jpg"
+    "subtopic": "Path around garden"
   },
   {
     "id": "CQA25S5-43",
@@ -930,20 +931,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the day of the week on 26 January 1950.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Thursday). 1. Odd days up to 31 Dec 1949: 1600 yrs = 0; 300 yrs = 1; 49 yrs (12 leap + 37 ordinary) = 61 = 5. Total 6. 2. Add 26 days of January (26 = 5 odd days): 6 + 5 = 11 ⇒ 4 odd days. 3. Day 4 counting from Sunday = 0 is Thursday.",
+    "solution": "Answer: Option D (Thursday). 1 January 1950 was a Sunday. 26 January is 25 days later, and 25 mod 7 = 4, so the day is Thursday.",
     "source": "CrossQ CET 2025 Slot 5, Q43",
-    "image": "/questions/cet-qa-25-s5/p25.jpg"
+    "subtopic": "Day of the week"
   },
   {
     "id": "CQA25S5-44",
@@ -952,20 +953,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "An accurate clock shows 8 o'clock in the morning. Through how many degrees will the hour hand rotate when the clock shows 2 o'clock in the afternoon?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "144 degrees",
+      "160 degrees",
+      "180 degrees",
+      "90 degrees",
+      "125 degrees"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (180°). 1. From 8 a.m. to 2 p.m. is 6 hours. 2. Hour hand moves 30° per hour ⇒ 6 × 30 = 180°. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (180 degrees). From 8 am to 2 pm is 6 hours. The hour hand turns 30 degrees per hour, so it rotates 180 degrees.",
     "source": "CrossQ CET 2025 Slot 5, Q44",
-    "image": "/questions/cet-qa-25-s5/p26.jpg"
+    "subtopic": "Hour hand rotation"
   },
   {
     "id": "CQA25S5-45",
@@ -974,20 +975,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "On January 12, 1980, it was a Saturday. The day of the week on January 12, 1979 was:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (Friday). 1. From 12 Jan 1979 to 12 Jan 1980 = 365 days (Feb 1980 is not crossed) = 1 odd day. 2. So 12 Jan 1979 was one day before Saturday = Friday.",
+    "solution": "Answer: Option E (Friday). The period from 12 January 1979 to 12 January 1980 has 365 days (no 29 February falls in it). 365 mod 7 = 1, so 12 January 1979 was one day before Saturday, that is Friday.",
     "source": "CrossQ CET 2025 Slot 5, Q45",
-    "image": "/questions/cet-qa-25-s5/p26.jpg"
+    "subtopic": "Day of the week"
   },
   {
     "id": "CQA25S5-46",
@@ -996,20 +997,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Logic",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three Englishmen and three Frenchmen work for the same company. Each of them knows a secret not known to others. They need to exchange these secrets over person-to-person phone calls so that eventually each person knows all six secrets. None of the Frenchmen knows English, and only one Englishman knows French. What is the minimum number of phone calls needed?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10",
+      "9",
+      "8",
+      "7",
+      "6"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (9). 1. Frenchmen can talk only with each other and the one bilingual Englishman (E1). 2. Gather: F2→F3, F3→F1 (2 calls): F1 knows all French secrets. E2→E1, E3→E1 (2 calls): E1 knows all English ones. 3. E1 ↔ F1 exchange (1 call): both know all six. 4. Spread: E1→E2, E1→E3, F1→F2, F1→F3 (4 calls). Total = 2 + 2 + 1 + 4 = 9.",
+    "solution": "Answer: Option B (9). Nine calls suffice: F1-F2, F2-F3, E2-E3, E1-E2, E1-F2, F1-F2, F2-F3, E1-E2, E1-E3. The first five calls gather all secrets, and the last four spread them to everyone. The answer chosen is 9.",
     "source": "CrossQ CET 2025 Slot 5, Q46",
-    "image": "/questions/cet-qa-25-s5/p27.jpg"
+    "subtopic": "Secret sharing calls"
   },
   {
     "id": "CQA25S5-47",
@@ -1018,20 +1019,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Permutations and combinations",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a chess competition involving some boys and girls of a school, every student had to play exactly one game with every other student. It was found that in 45 games both players were girls, and in 190 games both were boys. The number of games in which one player was a boy and the other was a girl is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "215",
+      "230",
+      "200",
+      "180",
+      "250"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (200). 1. Girls: gC2 = 45 ⇒ g(g − 1) = 90 ⇒ g = 10. Boys: bC2 = 190 ⇒ b(b − 1) = 380 ⇒ b = 20. 2. Boy-girl games = 10 × 20 = 200.",
+    "solution": "Answer: Option C (200). C(g, 2) = 45 gives g = 10 girls. C(b, 2) = 190 gives b = 20 boys. Mixed games = 10 x 20 = 200.",
     "source": "CrossQ CET 2025 Slot 5, Q47",
-    "image": "/questions/cet-qa-25-s5/p27.jpg"
+    "subtopic": "Games between players"
   },
   {
     "id": "CQA25S5-48",
@@ -1040,20 +1041,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "It has been found that if A and B play a game 12 times, A wins 6 times, B wins 4 times and they draw twice. A and B take part in a series of 3 games. The probability that they will win alternately is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5/72",
+      "5/36",
+      "7/72",
+      "7/36",
+      "1/36"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5/36). 1. P(A wins) = 6/12 = 1/2, P(B wins) = 4/12 = 1/3. 2. Alternate wins: A-B-A or B-A-B = (1/2)(1/3)(1/2) + (1/3)(1/2)(1/3) = 1/12 + 1/18. 3. = 3/36 + 2/36 = 5/36.",
+    "solution": "Answer: Option B (5/36). P(A wins) = 1/2, P(B wins) = 1/3. Alternate wins are A, B, A or B, A, B: (1/2)(1/3)(1/2) + (1/3)(1/2)(1/3) = 1/12 + 1/18 = 5/36.",
     "source": "CrossQ CET 2025 Slot 5, Q48",
-    "image": "/questions/cet-qa-25-s5/p28.jpg"
+    "subtopic": "Alternate wins"
   },
   {
     "id": "CQA25S5-49",
@@ -1062,20 +1063,20 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Time, speed & distance",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man riding a bicycle completes one lap of a circular field along its circumference at the speed of 14.4 km/hr in 1 minute 28 seconds. What is the area of the field?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7958 sq mt",
+      "9856 sq mt",
+      "8842 sq mt",
+      "8958 sq mt",
+      "7856 sq mt"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (9856 sq m). 1. Speed 14.4 km/h = 4 m/s; time 88 s ⇒ circumference = 352 m. 2. 2πr = 352 ⇒ r = 352 × 7/44 = 56 m. 3. Area = (22/7) × 56² = 9856 m².",
+    "solution": "Answer: Option B (9856 sq mt). Speed = 14.4 km/hr = 4 m/s and time = 88 s, so the circumference = 352 m. r = 352 x 7/(2 x 22) = 56 m. Area = 22/7 x 56^2 = 9856 sq m.",
     "source": "CrossQ CET 2025 Slot 5, Q49",
-    "image": "/questions/cet-qa-25-s5/p28.jpg"
+    "subtopic": "Circular field"
   },
   {
     "id": "CQA25S5-50",
@@ -1084,19 +1085,19 @@
     "year": 2025,
     "slot": 5,
     "set": "DI and Quant · CET PYQ 2025 · Slot 5",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A farmer travelled a distance of 61 km in 9 hours. He travelled partly on foot at the rate 4 kmph and partly on bicycle at the rate 9 kmph. The distance travelled on foot is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16 km",
+      "14 km",
+      "15 km",
+      "13 km",
+      "18 km"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (16 km). 1. Foot distance x: x/4 + (61 − x)/9 = 9. 2. 9x + 4(61 − x) = 324 ⇒ 5x = 80 ⇒ x = 16 km. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (16 km). Let the walking distance be x. x/4 + (61 - x)/9 = 9, which gives 5x = 80 and x = 16 km.",
     "source": "CrossQ CET 2025 Slot 5, Q50",
-    "image": "/questions/cet-qa-25-s5/p29.jpg"
+    "subtopic": "Walking and cycling"
   }
 ]
