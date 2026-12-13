@@ -506,6 +506,28 @@
   "image": "/questions/cet-ar-26-s1/p27.jpg"
  },
  {
+  "id": "CAR26S1-24",
+  "subject": "Abstract Reasoning",
+  "origin": "CET PYQ",
+  "year": 2026,
+  "slot": 1,
+  "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
+  "topic": "Odd one out (figure)",
+  "difficulty": "difficult",
+  "question": "Identify the Odd One Out.",
+  "options": [
+   "(a)",
+   "(b)",
+   "(c)",
+   "(d)",
+   "(e)"
+  ],
+  "answer": 0,
+  "solution": "Answer: Option A ((a)). 1. In (b)–(e) the bottom half mirrors the top half across the middle line. 2. (a)'s parallelogram slants the same way above and below ⇒ odd one.",
+  "source": "CrossQ CET 2026 Slot 1, Q24",
+  "image": "/questions/cet-ar-26-s1/p28.jpg"
+ },
+ {
   "id": "CAR26S1-25",
   "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
