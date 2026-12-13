@@ -15,7 +15,8 @@
   ],
   "answer": 2,
   "solution": "Each bottom face is 7 minus its top face: (7-1) + (7-3) = 10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-01.png"
  },
  {
   "id": "SAR-DICE-EAS-02",
@@ -33,7 +34,8 @@
   ],
   "answer": 0,
   "solution": "Each bottom face is 7 minus its top face: (7-5) + (7-1) = 8.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-02.png"
  },
  {
   "id": "SAR-DICE-EAS-03",
@@ -51,7 +53,8 @@
   ],
   "answer": 2,
   "solution": "Each bottom face is 7 minus its top face: (7-4) + (7-5) = 5.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-03.png"
  },
  {
   "id": "SAR-DICE-EAS-04",
@@ -69,7 +72,8 @@
   ],
   "answer": 0,
   "solution": "Each bottom face is 7 minus its top face: (7-3) + (7-4) = 7.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-04.png"
  },
  {
   "id": "SAR-DICE-EAS-05",
@@ -87,7 +91,8 @@
   ],
   "answer": 2,
   "solution": "Each bottom face is 7 minus its top face: (7-5) + (7-6) = 3.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-05.png"
  },
  {
   "id": "SAR-DICE-EAS-06",
@@ -105,7 +110,8 @@
   ],
   "answer": 0,
   "solution": "Each bottom face is 7 minus its top face: (7-2) + (7-1) = 11.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-06.png"
  },
  {
   "id": "SAR-DICE-EAS-07",
@@ -123,7 +129,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-1) + (7-6) = 7.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-07.png"
  },
  {
   "id": "SAR-DICE-EAS-08",
@@ -141,7 +148,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-3) + (7-6) = 5.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-08.png"
  },
  {
   "id": "SAR-DICE-EAS-09",
@@ -159,7 +167,8 @@
   ],
   "answer": 2,
   "solution": "Each bottom face is 7 minus its top face: (7-2) + (7-4) = 8.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-09.png"
  },
  {
   "id": "SAR-DICE-EAS-10",
@@ -177,7 +186,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-5) + (7-3) = 6.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-10.png"
  },
  {
   "id": "SAR-DICE-EAS-11",
@@ -195,7 +205,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-1) + (7-4) = 9.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-11.png"
  },
  {
   "id": "SAR-DICE-EAS-12",
@@ -213,7 +224,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-4) + (7-6) = 4.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-12.png"
  },
  {
   "id": "SAR-DICE-EAS-13",
@@ -231,7 +243,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-6) + (7-1) = 7.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-13.png"
  },
  {
   "id": "SAR-DICE-EAS-14",
@@ -249,7 +262,8 @@
   ],
   "answer": 3,
   "solution": "Each bottom face is 7 minus its top face: (7-2) + (7-5) = 7.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-14.png"
  },
  {
   "id": "SAR-DICE-EAS-15",
@@ -267,7 +281,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-2) + (7-3) = 9.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-15.png"
  },
  {
   "id": "SAR-DICE-EAS-16",
@@ -285,7 +300,8 @@
   ],
   "answer": 1,
   "solution": "Each bottom face is 7 minus its top face: (7-3) + (7-5) = 6.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-16.png"
  },
  {
   "id": "SAR-DICE-EAS-17",
@@ -303,7 +319,8 @@
   ],
   "answer": 0,
   "solution": "Each bottom face is 7 minus its top face: (7-3) + (7-1) = 10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-17.png"
  },
  {
   "id": "SAR-DICE-EAS-18",
@@ -321,7 +338,8 @@
   ],
   "answer": 3,
   "solution": "Each bottom face is 7 minus its top face: (7-4) + (7-1) = 9.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-18.png"
  },
  {
   "id": "SAR-DICE-EAS-19",
@@ -339,7 +357,8 @@
   ],
   "answer": 2,
   "solution": "Each bottom face is 7 minus its top face: (7-4) + (7-2) = 8.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-19.png"
  },
  {
   "id": "SAR-DICE-EAS-20",
@@ -357,7 +376,8 @@
   ],
   "answer": 2,
   "solution": "Each bottom face is 7 minus its top face: (7-3) + (7-2) = 9.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-EAS-20.png"
  },
  {
   "id": "SAR-MIR-EAS-01",
@@ -375,7 +395,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 90. For a vertical reflection the image position is (720 - p) mod 720 = 630, which reads 10:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-01.png"
  },
  {
   "id": "SAR-MIR-EAS-02",
@@ -393,7 +414,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 75. For a vertical reflection the image position is (720 - p) mod 720 = 645, which reads 10:45.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-02.png"
  },
  {
   "id": "SAR-MIR-EAS-03",
@@ -411,7 +433,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 390. For a vertical reflection the image position is (720 - p) mod 720 = 330, which reads 5:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-03.png"
  },
  {
   "id": "SAR-MIR-EAS-04",
@@ -429,7 +452,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 645. For a vertical reflection the image position is (720 - p) mod 720 = 75, which reads 1:15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-04.png"
  },
  {
   "id": "SAR-MIR-EAS-05",
@@ -447,7 +471,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 540. For a vertical reflection the image position is (720 - p) mod 720 = 180, which reads 3:00.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-05.png"
  },
  {
   "id": "SAR-MIR-EAS-06",
@@ -465,7 +490,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 480. For a vertical reflection the image position is (720 - p) mod 720 = 240, which reads 4:00.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-06.png"
  },
  {
   "id": "SAR-MIR-EAS-07",
@@ -483,7 +509,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 405. For a vertical reflection the image position is (720 - p) mod 720 = 315, which reads 5:15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-07.png"
  },
  {
   "id": "SAR-MIR-EAS-08",
@@ -501,7 +528,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 570. For a vertical reflection the image position is (720 - p) mod 720 = 150, which reads 2:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-08.png"
  },
  {
   "id": "SAR-MIR-EAS-09",
@@ -519,7 +547,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 255. For a vertical reflection the image position is (720 - p) mod 720 = 465, which reads 7:45.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-09.png"
  },
  {
   "id": "SAR-MIR-EAS-10",
@@ -537,7 +566,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 270. For a vertical reflection the image position is (720 - p) mod 720 = 450, which reads 7:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-10.png"
  },
  {
   "id": "SAR-MIR-EAS-11",
@@ -555,7 +585,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 705. For a vertical reflection the image position is (720 - p) mod 720 = 15, which reads 12:15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-11.png"
  },
  {
   "id": "SAR-MIR-EAS-12",
@@ -573,7 +604,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 15. For a vertical reflection the image position is (720 - p) mod 720 = 705, which reads 11:45.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-12.png"
  },
  {
   "id": "SAR-MIR-EAS-13",
@@ -591,7 +623,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 240. For a vertical reflection the image position is (720 - p) mod 720 = 480, which reads 8:00.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-13.png"
  },
  {
   "id": "SAR-MIR-EAS-14",
@@ -609,7 +642,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 495. For a vertical reflection the image position is (720 - p) mod 720 = 225, which reads 3:45.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-14.png"
  },
  {
   "id": "SAR-MIR-EAS-15",
@@ -627,7 +661,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 105. For a vertical reflection the image position is (720 - p) mod 720 = 615, which reads 10:15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-15.png"
  },
  {
   "id": "SAR-MIR-EAS-16",
@@ -645,7 +680,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 660. For a vertical reflection the image position is (720 - p) mod 720 = 60, which reads 1:00.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-16.png"
  },
  {
   "id": "SAR-MIR-EAS-17",
@@ -663,7 +699,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 195. For a vertical reflection the image position is (720 - p) mod 720 = 525, which reads 8:45.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-17.png"
  },
  {
   "id": "SAR-MIR-EAS-18",
@@ -681,7 +718,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 210. For a vertical reflection the image position is (720 - p) mod 720 = 510, which reads 8:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-18.png"
  },
  {
   "id": "SAR-MIR-EAS-19",
@@ -699,7 +737,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 555. For a vertical reflection the image position is (720 - p) mod 720 = 165, which reads 2:45.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-19.png"
  },
  {
   "id": "SAR-MIR-EAS-20",
@@ -717,7 +756,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 585. For a vertical reflection the image position is (720 - p) mod 720 = 135, which reads 2:15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-20.png"
  },
  {
   "id": "SAR-DICE-MOD-01",
@@ -735,7 +775,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 11, so the hidden faces sum to 21 - 11 = 10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-01.png"
  },
  {
   "id": "SAR-DICE-MOD-02",
@@ -753,7 +794,8 @@
   ],
   "answer": 1,
   "solution": "All faces sum to 21. The visible faces sum to 6, so the hidden faces sum to 21 - 6 = 15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-02.png"
  },
  {
   "id": "SAR-DICE-MOD-03",
@@ -771,7 +813,8 @@
   ],
   "answer": 3,
   "solution": "All faces sum to 21. The visible faces sum to 12, so the hidden faces sum to 21 - 12 = 9.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-03.png"
  },
  {
   "id": "SAR-DICE-MOD-04",
@@ -789,7 +832,8 @@
   ],
   "answer": 0,
   "solution": "All faces sum to 21. The visible faces sum to 9, so the hidden faces sum to 21 - 9 = 12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-04.png"
  },
  {
   "id": "SAR-DICE-MOD-05",
@@ -807,7 +851,8 @@
   ],
   "answer": 0,
   "solution": "All faces sum to 21. The visible faces sum to 7, so the hidden faces sum to 21 - 7 = 14.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-05.png"
  },
  {
   "id": "SAR-DICE-MOD-06",
@@ -825,7 +870,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 10, so the hidden faces sum to 21 - 10 = 11.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-06.png"
  },
  {
   "id": "SAR-DICE-MOD-07",
@@ -843,7 +889,8 @@
   ],
   "answer": 3,
   "solution": "All faces sum to 21. The visible faces sum to 9, so the hidden faces sum to 21 - 9 = 12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-07.png"
  },
  {
   "id": "SAR-DICE-MOD-08",
@@ -861,7 +908,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 14, so the hidden faces sum to 21 - 14 = 7.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-08.png"
  },
  {
   "id": "SAR-DICE-MOD-09",
@@ -879,7 +927,8 @@
   ],
   "answer": 3,
   "solution": "All faces sum to 21. The visible faces sum to 14, so the hidden faces sum to 21 - 14 = 7.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-09.png"
  },
  {
   "id": "SAR-DICE-MOD-10",
@@ -897,7 +946,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 9, so the hidden faces sum to 21 - 9 = 12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-10.png"
  },
  {
   "id": "SAR-DICE-MOD-11",
@@ -915,7 +965,8 @@
   ],
   "answer": 1,
   "solution": "All faces sum to 21. The visible faces sum to 15, so the hidden faces sum to 21 - 15 = 6.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-11.png"
  },
  {
   "id": "SAR-DICE-MOD-12",
@@ -933,7 +984,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 12, so the hidden faces sum to 21 - 12 = 9.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-12.png"
  },
  {
   "id": "SAR-DICE-MOD-13",
@@ -951,7 +1003,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 10, so the hidden faces sum to 21 - 10 = 11.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-13.png"
  },
  {
   "id": "SAR-DICE-MOD-14",
@@ -969,7 +1022,8 @@
   ],
   "answer": 0,
   "solution": "All faces sum to 21. The visible faces sum to 7, so the hidden faces sum to 21 - 7 = 14.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-14.png"
  },
  {
   "id": "SAR-DICE-MOD-15",
@@ -987,7 +1041,8 @@
   ],
   "answer": 3,
   "solution": "All faces sum to 21. The visible faces sum to 10, so the hidden faces sum to 21 - 10 = 11.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-15.png"
  },
  {
   "id": "SAR-DICE-MOD-16",
@@ -1005,7 +1060,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 11, so the hidden faces sum to 21 - 11 = 10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-16.png"
  },
  {
   "id": "SAR-DICE-MOD-17",
@@ -1023,7 +1079,8 @@
   ],
   "answer": 1,
   "solution": "All faces sum to 21. The visible faces sum to 11, so the hidden faces sum to 21 - 11 = 10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-17.png"
  },
  {
   "id": "SAR-DICE-MOD-18",
@@ -1041,7 +1098,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 10, so the hidden faces sum to 21 - 10 = 11.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-18.png"
  },
  {
   "id": "SAR-DICE-MOD-19",
@@ -1059,7 +1117,8 @@
   ],
   "answer": 2,
   "solution": "All faces sum to 21. The visible faces sum to 9, so the hidden faces sum to 21 - 9 = 12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-19.png"
  },
  {
   "id": "SAR-DICE-MOD-20",
@@ -1077,7 +1136,8 @@
   ],
   "answer": 0,
   "solution": "All faces sum to 21. The visible faces sum to 9, so the hidden faces sum to 21 - 9 = 12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-MOD-20.png"
  },
  {
   "id": "SAR-MIR-MOD-01",
@@ -1095,7 +1155,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 653. For a vertical reflection the image position is (720 - p) mod 720 = 67, which reads 1:07.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-01.png"
  },
  {
   "id": "SAR-MIR-MOD-02",
@@ -1113,7 +1174,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 565. For a vertical reflection the image position is (720 - p) mod 720 = 155, which reads 2:35.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-02.png"
  },
  {
   "id": "SAR-MIR-MOD-03",
@@ -1131,7 +1193,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 233. For a vertical reflection the image position is (720 - p) mod 720 = 487, which reads 8:07.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-03.png"
  },
  {
   "id": "SAR-MIR-MOD-04",
@@ -1149,7 +1212,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 285. For a vertical reflection the image position is (720 - p) mod 720 = 435, which reads 7:15.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-04.png"
  },
  {
   "id": "SAR-MIR-MOD-05",
@@ -1167,7 +1231,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 181. For a vertical reflection the image position is (720 - p) mod 720 = 539, which reads 8:59.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-05.png"
  },
  {
   "id": "SAR-MIR-MOD-06",
@@ -1185,7 +1250,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 330. For a vertical reflection the image position is (720 - p) mod 720 = 390, which reads 6:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-06.png"
  },
  {
   "id": "SAR-MIR-MOD-07",
@@ -1203,7 +1269,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 650. For a vertical reflection the image position is (720 - p) mod 720 = 70, which reads 1:10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-07.png"
  },
  {
   "id": "SAR-MIR-MOD-08",
@@ -1221,7 +1288,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 354. For a vertical reflection the image position is (720 - p) mod 720 = 366, which reads 6:06.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-08.png"
  },
  {
   "id": "SAR-MIR-MOD-09",
@@ -1239,7 +1307,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 173. For a vertical reflection the image position is (720 - p) mod 720 = 547, which reads 9:07.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-09.png"
  },
  {
   "id": "SAR-MIR-MOD-10",
@@ -1257,7 +1326,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 478. For a vertical reflection the image position is (720 - p) mod 720 = 242, which reads 4:02.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-10.png"
  },
  {
   "id": "SAR-MIR-MOD-11",
@@ -1275,7 +1345,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 140. For a vertical reflection the image position is (720 - p) mod 720 = 580, which reads 9:40.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-11.png"
  },
  {
   "id": "SAR-MIR-MOD-12",
@@ -1293,7 +1364,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 574. For a vertical reflection the image position is (720 - p) mod 720 = 146, which reads 2:26.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-12.png"
  },
  {
   "id": "SAR-MIR-MOD-13",
@@ -1311,7 +1383,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 707. For a vertical reflection the image position is (720 - p) mod 720 = 13, which reads 12:13.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-13.png"
  },
  {
   "id": "SAR-MIR-MOD-14",
@@ -1329,7 +1402,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 326. For a vertical reflection the image position is (720 - p) mod 720 = 394, which reads 6:34.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-14.png"
  },
  {
   "id": "SAR-MIR-MOD-15",
@@ -1347,7 +1421,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 30. For a vertical reflection the image position is (720 - p) mod 720 = 690, which reads 11:30.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-15.png"
  },
  {
   "id": "SAR-MIR-MOD-16",
@@ -1365,7 +1440,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 25. For a vertical reflection the image position is (720 - p) mod 720 = 695, which reads 11:35.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-16.png"
  },
  {
   "id": "SAR-MIR-MOD-17",
@@ -1383,7 +1459,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 358. For a vertical reflection the image position is (720 - p) mod 720 = 362, which reads 6:02.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-17.png"
  },
  {
   "id": "SAR-MIR-MOD-18",
@@ -1401,7 +1478,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 294. For a vertical reflection the image position is (720 - p) mod 720 = 426, which reads 7:06.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-18.png"
  },
  {
   "id": "SAR-MIR-MOD-19",
@@ -1419,7 +1497,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 552. For a vertical reflection the image position is (720 - p) mod 720 = 168, which reads 2:48.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-19.png"
  },
  {
   "id": "SAR-MIR-MOD-20",
@@ -1437,7 +1516,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 350. For a vertical reflection the image position is (720 - p) mod 720 = 370, which reads 6:10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-20.png"
  },
  {
   "id": "SAR-DICE-DIF-01",
@@ -1455,7 +1535,8 @@
   ],
   "answer": 2,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 5; hidden sum 42 - 5 = 37.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-01.png"
  },
  {
   "id": "SAR-DICE-DIF-02",
@@ -1473,7 +1554,8 @@
   ],
   "answer": 2,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 14; hidden sum 63 - 14 = 49.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-02.png"
  },
  {
   "id": "SAR-DICE-DIF-03",
@@ -1491,7 +1573,8 @@
   ],
   "answer": 1,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 4; hidden sum 42 - 4 = 38.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-03.png"
  },
  {
   "id": "SAR-DICE-DIF-04",
@@ -1509,7 +1592,8 @@
   ],
   "answer": 3,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 14; hidden sum 63 - 14 = 49.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-04.png"
  },
  {
   "id": "SAR-DICE-DIF-05",
@@ -1527,7 +1611,8 @@
   ],
   "answer": 0,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 5; hidden sum 63 - 5 = 58.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-05.png"
  },
  {
   "id": "SAR-DICE-DIF-06",
@@ -1545,7 +1630,8 @@
   ],
   "answer": 0,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 10; hidden sum 63 - 10 = 53.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-06.png"
  },
  {
   "id": "SAR-DICE-DIF-07",
@@ -1563,7 +1649,8 @@
   ],
   "answer": 3,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 11; hidden sum 42 - 11 = 31.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-07.png"
  },
  {
   "id": "SAR-DICE-DIF-08",
@@ -1581,7 +1668,8 @@
   ],
   "answer": 2,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 9; hidden sum 63 - 9 = 54.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-08.png"
  },
  {
   "id": "SAR-DICE-DIF-09",
@@ -1599,7 +1687,8 @@
   ],
   "answer": 2,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 10; hidden sum 42 - 10 = 32.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-09.png"
  },
  {
   "id": "SAR-DICE-DIF-10",
@@ -1617,7 +1706,8 @@
   ],
   "answer": 0,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 12; hidden sum 63 - 12 = 51.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-10.png"
  },
  {
   "id": "SAR-DICE-DIF-11",
@@ -1635,7 +1725,8 @@
   ],
   "answer": 3,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 6; hidden sum 42 - 6 = 36.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-11.png"
  },
  {
   "id": "SAR-DICE-DIF-12",
@@ -1653,7 +1744,8 @@
   ],
   "answer": 0,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 13; hidden sum 63 - 13 = 50.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-12.png"
  },
  {
   "id": "SAR-DICE-DIF-13",
@@ -1671,7 +1763,8 @@
   ],
   "answer": 0,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 7; hidden sum 42 - 7 = 35.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-13.png"
  },
  {
   "id": "SAR-DICE-DIF-14",
@@ -1689,7 +1782,8 @@
   ],
   "answer": 1,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 10; hidden sum 42 - 10 = 32.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-14.png"
  },
  {
   "id": "SAR-DICE-DIF-15",
@@ -1707,7 +1801,8 @@
   ],
   "answer": 2,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 12; hidden sum 63 - 12 = 51.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-15.png"
  },
  {
   "id": "SAR-DICE-DIF-16",
@@ -1725,7 +1820,8 @@
   ],
   "answer": 3,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 10; hidden sum 63 - 10 = 53.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-16.png"
  },
  {
   "id": "SAR-DICE-DIF-17",
@@ -1743,7 +1839,8 @@
   ],
   "answer": 1,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 13; hidden sum 63 - 13 = 50.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-17.png"
  },
  {
   "id": "SAR-DICE-DIF-18",
@@ -1761,7 +1858,8 @@
   ],
   "answer": 2,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 8; hidden sum 63 - 8 = 55.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-18.png"
  },
  {
   "id": "SAR-DICE-DIF-19",
@@ -1779,7 +1877,8 @@
   ],
   "answer": 3,
   "solution": "The 2 dice have 42 dots in total on all faces. Visible sum 6; hidden sum 42 - 6 = 36.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-19.png"
  },
  {
   "id": "SAR-DICE-DIF-20",
@@ -1797,7 +1896,8 @@
   ],
   "answer": 2,
   "solution": "The 3 dice have 63 dots in total on all faces. Visible sum 11; hidden sum 63 - 11 = 52.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-DICE-DIF-20.png"
  },
  {
   "id": "SAR-MIR-DIF-01",
@@ -1815,7 +1915,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 646. For a horizontal reflection the image position is (360 - p) mod 720 = 434, which reads 7:14.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-01.png"
  },
  {
   "id": "SAR-MIR-DIF-02",
@@ -1833,7 +1934,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 137. For a vertical reflection the image position is (720 - p) mod 720 = 583, which reads 9:43.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-02.png"
  },
  {
   "id": "SAR-MIR-DIF-03",
@@ -1851,7 +1953,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 224. For a horizontal reflection the image position is (360 - p) mod 720 = 136, which reads 2:16.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-03.png"
  },
  {
   "id": "SAR-MIR-DIF-04",
@@ -1869,7 +1972,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 133. For a vertical reflection the image position is (720 - p) mod 720 = 587, which reads 9:47.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-04.png"
  },
  {
   "id": "SAR-MIR-DIF-05",
@@ -1887,7 +1991,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 544. For a horizontal reflection the image position is (360 - p) mod 720 = 536, which reads 8:56.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-05.png"
  },
  {
   "id": "SAR-MIR-DIF-06",
@@ -1905,7 +2010,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 349. For a horizontal reflection the image position is (360 - p) mod 720 = 11, which reads 12:11.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-06.png"
  },
  {
   "id": "SAR-MIR-DIF-07",
@@ -1923,7 +2029,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 281. For a vertical reflection the image position is (720 - p) mod 720 = 439, which reads 7:19.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-07.png"
  },
  {
   "id": "SAR-MIR-DIF-08",
@@ -1941,7 +2048,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 449. For a horizontal reflection the image position is (360 - p) mod 720 = 631, which reads 10:31.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-08.png"
  },
  {
   "id": "SAR-MIR-DIF-09",
@@ -1959,7 +2067,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 408. For a vertical reflection the image position is (720 - p) mod 720 = 312, which reads 5:12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-09.png"
  },
  {
   "id": "SAR-MIR-DIF-10",
@@ -1977,7 +2086,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 500. For a horizontal reflection the image position is (360 - p) mod 720 = 580, which reads 9:40.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-10.png"
  },
  {
   "id": "SAR-MIR-DIF-11",
@@ -1995,7 +2105,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 20. For a vertical reflection the image position is (720 - p) mod 720 = 700, which reads 11:40.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-11.png"
  },
  {
   "id": "SAR-MIR-DIF-12",
@@ -2013,7 +2124,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 125. For a vertical reflection the image position is (720 - p) mod 720 = 595, which reads 9:55.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-12.png"
  },
  {
   "id": "SAR-MIR-DIF-13",
@@ -2031,7 +2143,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 459. For a vertical reflection the image position is (720 - p) mod 720 = 261, which reads 4:21.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-13.png"
  },
  {
   "id": "SAR-MIR-DIF-14",
@@ -2049,7 +2162,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 587. For a horizontal reflection the image position is (360 - p) mod 720 = 493, which reads 8:13.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-14.png"
  },
  {
   "id": "SAR-MIR-DIF-15",
@@ -2067,7 +2181,8 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 168. For a vertical reflection the image position is (720 - p) mod 720 = 552, which reads 9:12.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-15.png"
  },
  {
   "id": "SAR-MIR-DIF-16",
@@ -2085,7 +2200,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 27. For a horizontal reflection the image position is (360 - p) mod 720 = 333, which reads 5:33.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-16.png"
  },
  {
   "id": "SAR-MIR-DIF-17",
@@ -2103,7 +2219,8 @@
   ],
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 693. For a horizontal reflection the image position is (360 - p) mod 720 = 387, which reads 6:27.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-17.png"
  },
  {
   "id": "SAR-MIR-DIF-18",
@@ -2121,7 +2238,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 290. For a vertical reflection the image position is (720 - p) mod 720 = 430, which reads 7:10.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-18.png"
  },
  {
   "id": "SAR-MIR-DIF-19",
@@ -2139,7 +2257,8 @@
   ],
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 231. For a horizontal reflection the image position is (360 - p) mod 720 = 129, which reads 2:09.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-19.png"
  },
  {
   "id": "SAR-MIR-DIF-20",
@@ -2157,7 +2276,8 @@
   ],
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 697. For a vertical reflection the image position is (720 - p) mod 720 = 23, which reads 12:23.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-20.png"
  },
  {
   "id": "SAR-PAP-EAS-01",
@@ -2372,7 +2492,8 @@
   ],
   "answer": 1,
   "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 1 hole(s) in every layer, so 1 x 8 = 8 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-EAS-12.png"
  },
  {
   "id": "SAR-PAP-EAS-13",
@@ -2390,7 +2511,8 @@
   ],
   "answer": 0,
   "solution": "Each fold doubles the layers: 1 fold(s) give 2 layers. Each punch makes 1 hole(s) in every layer, so 1 x 2 = 2 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-EAS-13.png"
  },
  {
   "id": "SAR-PAP-EAS-14",
@@ -2408,7 +2530,8 @@
   ],
   "answer": 3,
   "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 2 hole(s) in every layer, so 2 x 8 = 16 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-EAS-14.png"
  },
  {
   "id": "SAR-PAP-EAS-15",
@@ -2426,7 +2549,8 @@
   ],
   "answer": 2,
   "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 2 hole(s) in every layer, so 2 x 4 = 8 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-EAS-15.png"
  },
  {
   "id": "SAR-PAP-EAS-16",
@@ -2478,7 +2602,8 @@
   ],
   "answer": 0,
   "solution": "Each fold doubles the layers: 1 fold(s) give 2 layers. Each punch makes 2 hole(s) in every layer, so 2 x 2 = 4 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-EAS-18.png"
  },
  {
   "id": "SAR-PAP-EAS-19",
@@ -2514,7 +2639,8 @@
   ],
   "answer": 2,
   "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 1 hole(s) in every layer, so 1 x 4 = 4 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-EAS-20.png"
  },
  {
   "id": "SAR-PAP-MOD-01",
@@ -2568,7 +2694,8 @@
   ],
   "answer": 1,
   "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 2 hole(s) in every layer, so 2 x 4 = 8 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-03.png"
  },
  {
   "id": "SAR-PAP-MOD-04",
@@ -2586,7 +2713,8 @@
   ],
   "answer": 2,
   "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 4 hole(s) in every layer, so 4 x 4 = 16 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-04.png"
  },
  {
   "id": "SAR-PAP-MOD-05",
@@ -2622,7 +2750,8 @@
   ],
   "answer": 3,
   "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 1 hole(s) in every layer, so 1 x 16 = 16 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-06.png"
  },
  {
   "id": "SAR-PAP-MOD-07",
@@ -2640,7 +2769,8 @@
   ],
   "answer": 1,
   "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 1 hole(s) in every layer, so 1 x 8 = 8 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-07.png"
  },
  {
   "id": "SAR-PAP-MOD-08",
@@ -2730,7 +2860,8 @@
   ],
   "answer": 1,
   "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 3 hole(s) in every layer, so 3 x 4 = 12 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-12.png"
  },
  {
   "id": "SAR-PAP-MOD-13",
@@ -2766,7 +2897,8 @@
   ],
   "answer": 2,
   "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 3 hole(s) in every layer, so 3 x 16 = 48 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-14.png"
  },
  {
   "id": "SAR-PAP-MOD-15",
@@ -2820,7 +2952,8 @@
   ],
   "answer": 3,
   "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 2 hole(s) in every layer, so 2 x 16 = 32 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-17.png"
  },
  {
   "id": "SAR-PAP-MOD-18",
@@ -2874,7 +3007,8 @@
   ],
   "answer": 3,
   "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 4 hole(s) in every layer, so 4 x 8 = 32 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-MOD-20.png"
  },
  {
   "id": "SAR-PAP-DIF-01",
@@ -3018,7 +3152,8 @@
   ],
   "answer": 3,
   "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 2 hole(s) in every layer, so 2 x 16 = 32 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-08.png"
  },
  {
   "id": "SAR-PAP-DIF-09",
@@ -3054,7 +3189,8 @@
   ],
   "answer": 2,
   "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 5 hole(s) in every layer, so 5 x 16 = 80 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-10.png"
  },
  {
   "id": "SAR-PAP-DIF-11",
@@ -3108,7 +3244,8 @@
   ],
   "answer": 0,
   "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 4 hole(s) in every layer, so 4 x 16 = 64 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-13.png"
  },
  {
   "id": "SAR-PAP-DIF-14",
@@ -3126,7 +3263,8 @@
   ],
   "answer": 2,
   "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 4 hole(s) in every layer, so 4 x 8 = 32 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-14.png"
  },
  {
   "id": "SAR-PAP-DIF-15",
@@ -3180,7 +3318,8 @@
   ],
   "answer": 0,
   "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 2 hole(s) in every layer, so 2 x 8 = 16 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-17.png"
  },
  {
   "id": "SAR-PAP-DIF-18",
@@ -3198,7 +3337,8 @@
   ],
   "answer": 3,
   "solution": "Each fold doubles the layers: 6 fold(s) give 64 layers. Each punch makes 6 hole(s) in every layer, so 6 x 64 = 384 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-18.png"
  },
  {
   "id": "SAR-PAP-DIF-19",
@@ -3216,7 +3356,8 @@
   ],
   "answer": 1,
   "solution": "Each fold doubles the layers: 6 fold(s) give 64 layers. Each punch makes 3 hole(s) in every layer, so 3 x 64 = 192 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
+  "source": "Self-made, text-only abstract reasoning practice",
+  "image": "/questions/self-made-ar/SAR-PAP-DIF-19.png"
  },
  {
   "id": "SAR-PAP-DIF-20",
