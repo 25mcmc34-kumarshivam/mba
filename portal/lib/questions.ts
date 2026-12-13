@@ -1,5 +1,6 @@
 import type { Filter, Document } from "mongodb";
 import { getDb } from "@/lib/db";
+import type { Exam } from "@/lib/exam";
 
 export const DIFFICULTIES = ["easy", "moderate", "difficult"] as const;
 export type Difficulty = (typeof DIFFICULTIES)[number];
@@ -32,6 +33,7 @@ export type Filters = {
   sets?: string[];
   topics?: string[];
   difficulties?: Difficulty[];
+  exam?: Exam | null;
 };
 
 export function buildQuestionFilter(f: Filters): Filter<Document> {
@@ -43,6 +45,9 @@ export function buildQuestionFilter(f: Filters): Filter<Document> {
   if (f.sets?.length) q.set = { $in: f.sets };
   if (f.topics?.length) q.topic = { $in: f.topics };
   if (f.difficulties?.length) q.difficulty = { $in: f.difficulties };
+  // CET questions have no exam field (or exam "CET"); "BOTH" rows (Speed Maths) appear in both exams.
+  if (f.exam === "CMAT") q.exam = { $in: ["CMAT", "BOTH"] };
+  if (f.exam === "CET") q.exam = { $nin: ["CMAT"] };
   return q;
 }
 

@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
+import { currentExam } from "@/lib/exam";
+import { buildQuestionFilter } from "@/lib/questions";
 
 // Question bank counts. rows = one entry per (subject, source, year, slot, set, topic, level) with its count.
 // Missing year or slot comes back as "" so the screens can filter on every level.
@@ -9,10 +11,12 @@ export async function GET() {
   if (!session) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
 
   const db = await getDb();
+  const exam = await currentExam();
   type Key = { subject: string; origin: string; year: number | null; slot: number | null; set: string; topic: string; difficulty: string };
   const groups = await db
     .collection("questions")
     .aggregate<{ _id: Key; count: number }>([
+      { $match: buildQuestionFilter({ exam }) },
       {
         $group: {
           _id: {

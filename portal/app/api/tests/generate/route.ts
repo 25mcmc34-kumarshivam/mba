@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 import { DIFFICULTIES, findQuestions, shuffle, type Difficulty } from "@/lib/questions";
+import { currentExam } from "@/lib/exam";
 
 // Creates a new test every time (unlimited tests). Body:
 // { topics: string[], difficulties: Difficulty[], count: number, mode: "practice" | "timed",
@@ -26,7 +27,8 @@ export async function POST(req: Request) {
   const years = pick("years");
   const slots = pick("slots");
 
-  const pool = await findQuestions({ topics, difficulties, sets, subjects, origins, years, slots });
+  const exam = await currentExam();
+  const pool = await findQuestions({ topics, difficulties, sets, subjects, origins, years, slots, exam });
   if (pool.length === 0) {
     return NextResponse.json({ error: "No questions match these filters yet." }, { status: 400 });
   }

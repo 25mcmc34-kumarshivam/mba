@@ -15,7 +15,8 @@
       "36"
     ],
     "answer": 1,
-    "solution": "10% of 400 = 400 x 10 / 100 = 40."
+    "solution": "10% of 400 = 400 x 10 / 100 = 40.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-02",
@@ -33,7 +34,8 @@
       "842"
     ],
     "answer": 0,
-    "solution": "480 x (100 + 75)/100 = 480 + 360 = 840."
+    "solution": "480 x (100 + 75)/100 = 480 + 360 = 840.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-03",
@@ -51,7 +53,8 @@
       "204"
     ],
     "answer": 2,
-    "solution": "30% of 720 = 720 x 30 / 100 = 216."
+    "solution": "30% of 720 = 720 x 30 / 100 = 216.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-04",
@@ -69,7 +72,8 @@
       "529"
     ],
     "answer": 0,
-    "solution": "360 x (100 + 50)/100 = 360 + 180 = 540."
+    "solution": "360 x (100 + 50)/100 = 360 + 180 = 540.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-05",
@@ -87,7 +91,8 @@
       "30"
     ],
     "answer": 3,
-    "solution": "35% of 120 = 120 x 35 / 100 = 42."
+    "solution": "35% of 120 = 120 x 35 / 100 = 42.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-06",
@@ -105,7 +110,8 @@
       "295"
     ],
     "answer": 1,
-    "solution": "200 x (100 + 45)/100 = 200 + 90 = 290."
+    "solution": "200 x (100 + 45)/100 = 200 + 90 = 290.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-07",
@@ -123,7 +129,8 @@
       "143"
     ],
     "answer": 1,
-    "solution": "20% of 720 = 720 x 20 / 100 = 144."
+    "solution": "20% of 720 = 720 x 20 / 100 = 144.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-08",
@@ -141,7 +148,8 @@
       "282"
     ],
     "answer": 3,
-    "solution": "200 x (100 + 40)/100 = 200 + 80 = 280."
+    "solution": "200 x (100 + 40)/100 = 200 + 80 = 280.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-09",
@@ -159,7 +167,8 @@
       "90"
     ],
     "answer": 4,
-    "solution": "30% of 300 = 300 x 30 / 100 = 90."
+    "solution": "30% of 300 = 300 x 30 / 100 = 90.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-10",
@@ -177,7 +186,8 @@
       "46"
     ],
     "answer": 4,
-    "solution": "40 x (100 + 15)/100 = 40 + 6 = 46."
+    "solution": "40 x (100 + 15)/100 = 40 + 6 = 46.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-11",
@@ -195,7 +205,8 @@
       "124"
     ],
     "answer": 3,
-    "solution": "45% of 300 = 300 x 45 / 100 = 135."
+    "solution": "45% of 300 = 300 x 45 / 100 = 135.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-12",
@@ -213,7 +224,8 @@
       "390"
     ],
     "answer": 4,
-    "solution": "300 x (100 + 30)/100 = 300 + 90 = 390."
+    "solution": "300 x (100 + 30)/100 = 300 + 90 = 390.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-13",
@@ -231,7 +243,8 @@
       "36"
     ],
     "answer": 4,
-    "solution": "30% of 120 = 120 x 30 / 100 = 36."
+    "solution": "30% of 120 = 120 x 30 / 100 = 36.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-14",
@@ -249,7 +262,8 @@
       "194"
     ],
     "answer": 3,
-    "solution": "120 x (100 + 60)/100 = 120 + 72 = 192."
+    "solution": "120 x (100 + 60)/100 = 120 + 72 = 192.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-15",
@@ -267,7 +281,8 @@
       "400"
     ],
     "answer": 4,
-    "solution": "50% of 800 = 800 x 50 / 100 = 400."
+    "solution": "50% of 800 = 800 x 50 / 100 = 400.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-16",
@@ -285,7 +300,8 @@
       "42"
     ],
     "answer": 4,
-    "solution": "40 x (100 + 5)/100 = 40 + 2 = 42."
+    "solution": "40 x (100 + 5)/100 = 40 + 2 = 42.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-17",
@@ -303,7 +319,8 @@
       "14"
     ],
     "answer": 0,
-    "solution": "15% of 160 = 160 x 15 / 100 = 24."
+    "solution": "15% of 160 = 160 x 15 / 100 = 24.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-18",
@@ -321,7 +338,8 @@
       "107"
     ],
     "answer": 3,
-    "solution": "60 x (100 + 45)/100 = 60 + 27 = 87."
+    "solution": "60 x (100 + 45)/100 = 60 + 27 = 87.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-19",
@@ -339,7 +357,8 @@
       "35"
     ],
     "answer": 3,
-    "solution": "30% of 200 = 200 x 30 / 100 = 60."
+    "solution": "30% of 200 = 200 x 30 / 100 = 60.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-20",
@@ -357,7 +376,8 @@
       "348"
     ],
     "answer": 4,
-    "solution": "240 x (100 + 45)/100 = 240 + 108 = 348."
+    "solution": "240 x (100 + 45)/100 = 240 + 108 = 348.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-21",
@@ -375,7 +395,8 @@
       "40"
     ],
     "answer": 2,
-    "solution": "75% of 80 = 80 x 75 / 100 = 60."
+    "solution": "75% of 80 = 80 x 75 / 100 = 60.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-22",
@@ -393,7 +414,8 @@
       "1296"
     ],
     "answer": 4,
-    "solution": "960 x (100 + 35)/100 = 960 + 336 = 1296."
+    "solution": "960 x (100 + 35)/100 = 960 + 336 = 1296.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-23",
@@ -411,7 +433,8 @@
       "7"
     ],
     "answer": 0,
-    "solution": "30% of 40 = 40 x 30 / 100 = 12."
+    "solution": "30% of 40 = 40 x 30 / 100 = 12.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-24",
@@ -429,7 +452,8 @@
       "438"
     ],
     "answer": 1,
-    "solution": "400 x (100 + 12)/100 = 400 + 48 = 448."
+    "solution": "400 x (100 + 12)/100 = 400 + 48 = 448.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-25",
@@ -447,7 +471,8 @@
       "65"
     ],
     "answer": 1,
-    "solution": "10% of 150 = 150 x 10 / 100 = 15."
+    "solution": "10% of 150 = 150 x 10 / 100 = 15.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-26",
@@ -465,7 +490,8 @@
       "997"
     ],
     "answer": 0,
-    "solution": "720 x (100 + 40)/100 = 720 + 288 = 1008."
+    "solution": "720 x (100 + 40)/100 = 720 + 288 = 1008.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-27",
@@ -483,7 +509,8 @@
       "27"
     ],
     "answer": 4,
-    "solution": "45% of 60 = 60 x 45 / 100 = 27."
+    "solution": "45% of 60 = 60 x 45 / 100 = 27.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-28",
@@ -501,7 +528,8 @@
       "180"
     ],
     "answer": 4,
-    "solution": "120 x (100 + 50)/100 = 120 + 60 = 180."
+    "solution": "120 x (100 + 50)/100 = 120 + 60 = 180.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-29",
@@ -519,7 +547,8 @@
       "80"
     ],
     "answer": 3,
-    "solution": "60% of 150 = 150 x 60 / 100 = 90."
+    "solution": "60% of 150 = 150 x 60 / 100 = 90.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-30",
@@ -537,7 +566,8 @@
       "238"
     ],
     "answer": 3,
-    "solution": "240 x (100 + 20)/100 = 240 + 48 = 288."
+    "solution": "240 x (100 + 20)/100 = 240 + 48 = 288.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-31",
@@ -555,7 +585,8 @@
       "260"
     ],
     "answer": 1,
-    "solution": "50% of 500 = 500 x 50 / 100 = 250."
+    "solution": "50% of 500 = 500 x 50 / 100 = 250.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-32",
@@ -573,7 +604,8 @@
       "113"
     ],
     "answer": 0,
-    "solution": "80 x (100 + 10)/100 = 80 + 8 = 88."
+    "solution": "80 x (100 + 10)/100 = 80 + 8 = 88.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-33",
@@ -591,7 +623,8 @@
       "94"
     ],
     "answer": 1,
-    "solution": "40% of 240 = 240 x 40 / 100 = 96."
+    "solution": "40% of 240 = 240 x 40 / 100 = 96.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-34",
@@ -609,7 +642,8 @@
       "1268"
     ],
     "answer": 2,
-    "solution": "960 x (100 + 30)/100 = 960 + 288 = 1248."
+    "solution": "960 x (100 + 30)/100 = 960 + 288 = 1248.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-35",
@@ -627,7 +661,8 @@
       "130"
     ],
     "answer": 0,
-    "solution": "25% of 600 = 600 x 25 / 100 = 150."
+    "solution": "25% of 600 = 600 x 25 / 100 = 150.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-36",
@@ -645,7 +680,8 @@
       "1316"
     ],
     "answer": 2,
-    "solution": "720 x (100 + 80)/100 = 720 + 576 = 1296."
+    "solution": "720 x (100 + 80)/100 = 720 + 576 = 1296.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-37",
@@ -663,7 +699,8 @@
       "32"
     ],
     "answer": 4,
-    "solution": "20% of 160 = 160 x 20 / 100 = 32."
+    "solution": "20% of 160 = 160 x 20 / 100 = 32.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-38",
@@ -681,7 +718,8 @@
       "378"
     ],
     "answer": 4,
-    "solution": "360 x (100 + 5)/100 = 360 + 18 = 378."
+    "solution": "360 x (100 + 5)/100 = 360 + 18 = 378.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-39",
@@ -699,7 +737,8 @@
       "23"
     ],
     "answer": 2,
-    "solution": "35% of 80 = 80 x 35 / 100 = 28."
+    "solution": "35% of 80 = 80 x 35 / 100 = 28.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PCT-40",
@@ -717,7 +756,8 @@
       "103"
     ],
     "answer": 3,
-    "solution": "80 x (100 + 35)/100 = 80 + 28 = 108."
+    "solution": "80 x (100 + 35)/100 = 80 + 28 = 108.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-01",
@@ -735,7 +775,8 @@
       "1854"
     ],
     "answer": 2,
-    "solution": "43^2 = 1849. Split as (40 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "43^2 = 1849. Split as (40 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-02",
@@ -753,7 +794,8 @@
       "461"
     ],
     "answer": 2,
-    "solution": "21^2 = 441. Split as (20 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "21^2 = 441. Split as (20 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-03",
@@ -771,7 +813,8 @@
       "941"
     ],
     "answer": 0,
-    "solution": "31^2 = 961. Split as (30 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "31^2 = 961. Split as (30 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-04",
@@ -789,7 +832,8 @@
       "260"
     ],
     "answer": 1,
-    "solution": "17^2 = 289. Split as (10 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "17^2 = 289. Split as (10 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-05",
@@ -807,7 +851,8 @@
       "1445"
     ],
     "answer": 2,
-    "solution": "38^2 = 1444. Split as (30 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "38^2 = 1444. Split as (30 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-06",
@@ -825,7 +870,8 @@
       "146"
     ],
     "answer": 2,
-    "solution": "11^2 = 121. Split as (10 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "11^2 = 121. Split as (10 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-07",
@@ -843,7 +889,8 @@
       "1146"
     ],
     "answer": 1,
-    "solution": "34^2 = 1156. Split as (30 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "34^2 = 1156. Split as (30 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-08",
@@ -861,7 +908,8 @@
       "526"
     ],
     "answer": 0,
-    "solution": "23^2 = 529. Split as (20 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "23^2 = 529. Split as (20 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-09",
@@ -879,7 +927,8 @@
       "1088"
     ],
     "answer": 1,
-    "solution": "33^2 = 1089. Split as (30 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "33^2 = 1089. Split as (30 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-10",
@@ -897,7 +946,8 @@
       "1372"
     ],
     "answer": 2,
-    "solution": "37^2 = 1369. Split as (30 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "37^2 = 1369. Split as (30 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-11",
@@ -915,7 +965,8 @@
       "576"
     ],
     "answer": 4,
-    "solution": "24^2 = 576. Split as (20 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "24^2 = 576. Split as (20 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-12",
@@ -933,7 +984,8 @@
       "1521"
     ],
     "answer": 4,
-    "solution": "39^2 = 1521. Split as (30 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "39^2 = 1521. Split as (30 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-13",
@@ -951,7 +1003,8 @@
       "754"
     ],
     "answer": 2,
-    "solution": "27^2 = 729. Split as (20 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "27^2 = 729. Split as (20 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-14",
@@ -969,7 +1022,8 @@
       "225"
     ],
     "answer": 4,
-    "solution": "15^2 = 225. Split as (10 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "15^2 = 225. Split as (10 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-15",
@@ -987,7 +1041,8 @@
       "216"
     ],
     "answer": 0,
-    "solution": "14^2 = 196. Split as (10 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "14^2 = 196. Split as (10 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-16",
@@ -1005,7 +1060,8 @@
       "1603"
     ],
     "answer": 1,
-    "solution": "40^2 = 1600. Split as (40 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "40^2 = 1600. Split as (40 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-17",
@@ -1023,7 +1079,8 @@
       "361"
     ],
     "answer": 4,
-    "solution": "19^2 = 361. Split as (10 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "19^2 = 361. Split as (10 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-18",
@@ -1041,7 +1098,8 @@
       "627"
     ],
     "answer": 2,
-    "solution": "25^2 = 625. Split as (20 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "25^2 = 625. Split as (20 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-19",
@@ -1059,7 +1117,8 @@
       "841"
     ],
     "answer": 4,
-    "solution": "29^2 = 841. Split as (20 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "29^2 = 841. Split as (20 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-20",
@@ -1077,7 +1136,8 @@
       "1004"
     ],
     "answer": 3,
-    "solution": "32^2 = 1024. Split as (30 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "32^2 = 1024. Split as (30 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-21",
@@ -1095,7 +1155,8 @@
       "312"
     ],
     "answer": 2,
-    "solution": "18^2 = 324. Split as (10 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "18^2 = 324. Split as (10 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-22",
@@ -1113,7 +1174,8 @@
       "276"
     ],
     "answer": 3,
-    "solution": "16^2 = 256. Split as (10 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "16^2 = 256. Split as (10 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-23",
@@ -1131,7 +1193,8 @@
       "169"
     ],
     "answer": 4,
-    "solution": "13^2 = 169. Split as (10 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "13^2 = 169. Split as (10 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-24",
@@ -1149,7 +1212,8 @@
       "862"
     ],
     "answer": 1,
-    "solution": "28^2 = 784. Split as (20 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "28^2 = 784. Split as (20 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-25",
@@ -1167,7 +1231,8 @@
       "141"
     ],
     "answer": 1,
-    "solution": "12^2 = 144. Split as (10 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "12^2 = 144. Split as (10 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-26",
@@ -1185,7 +1250,8 @@
       "900"
     ],
     "answer": 4,
-    "solution": "30^2 = 900. Split as (30 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "30^2 = 900. Split as (30 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-27",
@@ -1203,7 +1269,8 @@
       "1214"
     ],
     "answer": 0,
-    "solution": "35^2 = 1225. Split as (30 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "35^2 = 1225. Split as (30 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-28",
@@ -1221,7 +1288,8 @@
       "486"
     ],
     "answer": 0,
-    "solution": "22^2 = 484. Split as (20 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "22^2 = 484. Split as (20 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-29",
@@ -1239,7 +1307,8 @@
       "5776"
     ],
     "answer": 4,
-    "solution": "76^2 = 5776. Split as (70 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "76^2 = 5776. Split as (70 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-30",
@@ -1257,7 +1326,8 @@
       "2859"
     ],
     "answer": 2,
-    "solution": "53^2 = 2809. Split as (50 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "53^2 = 2809. Split as (50 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-31",
@@ -1275,7 +1345,8 @@
       "3136"
     ],
     "answer": 4,
-    "solution": "56^2 = 3136. Split as (50 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "56^2 = 3136. Split as (50 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-32",
@@ -1293,7 +1364,8 @@
       "3603"
     ],
     "answer": 2,
-    "solution": "60^2 = 3600. Split as (60 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "60^2 = 3600. Split as (60 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-33",
@@ -1311,7 +1383,8 @@
       "6865"
     ],
     "answer": 3,
-    "solution": "79^2 = 6241. Split as (70 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "79^2 = 6241. Split as (70 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-34",
@@ -1329,7 +1402,8 @@
       "3364"
     ],
     "answer": 4,
-    "solution": "58^2 = 3364. Split as (50 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "58^2 = 3364. Split as (50 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-35",
@@ -1347,7 +1421,8 @@
       "5760"
     ],
     "answer": 0,
-    "solution": "80^2 = 6400. Split as (80 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "80^2 = 6400. Split as (80 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-36",
@@ -1365,7 +1440,8 @@
       "2913"
     ],
     "answer": 2,
-    "solution": "54^2 = 2916. Split as (50 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "54^2 = 2916. Split as (50 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-37",
@@ -1383,7 +1459,8 @@
       "3461"
     ],
     "answer": 1,
-    "solution": "59^2 = 3481. Split as (50 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "59^2 = 3481. Split as (50 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-38",
@@ -1401,7 +1478,8 @@
       "3958"
     ],
     "answer": 1,
-    "solution": "63^2 = 3969. Split as (60 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "63^2 = 3969. Split as (60 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-39",
@@ -1419,7 +1497,8 @@
       "2117"
     ],
     "answer": 3,
-    "solution": "46^2 = 2116. Split as (40 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "46^2 = 2116. Split as (40 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQ-40",
@@ -1437,7 +1516,8 @@
       "9789"
     ],
     "answer": 2,
-    "solution": "99^2 = 9801. Split as (90 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+    "solution": "99^2 = 9801. Split as (90 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-01",
@@ -1455,7 +1535,8 @@
       "26"
     ],
     "answer": 3,
-    "solution": "729 = 27 x 27, so the square root is 27."
+    "solution": "729 = 27 x 27, so the square root is 27.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-02",
@@ -1473,7 +1554,8 @@
       "37"
     ],
     "answer": 0,
-    "solution": "1296 = 36 x 36, so the square root is 36."
+    "solution": "1296 = 36 x 36, so the square root is 36.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-03",
@@ -1491,7 +1573,8 @@
       "8"
     ],
     "answer": 0,
-    "solution": "169 = 13 x 13, so the square root is 13."
+    "solution": "169 = 13 x 13, so the square root is 13.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-04",
@@ -1509,7 +1592,8 @@
       "41"
     ],
     "answer": 3,
-    "solution": "1600 = 40 x 40, so the square root is 40."
+    "solution": "1600 = 40 x 40, so the square root is 40.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-05",
@@ -1527,7 +1611,8 @@
       "41"
     ],
     "answer": 1,
-    "solution": "256 = 16 x 16, so the square root is 16."
+    "solution": "256 = 16 x 16, so the square root is 16.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-06",
@@ -1545,7 +1630,8 @@
       "22"
     ],
     "answer": 2,
-    "solution": "1089 = 33 x 33, so the square root is 33."
+    "solution": "1089 = 33 x 33, so the square root is 33.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-07",
@@ -1563,7 +1649,8 @@
       "50"
     ],
     "answer": 0,
-    "solution": "625 = 25 x 25, so the square root is 25."
+    "solution": "625 = 25 x 25, so the square root is 25.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-08",
@@ -1581,7 +1668,8 @@
       "32"
     ],
     "answer": 4,
-    "solution": "1024 = 32 x 32, so the square root is 32."
+    "solution": "1024 = 32 x 32, so the square root is 32.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-09",
@@ -1599,7 +1687,8 @@
       "36"
     ],
     "answer": 2,
-    "solution": "961 = 31 x 31, so the square root is 31."
+    "solution": "961 = 31 x 31, so the square root is 31.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-10",
@@ -1617,7 +1706,8 @@
       "12"
     ],
     "answer": 2,
-    "solution": "196 = 14 x 14, so the square root is 14."
+    "solution": "196 = 14 x 14, so the square root is 14.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-11",
@@ -1635,7 +1725,8 @@
       "17"
     ],
     "answer": 0,
-    "solution": "361 = 19 x 19, so the square root is 19."
+    "solution": "361 = 19 x 19, so the square root is 19.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-12",
@@ -1653,7 +1744,8 @@
       "32"
     ],
     "answer": 1,
-    "solution": "484 = 22 x 22, so the square root is 22."
+    "solution": "484 = 22 x 22, so the square root is 22.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-13",
@@ -1671,7 +1763,8 @@
       "20"
     ],
     "answer": 4,
-    "solution": "400 = 20 x 20, so the square root is 20."
+    "solution": "400 = 20 x 20, so the square root is 20.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-14",
@@ -1689,7 +1782,8 @@
       "18"
     ],
     "answer": 4,
-    "solution": "324 = 18 x 18, so the square root is 18."
+    "solution": "324 = 18 x 18, so the square root is 18.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-15",
@@ -1707,7 +1801,8 @@
       "31"
     ],
     "answer": 2,
-    "solution": "441 = 21 x 21, so the square root is 21."
+    "solution": "441 = 21 x 21, so the square root is 21.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-16",
@@ -1725,7 +1820,8 @@
       "10"
     ],
     "answer": 2,
-    "solution": "1225 = 35 x 35, so the square root is 35."
+    "solution": "1225 = 35 x 35, so the square root is 35.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-17",
@@ -1743,7 +1839,8 @@
       "37"
     ],
     "answer": 3,
-    "solution": "289 = 17 x 17, so the square root is 17."
+    "solution": "289 = 17 x 17, so the square root is 17.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-18",
@@ -1761,7 +1858,8 @@
       "28"
     ],
     "answer": 4,
-    "solution": "784 = 28 x 28, so the square root is 28."
+    "solution": "784 = 28 x 28, so the square root is 28.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-19",
@@ -1779,7 +1877,8 @@
       "32"
     ],
     "answer": 1,
-    "solution": "841 = 29 x 29, so the square root is 29."
+    "solution": "841 = 29 x 29, so the square root is 29.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-20",
@@ -1797,7 +1896,8 @@
       "12"
     ],
     "answer": 4,
-    "solution": "144 = 12 x 12, so the square root is 12."
+    "solution": "144 = 12 x 12, so the square root is 12.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-21",
@@ -1815,7 +1915,8 @@
       "25"
     ],
     "answer": 0,
-    "solution": "676 = 26 x 26, so the square root is 26."
+    "solution": "676 = 26 x 26, so the square root is 26.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-22",
@@ -1833,7 +1934,8 @@
       "17"
     ],
     "answer": 0,
-    "solution": "225 = 15 x 15, so the square root is 15."
+    "solution": "225 = 15 x 15, so the square root is 15.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-23",
@@ -1851,7 +1953,8 @@
       "23"
     ],
     "answer": 4,
-    "solution": "529 = 23 x 23, so the square root is 23."
+    "solution": "529 = 23 x 23, so the square root is 23.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-24",
@@ -1869,7 +1972,8 @@
       "38"
     ],
     "answer": 4,
-    "solution": "1444 = 38 x 38, so the square root is 38."
+    "solution": "1444 = 38 x 38, so the square root is 38.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-25",
@@ -1887,7 +1991,8 @@
       "39"
     ],
     "answer": 4,
-    "solution": "1521 = 39 x 39, so the square root is 39."
+    "solution": "1521 = 39 x 39, so the square root is 39.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-26",
@@ -1905,7 +2010,8 @@
       "26"
     ],
     "answer": 2,
-    "solution": "1369 = 37 x 37, so the square root is 37."
+    "solution": "1369 = 37 x 37, so the square root is 37.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-27",
@@ -1923,7 +2029,8 @@
       "26"
     ],
     "answer": 2,
-    "solution": "576 = 24 x 24, so the square root is 24."
+    "solution": "576 = 24 x 24, so the square root is 24.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-28",
@@ -1941,7 +2048,8 @@
       "29"
     ],
     "answer": 3,
-    "solution": "900 = 30 x 30, so the square root is 30."
+    "solution": "900 = 30 x 30, so the square root is 30.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-29",
@@ -1959,7 +2067,8 @@
       "95"
     ],
     "answer": 0,
-    "solution": "9604 = 98 x 98, so the square root is 98."
+    "solution": "9604 = 98 x 98, so the square root is 98.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-30",
@@ -1977,7 +2086,8 @@
       "75"
     ],
     "answer": 0,
-    "solution": "5476 = 74 x 74, so the square root is 74."
+    "solution": "5476 = 74 x 74, so the square root is 74.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-31",
@@ -1995,7 +2105,8 @@
       "53"
     ],
     "answer": 4,
-    "solution": "2809 = 53 x 53, so the square root is 53."
+    "solution": "2809 = 53 x 53, so the square root is 53.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-32",
@@ -2013,7 +2124,8 @@
       "58"
     ],
     "answer": 3,
-    "solution": "2304 = 48 x 48, so the square root is 48."
+    "solution": "2304 = 48 x 48, so the square root is 48.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-33",
@@ -2031,7 +2143,8 @@
       "108"
     ],
     "answer": 0,
-    "solution": "6889 = 83 x 83, so the square root is 83."
+    "solution": "6889 = 83 x 83, so the square root is 83.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-34",
@@ -2049,7 +2162,8 @@
       "147"
     ],
     "answer": 2,
-    "solution": "9409 = 97 x 97, so the square root is 97."
+    "solution": "9409 = 97 x 97, so the square root is 97.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-35",
@@ -2067,7 +2181,8 @@
       "74"
     ],
     "answer": 0,
-    "solution": "2401 = 49 x 49, so the square root is 49."
+    "solution": "2401 = 49 x 49, so the square root is 49.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-36",
@@ -2085,7 +2200,8 @@
       "56"
     ],
     "answer": 2,
-    "solution": "2916 = 54 x 54, so the square root is 54."
+    "solution": "2916 = 54 x 54, so the square root is 54.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-37",
@@ -2103,7 +2219,8 @@
       "47"
     ],
     "answer": 2,
-    "solution": "1936 = 44 x 44, so the square root is 44."
+    "solution": "1936 = 44 x 44, so the square root is 44.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-38",
@@ -2121,7 +2238,8 @@
       "139"
     ],
     "answer": 3,
-    "solution": "7921 = 89 x 89, so the square root is 89."
+    "solution": "7921 = 89 x 89, so the square root is 89.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-39",
@@ -2139,7 +2257,8 @@
       "143"
     ],
     "answer": 2,
-    "solution": "8649 = 93 x 93, so the square root is 93."
+    "solution": "8649 = 93 x 93, so the square root is 93.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SQR-40",
@@ -2157,7 +2276,8 @@
       "46"
     ],
     "answer": 2,
-    "solution": "1764 = 42 x 42, so the square root is 42."
+    "solution": "1764 = 42 x 42, so the square root is 42.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-01",
@@ -2175,7 +2295,8 @@
       "3380"
     ],
     "answer": 2,
-    "solution": "15^3 = 15 x 15 x 15 = 3375."
+    "solution": "15^3 = 15 x 15 x 15 = 3375.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-02",
@@ -2193,7 +2314,8 @@
       "23"
     ],
     "answer": 0,
-    "solution": "1728 = 12 x 12 x 12, so the cube root is 12."
+    "solution": "1728 = 12 x 12 x 12, so the cube root is 12.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-03",
@@ -2211,7 +2333,8 @@
       "4108"
     ],
     "answer": 3,
-    "solution": "16^3 = 16 x 16 x 16 = 4096."
+    "solution": "16^3 = 16 x 16 x 16 = 4096.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-04",
@@ -2229,7 +2352,8 @@
       "3"
     ],
     "answer": 4,
-    "solution": "27 = 3 x 3 x 3, so the cube root is 3."
+    "solution": "27 = 3 x 3 x 3, so the cube root is 3.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-05",
@@ -2247,7 +2371,8 @@
       "216"
     ],
     "answer": 4,
-    "solution": "6^3 = 6 x 6 x 6 = 216."
+    "solution": "6^3 = 6 x 6 x 6 = 216.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-06",
@@ -2265,7 +2390,8 @@
       "2"
     ],
     "answer": 3,
-    "solution": "64 = 4 x 4 x 4, so the cube root is 4."
+    "solution": "64 = 4 x 4 x 4, so the cube root is 4.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-07",
@@ -2283,7 +2409,8 @@
       "115"
     ],
     "answer": 1,
-    "solution": "5^3 = 5 x 5 x 5 = 125."
+    "solution": "5^3 = 5 x 5 x 5 = 125.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-08",
@@ -2301,7 +2428,8 @@
       "34"
     ],
     "answer": 3,
-    "solution": "729 = 9 x 9 x 9, so the cube root is 9."
+    "solution": "729 = 9 x 9 x 9, so the cube root is 9.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-09",
@@ -2319,7 +2447,8 @@
       "717"
     ],
     "answer": 0,
-    "solution": "9^3 = 9 x 9 x 9 = 729."
+    "solution": "9^3 = 9 x 9 x 9 = 729.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-10",
@@ -2337,7 +2466,8 @@
       "67"
     ],
     "answer": 0,
-    "solution": "4913 = 17 x 17 x 17, so the cube root is 17."
+    "solution": "4913 = 17 x 17 x 17, so the cube root is 17.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-11",
@@ -2355,7 +2485,8 @@
       "2744"
     ],
     "answer": 4,
-    "solution": "14^3 = 14 x 14 x 14 = 2744."
+    "solution": "14^3 = 14 x 14 x 14 = 2744.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-12",
@@ -2373,7 +2504,8 @@
       "10"
     ],
     "answer": 2,
-    "solution": "512 = 8 x 8 x 8, so the cube root is 8."
+    "solution": "512 = 8 x 8 x 8, so the cube root is 8.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-13",
@@ -2391,7 +2523,8 @@
       "318"
     ],
     "answer": 0,
-    "solution": "7^3 = 7 x 7 x 7 = 343."
+    "solution": "7^3 = 7 x 7 x 7 = 343.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-14",
@@ -2409,7 +2542,8 @@
       "6"
     ],
     "answer": 4,
-    "solution": "216 = 6 x 6 x 6, so the cube root is 6."
+    "solution": "216 = 6 x 6 x 6, so the cube root is 6.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-15",
@@ -2427,7 +2561,8 @@
       "12165"
     ],
     "answer": 0,
-    "solution": "23^3 = 23 x 23 x 23 = 12167."
+    "solution": "23^3 = 23 x 23 x 23 = 12167.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-16",
@@ -2445,7 +2580,8 @@
       "19"
     ],
     "answer": 3,
-    "solution": "9261 = 21 x 21 x 21, so the cube root is 21."
+    "solution": "9261 = 21 x 21 x 21, so the cube root is 21.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-17",
@@ -2463,7 +2599,8 @@
       "523"
     ],
     "answer": 1,
-    "solution": "8^3 = 8 x 8 x 8 = 512."
+    "solution": "8^3 = 8 x 8 x 8 = 512.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-18",
@@ -2481,7 +2618,8 @@
       "21"
     ],
     "answer": 2,
-    "solution": "1000 = 10 x 10 x 10, so the cube root is 10."
+    "solution": "1000 = 10 x 10 x 10, so the cube root is 10.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-19",
@@ -2499,7 +2637,8 @@
       "13819"
     ],
     "answer": 3,
-    "solution": "24^3 = 24 x 24 x 24 = 13824."
+    "solution": "24^3 = 24 x 24 x 24 = 13824.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-20",
@@ -2517,7 +2656,8 @@
       "23"
     ],
     "answer": 4,
-    "solution": "12167 = 23 x 23 x 23, so the cube root is 23."
+    "solution": "12167 = 23 x 23 x 23, so the cube root is 23.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-21",
@@ -2535,7 +2675,8 @@
       "1025"
     ],
     "answer": 3,
-    "solution": "10^3 = 10 x 10 x 10 = 1000."
+    "solution": "10^3 = 10 x 10 x 10 = 1000.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-22",
@@ -2553,7 +2694,8 @@
       "21"
     ],
     "answer": 2,
-    "solution": "5832 = 18 x 18 x 18, so the cube root is 18."
+    "solution": "5832 = 18 x 18 x 18, so the cube root is 18.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-23",
@@ -2571,7 +2713,8 @@
       "6854"
     ],
     "answer": 1,
-    "solution": "19^3 = 19 x 19 x 19 = 6859."
+    "solution": "19^3 = 19 x 19 x 19 = 6859.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-24",
@@ -2589,7 +2732,8 @@
       "4"
     ],
     "answer": 1,
-    "solution": "343 = 7 x 7 x 7, so the cube root is 7."
+    "solution": "343 = 7 x 7 x 7, so the cube root is 7.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-25",
@@ -2607,7 +2751,8 @@
       "7989"
     ],
     "answer": 0,
-    "solution": "20^3 = 20 x 20 x 20 = 8000."
+    "solution": "20^3 = 20 x 20 x 20 = 8000.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-26",
@@ -2625,7 +2770,8 @@
       "4"
     ],
     "answer": 1,
-    "solution": "4096 = 16 x 16 x 16, so the cube root is 16."
+    "solution": "4096 = 16 x 16 x 16, so the cube root is 16.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-27",
@@ -2643,7 +2789,8 @@
       "15637"
     ],
     "answer": 3,
-    "solution": "25^3 = 25 x 25 x 25 = 15625."
+    "solution": "25^3 = 25 x 25 x 25 = 15625.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-28",
@@ -2661,7 +2808,8 @@
       "8"
     ],
     "answer": 0,
-    "solution": "1331 = 11 x 11 x 11, so the cube root is 11."
+    "solution": "1331 = 11 x 11 x 11, so the cube root is 11.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-29",
@@ -2679,7 +2827,8 @@
       "5807"
     ],
     "answer": 3,
-    "solution": "18^3 = 18 x 18 x 18 = 5832."
+    "solution": "18^3 = 18 x 18 x 18 = 5832.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-30",
@@ -2697,7 +2846,8 @@
       "26"
     ],
     "answer": 1,
-    "solution": "2744 = 14 x 14 x 14, so the cube root is 14."
+    "solution": "2744 = 14 x 14 x 14, so the cube root is 14.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-31",
@@ -2715,7 +2865,8 @@
       "2207"
     ],
     "answer": 0,
-    "solution": "13^3 = 13 x 13 x 13 = 2197."
+    "solution": "13^3 = 13 x 13 x 13 = 2197.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-32",
@@ -2733,7 +2884,8 @@
       "30"
     ],
     "answer": 3,
-    "solution": "6859 = 19 x 19 x 19, so the cube root is 19."
+    "solution": "6859 = 19 x 19 x 19, so the cube root is 19.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-33",
@@ -2751,7 +2903,8 @@
       "1753"
     ],
     "answer": 1,
-    "solution": "12^3 = 12 x 12 x 12 = 1728."
+    "solution": "12^3 = 12 x 12 x 12 = 1728.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-34",
@@ -2769,7 +2922,8 @@
       "29"
     ],
     "answer": 3,
-    "solution": "13824 = 24 x 24 x 24, so the cube root is 24."
+    "solution": "13824 = 24 x 24 x 24, so the cube root is 24.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-35",
@@ -2787,7 +2941,8 @@
       "52"
     ],
     "answer": 1,
-    "solution": "4^3 = 4 x 4 x 4 = 64."
+    "solution": "4^3 = 4 x 4 x 4 = 64.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-36",
@@ -2805,7 +2960,8 @@
       "20"
     ],
     "answer": 4,
-    "solution": "8000 = 20 x 20 x 20, so the cube root is 20."
+    "solution": "8000 = 20 x 20 x 20, so the cube root is 20.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-37",
@@ -2823,7 +2979,8 @@
       "10659"
     ],
     "answer": 0,
-    "solution": "22^3 = 22 x 22 x 22 = 10648."
+    "solution": "22^3 = 22 x 22 x 22 = 10648.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-38",
@@ -2841,7 +2998,8 @@
       "24"
     ],
     "answer": 3,
-    "solution": "2197 = 13 x 13 x 13, so the cube root is 13."
+    "solution": "2197 = 13 x 13 x 13, so the cube root is 13.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-39",
@@ -2859,7 +3017,8 @@
       "1333"
     ],
     "answer": 2,
-    "solution": "11^3 = 11 x 11 x 11 = 1331."
+    "solution": "11^3 = 11 x 11 x 11 = 1331.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-CUB-40",
@@ -2877,7 +3036,8 @@
       "19"
     ],
     "answer": 3,
-    "solution": "10648 = 22 x 22 x 22, so the cube root is 22."
+    "solution": "10648 = 22 x 22 x 22, so the cube root is 22.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-01",
@@ -2895,7 +3055,8 @@
       "833"
     ],
     "answer": 1,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 30^2 - 8^2 = 900 - 64 = 836."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 30^2 - 8^2 = 900 - 64 = 836.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-02",
@@ -2913,7 +3074,8 @@
       "663"
     ],
     "answer": 2,
-    "solution": "Write the digits 6, 6, 0: first digit 6, middle 6+0 = 6, last 0. Answer 660 = 660."
+    "solution": "Write the digits 6, 6, 0: first digit 6, middle 6+0 = 6, last 0. Answer 660 = 660.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-03",
@@ -2931,7 +3093,8 @@
       "9936"
     ],
     "answer": 4,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 8^2 = 10000 - 64 = 9936."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 8^2 = 10000 - 64 = 9936.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-04",
@@ -2949,7 +3112,8 @@
       "186"
     ],
     "answer": 3,
-    "solution": "Write the digits 1, 9, 8: first digit 1, middle 1+8 = 9, last 8. Answer 198 = 198."
+    "solution": "Write the digits 1, 9, 8: first digit 1, middle 1+8 = 9, last 8. Answer 198 = 198.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-05",
@@ -2967,7 +3131,8 @@
       "4814"
     ],
     "answer": 3,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 6^2 = 4900 - 36 = 4864."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 6^2 = 4900 - 36 = 4864.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-06",
@@ -2985,7 +3150,8 @@
       "584"
     ],
     "answer": 3,
-    "solution": "Write the digits 5, 7, 2: first digit 5, middle 5+2 = 7, last 2. Answer 572 = 572."
+    "solution": "Write the digits 5, 7, 2: first digit 5, middle 5+2 = 7, last 2. Answer 572 = 572.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-07",
@@ -3003,7 +3169,8 @@
       "2494"
     ],
     "answer": 3,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 50^2 - 3^2 = 2500 - 9 = 2491."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 50^2 - 3^2 = 2500 - 9 = 2491.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-08",
@@ -3021,7 +3188,8 @@
       "563"
     ],
     "answer": 0,
-    "solution": "Write the digits 5, 6, 1: first digit 5, middle 5+1 = 6, last 1. Answer 561 = 561."
+    "solution": "Write the digits 5, 6, 1: first digit 5, middle 5+1 = 6, last 1. Answer 561 = 561.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-09",
@@ -3039,7 +3207,8 @@
       "1586"
     ],
     "answer": 0,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 8^2 = 1600 - 64 = 1536."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 8^2 = 1600 - 64 = 1536.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-10",
@@ -3057,7 +3226,8 @@
       "233"
     ],
     "answer": 0,
-    "solution": "Write the digits 2, 3, 1: first digit 2, middle 2+1 = 3, last 1. Answer 231 = 231."
+    "solution": "Write the digits 2, 3, 1: first digit 2, middle 2+1 = 3, last 1. Answer 231 = 231.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-11",
@@ -3075,7 +3245,8 @@
       "3588"
     ],
     "answer": 1,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 1^2 = 3600 - 1 = 3599."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 1^2 = 3600 - 1 = 3599.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-12",
@@ -3093,7 +3264,8 @@
       "600"
     ],
     "answer": 3,
-    "solution": "Write the digits 5, 5, 0: first digit 5, middle 5+0 = 5, last 0. Answer 550 = 550."
+    "solution": "Write the digits 5, 5, 0: first digit 5, middle 5+0 = 5, last 0. Answer 550 = 550.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-13",
@@ -3111,7 +3283,8 @@
       "3563"
     ],
     "answer": 2,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 5^2 = 3600 - 25 = 3575."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 5^2 = 3600 - 25 = 3575.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-14",
@@ -3129,7 +3302,8 @@
       "112"
     ],
     "answer": 2,
-    "solution": "Write the digits 1, 3, 2: first digit 1, middle 1+2 = 3, last 2. Answer 132 = 132."
+    "solution": "Write the digits 1, 3, 2: first digit 1, middle 1+2 = 3, last 2. Answer 132 = 132.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-15",
@@ -3147,7 +3321,8 @@
       "4896"
     ],
     "answer": 4,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 2^2 = 4900 - 4 = 4896."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 2^2 = 4900 - 4 = 4896.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-16",
@@ -3165,7 +3340,8 @@
       "286"
     ],
     "answer": 1,
-    "solution": "Write the digits 2, 7, 5: first digit 2, middle 2+5 = 7, last 5. Answer 275 = 275."
+    "solution": "Write the digits 2, 7, 5: first digit 2, middle 2+5 = 7, last 5. Answer 275 = 275.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-17",
@@ -3183,7 +3359,8 @@
       "8088"
     ],
     "answer": 1,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 90^2 - 3^2 = 8100 - 9 = 8091."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 90^2 - 3^2 = 8100 - 9 = 8091.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-18",
@@ -3201,7 +3378,8 @@
       "507"
     ],
     "answer": 0,
-    "solution": "Write the digits 4, 9, 5: first digit 4, middle 4+5 = 9, last 5. Answer 495 = 495."
+    "solution": "Write the digits 4, 9, 5: first digit 4, middle 4+5 = 9, last 5. Answer 495 = 495.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-19",
@@ -3219,7 +3397,8 @@
       "1574"
     ],
     "answer": 0,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 6^2 = 1600 - 36 = 1564."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 6^2 = 1600 - 36 = 1564.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-20",
@@ -3237,7 +3416,8 @@
       "696"
     ],
     "answer": 2,
-    "solution": "Write the digits 6, 9, 3: first digit 6, middle 6+3 = 9, last 3. Answer 693 = 693."
+    "solution": "Write the digits 6, 9, 3: first digit 6, middle 6+3 = 9, last 3. Answer 693 = 693.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-21",
@@ -3255,7 +3435,8 @@
       "2419"
     ],
     "answer": 4,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 50^2 - 9^2 = 2500 - 81 = 2419."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 50^2 - 9^2 = 2500 - 81 = 2419.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-22",
@@ -3273,7 +3454,8 @@
       "877"
     ],
     "answer": 3,
-    "solution": "Write the digits 8, 8, 0: first digit 8, middle 8+0 = 8, last 0. Answer 880 = 880."
+    "solution": "Write the digits 8, 8, 0: first digit 8, middle 8+0 = 8, last 0. Answer 880 = 880.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-23",
@@ -3291,7 +3473,8 @@
       "9996"
     ],
     "answer": 4,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 2^2 = 10000 - 4 = 9996."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 2^2 = 10000 - 4 = 9996.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-24",
@@ -3309,7 +3492,8 @@
       "484"
     ],
     "answer": 0,
-    "solution": "Write the digits 4, 7, 3: first digit 4, middle 4+3 = 7, last 3. Answer 473 = 473."
+    "solution": "Write the digits 4, 7, 3: first digit 4, middle 4+3 = 7, last 3. Answer 473 = 473.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-25",
@@ -3327,7 +3511,8 @@
       "8100"
     ],
     "answer": 3,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 90^2 - 1^2 = 8100 - 1 = 8099."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 90^2 - 1^2 = 8100 - 1 = 8099.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-26",
@@ -3345,7 +3530,8 @@
       "694"
     ],
     "answer": 0,
-    "solution": "Write the digits 6, 8, 2: first digit 6, middle 6+2 = 8, last 2. Answer 682 = 682."
+    "solution": "Write the digits 6, 8, 2: first digit 6, middle 6+2 = 8, last 2. Answer 682 = 682.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-27",
@@ -3363,7 +3549,8 @@
       "1586"
     ],
     "answer": 0,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 4^2 = 1600 - 16 = 1584."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 4^2 = 1600 - 16 = 1584.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-28",
@@ -3381,7 +3568,8 @@
       "402"
     ],
     "answer": 1,
-    "solution": "Write the digits 3, 5, 2: first digit 3, middle 3+2 = 5, last 2. Answer 352 = 352."
+    "solution": "Write the digits 3, 5, 2: first digit 3, middle 3+2 = 5, last 2. Answer 352 = 352.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-29",
@@ -3399,7 +3587,8 @@
       "4839"
     ],
     "answer": 2,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 8^2 = 4900 - 64 = 4836."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 8^2 = 4900 - 64 = 4836.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-30",
@@ -3417,7 +3606,8 @@
       "896"
     ],
     "answer": 2,
-    "solution": "Write the digits 8, 9, 1: first digit 8, middle 8+1 = 9, last 1. Answer 891 = 891."
+    "solution": "Write the digits 8, 9, 1: first digit 8, middle 8+1 = 9, last 1. Answer 891 = 891.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-31",
@@ -3435,7 +3625,8 @@
       "9991"
     ],
     "answer": 4,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 3^2 = 10000 - 9 = 9991."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 3^2 = 10000 - 9 = 9991.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-32",
@@ -3453,7 +3644,8 @@
       "593"
     ],
     "answer": 1,
-    "solution": "Write the digits 5, 8, 3: first digit 5, middle 5+3 = 8, last 3. Answer 583 = 583."
+    "solution": "Write the digits 5, 8, 3: first digit 5, middle 5+3 = 8, last 3. Answer 583 = 583.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-33",
@@ -3471,7 +3663,8 @@
       "9951"
     ],
     "answer": 4,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 7^2 = 10000 - 49 = 9951."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 7^2 = 10000 - 49 = 9951.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-34",
@@ -3489,7 +3682,8 @@
       "352"
     ],
     "answer": 1,
-    "solution": "Write the digits 3, 6, 3: first digit 3, middle 3+3 = 6, last 3. Answer 363 = 363."
+    "solution": "Write the digits 3, 6, 3: first digit 3, middle 3+3 = 6, last 3. Answer 363 = 363.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-35",
@@ -3507,7 +3701,8 @@
       "3596"
     ],
     "answer": 1,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 4^2 = 3600 - 16 = 3584."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 4^2 = 3600 - 16 = 3584.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-36",
@@ -3525,7 +3720,8 @@
       "337"
     ],
     "answer": 3,
-    "solution": "Write the digits 3, 7, 4: first digit 3, middle 3+4 = 7, last 4. Answer 374 = 374."
+    "solution": "Write the digits 3, 7, 4: first digit 3, middle 3+4 = 7, last 4. Answer 374 = 374.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-37",
@@ -3543,7 +3739,8 @@
       "6380"
     ],
     "answer": 2,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 80^2 - 5^2 = 6400 - 25 = 6375."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 80^2 - 5^2 = 6400 - 25 = 6375.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-38",
@@ -3561,7 +3758,8 @@
       "187"
     ],
     "answer": 4,
-    "solution": "Write the digits 1, 8, 7: first digit 1, middle 1+7 = 8, last 7. Answer 187 = 187."
+    "solution": "Write the digits 1, 8, 7: first digit 1, middle 1+7 = 8, last 7. Answer 187 = 187.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-39",
@@ -3579,7 +3777,8 @@
       "895"
     ],
     "answer": 0,
-    "solution": "Use (a-b)(a+b) = a^2 - b^2: 30^2 - 4^2 = 900 - 16 = 884."
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 30^2 - 4^2 = 900 - 16 = 884.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-MUL-40",
@@ -3597,7 +3796,8 @@
       "376"
     ],
     "answer": 3,
-    "solution": "Write the digits 3, 9, 6: first digit 3, middle 3+6 = 9, last 6. Answer 396 = 396."
+    "solution": "Write the digits 3, 9, 6: first digit 3, middle 3+6 = 9, last 6. Answer 396 = 396.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-01",
@@ -3615,7 +3815,8 @@
       "15"
     ],
     "answer": 3,
-    "solution": "1/8 of 40 = 40 / 8 x 1 = 5 x 1 = 5."
+    "solution": "1/8 of 40 = 40 / 8 x 1 = 5 x 1 = 5.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-02",
@@ -3633,7 +3834,8 @@
       "125"
     ],
     "answer": 3,
-    "solution": "4/9 of 225 = 225 / 9 x 4 = 25 x 4 = 100."
+    "solution": "4/9 of 225 = 225 / 9 x 4 = 25 x 4 = 100.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-03",
@@ -3651,7 +3853,8 @@
       "81"
     ],
     "answer": 0,
-    "solution": "3/4 of 112 = 112 / 4 x 3 = 28 x 3 = 84."
+    "solution": "3/4 of 112 = 112 / 4 x 3 = 28 x 3 = 84.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-04",
@@ -3669,7 +3872,8 @@
       "113"
     ],
     "answer": 1,
-    "solution": "3/4 of 84 = 84 / 4 x 3 = 21 x 3 = 63."
+    "solution": "3/4 of 84 = 84 / 4 x 3 = 21 x 3 = 63.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-05",
@@ -3687,7 +3891,8 @@
       "103"
     ],
     "answer": 3,
-    "solution": "3/5 of 130 = 130 / 5 x 3 = 26 x 3 = 78."
+    "solution": "3/5 of 130 = 130 / 5 x 3 = 26 x 3 = 78.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-06",
@@ -3705,7 +3910,8 @@
       "26"
     ],
     "answer": 4,
-    "solution": "2/5 of 65 = 65 / 5 x 2 = 13 x 2 = 26."
+    "solution": "2/5 of 65 = 65 / 5 x 2 = 13 x 2 = 26.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-07",
@@ -3723,7 +3929,8 @@
       "80"
     ],
     "answer": 4,
-    "solution": "5/6 of 96 = 96 / 6 x 5 = 16 x 5 = 80."
+    "solution": "5/6 of 96 = 96 / 6 x 5 = 16 x 5 = 80.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-08",
@@ -3741,7 +3948,8 @@
       "58"
     ],
     "answer": 2,
-    "solution": "2/4 of 128 = 128 / 4 x 2 = 32 x 2 = 64."
+    "solution": "2/4 of 128 = 128 / 4 x 2 = 32 x 2 = 64.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-09",
@@ -3759,7 +3967,8 @@
       "36"
     ],
     "answer": 4,
-    "solution": "1/4 of 144 = 144 / 4 x 1 = 36 x 1 = 36."
+    "solution": "1/4 of 144 = 144 / 4 x 1 = 36 x 1 = 36.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-10",
@@ -3777,7 +3986,8 @@
       "108"
     ],
     "answer": 4,
-    "solution": "3/12 of 432 = 432 / 12 x 3 = 36 x 3 = 108."
+    "solution": "3/12 of 432 = 432 / 12 x 3 = 36 x 3 = 108.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-11",
@@ -3795,7 +4005,8 @@
       "18"
     ],
     "answer": 4,
-    "solution": "1/8 of 144 = 144 / 8 x 1 = 18 x 1 = 18."
+    "solution": "1/8 of 144 = 144 / 8 x 1 = 18 x 1 = 18.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-12",
@@ -3813,7 +4024,8 @@
       "6"
     ],
     "answer": 1,
-    "solution": "1/2 of 32 = 32 / 2 x 1 = 16 x 1 = 16."
+    "solution": "1/2 of 32 = 32 / 2 x 1 = 16 x 1 = 16.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-13",
@@ -3831,7 +4043,8 @@
       "21"
     ],
     "answer": 4,
-    "solution": "1/2 of 42 = 42 / 2 x 1 = 21 x 1 = 21."
+    "solution": "1/2 of 42 = 42 / 2 x 1 = 21 x 1 = 21.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-14",
@@ -3849,7 +4062,8 @@
       "4"
     ],
     "answer": 2,
-    "solution": "2/10 of 120 = 120 / 10 x 2 = 12 x 2 = 24."
+    "solution": "2/10 of 120 = 120 / 10 x 2 = 12 x 2 = 24.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-15",
@@ -3867,7 +4081,8 @@
       "90"
     ],
     "answer": 4,
-    "solution": "5/8 of 144 = 144 / 8 x 5 = 18 x 5 = 90."
+    "solution": "5/8 of 144 = 144 / 8 x 5 = 18 x 5 = 90.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-16",
@@ -3885,7 +4100,8 @@
       "49"
     ],
     "answer": 1,
-    "solution": "1/6 of 144 = 144 / 6 x 1 = 24 x 1 = 24."
+    "solution": "1/6 of 144 = 144 / 6 x 1 = 24 x 1 = 24.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-17",
@@ -3903,7 +4119,8 @@
       "106"
     ],
     "answer": 2,
-    "solution": "3/6 of 216 = 216 / 6 x 3 = 36 x 3 = 108."
+    "solution": "3/6 of 216 = 216 / 6 x 3 = 36 x 3 = 108.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-18",
@@ -3921,7 +4138,8 @@
       "23"
     ],
     "answer": 4,
-    "solution": "1/4 of 92 = 92 / 4 x 1 = 23 x 1 = 23."
+    "solution": "1/4 of 92 = 92 / 4 x 1 = 23 x 1 = 23.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-19",
@@ -3939,7 +4157,8 @@
       "29"
     ],
     "answer": 1,
-    "solution": "1/3 of 78 = 78 / 3 x 1 = 26 x 1 = 26."
+    "solution": "1/3 of 78 = 78 / 3 x 1 = 26 x 1 = 26.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-20",
@@ -3957,7 +4176,8 @@
       "110"
     ],
     "answer": 1,
-    "solution": "5/6 of 192 = 192 / 6 x 5 = 32 x 5 = 160."
+    "solution": "5/6 of 192 = 192 / 6 x 5 = 32 x 5 = 160.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-21",
@@ -3975,7 +4195,8 @@
       "49"
     ],
     "answer": 0,
-    "solution": "4/10 of 150 = 150 / 10 x 4 = 15 x 4 = 60."
+    "solution": "4/10 of 150 = 150 / 10 x 4 = 15 x 4 = 60.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-22",
@@ -3993,7 +4214,8 @@
       "34"
     ],
     "answer": 4,
-    "solution": "2/12 of 204 = 204 / 12 x 2 = 17 x 2 = 34."
+    "solution": "2/12 of 204 = 204 / 12 x 2 = 17 x 2 = 34.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-23",
@@ -4011,7 +4233,8 @@
       "2"
     ],
     "answer": 3,
-    "solution": "1/2 of 10 = 10 / 2 x 1 = 5 x 1 = 5."
+    "solution": "1/2 of 10 = 10 / 2 x 1 = 5 x 1 = 5.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-24",
@@ -4029,7 +4252,8 @@
       "43"
     ],
     "answer": 3,
-    "solution": "2/5 of 135 = 135 / 5 x 2 = 27 x 2 = 54."
+    "solution": "2/5 of 135 = 135 / 5 x 2 = 27 x 2 = 54.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-25",
@@ -4047,7 +4271,8 @@
       "25"
     ],
     "answer": 3,
-    "solution": "2/6 of 60 = 60 / 6 x 2 = 10 x 2 = 20."
+    "solution": "2/6 of 60 = 60 / 6 x 2 = 10 x 2 = 20.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-26",
@@ -4065,7 +4290,8 @@
       "2"
     ],
     "answer": 0,
-    "solution": "1/5 of 65 = 65 / 5 x 1 = 13 x 1 = 13."
+    "solution": "1/5 of 65 = 65 / 5 x 1 = 13 x 1 = 13.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-27",
@@ -4083,7 +4309,8 @@
       "32"
     ],
     "answer": 1,
-    "solution": "1/3 of 63 = 63 / 3 x 1 = 21 x 1 = 21."
+    "solution": "1/3 of 63 = 63 / 3 x 1 = 21 x 1 = 21.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-28",
@@ -4101,7 +4328,8 @@
       "34"
     ],
     "answer": 2,
-    "solution": "3/4 of 44 = 44 / 4 x 3 = 11 x 3 = 33."
+    "solution": "3/4 of 44 = 44 / 4 x 3 = 11 x 3 = 33.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-29",
@@ -4119,7 +4347,8 @@
       "6"
     ],
     "answer": 2,
-    "solution": "1/3 of 27 = 27 / 3 x 1 = 9 x 1 = 9."
+    "solution": "1/3 of 27 = 27 / 3 x 1 = 9 x 1 = 9.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-30",
@@ -4137,7 +4366,8 @@
       "120"
     ],
     "answer": 3,
-    "solution": "6/10 of 220 = 220 / 10 x 6 = 22 x 6 = 132."
+    "solution": "6/10 of 220 = 220 / 10 x 6 = 22 x 6 = 132.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-31",
@@ -4155,7 +4385,8 @@
       "75"
     ],
     "answer": 2,
-    "solution": "2/12 of 468 = 468 / 12 x 2 = 39 x 2 = 78."
+    "solution": "2/12 of 468 = 468 / 12 x 2 = 39 x 2 = 78.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-32",
@@ -4173,7 +4404,8 @@
       "46"
     ],
     "answer": 4,
-    "solution": "2/6 of 138 = 138 / 6 x 2 = 23 x 2 = 46."
+    "solution": "2/6 of 138 = 138 / 6 x 2 = 23 x 2 = 46.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-33",
@@ -4191,7 +4423,8 @@
       "54"
     ],
     "answer": 2,
-    "solution": "2/12 of 396 = 396 / 12 x 2 = 33 x 2 = 66."
+    "solution": "2/12 of 396 = 396 / 12 x 2 = 33 x 2 = 66.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-34",
@@ -4209,7 +4442,8 @@
       "126"
     ],
     "answer": 4,
-    "solution": "6/9 of 189 = 189 / 9 x 6 = 21 x 6 = 126."
+    "solution": "6/9 of 189 = 189 / 9 x 6 = 21 x 6 = 126.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-35",
@@ -4227,7 +4461,8 @@
       "68"
     ],
     "answer": 4,
-    "solution": "2/5 of 170 = 170 / 5 x 2 = 34 x 2 = 68."
+    "solution": "2/5 of 170 = 170 / 5 x 2 = 34 x 2 = 68.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-36",
@@ -4245,7 +4480,8 @@
       "84"
     ],
     "answer": 3,
-    "solution": "3/5 of 160 = 160 / 5 x 3 = 32 x 3 = 96."
+    "solution": "3/5 of 160 = 160 / 5 x 3 = 32 x 3 = 96.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-37",
@@ -4263,7 +4499,8 @@
       "247"
     ],
     "answer": 1,
-    "solution": "8/9 of 279 = 279 / 9 x 8 = 31 x 8 = 248."
+    "solution": "8/9 of 279 = 279 / 9 x 8 = 31 x 8 = 248.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-38",
@@ -4281,7 +4518,8 @@
       "15"
     ],
     "answer": 2,
-    "solution": "1/2 of 28 = 28 / 2 x 1 = 14 x 1 = 14."
+    "solution": "1/2 of 28 = 28 / 2 x 1 = 14 x 1 = 14.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-39",
@@ -4299,7 +4537,8 @@
       "117"
     ],
     "answer": 1,
-    "solution": "3/4 of 140 = 140 / 4 x 3 = 35 x 3 = 105."
+    "solution": "3/4 of 140 = 140 / 4 x 3 = 35 x 3 = 105.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-FRC-40",
@@ -4317,7 +4556,8 @@
       "57"
     ],
     "answer": 3,
-    "solution": "4/5 of 40 = 40 / 5 x 4 = 8 x 4 = 32."
+    "solution": "4/5 of 40 = 40 / 5 x 4 = 8 x 4 = 32.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-01",
@@ -4335,7 +4575,8 @@
       "686"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 9800 x 7 x 1 / 100 = 686."
+    "solution": "SI = P x R x T / 100 = 9800 x 7 x 1 / 100 = 686.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-02",
@@ -4353,7 +4594,8 @@
       "380"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 2000 x 4 x 5 / 100 = 400."
+    "solution": "SI = P x R x T / 100 = 2000 x 4 x 5 / 100 = 400.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-03",
@@ -4371,7 +4613,8 @@
       "201"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 2200 x 9 x 1 / 100 = 198."
+    "solution": "SI = P x R x T / 100 = 2200 x 9 x 1 / 100 = 198.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-04",
@@ -4389,7 +4632,8 @@
       "150"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 6500 x 2 x 1 / 100 = 130."
+    "solution": "SI = P x R x T / 100 = 6500 x 2 x 1 / 100 = 130.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-05",
@@ -4407,7 +4651,8 @@
       "125"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 1200 x 2 x 5 / 100 = 120."
+    "solution": "SI = P x R x T / 100 = 1200 x 2 x 5 / 100 = 120.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-06",
@@ -4425,7 +4670,8 @@
       "606"
     ],
     "answer": 1,
-    "solution": "SI = P x R x T / 100 = 8800 x 7 x 1 / 100 = 616."
+    "solution": "SI = P x R x T / 100 = 8800 x 7 x 1 / 100 = 616.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-07",
@@ -4443,7 +4689,8 @@
       "1850"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 7400 x 5 x 5 / 100 = 1850."
+    "solution": "SI = P x R x T / 100 = 7400 x 5 x 5 / 100 = 1850.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-08",
@@ -4461,7 +4708,8 @@
       "1872"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 6200 x 6 x 5 / 100 = 1860."
+    "solution": "SI = P x R x T / 100 = 6200 x 6 x 5 / 100 = 1860.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-09",
@@ -4479,7 +4727,8 @@
       "612"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 4000 x 3 x 5 / 100 = 600."
+    "solution": "SI = P x R x T / 100 = 4000 x 3 x 5 / 100 = 600.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-10",
@@ -4497,7 +4746,8 @@
       "1427"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 9500 x 5 x 3 / 100 = 1425."
+    "solution": "SI = P x R x T / 100 = 9500 x 5 x 3 / 100 = 1425.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-11",
@@ -4515,7 +4765,8 @@
       "608"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 3800 x 8 x 2 / 100 = 608."
+    "solution": "SI = P x R x T / 100 = 3800 x 8 x 2 / 100 = 608.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-12",
@@ -4533,7 +4784,8 @@
       "835"
     ],
     "answer": 1,
-    "solution": "SI = P x R x T / 100 = 5800 x 8 x 2 / 100 = 928."
+    "solution": "SI = P x R x T / 100 = 5800 x 8 x 2 / 100 = 928.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-13",
@@ -4551,7 +4803,8 @@
       "1488"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 9300 x 4 x 4 / 100 = 1488."
+    "solution": "SI = P x R x T / 100 = 9300 x 4 x 4 / 100 = 1488.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-14",
@@ -4569,7 +4822,8 @@
       "289"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 3200 x 3 x 3 / 100 = 288."
+    "solution": "SI = P x R x T / 100 = 3200 x 3 x 3 / 100 = 288.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-15",
@@ -4587,7 +4841,8 @@
       "380"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 7400 x 5 x 1 / 100 = 370."
+    "solution": "SI = P x R x T / 100 = 7400 x 5 x 1 / 100 = 370.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-16",
@@ -4605,7 +4860,8 @@
       "101"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 2500 x 4 x 1 / 100 = 100."
+    "solution": "SI = P x R x T / 100 = 2500 x 4 x 1 / 100 = 100.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-17",
@@ -4623,7 +4879,8 @@
       "143"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 600 x 8 x 3 / 100 = 144."
+    "solution": "SI = P x R x T / 100 = 600 x 8 x 3 / 100 = 144.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-18",
@@ -4641,7 +4898,8 @@
       "1188"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 9900 x 4 x 3 / 100 = 1188."
+    "solution": "SI = P x R x T / 100 = 9900 x 4 x 3 / 100 = 1188.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-19",
@@ -4659,7 +4917,8 @@
       "924"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 4200 x 11 x 2 / 100 = 924."
+    "solution": "SI = P x R x T / 100 = 4200 x 11 x 2 / 100 = 924.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-20",
@@ -4677,7 +4936,8 @@
       "260"
     ],
     "answer": 2,
-    "solution": "SI = P x R x T / 100 = 6000 x 4 x 1 / 100 = 240."
+    "solution": "SI = P x R x T / 100 = 6000 x 4 x 1 / 100 = 240.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-21",
@@ -4695,7 +4955,8 @@
       "206"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 5200 x 3 x 1 / 100 = 156."
+    "solution": "SI = P x R x T / 100 = 5200 x 3 x 1 / 100 = 156.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-22",
@@ -4713,7 +4974,8 @@
       "2637"
     ],
     "answer": 1,
-    "solution": "SI = P x R x T / 100 = 6600 x 8 x 5 / 100 = 2640."
+    "solution": "SI = P x R x T / 100 = 6600 x 8 x 5 / 100 = 2640.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-23",
@@ -4731,7 +4993,8 @@
       "888"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 7400 x 12 x 1 / 100 = 888."
+    "solution": "SI = P x R x T / 100 = 7400 x 12 x 1 / 100 = 888.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-24",
@@ -4749,7 +5012,8 @@
       "1486"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 5900 x 5 x 5 / 100 = 1475."
+    "solution": "SI = P x R x T / 100 = 5900 x 5 x 5 / 100 = 1475.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-25",
@@ -4767,7 +5031,8 @@
       "309"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 8000 x 2 x 2 / 100 = 320."
+    "solution": "SI = P x R x T / 100 = 8000 x 2 x 2 / 100 = 320.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-26",
@@ -4785,7 +5050,8 @@
       "337"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 3400 x 3 x 3 / 100 = 306."
+    "solution": "SI = P x R x T / 100 = 3400 x 3 x 3 / 100 = 306.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-27",
@@ -4803,7 +5069,8 @@
       "360"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 3000 x 12 x 1 / 100 = 360."
+    "solution": "SI = P x R x T / 100 = 3000 x 12 x 1 / 100 = 360.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-28",
@@ -4821,7 +5088,8 @@
       "1840"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 9200 x 5 x 4 / 100 = 1840."
+    "solution": "SI = P x R x T / 100 = 9200 x 5 x 4 / 100 = 1840.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-29",
@@ -4839,7 +5107,8 @@
       "870"
     ],
     "answer": 2,
-    "solution": "SI = P x R x T / 100 = 4900 x 6 x 3 / 100 = 882."
+    "solution": "SI = P x R x T / 100 = 4900 x 6 x 3 / 100 = 882.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-30",
@@ -4857,7 +5126,8 @@
       "603"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 3700 x 8 x 2 / 100 = 592."
+    "solution": "SI = P x R x T / 100 = 3700 x 8 x 2 / 100 = 592.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-31",
@@ -4875,7 +5145,8 @@
       "146"
     ],
     "answer": 1,
-    "solution": "SI = P x R x T / 100 = 600 x 7 x 3 / 100 = 126."
+    "solution": "SI = P x R x T / 100 = 600 x 7 x 3 / 100 = 126.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-32",
@@ -4893,7 +5164,8 @@
       "3178"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 9900 x 8 x 4 / 100 = 3168."
+    "solution": "SI = P x R x T / 100 = 9900 x 8 x 4 / 100 = 3168.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-33",
@@ -4911,7 +5183,8 @@
       "411"
     ],
     "answer": 1,
-    "solution": "SI = P x R x T / 100 = 3400 x 6 x 2 / 100 = 408."
+    "solution": "SI = P x R x T / 100 = 3400 x 6 x 2 / 100 = 408.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-34",
@@ -4929,7 +5202,8 @@
       "398"
     ],
     "answer": 1,
-    "solution": "SI = P x R x T / 100 = 2900 x 4 x 3 / 100 = 348."
+    "solution": "SI = P x R x T / 100 = 2900 x 4 x 3 / 100 = 348.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-35",
@@ -4947,7 +5221,8 @@
       "2110"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 9000 x 6 x 4 / 100 = 2160."
+    "solution": "SI = P x R x T / 100 = 9000 x 6 x 4 / 100 = 2160.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-36",
@@ -4965,7 +5240,8 @@
       "364"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 2700 x 5 x 3 / 100 = 405."
+    "solution": "SI = P x R x T / 100 = 2700 x 5 x 3 / 100 = 405.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-37",
@@ -4983,7 +5259,8 @@
       "2770"
     ],
     "answer": 0,
-    "solution": "SI = P x R x T / 100 = 9300 x 10 x 3 / 100 = 2790."
+    "solution": "SI = P x R x T / 100 = 9300 x 10 x 3 / 100 = 2790.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-38",
@@ -5001,7 +5278,8 @@
       "96"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 1600 x 2 x 3 / 100 = 96."
+    "solution": "SI = P x R x T / 100 = 1600 x 2 x 3 / 100 = 96.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-39",
@@ -5019,7 +5297,8 @@
       "1860"
     ],
     "answer": 3,
-    "solution": "SI = P x R x T / 100 = 3400 x 11 x 5 / 100 = 1870."
+    "solution": "SI = P x R x T / 100 = 3400 x 11 x 5 / 100 = 1870.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-SI-40",
@@ -5037,7 +5316,8 @@
       "240"
     ],
     "answer": 4,
-    "solution": "SI = P x R x T / 100 = 2000 x 12 x 1 / 100 = 240."
+    "solution": "SI = P x R x T / 100 = 2000 x 12 x 1 / 100 = 240.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-01",
@@ -5055,7 +5335,8 @@
       "17"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 7 x 41 = 287. New total = 287 + 9 = 296. New average = 296 / 8 = 37."
+    "solution": "Total of old numbers = 7 x 41 = 287. New total = 287 + 9 = 296. New average = 296 / 8 = 37.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-02",
@@ -5073,7 +5354,8 @@
       "46"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 5 x 56 = 280. New total = 280 + 56 = 336. New average = 336 / 6 = 56."
+    "solution": "Total of old numbers = 5 x 56 = 280. New total = 280 + 56 = 336. New average = 336 / 6 = 56.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-03",
@@ -5091,7 +5373,8 @@
       "35"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 4 x 41 = 164. New total = 164 + 61 = 225. New average = 225 / 5 = 45."
+    "solution": "Total of old numbers = 4 x 41 = 164. New total = 164 + 61 = 225. New average = 225 / 5 = 45.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-04",
@@ -5109,7 +5392,8 @@
       "14"
     ],
     "answer": 0,
-    "solution": "Total of old numbers = 4 x 31 = 124. New total = 124 + 46 = 170. New average = 170 / 5 = 34."
+    "solution": "Total of old numbers = 4 x 31 = 124. New total = 124 + 46 = 170. New average = 170 / 5 = 34.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-05",
@@ -5127,7 +5411,8 @@
       "76"
     ],
     "answer": 3,
-    "solution": "Total of old numbers = 8 x 60 = 480. New total = 480 + 96 = 576. New average = 576 / 9 = 64."
+    "solution": "Total of old numbers = 8 x 60 = 480. New total = 480 + 96 = 576. New average = 576 / 9 = 64.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-06",
@@ -5145,7 +5430,8 @@
       "42"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 5 x 36 = 180. New total = 180 + 48 = 228. New average = 228 / 6 = 38."
+    "solution": "Total of old numbers = 5 x 36 = 180. New total = 180 + 48 = 228. New average = 228 / 6 = 38.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-07",
@@ -5163,7 +5449,8 @@
       "59"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 7 x 52 = 364. New total = 364 + 12 = 376. New average = 376 / 8 = 47."
+    "solution": "Total of old numbers = 7 x 52 = 364. New total = 364 + 12 = 376. New average = 376 / 8 = 47.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-08",
@@ -5181,7 +5468,8 @@
       "32"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 5 x 37 = 185. New total = 185 + 7 = 192. New average = 192 / 6 = 32."
+    "solution": "Total of old numbers = 5 x 37 = 185. New total = 185 + 7 = 192. New average = 192 / 6 = 32.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-09",
@@ -5199,7 +5487,8 @@
       "31"
     ],
     "answer": 3,
-    "solution": "Total of old numbers = 7 x 32 = 224. New total = 224 + 8 = 232. New average = 232 / 8 = 29."
+    "solution": "Total of old numbers = 7 x 32 = 224. New total = 224 + 8 = 232. New average = 232 / 8 = 29.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-10",
@@ -5217,7 +5506,8 @@
       "48"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 5 x 33 = 165. New total = 165 + 63 = 228. New average = 228 / 6 = 38."
+    "solution": "Total of old numbers = 5 x 33 = 165. New total = 165 + 63 = 228. New average = 228 / 6 = 38.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-11",
@@ -5235,7 +5525,8 @@
       "62"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 8 x 59 = 472. New total = 472 + 68 = 540. New average = 540 / 9 = 60."
+    "solution": "Total of old numbers = 8 x 59 = 472. New total = 472 + 68 = 540. New average = 540 / 9 = 60.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-12",
@@ -5253,7 +5544,8 @@
       "27"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 4 x 30 = 120. New total = 120 + 20 = 140. New average = 140 / 5 = 28."
+    "solution": "Total of old numbers = 4 x 30 = 120. New total = 120 + 20 = 140. New average = 140 / 5 = 28.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-13",
@@ -5271,7 +5563,8 @@
       "9"
     ],
     "answer": 0,
-    "solution": "Total of old numbers = 6 x 29 = 174. New total = 174 + 64 = 238. New average = 238 / 7 = 34."
+    "solution": "Total of old numbers = 6 x 29 = 174. New total = 174 + 64 = 238. New average = 238 / 7 = 34.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-14",
@@ -5289,7 +5582,8 @@
       "61"
     ],
     "answer": 0,
-    "solution": "Total of old numbers = 8 x 39 = 312. New total = 312 + 12 = 324. New average = 324 / 9 = 36."
+    "solution": "Total of old numbers = 8 x 39 = 312. New total = 312 + 12 = 324. New average = 324 / 9 = 36.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-15",
@@ -5307,7 +5601,8 @@
       "41"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 4 x 41 = 164. New total = 164 + 41 = 205. New average = 205 / 5 = 41."
+    "solution": "Total of old numbers = 4 x 41 = 164. New total = 164 + 41 = 205. New average = 205 / 5 = 41.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-16",
@@ -5325,7 +5620,8 @@
       "20"
     ],
     "answer": 3,
-    "solution": "Total of old numbers = 6 x 25 = 150. New total = 150 + 11 = 161. New average = 161 / 7 = 23."
+    "solution": "Total of old numbers = 6 x 25 = 150. New total = 150 + 11 = 161. New average = 161 / 7 = 23.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-17",
@@ -5343,7 +5639,8 @@
       "67"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 6 x 50 = 300. New total = 300 + 29 = 329. New average = 329 / 7 = 47."
+    "solution": "Total of old numbers = 6 x 50 = 300. New total = 300 + 29 = 329. New average = 329 / 7 = 47.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-18",
@@ -5361,7 +5658,8 @@
       "72"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 7 x 53 = 371. New total = 371 + 45 = 416. New average = 416 / 8 = 52."
+    "solution": "Total of old numbers = 7 x 53 = 371. New total = 371 + 45 = 416. New average = 416 / 8 = 52.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-19",
@@ -5379,7 +5677,8 @@
       "47"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 9 x 50 = 450. New total = 450 + 20 = 470. New average = 470 / 10 = 47."
+    "solution": "Total of old numbers = 9 x 50 = 450. New total = 450 + 20 = 470. New average = 470 / 10 = 47.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-20",
@@ -5397,7 +5696,8 @@
       "2"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 6 x 48 = 288. New total = 288 + 76 = 364. New average = 364 / 7 = 52."
+    "solution": "Total of old numbers = 6 x 48 = 288. New total = 288 + 76 = 364. New average = 364 / 7 = 52.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-21",
@@ -5415,7 +5715,8 @@
       "61"
     ],
     "answer": 3,
-    "solution": "Total of old numbers = 4 x 60 = 240. New total = 240 + 50 = 290. New average = 290 / 5 = 58."
+    "solution": "Total of old numbers = 4 x 60 = 240. New total = 240 + 50 = 290. New average = 290 / 5 = 58.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-22",
@@ -5433,7 +5734,8 @@
       "40"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 6 x 40 = 240. New total = 240 + 40 = 280. New average = 280 / 7 = 40."
+    "solution": "Total of old numbers = 6 x 40 = 240. New total = 240 + 40 = 280. New average = 280 / 7 = 40.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-23",
@@ -5451,7 +5753,8 @@
       "42"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 4 x 36 = 144. New total = 144 + 11 = 155. New average = 155 / 5 = 31."
+    "solution": "Total of old numbers = 4 x 36 = 144. New total = 144 + 11 = 155. New average = 155 / 5 = 31.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-24",
@@ -5469,7 +5772,8 @@
       "37"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 7 x 36 = 252. New total = 252 + 76 = 328. New average = 328 / 8 = 41."
+    "solution": "Total of old numbers = 7 x 36 = 252. New total = 252 + 76 = 328. New average = 328 / 8 = 41.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-25",
@@ -5487,7 +5791,8 @@
       "16"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 5 x 29 = 145. New total = 145 + 23 = 168. New average = 168 / 6 = 28."
+    "solution": "Total of old numbers = 5 x 29 = 145. New total = 145 + 23 = 168. New average = 168 / 6 = 28.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-26",
@@ -5505,7 +5810,8 @@
       "82"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 9 x 32 = 288. New total = 288 + 32 = 320. New average = 320 / 10 = 32."
+    "solution": "Total of old numbers = 9 x 32 = 288. New total = 288 + 32 = 320. New average = 320 / 10 = 32.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-27",
@@ -5523,7 +5829,8 @@
       "33"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 5 x 38 = 190. New total = 190 + 8 = 198. New average = 198 / 6 = 33."
+    "solution": "Total of old numbers = 5 x 38 = 190. New total = 190 + 8 = 198. New average = 198 / 6 = 33.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-28",
@@ -5541,7 +5848,8 @@
       "48"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 8 x 55 = 440. New total = 440 + 91 = 531. New average = 531 / 9 = 59."
+    "solution": "Total of old numbers = 8 x 55 = 440. New total = 440 + 91 = 531. New average = 531 / 9 = 59.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-29",
@@ -5559,7 +5867,8 @@
       "69"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 9 x 53 = 477. New total = 477 + 103 = 580. New average = 580 / 10 = 58."
+    "solution": "Total of old numbers = 9 x 53 = 477. New total = 477 + 103 = 580. New average = 580 / 10 = 58.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-30",
@@ -5577,7 +5886,8 @@
       "46"
     ],
     "answer": 3,
-    "solution": "Total of old numbers = 7 x 59 = 413. New total = 413 + 35 = 448. New average = 448 / 8 = 56."
+    "solution": "Total of old numbers = 7 x 59 = 413. New total = 413 + 35 = 448. New average = 448 / 8 = 56.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-31",
@@ -5595,7 +5905,8 @@
       "53"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 9 x 46 = 414. New total = 414 + 16 = 430. New average = 430 / 10 = 43."
+    "solution": "Total of old numbers = 9 x 46 = 414. New total = 414 + 16 = 430. New average = 430 / 10 = 43.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-32",
@@ -5613,7 +5924,8 @@
       "12"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 6 x 34 = 204. New total = 204 + 55 = 259. New average = 259 / 7 = 37."
+    "solution": "Total of old numbers = 6 x 34 = 204. New total = 204 + 55 = 259. New average = 259 / 7 = 37.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-33",
@@ -5631,7 +5943,8 @@
       "27"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 6 x 23 = 138. New total = 138 + 51 = 189. New average = 189 / 7 = 27."
+    "solution": "Total of old numbers = 6 x 23 = 138. New total = 138 + 51 = 189. New average = 189 / 7 = 27.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-34",
@@ -5649,7 +5962,8 @@
       "72"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 9 x 57 = 513. New total = 513 + 87 = 600. New average = 600 / 10 = 60."
+    "solution": "Total of old numbers = 9 x 57 = 513. New total = 513 + 87 = 600. New average = 600 / 10 = 60.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-35",
@@ -5667,7 +5981,8 @@
       "44"
     ],
     "answer": 3,
-    "solution": "Total of old numbers = 4 x 30 = 120. New total = 120 + 50 = 170. New average = 170 / 5 = 34."
+    "solution": "Total of old numbers = 4 x 30 = 120. New total = 120 + 50 = 170. New average = 170 / 5 = 34.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-36",
@@ -5685,7 +6000,8 @@
       "42"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 7 x 44 = 308. New total = 308 + 52 = 360. New average = 360 / 8 = 45."
+    "solution": "Total of old numbers = 7 x 44 = 308. New total = 308 + 52 = 360. New average = 360 / 8 = 45.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-37",
@@ -5703,7 +6019,8 @@
       "28"
     ],
     "answer": 2,
-    "solution": "Total of old numbers = 6 x 21 = 126. New total = 126 + 49 = 175. New average = 175 / 7 = 25."
+    "solution": "Total of old numbers = 6 x 21 = 126. New total = 126 + 49 = 175. New average = 175 / 7 = 25.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-38",
@@ -5721,7 +6038,8 @@
       "96"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 8 x 42 = 336. New total = 336 + 78 = 414. New average = 414 / 9 = 46."
+    "solution": "Total of old numbers = 8 x 42 = 336. New total = 336 + 78 = 414. New average = 414 / 9 = 46.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-39",
@@ -5739,7 +6057,8 @@
       "64"
     ],
     "answer": 4,
-    "solution": "Total of old numbers = 7 x 59 = 413. New total = 413 + 99 = 512. New average = 512 / 8 = 64."
+    "solution": "Total of old numbers = 7 x 59 = 413. New total = 413 + 99 = 512. New average = 512 / 8 = 64.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-AVG-40",
@@ -5757,7 +6076,8 @@
       "45"
     ],
     "answer": 1,
-    "solution": "Total of old numbers = 8 x 43 = 344. New total = 344 + 34 = 378. New average = 378 / 9 = 42."
+    "solution": "Total of old numbers = 8 x 43 = 344. New total = 344 + 34 = 378. New average = 378 / 9 = 42.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-01",
@@ -5775,7 +6095,8 @@
       "79"
     ],
     "answer": 0,
-    "solution": "Parts = 5+6 = 11. One part = 154/11 = 14. Larger share = 6 x 14 = 84."
+    "solution": "Parts = 5+6 = 11. One part = 154/11 = 14. Larger share = 6 x 14 = 84.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-02",
@@ -5793,7 +6114,8 @@
       "24"
     ],
     "answer": 4,
-    "solution": "Parts = 1+2 = 3. One part = 36/3 = 12. Larger share = 2 x 12 = 24."
+    "solution": "Parts = 1+2 = 3. One part = 36/3 = 12. Larger share = 2 x 12 = 24.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-03",
@@ -5811,7 +6133,8 @@
       "104"
     ],
     "answer": 2,
-    "solution": "Parts = 5+7 = 12. One part = 180/12 = 15. Larger share = 7 x 15 = 105."
+    "solution": "Parts = 5+7 = 12. One part = 180/12 = 15. Larger share = 7 x 15 = 105.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-04",
@@ -5829,7 +6152,8 @@
       "116"
     ],
     "answer": 0,
-    "solution": "Parts = 4+6 = 10. One part = 190/10 = 19. Larger share = 6 x 19 = 114."
+    "solution": "Parts = 4+6 = 10. One part = 190/10 = 19. Larger share = 6 x 19 = 114.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-05",
@@ -5847,7 +6171,8 @@
       "144"
     ],
     "answer": 4,
-    "solution": "Parts = 6+8 = 14. One part = 252/14 = 18. Larger share = 8 x 18 = 144."
+    "solution": "Parts = 6+8 = 14. One part = 252/14 = 18. Larger share = 8 x 18 = 144.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-06",
@@ -5865,7 +6190,8 @@
       "40"
     ],
     "answer": 0,
-    "solution": "Parts = 1+2 = 3. One part = 45/3 = 15. Larger share = 2 x 15 = 30."
+    "solution": "Parts = 1+2 = 3. One part = 45/3 = 15. Larger share = 2 x 15 = 30.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-07",
@@ -5883,7 +6209,8 @@
       "138"
     ],
     "answer": 0,
-    "solution": "Parts = 7+8 = 15. One part = 255/15 = 17. Larger share = 8 x 17 = 136."
+    "solution": "Parts = 7+8 = 15. One part = 255/15 = 17. Larger share = 8 x 17 = 136.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-08",
@@ -5901,7 +6228,8 @@
       "51"
     ],
     "answer": 0,
-    "solution": "Parts = 2+3 = 5. One part = 90/5 = 18. Larger share = 3 x 18 = 54."
+    "solution": "Parts = 2+3 = 5. One part = 90/5 = 18. Larger share = 3 x 18 = 54.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-09",
@@ -5919,7 +6247,8 @@
       "102"
     ],
     "answer": 0,
-    "solution": "Parts = 7+9 = 16. One part = 160/16 = 10. Larger share = 9 x 10 = 90."
+    "solution": "Parts = 7+9 = 16. One part = 160/16 = 10. Larger share = 9 x 10 = 90.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-10",
@@ -5937,7 +6266,8 @@
       "129"
     ],
     "answer": 3,
-    "solution": "Parts = 6+7 = 13. One part = 260/13 = 20. Larger share = 7 x 20 = 140."
+    "solution": "Parts = 6+7 = 13. One part = 260/13 = 20. Larger share = 7 x 20 = 140.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-11",
@@ -5955,7 +6285,8 @@
       "65"
     ],
     "answer": 0,
-    "solution": "Parts = 3+5 = 8. One part = 120/8 = 15. Larger share = 5 x 15 = 75."
+    "solution": "Parts = 3+5 = 8. One part = 120/8 = 15. Larger share = 5 x 15 = 75.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-12",
@@ -5973,7 +6304,8 @@
       "153"
     ],
     "answer": 4,
-    "solution": "Parts = 4+9 = 13. One part = 221/13 = 17. Larger share = 9 x 17 = 153."
+    "solution": "Parts = 4+9 = 13. One part = 221/13 = 17. Larger share = 9 x 17 = 153.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-13",
@@ -5991,7 +6323,8 @@
       "74"
     ],
     "answer": 1,
-    "solution": "Parts = 4+5 = 9. One part = 153/9 = 17. Larger share = 5 x 17 = 85."
+    "solution": "Parts = 4+5 = 9. One part = 153/9 = 17. Larger share = 5 x 17 = 85.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-14",
@@ -6009,7 +6342,8 @@
       "36"
     ],
     "answer": 4,
-    "solution": "Parts = 6+9 = 15. One part = 60/15 = 4. Larger share = 9 x 4 = 36."
+    "solution": "Parts = 6+9 = 15. One part = 60/15 = 4. Larger share = 9 x 4 = 36.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-15",
@@ -6027,7 +6361,8 @@
       "154"
     ],
     "answer": 3,
-    "solution": "Parts = 1+9 = 10. One part = 160/10 = 16. Larger share = 9 x 16 = 144."
+    "solution": "Parts = 1+9 = 10. One part = 160/10 = 16. Larger share = 9 x 16 = 144.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-16",
@@ -6045,7 +6380,8 @@
       "40"
     ],
     "answer": 4,
-    "solution": "Parts = 3+4 = 7. One part = 70/7 = 10. Larger share = 4 x 10 = 40."
+    "solution": "Parts = 3+4 = 7. One part = 70/7 = 10. Larger share = 4 x 10 = 40.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-17",
@@ -6063,7 +6399,8 @@
       "101"
     ],
     "answer": 3,
-    "solution": "Parts = 4+9 = 13. One part = 143/13 = 11. Larger share = 9 x 11 = 99."
+    "solution": "Parts = 4+9 = 13. One part = 143/13 = 11. Larger share = 9 x 11 = 99.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-18",
@@ -6081,7 +6418,8 @@
       "66"
     ],
     "answer": 3,
-    "solution": "Parts = 6+7 = 13. One part = 104/13 = 8. Larger share = 7 x 8 = 56."
+    "solution": "Parts = 6+7 = 13. One part = 104/13 = 8. Larger share = 7 x 8 = 56.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-19",
@@ -6099,7 +6437,8 @@
       "88"
     ],
     "answer": 4,
-    "solution": "Parts = 6+8 = 14. One part = 154/14 = 11. Larger share = 8 x 11 = 88."
+    "solution": "Parts = 6+8 = 14. One part = 154/14 = 11. Larger share = 8 x 11 = 88.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-20",
@@ -6117,7 +6456,8 @@
       "108"
     ],
     "answer": 3,
-    "solution": "Parts = 6+7 = 13. One part = 182/13 = 14. Larger share = 7 x 14 = 98."
+    "solution": "Parts = 6+7 = 13. One part = 182/13 = 14. Larger share = 7 x 14 = 98.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-21",
@@ -6135,7 +6475,8 @@
       "123"
     ],
     "answer": 3,
-    "solution": "Parts = 5+7 = 12. One part = 192/12 = 16. Larger share = 7 x 16 = 112."
+    "solution": "Parts = 5+7 = 12. One part = 192/12 = 16. Larger share = 7 x 16 = 112.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-22",
@@ -6153,7 +6494,8 @@
       "84"
     ],
     "answer": 4,
-    "solution": "Parts = 4+6 = 10. One part = 140/10 = 14. Larger share = 6 x 14 = 84."
+    "solution": "Parts = 4+6 = 10. One part = 140/10 = 14. Larger share = 6 x 14 = 84.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-23",
@@ -6171,7 +6513,8 @@
       "77"
     ],
     "answer": 0,
-    "solution": "Parts = 5+8 = 13. One part = 130/13 = 10. Larger share = 8 x 10 = 80."
+    "solution": "Parts = 5+8 = 13. One part = 130/13 = 10. Larger share = 8 x 10 = 80.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-24",
@@ -6189,7 +6532,8 @@
       "80"
     ],
     "answer": 1,
-    "solution": "Parts = 7+9 = 16. One part = 144/16 = 9. Larger share = 9 x 9 = 81."
+    "solution": "Parts = 7+9 = 16. One part = 144/16 = 9. Larger share = 9 x 9 = 81.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-25",
@@ -6207,7 +6551,8 @@
       "30"
     ],
     "answer": 0,
-    "solution": "Parts = 4+5 = 9. One part = 144/9 = 16. Larger share = 5 x 16 = 80."
+    "solution": "Parts = 4+5 = 9. One part = 144/9 = 16. Larger share = 5 x 16 = 80.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-26",
@@ -6225,7 +6570,8 @@
       "56"
     ],
     "answer": 2,
-    "solution": "Parts = 3+6 = 9. One part = 54/9 = 6. Larger share = 6 x 6 = 36."
+    "solution": "Parts = 3+6 = 9. One part = 54/9 = 6. Larger share = 6 x 6 = 36.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-27",
@@ -6243,7 +6589,8 @@
       "36"
     ],
     "answer": 0,
-    "solution": "Parts = 2+4 = 6. One part = 84/6 = 14. Larger share = 4 x 14 = 56."
+    "solution": "Parts = 2+4 = 6. One part = 84/6 = 14. Larger share = 4 x 14 = 56.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-28",
@@ -6261,7 +6608,8 @@
       "85"
     ],
     "answer": 2,
-    "solution": "Parts = 1+8 = 9. One part = 108/9 = 12. Larger share = 8 x 12 = 96."
+    "solution": "Parts = 1+8 = 9. One part = 108/9 = 12. Larger share = 8 x 12 = 96.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-29",
@@ -6279,7 +6627,8 @@
       "141"
     ],
     "answer": 1,
-    "solution": "Parts = 1+8 = 9. One part = 144/9 = 16. Larger share = 8 x 16 = 128."
+    "solution": "Parts = 1+8 = 9. One part = 144/9 = 16. Larger share = 8 x 16 = 128.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-30",
@@ -6297,7 +6646,8 @@
       "91"
     ],
     "answer": 0,
-    "solution": "Parts = 5+6 = 11. One part = 121/11 = 11. Larger share = 6 x 11 = 66."
+    "solution": "Parts = 5+6 = 11. One part = 121/11 = 11. Larger share = 6 x 11 = 66.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-31",
@@ -6315,7 +6665,8 @@
       "92"
     ],
     "answer": 2,
-    "solution": "Parts = 7+8 = 15. One part = 210/15 = 14. Larger share = 8 x 14 = 112."
+    "solution": "Parts = 7+8 = 15. One part = 210/15 = 14. Larger share = 8 x 14 = 112.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-32",
@@ -6333,7 +6684,8 @@
       "160"
     ],
     "answer": 2,
-    "solution": "Parts = 4+9 = 13. One part = 234/13 = 18. Larger share = 9 x 18 = 162."
+    "solution": "Parts = 4+9 = 13. One part = 234/13 = 18. Larger share = 9 x 18 = 162.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-33",
@@ -6351,7 +6703,8 @@
       "147"
     ],
     "answer": 0,
-    "solution": "Parts = 4+8 = 12. One part = 216/12 = 18. Larger share = 8 x 18 = 144."
+    "solution": "Parts = 4+8 = 12. One part = 216/12 = 18. Larger share = 8 x 18 = 144.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-34",
@@ -6369,7 +6722,8 @@
       "59"
     ],
     "answer": 3,
-    "solution": "Parts = 3+7 = 10. One part = 80/10 = 8. Larger share = 7 x 8 = 56."
+    "solution": "Parts = 3+7 = 10. One part = 80/10 = 8. Larger share = 7 x 8 = 56.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-35",
@@ -6387,7 +6741,8 @@
       "169"
     ],
     "answer": 2,
-    "solution": "Parts = 7+9 = 16. One part = 320/16 = 20. Larger share = 9 x 20 = 180."
+    "solution": "Parts = 7+9 = 16. One part = 320/16 = 20. Larger share = 9 x 20 = 180.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-36",
@@ -6405,7 +6760,8 @@
       "108"
     ],
     "answer": 4,
-    "solution": "Parts = 6+9 = 15. One part = 180/15 = 12. Larger share = 9 x 12 = 108."
+    "solution": "Parts = 6+9 = 15. One part = 180/15 = 12. Larger share = 9 x 12 = 108.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-37",
@@ -6423,7 +6779,8 @@
       "185"
     ],
     "answer": 3,
-    "solution": "Parts = 5+8 = 13. One part = 260/13 = 20. Larger share = 8 x 20 = 160."
+    "solution": "Parts = 5+8 = 13. One part = 260/13 = 20. Larger share = 8 x 20 = 160.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-38",
@@ -6441,7 +6798,8 @@
       "92"
     ],
     "answer": 1,
-    "solution": "Parts = 4+8 = 12. One part = 156/12 = 13. Larger share = 8 x 13 = 104."
+    "solution": "Parts = 4+8 = 12. One part = 156/12 = 13. Larger share = 8 x 13 = 104.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-39",
@@ -6459,7 +6817,8 @@
       "104"
     ],
     "answer": 0,
-    "solution": "Parts = 4+9 = 13. One part = 78/13 = 6. Larger share = 9 x 6 = 54."
+    "solution": "Parts = 4+9 = 13. One part = 78/13 = 6. Larger share = 9 x 6 = 54.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-RAT-40",
@@ -6477,7 +6836,8 @@
       "75"
     ],
     "answer": 3,
-    "solution": "Parts = 2+9 = 11. One part = 88/11 = 8. Larger share = 9 x 8 = 72."
+    "solution": "Parts = 2+9 = 11. One part = 88/11 = 8. Larger share = 9 x 8 = 72.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-01",
@@ -6495,7 +6855,8 @@
       "4945"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 4100 x 120 / 100 = 4920."
+    "solution": "SP = CP x (100 + profit%) / 100 = 4100 x 120 / 100 = 4920.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-02",
@@ -6513,7 +6874,8 @@
       "3472"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3100 x 112 / 100 = 3472."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3100 x 112 / 100 = 3472.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-03",
@@ -6531,7 +6893,8 @@
       "2464"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2200 x 112 / 100 = 2464."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2200 x 112 / 100 = 2464.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-04",
@@ -6549,7 +6912,8 @@
       "2700"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2500 x 110 / 100 = 2750."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2500 x 110 / 100 = 2750.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-05",
@@ -6567,7 +6931,8 @@
       "5855"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 4700 x 125 / 100 = 5875."
+    "solution": "SP = CP x (100 + profit%) / 100 = 4700 x 125 / 100 = 5875.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-06",
@@ -6585,7 +6950,8 @@
       "2298"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2000 x 115 / 100 = 2300."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2000 x 115 / 100 = 2300.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-07",
@@ -6603,7 +6969,8 @@
       "4289"
     ],
     "answer": 2,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3900 x 110 / 100 = 4290."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3900 x 110 / 100 = 4290.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-08",
@@ -6621,7 +6988,8 @@
       "2005"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1800 x 110 / 100 = 1980."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1800 x 110 / 100 = 1980.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-09",
@@ -6639,7 +7007,8 @@
       "5960"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 4600 x 130 / 100 = 5980."
+    "solution": "SP = CP x (100 + profit%) / 100 = 4600 x 130 / 100 = 5980.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-10",
@@ -6657,7 +7026,8 @@
       "3920"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3500 x 112 / 100 = 3920."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3500 x 112 / 100 = 3920.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-11",
@@ -6675,7 +7045,8 @@
       "605"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 500 x 110 / 100 = 550."
+    "solution": "SP = CP x (100 + profit%) / 100 = 500 x 110 / 100 = 550.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-12",
@@ -6693,7 +7064,8 @@
       "2969"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2700 x 110 / 100 = 2970."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2700 x 110 / 100 = 2970.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-13",
@@ -6711,7 +7083,8 @@
       "4027"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3500 x 115 / 100 = 4025."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3500 x 115 / 100 = 4025.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-14",
@@ -6729,7 +7102,8 @@
       "4860"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 4500 x 120 / 100 = 5400."
+    "solution": "SP = CP x (100 + profit%) / 100 = 4500 x 120 / 100 = 5400.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-15",
@@ -6747,7 +7121,8 @@
       "3819"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3400 x 112 / 100 = 3808."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3400 x 112 / 100 = 3808.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-16",
@@ -6765,7 +7140,8 @@
       "1952"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1300 x 150 / 100 = 1950."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1300 x 150 / 100 = 1950.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-17",
@@ -6783,7 +7159,8 @@
       "4032"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3600 x 112 / 100 = 4032."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3600 x 112 / 100 = 4032.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-18",
@@ -6801,7 +7178,8 @@
       "1905"
     ],
     "answer": 2,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 112 / 100 = 1904."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 112 / 100 = 1904.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-19",
@@ -6819,7 +7197,8 @@
       "2749"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2200 x 125 / 100 = 2750."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2200 x 125 / 100 = 2750.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-20",
@@ -6837,7 +7216,8 @@
       "3055"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2700 x 115 / 100 = 3105."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2700 x 115 / 100 = 3105.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-21",
@@ -6855,7 +7235,8 @@
       "4628"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3700 x 125 / 100 = 4625."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3700 x 125 / 100 = 4625.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-22",
@@ -6873,7 +7254,8 @@
       "221"
     ],
     "answer": 2,
-    "solution": "SP = CP x (100 + profit%) / 100 = 200 x 112 / 100 = 224."
+    "solution": "SP = CP x (100 + profit%) / 100 = 200 x 112 / 100 = 224.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-23",
@@ -6891,7 +7273,8 @@
       "1493"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1300 x 115 / 100 = 1495."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1300 x 115 / 100 = 1495.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-24",
@@ -6909,7 +7292,8 @@
       "2213"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 130 / 100 = 2210."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 130 / 100 = 2210.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-25",
@@ -6927,7 +7311,8 @@
       "6120"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 4900 x 125 / 100 = 6125."
+    "solution": "SP = CP x (100 + profit%) / 100 = 4900 x 125 / 100 = 6125.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-26",
@@ -6945,7 +7330,8 @@
       "4029"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3100 x 130 / 100 = 4030."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3100 x 130 / 100 = 4030.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-27",
@@ -6963,7 +7349,8 @@
       "2500"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2000 x 125 / 100 = 2500."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2000 x 125 / 100 = 2500.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-28",
@@ -6981,7 +7368,8 @@
       "3000"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2400 x 125 / 100 = 3000."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2400 x 125 / 100 = 3000.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-29",
@@ -6999,7 +7387,8 @@
       "2562"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 150 / 100 = 2550."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 150 / 100 = 2550.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-30",
@@ -7017,7 +7406,8 @@
       "523"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 400 x 130 / 100 = 520."
+    "solution": "SP = CP x (100 + profit%) / 100 = 400 x 130 / 100 = 520.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-31",
@@ -7035,7 +7425,8 @@
       "840"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 800 x 105 / 100 = 840."
+    "solution": "SP = CP x (100 + profit%) / 100 = 800 x 105 / 100 = 840.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-32",
@@ -7053,7 +7444,8 @@
       "2471"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1900 x 130 / 100 = 2470."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1900 x 130 / 100 = 2470.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-33",
@@ -7071,7 +7463,8 @@
       "1570"
     ],
     "answer": 2,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1400 x 112 / 100 = 1568."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1400 x 112 / 100 = 1568.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-34",
@@ -7089,7 +7482,8 @@
       "3110"
     ],
     "answer": 0,
-    "solution": "SP = CP x (100 + profit%) / 100 = 2600 x 120 / 100 = 3120."
+    "solution": "SP = CP x (100 + profit%) / 100 = 2600 x 120 / 100 = 3120.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-35",
@@ -7107,7 +7501,8 @@
       "1472"
     ],
     "answer": 2,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1400 x 105 / 100 = 1470."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1400 x 105 / 100 = 1470.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-36",
@@ -7125,7 +7520,8 @@
       "1320"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1100 x 120 / 100 = 1320."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1100 x 120 / 100 = 1320.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-37",
@@ -7143,7 +7539,8 @@
       "1050"
     ],
     "answer": 4,
-    "solution": "SP = CP x (100 + profit%) / 100 = 1000 x 105 / 100 = 1050."
+    "solution": "SP = CP x (100 + profit%) / 100 = 1000 x 105 / 100 = 1050.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-38",
@@ -7161,7 +7558,8 @@
       "992"
     ],
     "answer": 2,
-    "solution": "SP = CP x (100 + profit%) / 100 = 700 x 140 / 100 = 980."
+    "solution": "SP = CP x (100 + profit%) / 100 = 700 x 140 / 100 = 980.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-39",
@@ -7179,7 +7577,8 @@
       "430"
     ],
     "answer": 1,
-    "solution": "SP = CP x (100 + profit%) / 100 = 400 x 120 / 100 = 480."
+    "solution": "SP = CP x (100 + profit%) / 100 = 400 x 120 / 100 = 480.",
+    "exam": "BOTH"
   },
   {
     "id": "SM-PL-40",
@@ -7197,6 +7596,7 @@
       "4805"
     ],
     "answer": 3,
-    "solution": "SP = CP x (100 + profit%) / 100 = 3200 x 150 / 100 = 4800."
+    "solution": "SP = CP x (100 + profit%) / 100 = 3200 x 150 / 100 = 4800.",
+    "exam": "BOTH"
   }
 ]

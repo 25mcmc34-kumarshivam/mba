@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
 import { DIFFICULTIES, findQuestions, type Difficulty } from "@/lib/questions";
+import { currentExam } from "@/lib/exam";
 
 // Browse questions: ?subjects=&origins=&years=&slots=&sets=&topics=&difficulties= (comma-separated).
 // Answers and solutions are NOT returned here; they appear in tests and the PDF.
@@ -20,6 +21,7 @@ export async function GET(req: Request) {
     sets: list("sets"),
     topics: list("topics"),
     difficulties,
+    exam: await currentExam(),
   });
   return NextResponse.json({
     count: all.length,

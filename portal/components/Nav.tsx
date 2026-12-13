@@ -9,14 +9,17 @@ const links = [
   { href: "/practice", label: "Practice" },
   { href: "/progress", label: "Progress" },
   { href: "/questions", label: "Question bank" },
+  { href: "/targets", label: "Targets" },
 ];
 
 export default function Nav() {
   const router = useRouter();
   const [role, setRole] = useState<string | null>(null);
+  const [exam, setExam] = useState<string | null>(null);
 
   useEffect(() => {
     fetch("/api/auth/me").then((r) => (r.ok ? r.json() : null)).then((d) => setRole(d?.role ?? null));
+    fetch("/api/exam").then((r) => (r.ok ? r.json() : null)).then((d) => setExam(d?.exam ?? null));
   }, []);
 
   async function logout() {
@@ -39,6 +42,7 @@ export default function Nav() {
           ))}
         </nav>
         <div className="ml-auto flex gap-4 text-sm">
+          <Link href="/" className="rounded bg-slate-100 px-2 py-0.5 text-slate-700 hover:text-indigo-700">{exam ?? "Choose exam"}</Link>
           <Link href="/settings" className="text-slate-600 hover:text-indigo-700">Password</Link>
           <button onClick={logout} className="text-slate-500 hover:text-red-600">Sign out</button>
         </div>

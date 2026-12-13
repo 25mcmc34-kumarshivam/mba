@@ -16,11 +16,39 @@ type Stats = { total: number };
 export default function DashboardPage() {
   const [attempts, setAttempts] = useState<Attempt[] | null>(null);
   const [stats, setStats] = useState<Stats | null>(null);
+  const [exam, setExam] = useState<string | null | undefined>(undefined);
 
   useEffect(() => {
+    fetch("/api/exam").then((r) => r.json()).then((d) => setExam(d.exam ?? null));
     fetch("/api/attempts").then((r) => r.json()).then(setAttempts);
     fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
   }, []);
+
+  async function chooseExam(next: "CET" | "CMAT" | null) {
+    await fetch("/api/exam", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ exam: next }) });
+    setExam(next);
+    fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
+  }
+
+  if (exam === undefined) return <p className="text-slate-500">Loading...</p>;
+  if (exam === null) {
+    return (
+      <div className="mx-auto max-w-xl space-y-6 pt-10 text-center">
+        <h1 className="text-2xl font-semibold">Which exam are you preparing for?</h1>
+        <div className="grid grid-cols-2 gap-4">
+          <button onClick={() => chooseExam("CET")} className="rounded-xl bg-indigo-600 p-8 text-xl font-semibold text-white shadow hover:bg-indigo-700">
+            MBA CET
+            <span className="mt-1 block text-sm font-normal opacity-90">Maharashtra CET</span>
+          </button>
+          <button onClick={() => chooseExam("CMAT")} className="rounded-xl bg-emerald-600 p-8 text-xl font-semibold text-white shadow hover:bg-emerald-700">
+            CMAT
+            <span className="mt-1 block text-sm font-normal opacity-90">AICTE CMAT</span>
+          </button>
+        </div>
+        <p className="text-sm text-slate-500">You can switch later from the top bar.</p>
+      </div>
+    );
+  }
 
   const count = attempts?.length ?? 0;
   const avg = count ? Math.round((attempts!.reduce((s, a) => s + a.percent, 0) / count) * 10) / 10 : 0;
@@ -30,17 +58,23 @@ export default function DashboardPage() {
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h1 className="text-2xl font-semibold">Dashboard</h1>
+        <h1 className="text-2xl font-semibold">Dashboard <span className="ml-2 rounded bg-slate-100 px-2 py-0.5 text-sm font-medium text-slate-600">{exam}</span></h1>
         <Link href="/practice" className="rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-700">
           Start a new test
         </Link>
       </div>
 
+      {exam === "CMAT" && (stats?.total ?? 0) === 0 && (
+        <p className="rounded-xl bg-emerald-50 p-4 text-sm text-emerald-800">
+          The CMAT question bank is being prepared. Practice and the question bank will fill up as CMAT papers are added.
+        </p>
+      )}
+
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
         <Card label="Tests taken" value={String(count)} />
         <Card label="Average score" value={`${avg}%`} />
         <Card label="Best score" value={`${best}%`} />
-        <Card label="Questions in bank" value={String(stats?.total ?? "...")} />
+        <Card label={`Questions in ${exam} bank`} value={String(stats?.total ?? "...")} />
       </div>
 
       <section className="rounded-xl bg-white p-5 shadow-sm">
