@@ -901,5 +901,617 @@
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Clearly, the given names when arranged in order of increasing value, i.e., from cheapest to the most expensive, form the sequence : Sand, Iron, Copper, Silver, Gold. Thus, the correct Sequence is 3, 2, 4, 5, 1. Hence, the option B is correct.",
   "source": "MAH-CET 2023 question paper, Q171"
+ },
+ {
+  "id": "MAH23-037",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "easy",
+  "question": "Q37. Number of students appeared from state B in 2009 is about what percent of total students appeared from state A?",
+  "options": [
+   "32",
+   "30",
+   "33",
+   "28",
+   "22"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. (d); Required percent = 760 2640 × 100 = 28.78% ≈ 28%",
+  "source": "MAH-CET 2023 question paper, Q37"
+ },
+ {
+  "id": "MAH23-038",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "easy",
+  "question": "Q38. What is the difference between the total number of students from state A in 2004 and 2005 together and those of state B in 2008 and 2009 together?",
+  "options": [
+   "520",
+   "580",
+   "620",
+   "720",
+   "680"
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. (c); Total students from state A in 2004 and 2005 = 260 + 320 = 580 Total students from state B in 2008 and 2009 = 440 + 760 = 1200 Difference = 1200 − 580 = 620",
+  "source": "MAH-CET 2023 question paper, Q38"
+ },
+ {
+  "id": "MAH23-039",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "easy",
+  "question": "Q39. What is the ratio of number of students appeared in examination from state B in 2004 ,2006 and 2008 to the number of students appeared from state A in 2005,2007 and 2009?",
+  "options": [
+   "73:55",
+   "55:71",
+   "79:15",
+   "75:13",
+   "13:85"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. (b); Required Ratio = 340+320+440 320+660+440 = 1100 1420 = 55 71",
+  "source": "MAH-CET 2023 question paper, Q39"
+ },
+ {
+  "id": "MAH23-041",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "easy",
+  "question": "Q41. What is the difference between average number of students from state A and state B?",
+  "options": [
+   "90",
+   "60",
+   "80",
+   "70",
+   "110"
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. (c); Difference = 3120/ 6 – 2640/ 6 = 520 −440 = 80",
+  "source": "MAH-CET 2023 question paper, Q41"
+ },
+ {
+  "id": "MAH23-075",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q75. It is often better to try repairing an old vehicle than to junk it.",
+  "options": [
+   "to try repairing an old vehicle than to junk it.",
+   "to repair an old vehicle than to have it junked.",
+   "to try repairing an old vehicle than to junking it.",
+   "to try to repair an old vehicle than to junk it.",
+   "to try and repair old vehicle instead to junk it."
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q75"
+ },
+ {
+  "id": "MAH23-076",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q76. Vijayendra eats faster than me.",
+  "options": [
+   "Vijayendra eats faster than me.",
+   "Vijayendra eats the fastest of us two.",
+   "Vijayendra eats the fastest of us both.",
+   "Vijayendra eats faster than I. (e ) vijayendra eats fast"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q76"
+ },
+ {
+  "id": "MAH23-077",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q77. I think everybody in this office works faster than me.",
+  "options": [
+   "everybody in this office works faster than me.",
+   "everybody in this office works faster than I.",
+   "everybody in this office works more quickly than me.",
+   "everybody in this office works more quickly than I do. (e ) none of the above"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. ANSWER B",
+  "source": "MAH-CET 2023 question paper, Q77"
+ },
+ {
+  "id": "MAH23-078",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q78. Neither of the two boys’ explanations were satisfactory.",
+  "options": [
+   "Neither of the two boys’ explanations were",
+   "Neither of the two boys’ explanation were",
+   "Neither of the two boys’ explanations was",
+   "Neither of the two boy’s explanations were (e ) Neither of the two boy explanations was Pick out the most effective pair of words from the given pair of words to make the sentence/sentences meaningfully complete."
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. ANSWER C",
+  "source": "MAH-CET 2023 question paper, Q78"
+ },
+ {
+  "id": "MAH23-079",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q79. Many people take spirituality very seriously and _____ about those who do not worrying about them and _____ them to believe.",
+  "options": [
+   "think, criticizing",
+   "pride, appraising",
+   "rationalize, enabling",
+   "wonder, prodding (e ) none of the above"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q79"
+ },
+ {
+  "id": "MAH23-080",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q80. Unless new reserves are found soon, the world’s supply of coal is being ______ in such a way that with demand continuing to grow at present rates reserves will be ______ by the year 2050.",
+  "options": [
+   "consumed, completed",
+   "depleted, exhausted",
+   "reduced, argument",
+   "brunt, destroyed (e ) used, dispossed"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. ANSWER B",
+  "source": "MAH-CET 2023 question paper, Q80"
+ },
+ {
+  "id": "MAH23-081",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q81. If you are ______, you tend to respond to stressful situations, in a calm secure, steady and ______ way.",
+  "options": [
+   "resilient, rational",
+   "obdurate, manageable",
+   "propitious, stable",
+   "delectable, flexible (e ) none of the above"
+  ],
+  "answer": 0,
+  "solution": "Answer: Option A. ANSWER A",
+  "source": "MAH-CET 2023 question paper, Q81"
+ },
+ {
+  "id": "MAH23-082",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q82. Management can be defined as the process of _____ organizational goals and non-human resources to _____ improve value added to the world.",
+  "options": [
+   "getting, deliberately",
+   "managing, purposefully",
+   "targeting, critically",
+   "reaching, continuously (e ) proper, carefully"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q82"
+ },
+ {
+  "id": "MAH23-083",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q83. If you are an introvert, you _______ to prefer working alone and, if possible, will _______ towards projects where you can work by yourself or with as few people as possible.",
+  "options": [
+   "like, depart",
+   "advocate, move",
+   "tend, gravitate",
+   "express, attract (e ) none of the above Read the passage below and solve the questions based on it. ( question 84 to 87) It is difficult to compare countries because various factors such as size, Culture, History, Geography, natural endowments, geopolitics and internal polity comes into play. There are some goals which can be achieved by smaller countries; but sometimes smaller countries find it difficult to embark upon certain big technological plans even if they have the funds, because the size of the domestic market is too small. If we consider the bigger countries, the closest comparison to India is China, though there are many crucial differences. The Chinese vision is to prepare the county for entry into the ranks of mid-level developed nations by the middle of the twenty-first century. Acceleration of his nation’s economic growth and social development by relying on advances in science and technology is pivotal in this. Documents describing the Chinese vision state that science and technology constitute premier productive forces and represent a great revolutionary power that can propel economic and social development. It is interesting to note that the main lessons the Chinese have drawn from their past performance is their failure to promote science and technology as strategic tools for empowerment. They also point to the absence of mechanisms and motivations in their economic activity to promote dependences on science and technology. Similarly, they hold that their scientific and technological efforts were not oriented. They conclude that a large number of achievements were not converted into productive forces as they were too far removed from China’s immediate economic and social needs. The Chinese vision is therefore aimed at exploiting state-of-art science and technology to enhance the nation’s overall power and strength, to improve the people’s living standards, to focus on resolving problems encountered in large- scale industrial and agricultural production and to effectively control and alleviate pressures brought on by population resources and the environment. By the year 2000, China had aimed at bringing the main industrial sectors up to the technological levels achieved by the developed countries in the 1970s or 80s and by 2020 to the level they would have attained by the early twenty-first century. The aim is to bridge an overall gap with the advanced world. There is a special emphasis on research and development of high technologies that would find defense applications. Some of these technologies are critical for improving the features of key conventional weapons. Some technologies are meant for enhancing future military capabilities. Other efforts are aimed at maintaining the momentum to develop capabilities for cutting-edge defense technologies. They call for defense technologies. They call for unremitting efforts in this regard with the aim of maintaining effective self defense and nuclear deterrent capabilities and to enable parity in defense, science and technology with the advanced world."
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. ANSWER C Q.84 ANSWER C",
+  "source": "MAH-CET 2023 question paper, Q83"
+ },
+ {
+  "id": "MAH23-085",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q85. Which of the following have the Chinese identified as their pitfall(s) from their past? A. Lack of orientation of Science and Technology towards economic growth. B. Lack of mechanisms in their economic activities to promote use of Science and Technology. C. Neglect of Science and Technology as a strategic measure for empowerment.",
+  "options": [
+   "Only A and B",
+   "Only B and C",
+   "Only A and C",
+   "All the three A, B and C (e ) NONE OF THE ABOVE"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q85"
+ },
+ {
+  "id": "MAH23-086",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q86. Which of the following is/are the expected result/s of China’s new visions? A. To augment peoples’ standard of living. B. To tackle pressure effectively brought on by the population. C. To utilize modern technology for bringing the latent power under control.",
+  "options": [
+   "Only A and B",
+   "Only B and C",
+   "Only A and C",
+   "All the three A, B and C 40. (e ) CAN NOT BE DETERMINED"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q86"
+ },
+ {
+  "id": "MAH23-087",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q87. Which of the following is the essence of the contents of the passage?",
+  "options": [
+   "Enormous population of the country can be positively utilized for developments.",
+   "Scientific and Technological principles may not necessarily be instrumental in economic growth.",
+   "Harmonious development of a country can take place even in the absence of technology upgradation.",
+   "Economic growth needs to be driven by science and technology (e ) can not be determined"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q87"
+ },
+ {
+  "id": "MAH23-088",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q88. Teenagers are best reached via their favourite pastimes and hobbies – internet, music, movies, peer groups, sports, etc. It is through these very formats they can be told of things that would be good for them in the long run – decency, patriotism, honesty, hard work, fair play, community feeling, harmony and tolerance. Being natural rebels, no teenager likes to be lectured. These values must be communicated to them in palatable ways of their own choice via their own favorite communication modes. Only then will the lessons stick. Which of these can be derived from the passage:",
+  "options": [
+   "Everything cannot be taught in schools and colleges.",
+   "Subtlety and sensitivity would help in reaching out to teenagers.",
+   "Being young, teenagers tend to have short attention spans. Long term issues must be communicated in special ways, which they are attracted to.",
+   "(a) and (b) both. (e ) only C"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. ANSWER D",
+  "source": "MAH-CET 2023 question paper, Q88"
+ },
+ {
+  "id": "MAH23-089",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q89. Brushing your teeth regularly, no matter which toothpaste you use, will reduce your chances of tooth decay. Scientists have concluded that, when you brush, you reduce tooth decay by removing the film of plaque that forms on teeth and gums. So, you can forget about fluorides: brush your teeth carefully and say goodbye to cavities Which one of the following is a criticism of the reasoning in the argument?",
+  "options": [
+   "Brushing with fluoride toothpaste has been shown to reduce tooth decay.",
+   "The fact that brushing will reduce tooth decay does not show that fluorides are of no value.",
+   "Few people adequately remove plaque by brushing.",
+   "People have plaque on their teeth most of the time. (e ) forget about fluorides: brush your teeth carefully and say goodbye to cavities Read the passage and answer the questions ( 90 to 93) The new financial secretary Donald Tsang has said he is committed to the principle and philosophy of financial man- agement enshrined by his predecessor Sir Hamish Macleod. It was really not surprising to hear such a message as our Government has consistently reiterated its nonintervention- ist policy. Our Government is proud of the low taxation policy, free market operations and the enterprising nature of the economy, as it believes that all these lay the strong financial foundations that make possible the economic boom in Hong Kong. Hence, the role of the Government is to interfere, as little as possible, in the public sector, for fear of damaging the \"normal\" operation of the market. Government spending in money terms has never exceeded 20 per cent of the Gross Domestic Product (GDP). since 1945, Many people in Hong Kong are scared by the spectre of unemployment and yet the Government has done nothing to solve the problem, because administra- tion officials do not want to spoil the miraculous market mechanism. There is talk of \"self help\" by entrepreneurs involved in the market. Meanwhile, the unemployment rate is rocketing. I believe the Government should act to combat this problem. Owing to the lack of a comprehen- sive unemployment security scheme and unemployment insurance which exist in western industrial countries (for example, the US and Germany), Hong Kong's jobless suffer more psychological and social pressure than their Western Counterparts. The unemployed have a heavy psychological burden to bear. This can lead to them having feelings of low self- esteem and a feeling that they are worthless. Those who seek help from the Social Welfare Department (SWD) have to endure the complicated application procedure and the inhuman and harsh means test. The procedure to apply for assistance is not as easy as one would imagine. This puts the unemployed under great pressure. I do not believe that maintaining the policy of minimal government intervention will stem rising unemployment. The Government should make its \"invisible\" hand in the market become visible by, for example, creating more job opportunities for the unem- ployed; ensuring age and sex discrimination do not exist in the workplace, restraining employers from exploiting employees, in the way that some employers do by taking on casual staff and making them work long hours and, finally, bringing under control the \"crazy\" property speculation of capitalists. Q.90 What is the writer's attitude to the new financial secretary Donald Tsang? (a) Encouraging (b) Critical (c) Supportive (d) Committed (e ) Important"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. ANSWER (b)",
+  "source": "MAH-CET 2023 question paper, Q89"
+ },
+ {
+  "id": "MAH23-091",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q91. What is the main point of paragraph 4?",
+  "options": [
+   "To analyze the problem",
+   "To give reasons for the call for action",
+   "To describe the pattern of government spending",
+   "To describe the operation of the free market. (e ) To define problem"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. The 4th paragraph is suggesting that definitely the government should start interfering and the reasons are given for it. Hence, Option (b) is correct.",
+  "source": "MAH-CET 2023 question paper, Q91"
+ },
+ {
+  "id": "MAH23-092",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q92. What is the writer's attitude to the role of government in the Hong Kong economy?",
+  "options": [
+   "Critical of the new initiatives taken",
+   "Agreeing that the less intervention, the better",
+   "Arguing that more intervention is required",
+   "Arguing that in the past the wrong type of interven- tion has taken place in Hong Kong. (e ) none of the above"
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. It is clearly written in the passage. Hence, Option (c) is correct.",
+  "source": "MAH-CET 2023 question paper, Q92"
+ },
+ {
+  "id": "MAH23-093",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q93. In paragraph 4 'endure' could be replaced by which of the following?",
+  "options": [
+   "Enjoy",
+   "Wait for",
+   "Demanding",
+   "Put up with (e ) delighted Table given below shows total number of students in five different schools and ratio of boys and girls in each school. Answer the following questions based on given data-"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. \"It means to bear or to put up with\". Hence, Option (d) is correct.",
+  "source": "MAH-CET 2023 question paper, Q93"
+ },
+ {
+  "id": "MAH23-103",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q103. 1.Surveilance 2. Surveillance 3. Survellance 4. Survaillance 5. survalance Q 104",
+  "options": [
+   "Iminent",
+   "Imminent",
+   "Iminnent",
+   "Imineent",
+   "Imennt"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. OPTION 2",
+  "source": "MAH-CET 2023 question paper, Q103"
+ },
+ {
+  "id": "MAH23-106",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q106. Tenacious…..",
+  "options": [
+   "holding fast",
+   "collecting",
+   "fast running",
+   "intentional",
+   "quick"
+  ],
+  "answer": 0,
+  "solution": "Answer: Option A. OPTION A",
+  "source": "MAH-CET 2023 question paper, Q106"
+ },
+ {
+  "id": "MAH23-107",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q107. Terse……",
+  "options": [
+   "brief in speech",
+   "beyond fear",
+   "without honor",
+   "under strain",
+   "detailed"
+  ],
+  "answer": 0,
+  "solution": "Answer: Option A. OPTION A",
+  "source": "MAH-CET 2023 question paper, Q107"
+ },
+ {
+  "id": "MAH23-108",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q108. Maya Said to him, “You can do this work.”",
+  "options": [
+   "Maya told him that he could do that work.",
+   "Maya told him that he could do this work.",
+   "Maya told him that he can do that work.",
+   "Maya told him that he would do that work.",
+   "Maya told him that she can do that work."
+  ],
+  "answer": 0,
+  "solution": "Answer: Option A. OPTION A",
+  "source": "MAH-CET 2023 question paper, Q108"
+ },
+ {
+  "id": "MAH23-109",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q109. Read the following passage and answer the given questions: Abraham Lincoln served as the 16th President of the United States. vet he never went to college. In fact, Lincoln had nearly no formal education whatsoever, attending schools for less than a vear throughout his childhood. Yet this should not be construed to mean that Lincoln was ignorant or unlearned; on the contrary, he was one of the most well-read leaders of the time. The fact is that Abraham Lincoln educated himself by studying books of religion, philosophy, and literature, and he continued his voracious reading throughout his life. A lack of public school education did not prevent Lincoln from becoming a great leader. He led the United States through four years of civil war, which threatened to divide the nation into two separate countries. He was a powerful opponent of slavery, and it was largely through his leadership that slavery was abolished in this country. Lincoln's determination to educate himself through diligent reading also led to his reputation as a great orator-and even today his speeches are quoted and studied worldwide. He serves as an example of a great leader and a great reader. His love of books and good literature enabled Abe Lincoln to rise to world renown. Identify the part of speech of the word \"renown\" in the context of the given passage.",
+  "options": [
+   "Adjective",
+   "Verb",
+   "Noun",
+   "Adverb 5. pronoun"
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. OPTION 3",
+  "source": "MAH-CET 2023 question paper, Q109"
+ },
+ {
+  "id": "MAH23-110",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q110. Directions: Read the passage given below and answer the questions that follow by choosing the correctmost appropriate options: On his way back from Tokyo, Chief Minister M.K. Stalin on Wednesday wrote to Union Minister for Civil Aviation Jyotiraditya Scindia, requesting him to re-introduce direct flight connectivity between Tokyo and Chennai. He also sought more flights between Singapore and Madurai. The Chief Minister visited Japan and Singapore to invite industrialists to the Global Investors' Meet in Chennai in January The direct flight between Chennai and Tokyo, launched in October 2019 by All Nippon Airways (ANA), was discontinued during the COVID-19 pandemic, he pointed out. The lack of direct flight connectivity more than doubles the travel time between these two destinations by about seven hours, which is significant. There have been persistent requests from the Japanese business community in Tamil Nadu to resume direct flight services between Chennai and Tokyo,\" he said. Several Japanese conglomerates such as Nissan, Toshiba, Yamaha, Komatsu, Mitsubishi and Hitachi had set up manufacturing facilities in Tamil Nadu. Of the 12 industrial townships established in India under the Japan-India Investment Promotion Partnership Program, three were in Tamil Nadu. With over 600 Japanese companies having establishments in the State for the past two decades, the influx of Japanese expatriates had gradually increased. Chennai was home to the largest Japanese community in India, Mr. Stalin said. Uitarature MCO Linguistics MCD \"At the same time, Japan also has a significant Tamil diaspora, particularly professionals in fields related to information Technology and finance. As a result, there has been a steady strengthening of economic and cultural relations between Tamil Nadu and Japan, and people- to-people relationships in the form of tourism are also growing the Chief Minister said. Singapore had nearly 4 lakh people of Tamil origin, who maintained links with their native towns and villages, predominantly in southern Tamil Nadu. Further, many people travelled from the southern districts of Tamil Nadu to Singapore for employment, the Chief Minister said. While there are multiple daily fights between Singapore and Chenna and Tiruchi and one daily fight between Singapore and Coimbatore, there is only a tri-weekly fight between Singapore and Madurai. This need for more flight services between Singapore and Madural was raised by the Minister for Home Affairs and Law of the Government of Singapore, K Shanmugam, when he met me,\" Mr. Stalin said. A similar request was made by many members of the Tamil diaspora in Singapore, Mr. Stalin said. Twould be grateful the request for permitting more fights between Singapore and Madural is favourably considered he added What is the main theme or focus of the passage?",
+  "options": [
+   "Industrial development in Tamil Nadu",
+   "Tamil diaspora in Singapore",
+   "Strengthening economic relations between Tamil Nadu and Japan",
+   "Request for increased flight connectivity 5. Tamil development"
+  ],
+  "answer": 3,
+  "solution": "Answer: Option D. OPTION 4",
+  "source": "MAH-CET 2023 question paper, Q110"
+ },
+ {
+  "id": "MAH23-116",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q116. 5760 ÷ 45 × 15 = ?",
+  "options": [
+   "1850",
+   "1875",
+   "1920",
+   "1925",
+   "1970"
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. OPTION C",
+  "source": "MAH-CET 2023 question paper, Q116"
+ },
+ {
+  "id": "MAH23-117",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q117. 81% of 2300 – 34% of 550 = ?",
+  "options": [
+   "1574",
+   "1676",
+   "1624",
+   "1596",
+   "1723"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. OPTION B For Books Mocks or Classroom / Online Courses Contact Cetking: Thane – 09930028086, Vashi – 09820377380, Dadar – 09167917984, Andheri – 09833579791, Borivali – 082919 84030, Pune – 09167690141, Nashik – 08796489499, Nagpur - 7045725232, Aurangabad – 08796489499. Books and Online Programs: Books Mocks Shortcuts eClasses Workshops Call 09594938931, 07045094141. Or Buy online directly: https://www.cetking.in/shop/",
+  "source": "MAH-CET 2023 question paper, Q117"
+ },
+ {
+  "id": "MAH23-118",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q118. 25639 – 5252 – 3232 = ?",
+  "options": [
+   "17254",
+   "16154",
+   "17155",
+   "16255",
+   "17815"
+  ],
+  "answer": 2,
+  "solution": "Answer: Option C. OPTION C",
+  "source": "MAH-CET 2023 question paper, Q118"
  }
 ]
