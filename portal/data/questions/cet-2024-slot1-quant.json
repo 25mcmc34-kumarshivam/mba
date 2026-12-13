@@ -6,20 +6,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the wrong number in the series: 2880, 480, 92, 24, 8, 4, 4",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "92",
+      "24",
+      "480",
+      "8",
+      "4"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (3075). 1. Terms = 86 − 37 + 1 = 50. 2. Sum = 50/2 × (37 + 86) = 25 × 123 = 3075.",
+    "solution": "Answer: Option A (92). Pattern: divide by 6, 5, 4, 3, 2, 1. 2880/6=480, 480/5=96 (not 92), 96/4=24, 24/3=8, 8/2=4, 4/1=4. So 92 is wrong.",
     "source": "CrossQ CET 2024 Slot 1, Q1",
-    "image": "/questions/cet-qa-24-s1/p01.jpg"
+    "subtopic": "Wrong number"
   },
   {
     "id": "CQA24S1-02",
@@ -28,20 +28,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Number system",
+    "topic": "Clocks",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many times are the hands of a clock at right angles in a day?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "24",
+      "44",
+      "22",
+      "48",
+      "54"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (9, 6). 1. Ends in 0 ⇒ divisible by 5. For 3: digit sum 15 + blanks must be a multiple of 3. 2. 9 + 6 = 15 ✓ and the first digit is larger, as required.",
+    "answer": 1,
+    "solution": "Answer: Option B (44). The hands are at right angles 22 times in 12 hours, so 44 times in a day.",
     "source": "CrossQ CET 2024 Slot 1, Q2",
-    "image": "/questions/cet-qa-24-s1/p04.jpg"
+    "subtopic": "Angles"
   },
   {
     "id": "CQA24S1-03",
@@ -50,20 +50,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Simple and compound interest",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the compound interest on Rs 15,625 for 9 months at 16% per annum compounded quarterly.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 1941",
+      "Rs 1951",
+      "Rs 1851",
+      "Rs 1961",
+      "Rs 1971"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (1830). 1. n(n + 1)/2 = 60 × 61/2 = 1830.",
+    "answer": 1,
+    "solution": "Answer: Option B (Rs 1951). Rate 4% per quarter, 3 quarters. Amount = 15625 x 1.04^3 = 15625 x 1.124864 = 17576.5, so CI = Rs 1951.5, about Rs 1951.",
     "source": "CrossQ CET 2024 Slot 1, Q3",
-    "image": "/questions/cet-qa-24-s1/p05.jpg"
+    "subtopic": "Compound interest"
   },
   {
     "id": "CQA24S1-04",
@@ -72,20 +72,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Number system",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A person divided Rs 10,800 among his three sons in the ratio 3 : 4 : 5. The second son kept Rs 1000 for himself, gave Rs 600 to his wife and divided the remaining money among his two daughters in the ratio 11 : 9. Then one of his daughters received?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 1050",
+      "Rs 1100",
+      "Rs 1000",
+      "Rs 1150",
+      "Rs 3000"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (30). 1. Numbers: 90, 150, 270. 2. HCF = 30 (90 = 30×3, 150 = 30×5, 270 = 30×9).",
+    "solution": "Answer key not verified: the printed question is garbled. Please check on another platform.",
     "source": "CrossQ CET 2024 Slot 1, Q4",
-    "image": "/questions/cet-qa-24-s1/p05.jpg"
+    "subtopic": "Ratio"
   },
   {
     "id": "CQA24S1-05",
@@ -94,20 +94,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Number system",
+    "topic": "Partnership",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B and C enter into a partnership. A initially invests Rs 25 lakh and adds another Rs 10 lakh after one year. B initially invests Rs 35 lakh and withdraws Rs 10 lakh after 2 years, and C invests Rs 30 lakh. In what ratio should the profits be divided at the end of 3 years?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20 : 20 : 19",
+      "20 : 19 : 18",
+      "10 : 10 : 9",
+      "19 : 19 : 18",
+      "2 : 3 : 7"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (420). 1. Numbers 3x, 5x, 7x; 7x − 5x = 56 ⇒ x = 28 (check: LCM(84, 196) = 588 ✓). 2. Sum = 15x = 420.",
+    "answer": 3,
+    "solution": "Answer: Option D (19 : 19 : 18). A: 25 x 1 + 35 x 2 = 95. B: 35 x 2 + 25 x 1 = 95. C: 30 x 3 = 90. Ratio 95 : 95 : 90 = 19 : 19 : 18.",
     "source": "CrossQ CET 2024 Slot 1, Q5",
-    "image": "/questions/cet-qa-24-s1/p06.jpg"
+    "subtopic": "Profit sharing"
   },
   {
     "id": "CQA24S1-06",
@@ -116,20 +116,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Number system",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If 10 years are subtracted from the present age of Mr. Roy and the remainder is divided by 14, you get the present age of his grandson Sachin. Sachin is 9 years younger than Saloni, whose age is 14 years. What is the present age of Mr. Roy?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "70 years",
+      "74 years",
+      "60 years",
+      "80 years",
+      "90 years"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (180 seconds). 1. They ring together after LCM(30, 45, 60) = 2² × 3² × 5 = 180 s.",
+    "answer": 3,
+    "solution": "Answer: Option D (80 years). Sachin = 14 - 9 = 5. (Roy - 10)/14 = 5, so Roy - 10 = 70, Roy = 80 years.",
     "source": "CrossQ CET 2024 Slot 1, Q6",
-    "image": "/questions/cet-qa-24-s1/p06.jpg"
+    "subtopic": "Ages"
   },
   {
     "id": "CQA24S1-07",
@@ -138,20 +138,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The number which exceeds 16% of it by 42 is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "52",
+      "58",
+      "50",
+      "60",
+      "80"
     ],
-    "answer": 0,
-    "solution": "Answer: Option A (48.125 kg). 1. (30 × 45 + 50 × 50)/80 = 3850/80 = 48.125 kg.",
+    "answer": 2,
+    "solution": "Answer: Option C (50). x - 0.16x = 42, so 0.84x = 42 and x = 50.",
     "source": "CrossQ CET 2024 Slot 1, Q7",
-    "image": "/questions/cet-qa-24-s1/p07.jpg"
+    "subtopic": "Percentage"
   },
   {
     "id": "CQA24S1-08",
@@ -160,20 +160,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Average",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Ten percent of twenty plus twenty percent of ten equals?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20 percent of 100",
+      "10 percent of 400",
+      "10 percent of 20",
+      "2 percent of 200",
+      "10 percent of 10"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (400). 1. Total marks fell by 40 × (80 − 60) = 800. 2. Average fell by 2 ⇒ students = 800/2 = 400.",
+    "solution": "Answer: Option D (2 percent of 200). 10% of 20 = 2 and 20% of 10 = 2, so the total is 4. 2% of 200 = 4.",
     "source": "CrossQ CET 2024 Slot 1, Q8",
-    "image": "/questions/cet-qa-24-s1/p07.jpg"
+    "subtopic": "Percentage"
   },
   {
     "id": "CQA24S1-09",
@@ -182,20 +182,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Time & work",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Sanket purchased 20 dozen notebooks at Rs 48 per dozen. He sold 8 dozen at 10% profit and the remaining 12 dozen at 20% profit. What is his profit percentage in the transaction?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15",
+      "16",
+      "7.68",
+      "19.2",
+      "24"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (Rs. 1230). 1. Total rises 18 × (910 − 900) = 180. New worker adds 950 − 800 = 150. 2. New manager adds 30 ⇒ 1200 + 30 = Rs. 1230. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "answer": 1,
+    "solution": "Answer: Option B (16). Total CP = 20 x 48 = 960. SP = 8 x 48 x 1.1 + 12 x 48 x 1.2 = 422.4 + 691.2 = 1113.6. Profit = 153.6, which is 16%.",
     "source": "CrossQ CET 2024 Slot 1, Q9",
-    "image": "/questions/cet-qa-24-s1/p07.jpg"
+    "subtopic": "Profit percent"
   },
   {
     "id": "CQA24S1-10",
@@ -204,20 +204,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Ratio & proportion",
+    "topic": "Average",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A company produces on average 4000 items per month for the first 3 months. How many items must it produce on average per month over the next 9 months to average 4375 items per month over the whole period?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4600",
+      "4680",
+      "4500",
+      "4710",
+      "4000"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (120 – as per key). 1. Ratio 6 : 8 : 10 ⇒ 24x = 120 gives ages 30, 40, 50. 2. Note: the printed condition doesn't fit these ages (it gives a total of 30, not an option) – likely a misprint; answer follows the key.",
+    "answer": 2,
+    "solution": "Answer: Option C (4500). Total over 12 months = 4375 x 12 = 52500. First 3 months = 12000. Remaining 40500 / 9 = 4500.",
     "source": "CrossQ CET 2024 Slot 1, Q10",
-    "image": "/questions/cet-qa-24-s1/p08.jpg"
+    "subtopic": "Average"
   },
   {
     "id": "CQA24S1-11",
@@ -226,20 +226,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A card is drawn from a pack of 52 cards. What is the probability of getting a queen of club or a king of heart?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2/13",
+      "1/26",
+      "1/13",
+      "1/52",
+      "1/25"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (94.21). 1. (81 × 8 − 125)/7 = 523/7 = 74.71; √256 = 16; (2/5)(25/4) = 2.5; 0.75 × 8 = 6. 2. 74.71 + 16 − 2.5 + 6 = 94.21.",
+    "answer": 1,
+    "solution": "Answer: Option B (1/26). P = 1/52 + 1/52 = 2/52 = 1/26.",
     "source": "CrossQ CET 2024 Slot 1, Q11",
-    "image": "/questions/cet-qa-24-s1/p08.jpg"
+    "subtopic": "Cards"
   },
   {
     "id": "CQA24S1-12",
@@ -248,20 +248,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Eight pipes are fitted to a water tank. Some are water pipes that fill the tank (each in 12 hours) and the rest are waste pipes that empty it (each in 36 hours). On opening all the pipes an empty tank is filled in 3 hours. What is the number of waste pipes?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3",
+      "4",
+      "2",
+      "5",
+      "6"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (30 years). 1. At Ravi's birth: brother b, sister b − 4, father b + 30, mother b + 22 ⇒ total 4b + 48. 2. 6 years later (5 members): 4b + 78 = 110 ⇒ b = 8 ⇒ mother = 30.",
+    "answer": 0,
+    "solution": "Answer: Option A (3). Let x be water pipes. x/12 - (8 - x)/36 = 1/3. Multiply by 36: 3x - 8 + x = 12, so x = 5. Waste pipes = 3.",
     "source": "CrossQ CET 2024 Slot 1, Q12",
-    "image": "/questions/cet-qa-24-s1/p10.jpg"
+    "subtopic": "Pipes"
   },
   {
     "id": "CQA24S1-13",
@@ -270,20 +270,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Of 132 examinees of a certain school, the ratio of successful to unsuccessful candidates is 9 : 2. If 4 more students had passed, what would the ratio of successful to unsuccessful students have been?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4 : 25",
+      "28 : 5",
+      "25 : 4",
+      "3 : 28",
+      "5 : 28"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (77.5%). 1. Literate: total 1100, males 40% of 1200 = 480 ⇒ females 620. 2. 620/800 = 77.5%.",
+    "answer": 1,
+    "solution": "Answer: Option B (28 : 5). Successful = 108, unsuccessful = 24. With 4 more passing: 112 : 20 = 28 : 5.",
     "source": "CrossQ CET 2024 Slot 1, Q13",
-    "image": "/questions/cet-qa-24-s1/p10.jpg"
+    "subtopic": "Ratio"
   },
   {
     "id": "CQA24S1-14",
@@ -292,20 +292,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the LCM of 148 and 185?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "740",
+      "2960",
+      "680",
+      "3700",
+      "37"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (₹5,250). 1. Left after rent and food: 0.75 × 0.7 = 0.525I; transport = 0.105I; savings 0.42I = 21,000 ⇒ I = 50,000. 2. Transport = 0.105 × 50,000 = ₹5,250.",
+    "answer": 0,
+    "solution": "Answer: Option A (740). 148 = 4 x 37 and 185 = 5 x 37. LCM = 4 x 5 x 37 = 740.",
     "source": "CrossQ CET 2024 Slot 1, Q14",
-    "image": "/questions/cet-qa-24-s1/p11.jpg"
+    "subtopic": "LCM"
   },
   {
     "id": "CQA24S1-15",
@@ -314,20 +314,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "By selling 45 lemons for Rs 40, a man loses 20%. How many lemons should he sell for Rs 24 to gain 20% in the transaction?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "18",
+      "20",
+      "16",
+      "22",
+      "24"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (₹62,400). 1. P = 1.6 × 30,000 = 48,000. 2. R = 0.8 × 78,000 = ₹62,400.",
+    "solution": "Answer: Option A (18). CP of 45 lemons = 40/0.8 = Rs 50, so CP per lemon = 10/9. For a 20% gain, CP of n lemons = 24/1.2 = 20, so n x 10/9 = 20 and n = 18.",
     "source": "CrossQ CET 2024 Slot 1, Q15",
-    "image": "/questions/cet-qa-24-s1/p11.jpg"
+    "subtopic": "Loss and gain"
   },
   {
     "id": "CQA24S1-16",
@@ -336,20 +336,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Speed, distance and time",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A cyclist covers a certain distance at a certain speed. A jogger covers half the distance in double the time. What is the ratio of the speed of the jogger to that of the cyclist?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2 : 1",
+      "1 : 4",
+      "1 : 2",
+      "4 : 1",
+      "3 : 7"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (₹1781.25). 1. SP = 2500 × 0.9 × 0.95 = 2137.50. 2. CP = 2137.50/1.2 = ₹1781.25.",
+    "answer": 1,
+    "solution": "Answer: Option B (1 : 4). Jogger speed = (d/2)/(2t) = d/(4t) = cyclist speed / 4. Ratio 1 : 4.",
     "source": "CrossQ CET 2024 Slot 1, Q16",
-    "image": "/questions/cet-qa-24-s1/p12.jpg"
+    "subtopic": "Speed ratio"
   },
   {
     "id": "CQA24S1-17",
@@ -358,20 +358,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Simplification",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "8899 - 6644 - 3322 = ? - 1122. What is the value of ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "65",
+      "75",
+      "55",
+      "85",
+      "95"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (19.7%). 1. Shortcut: 1.4 × 0.9 × 0.95 = 1.197 ⇒ profit 19.7%.",
+    "answer": 2,
+    "solution": "Answer: Option C (55). 8899 - 6644 - 3322 = -1067. So ? = -1067 + 1122 = 55.",
     "source": "CrossQ CET 2024 Slot 1, Q17",
-    "image": "/questions/cet-qa-24-s1/p12.jpg"
+    "subtopic": "Simplification"
   },
   {
     "id": "CQA24S1-18",
@@ -380,20 +380,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A can do a piece of work in 10 days working 8 hours a day. B is two-thirds as efficient as A. In how many days can B alone do the same work working 5 hours a day?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "18",
+      "20",
+      "15",
+      "24",
+      "28"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (Rs. 400). 1. Book b, novel 2800 − b: 0.10b + 0.1525(2800 − b) = 364 ⇒ 0.0525b = 63 ⇒ b = 1200. 2. Novel = 1600 ⇒ difference = Rs. 400. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "answer": 3,
+    "solution": "Answer: Option D (24). A's work = 10 x 8 = 80 hours. B's rate is 2/3 of A's, so B needs 80 x 3/2 = 120 hours. At 5 hours a day, that is 24 days.",
     "source": "CrossQ CET 2024 Slot 1, Q18",
-    "image": "/questions/cet-qa-24-s1/p13.jpg"
+    "subtopic": "Work"
   },
   {
     "id": "CQA24S1-19",
@@ -402,20 +402,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What percentage of numbers from 1 to 50 have squares that end in the digit 1?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5",
+      "10",
+      "1",
+      "11",
+      "20"
     ],
-    "answer": 0,
-    "solution": "Answer: Option A (1/2). 1. Tank = 24 units ⇒ X, Y, Z fill 1, 2, 3 units/min. 2. C's share = 3/(1 + 2 + 3) = 1/2.",
+    "answer": 4,
+    "solution": "Answer: Option E (20). A square ends in 1 only if the number ends in 1 or 9. Those in 1 to 50 are 1, 9, 11, 19, 21, 29, 31, 39, 41, 49: 10 numbers, which is 20%.",
     "source": "CrossQ CET 2024 Slot 1, Q19",
-    "image": "/questions/cet-qa-24-s1/p13.jpg"
+    "subtopic": "Squares"
   },
   {
     "id": "CQA24S1-20",
@@ -424,20 +424,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the wrong number in the series: 40960, 10240, 2560, 640, 200, 40, 10",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "40",
+      "200",
+      "640",
+      "2560",
+      "10240"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (6 hours). 1. 1/x + 1/(x + 6) = 1/4. x = 6: 1/6 + 1/12 = 1/4 ✓.",
+    "solution": "Answer: Option B (200). Pattern: divide by 4. 640/4 = 160, not 200. So 200 is wrong.",
     "source": "CrossQ CET 2024 Slot 1, Q20",
-    "image": "/questions/cet-qa-24-s1/p14.jpg"
+    "subtopic": "Wrong number"
   },
   {
     "id": "CQA24S1-21",
@@ -446,20 +446,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "325325 is a six-digit number. It is divisible by ____ from the following options.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11 only",
+      "13 only",
+      "7 only",
+      "9 only",
+      "7, 11 and 13"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (7.2 minutes). 1. Both empty: time = 12 × 18/(12 + 18) = 7.2 min.",
+    "answer": 4,
+    "solution": "Answer: Option E (7, 11 and 13). 325325 = 325 x 1001 = (5 x 5 x 13) x (7 x 11 x 13). It is divisible by 7, 11 and 13.",
     "source": "CrossQ CET 2024 Slot 1, Q21",
-    "image": "/questions/cet-qa-24-s1/p14.jpg"
+    "subtopic": "Divisibility"
   },
   {
     "id": "CQA24S1-22",
@@ -468,20 +468,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Equations",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A number is doubled and 9 is added. If the resultant is trebled, it becomes 75. What is that number?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "8",
+      "3.5",
+      "9",
+      "7"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (13 : 5). 1. A = 1.2L × 8 + 1.5L × 4 = 15.6L; B = 90k × 4 + 60k × 4 = 6L. 2. 15.6 : 6 = 13 : 5.",
+    "answer": 1,
+    "solution": "Answer: Option B (8). 3(2x + 9) = 75, so 2x + 9 = 25 and x = 8.",
     "source": "CrossQ CET 2024 Slot 1, Q22",
-    "image": "/questions/cet-qa-24-s1/p15.jpg"
+    "subtopic": "Linear equation"
   },
   {
     "id": "CQA24S1-23",
@@ -490,20 +490,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A basket contains 4 red, 5 blue and 3 green marbles. If 2 marbles are drawn at random, what is the probability that both are red?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/2",
+      "1/11",
+      "3/7",
+      "1/6",
+      "3/5"
     ],
-    "answer": 0,
-    "solution": "Answer: Option A (₹923.08). 1. A : B = 6000 × 8 : 9000 × 12 = 4 : 9. 2. A = 4/13 × 3000 = ₹923.08.",
+    "answer": 1,
+    "solution": "Answer: Option B (1/11). Probability = C(4,2)/C(12,2) = 6/66 = 1/11.",
     "source": "CrossQ CET 2024 Slot 1, Q23",
-    "image": "/questions/cet-qa-24-s1/p15.jpg"
+    "subtopic": "Marbles"
   },
   {
     "id": "CQA24S1-24",
@@ -512,20 +512,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Mixtures and alligation",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In what ratio must a grocer mix two varieties of tea worth Rs 60 a kg and Rs 65 a kg so that by selling the mixture at Rs 68.20 a kg he may gain 10%?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3 : 4",
+      "3 : 5",
+      "3 : 2",
+      "4 : 5",
+      "3 : 7"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (₹10,588.24). 1. A : B : C = 3×12 : 4×9 : 5×6 = 6 : 6 : 5. 2. C = 5/17 × 36,000 = ₹10,588.24.",
+    "answer": 2,
+    "solution": "Answer: Option C (3 : 2). Cost price of the mixture = 68.20 / 1.1 = 62. Alternation: (65 - 62) : (62 - 60) = 3 : 2.",
     "source": "CrossQ CET 2024 Slot 1, Q24",
-    "image": "/questions/cet-qa-24-s1/p16.jpg"
+    "subtopic": "Alligation"
   },
   {
     "id": "CQA24S1-25",
@@ -534,20 +534,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Unitary method",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A tailor has 37.5 metres of cloth and has to make 8 pieces out of each metre of cloth. How many pieces can he make?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "300",
+      "360",
+      "320",
+      "400",
+      "375"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (135°). 1. Hour hand moves 30°/hour; 7:00 → 11:30 = 4.5 h ⇒ 135°.",
+    "answer": 0,
+    "solution": "Answer: Option A (300). 37.5 x 8 = 300 pieces.",
     "source": "CrossQ CET 2024 Slot 1, Q25",
-    "image": "/questions/cet-qa-24-s1/p16.jpg"
+    "subtopic": "Unitary"
   },
   {
     "id": "CQA24S1-26",
@@ -556,20 +556,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man bought some oranges at Rs 10 per dozen and the same number at Rs 8 per dozen. He sold all of them at Rs 11 per dozen and gained Rs 120. What was the total number of oranges he bought?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "40 dozens",
+      "50 dozens",
+      "30 dozens",
+      "60 dozens",
+      "70 dozens"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (Rs. 1200). 1. A + B in 4 days: 4 × 5/36 = 5/9; B in 5 days: 5/18 ⇒ C did 4/9 − 5/18 = 1/6. 2. C = 1/6 × 7200 = Rs. 1200.",
+    "answer": 3,
+    "solution": "Answer: Option D (60 dozens). Let n dozen be bought at each price. Cost = 18n, revenue = 22n, gain = 4n = 120, so n = 30. Total bought = 60 dozen.",
     "source": "CrossQ CET 2024 Slot 1, Q26",
-    "image": "/questions/cet-qa-24-s1/p17.jpg"
+    "subtopic": "Dozens"
   },
   {
     "id": "CQA24S1-27",
@@ -578,20 +578,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Remainders",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The number 534677 is divided by 777. What is the difference between the divisor and the remainder?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "676",
+      "687",
+      "577",
+      "789",
+      "777"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (5.45 seconds). 1. Relative speed = 72 − 6 = 66 km/h = 18.33 m/s. 2. 100/18.33 = 5.45 s.",
+    "answer": 0,
+    "solution": "Answer: Option A (676). 777 x 688 = 534576, so the remainder is 101. 777 - 101 = 676.",
     "source": "CrossQ CET 2024 Slot 1, Q27",
-    "image": "/questions/cet-qa-24-s1/p17.jpg"
+    "subtopic": "Remainder"
   },
   {
     "id": "CQA24S1-28",
@@ -600,20 +600,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Average",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The average weight of a class of 24 students is 35 kg. If the weight of the teacher is included, the average rises by 400 g. What is the weight of the teacher?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "50 kg",
+      "53 kg",
+      "45 kg",
+      "55 kg",
+      "24 kg"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (150 m). 1. 54 km/h = 15 m/s ⇒ 300 m in 20 s. 2. Bridge = 300 − 150 = 150 m. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (45 kg). 25 x 35.4 = 885 and 24 x 35 = 840. Teacher = 885 - 840 = 45 kg.",
     "source": "CrossQ CET 2024 Slot 1, Q28",
-    "image": "/questions/cet-qa-24-s1/p18.jpg"
+    "subtopic": "Average"
   },
   {
     "id": "CQA24S1-29",
@@ -622,20 +622,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A train crosses a platform 100 m long in 60 seconds at a speed of 45 km/hr. What is the time taken by the train to cross an electric pole?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "52 sec",
+      "1 minute",
+      "8 sec",
+      "20 sec",
+      "30 sec"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (324 km/h). 1. Total length 600 m: u − v = 60 m/s, u + v = 120 m/s. 2. u = 90 m/s = 324 km/h.",
+    "answer": 0,
+    "solution": "Answer: Option A (52 sec). Speed = 12.5 m/s. Distance in 60 s = 750 m, so train length = 650 m. Time to pass the pole = 650 / 12.5 = 52 s.",
     "source": "CrossQ CET 2024 Slot 1, Q29",
-    "image": "/questions/cet-qa-24-s1/p18.jpg"
+    "subtopic": "Train and pole"
   },
   {
     "id": "CQA24S1-30",
@@ -644,20 +644,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Mixtures",
+    "topic": "Clocks",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In every 30 minutes the time of a watch increases by 3 minutes. After showing the correct time at 5 a.m., what time will the watch show after 6 hours?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11:30 a.m.",
+      "11:36 a.m.",
+      "10:54 a.m.",
+      "11:42 a.m.",
+      "11:38 p.m."
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (11 : 1). 1. Each round removes half the mixture and adds 15 L milk. 2. 20:10 → 25:5 → 27.5:2.5 = 11 : 1.",
+    "answer": 1,
+    "solution": "Answer: Option B (11:36 a.m.). In 360 real minutes there are 12 half-hours, so the watch gains 36 minutes. It shows 360 + 36 = 396 minutes = 6 h 36 min. 5:00 a.m. + 6:36 = 11:36 a.m.",
     "source": "CrossQ CET 2024 Slot 1, Q30",
-    "image": "/questions/cet-qa-24-s1/p19.jpg"
+    "subtopic": "Clock gain"
   },
   {
     "id": "CQA24S1-31",
@@ -666,20 +666,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Permutation and combination",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "From a group of 7 men and 6 women, 5 persons are to be selected to form a committee so that at least 3 men are on it. In how many ways can it be done?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "645",
+      "735",
+      "564",
+      "756",
+      "765"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (₹190 per kg). 1. (120 + 300 + 3x)/6 = 165 ⇒ 3x = 570 ⇒ x = 190.",
+    "answer": 3,
+    "solution": "Answer: Option D (756). 3 men + 2 women: C(7,3) x C(6,2) = 525. 4 men + 1 woman: C(7,4) x 6 = 210. 5 men: C(7,5) = 21. Total = 756.",
     "source": "CrossQ CET 2024 Slot 1, Q31",
-    "image": "/questions/cet-qa-24-s1/p19.jpg"
+    "subtopic": "Committee"
   },
   {
     "id": "CQA24S1-32",
@@ -688,20 +688,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The difference between the ages of two men is 10 years. 15 years ago, the elder one was twice as old as the younger one. What is the present age of the elder man?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35 years",
+      "45 years",
+      "25 years",
+      "52 years",
+      "55 years"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (16 : 9). 1. Milk = 60 × (4/5)² = 38.4 L; water = 21.6 L. 2. 38.4 : 21.6 = 16 : 9.",
+    "solution": "Answer: Option A (35 years). Let the younger be y, so the elder is y + 10. y + 10 - 15 = 2(y - 15), so y = 25 and the elder is 35.",
     "source": "CrossQ CET 2024 Slot 1, Q32",
-    "image": "/questions/cet-qa-24-s1/p20.jpg"
+    "subtopic": "Ages"
   },
   {
     "id": "CQA24S1-33",
@@ -710,20 +710,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Geometry & mensuration",
+    "topic": "Indices",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the value of 112 x 5^4?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "70000",
+      "76500",
+      "6700",
+      "77200",
+      "11154"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (₹0.52). 1. Cone curved area πrl = 15π (l = 5); hemisphere 2πr² = 18π ⇒ 33π ≈ 103.67 cm². 2. Cost = 103.67 × 5/1000 ≈ ₹0.52.",
+    "solution": "Answer: Option A (70000). 5^4 = 625 and 112 x 625 = 70000.",
     "source": "CrossQ CET 2024 Slot 1, Q33",
-    "image": "/questions/cet-qa-24-s1/p20.jpg"
+    "subtopic": "Powers"
   },
   {
     "id": "CQA24S1-34",
@@ -732,20 +732,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Geometry & mensuration",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which one of the following numbers is divisible by 3?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2345678",
+      "2876423",
+      "4006020",
+      "9566003",
+      "3456785"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (8 cm). 1. Triangle area = ½ × 10 × 8 = 40 ⇒ 5 × b = 40 ⇒ b = 8 cm.",
+    "answer": 2,
+    "solution": "Answer: Option C (4006020). Digit sums: 35, 32, 12, 29, 38. Only 4006020 (sum 12) is divisible by 3.",
     "source": "CrossQ CET 2024 Slot 1, Q34",
-    "image": "/questions/cet-qa-24-s1/p21.jpg"
+    "subtopic": "Divisibility"
   },
   {
     "id": "CQA24S1-35",
@@ -754,20 +754,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Boats and streams",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A boatman goes 2 km against the current of the stream in 1 hour and goes 1 km along the current in 10 minutes. How long will it take him to go 5 km in still water?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 hour",
+      "1 hr 15 min",
+      "40 minutes",
+      "1 hr 30 min",
+      "50 minutes"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (471.24 m³). 1. πr²h = π × 25 × 6 = 150π ≈ 471.24 m³.",
+    "answer": 1,
+    "solution": "Answer: Option B (1 hr 15 min). Upstream speed = 2 km/h. Downstream speed = 6 km/h. Still water speed = (2 + 6)/2 = 4 km/h. Time = 5/4 h = 1 hr 15 min.",
     "source": "CrossQ CET 2024 Slot 1, Q35",
-    "image": "/questions/cet-qa-24-s1/p21.jpg"
+    "subtopic": "Boat"
   },
   {
     "id": "CQA24S1-36",
@@ -776,20 +776,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Simple interest",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the present worth of Rs 132 due in 2 years at 5% simple interest per annum?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 118.80",
+      "Rs 120",
+      "Rs 112",
+      "Rs 122",
+      "Rs 132"
     ],
-    "answer": 0,
-    "solution": "Answer: Option A (Sunday). 1. Odd days: 2001–2009 = 9 + 2 = 11 → 4; 1 Jan–15 Aug 2010 = 227 days → 3. 2. Total 7 → 0 ⇒ Sunday.",
+    "answer": 1,
+    "solution": "Answer: Option B (Rs 120). Present worth = 132 / (1 + 0.05 x 2) = 132 / 1.1 = Rs 120.",
     "source": "CrossQ CET 2024 Slot 1, Q36",
-    "image": "/questions/cet-qa-24-s1/p22.jpg"
+    "subtopic": "Present worth"
   },
   {
     "id": "CQA24S1-37",
@@ -798,20 +798,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the wrong number in the series: 1, 3, 10, 21, 64, 129, 356, 777",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "21",
+      "64",
+      "10",
+      "129",
+      "356"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (Monday). 1. 26 Jan 1998 → 26 Jan 2012: 14 + 3 = 17 → 3 odd days; → 15 Aug 2012: 202 days → 6. 2. Total 9 → 2 odd days; 2 days before Wednesday = Monday.",
+    "answer": 4,
+    "solution": "Answer: Option E (356). Pattern alternates x2 + 1 and x3 + 1: 1, 3, 10, 21, 64, 129, 388, 777. So 356 should be 388 and is the wrong number.",
     "source": "CrossQ CET 2024 Slot 1, Q37",
-    "image": "/questions/cet-qa-24-s1/p22.jpg"
+    "subtopic": "Wrong number"
   },
   {
     "id": "CQA24S1-38",
@@ -820,20 +820,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "HCF and LCM",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three numbers are in the ratio 3 : 4 : 5 and their LCM is 2400. What is their HCF?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "80",
+      "120",
+      "40",
+      "200",
+      "20"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (180°). 1. 3:00 → 9:00 = 6 h × 30° = 180°. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (40). Numbers are 3k, 4k, 5k. LCM = 60k = 2400, so k = 40. HCF = k = 40.",
     "source": "CrossQ CET 2024 Slot 1, Q38",
-    "image": "/questions/cet-qa-24-s1/p23.jpg"
+    "subtopic": "HCF"
   },
   {
     "id": "CQA24S1-39",
@@ -842,20 +842,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Geometry & mensuration",
+    "topic": "Equations",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A pineapple costs Rs 7 each. A watermelon costs Rs 5 each. X spends Rs 38 on these fruits. How many pineapples were purchased?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3",
+      "4",
+      "2",
+      "5",
+      "7"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (120°). 1. |30 × 8 − 5.5 × 0| = 240° ⇒ smaller angle = 120°.",
+    "answer": 1,
+    "solution": "Answer: Option B (4). 7p + 5w = 38. The only solution in non-negative integers is p = 4, w = 2 (28 + 10 = 38).",
     "source": "CrossQ CET 2024 Slot 1, Q39",
-    "image": "/questions/cet-qa-24-s1/p23.jpg"
+    "subtopic": "Linear equation"
   },
   {
     "id": "CQA24S1-40",
@@ -864,20 +864,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Partnership",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Aman started a business investing Rs 70000. Rakhi joined him after six months with Rs 105000 and Sagar joined them with Rs 1.4 lakh after another six months. In what ratio should the profit be distributed among Aman, Rakhi and Sagar, 3 years after Aman started?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12 : 15 : 16",
+      "42 : 45 : 56",
+      "7 : 6 : 10",
+      "1 : 2 : 3",
+      "5 : 6 : 7"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (10·5!/14!). 1. Cover fixed ⇒ 14! arrangements. 2. 5 drawings as one block among 9 theory pages (fixed order): 10 positions × 5! ⇒ P = 10 × 5!/14!.",
+    "answer": 0,
+    "solution": "Answer: Option A (12 : 15 : 16). Aman: 70000 x 36 = 252 (in units of 10000). Rakhi: 105000 x 30 = 315. Sagar: 140000 x 24 = 336. Ratio 252 : 315 : 336 = 12 : 15 : 16.",
     "source": "CrossQ CET 2024 Slot 1, Q40",
-    "image": "/questions/cet-qa-24-s1/p24.jpg"
+    "subtopic": "Time-weighted investment"
   },
   {
     "id": "CQA24S1-41",
@@ -886,20 +886,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Study the bar graph of paper production (lakh tonnes) by companies X, Y and Z over 5 years. What is the ratio of the average production of Company X during 2008-2010 to the average production of Company Y during the same period?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15 : 17",
+      "23 : 25",
+      "1 : 1",
+      "27 : 29",
+      "1 : 7"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (Rs. 97088). 1. 2 years: rent 13,200 + tuition 1,00,000 + utilities 8,160 = 1,21,360. 2. 80% = Rs. 97,088.",
+    "answer": 1,
+    "solution": "Answer: Option B (23 : 25). Read from the graph. X: 25, 50, 40, total 115. Y: 35, 40, 50, total 125. Ratio 115 : 125 = 23 : 25.",
     "source": "CrossQ CET 2024 Slot 1, Q41",
-    "image": "/questions/cet-qa-24-s1/p25.jpg"
+    "image": "/questions/cet-qa-24-s1/p25.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA24S1-42",
@@ -908,20 +909,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Study the bar graph. What is the percentage increase in the production of Company Y from 2006 to 2009?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "45%",
+      "50%",
+      "30%",
+      "60%",
+      "75%"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (Rs. 17475.84). 1. SI = 97,088 × 9 × 2/100 = Rs. 17,475.84.",
+    "answer": 3,
+    "solution": "Answer: Option D (60%). Y: 25 in 2006 and 40 in 2009. Increase = 15/25 = 60%.",
     "source": "CrossQ CET 2024 Slot 1, Q42",
-    "image": "/questions/cet-qa-24-s1/p26.jpg"
+    "image": "/questions/cet-qa-24-s1/p25.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA24S1-43",
@@ -930,20 +932,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Study the bar graph. The average production for 5 years was maximum for which company?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Y",
+      "Z",
+      "X",
+      "X and Y both",
+      "X and Z both"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (38.18%). 1. Rent 6,600 vs utilities 4,080 a year. 2. (6,600 − 4,080)/6,600 = 38.18%.",
+    "answer": 4,
+    "solution": "Answer: Option E (X and Z both). Five-year totals: X = 30+45+25+50+40 = 190. Y = 25+35+35+40+50 = 185. Z = 35+40+45+35+35 = 190. X and Z tie for the maximum.",
     "source": "CrossQ CET 2024 Slot 1, Q43",
-    "image": "/questions/cet-qa-24-s1/p26.jpg"
+    "image": "/questions/cet-qa-24-s1/p25.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA24S1-44",
@@ -952,20 +955,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Study the bar graph. What is the difference between the production of Company Z in 2008 and Company Y in 2006?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20 lakh tons",
+      "20 thousand tons",
+      "2 lakh tons",
+      "200 lakh tons",
+      "2 thousand tons"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (7.41%). 1. Costs (550 + 340) × 3 = 2,670; earnings 12,000 × 3 = 36,000. 2. 2,670/36,000 ≈ 7.41%.",
+    "solution": "Answer: Option A (20 lakh tons). Z in 2008 = 45 and Y in 2006 = 25. Difference = 20 lakh tons.",
     "source": "CrossQ CET 2024 Slot 1, Q44",
-    "image": "/questions/cet-qa-24-s1/p26.jpg"
+    "image": "/questions/cet-qa-24-s1/p25.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA24S1-45",
@@ -974,20 +978,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "For which of the following years is the percentage rise or fall in production from the previous year the maximum for Company Y?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2008",
+      "2009",
+      "2007",
+      "2010",
+      "2007 and 2010"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 5340). 1. (550 + 340) × 6 = Rs. 5,340.",
+    "solution": "Answer: Option C (2007). Y changes: 2007 from 25 to 35 is +40%. 2008 from 35 to 35 is 0%. 2009 from 35 to 40 is +14.3%. 2010 from 40 to 50 is +25%. Maximum in 2007.",
     "source": "CrossQ CET 2024 Slot 1, Q45",
-    "image": "/questions/cet-qa-24-s1/p27.jpg"
+    "image": "/questions/cet-qa-24-s1/p25.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA24S1-46",
@@ -996,20 +1001,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The pie chart shows land under food crops. If the total area under jowar was 1.5 million acres, what was the area (in million acres) under rice?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7.5",
+      "9",
+      "6",
+      "4.5",
+      "1.5"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (4 : 2 : 5 : 2 : 4). 1. Girls (% of all): A 12, B 6, C 15, D 6, E 12. 2. Ratio = 4 : 2 : 5 : 2 : 4.",
+    "solution": "Answer: Option C (6). Jowar = 18 degrees. Rice = 72 degrees. Area of rice = 1.5 x 72/18 = 6 million acres.",
     "source": "CrossQ CET 2024 Slot 1, Q46",
-    "image": "/questions/cet-qa-24-s1/p28.jpg"
+    "image": "/questions/cet-qa-24-s1/p27.jpg",
+    "subtopic": "Pie chart"
   },
   {
     "id": "CQA24S1-47",
@@ -1018,20 +1024,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the yield per acre of rice was 50% more than that of barley, then the production of barley is what percent of that of rice?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "33 1/3%",
+      "35%",
+      "30%",
+      "36%",
+      "50%"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (22.22%). 1. In % terms: 1/7 of A (28) = 4 moves to D (18). 2. 4/18 = 22.22%.",
+    "answer": 0,
+    "solution": "Answer: Option A (33 1/3%). Barley area : rice area = 36 : 72 = 1 : 2. Rice yield = 1.5 x barley yield. Production ratio = (1/2) / 1.5 = 1/3 = 33 1/3%.",
     "source": "CrossQ CET 2024 Slot 1, Q47",
-    "image": "/questions/cet-qa-24-s1/p28.jpg"
+    "image": "/questions/cet-qa-24-s1/p27.jpg",
+    "subtopic": "Pie chart"
   },
   {
     "id": "CQA24S1-48",
@@ -1040,20 +1047,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Average",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which combination of three crops contributes to 50% of the total area in the pie chart?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rice, Wheat and Jowar",
+      "Rice, Wheat and Barley",
+      "Wheat, Barley and Jowar",
+      "Bajra, Maize and Rice",
+      "Maize, Bajra and Jowar"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (23 : 18). 1. A, D average = (28 + 18)/2 = 23; B, C, E average = 54/3 = 18 ⇒ 23 : 18. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "answer": 1,
+    "solution": "Answer: Option B (Rice, Wheat and Barley). Rice 72 + Wheat 72 + Barley 36 = 180 degrees, which is exactly half of 360.",
     "source": "CrossQ CET 2024 Slot 1, Q48",
-    "image": "/questions/cet-qa-24-s1/p29.jpg"
+    "image": "/questions/cet-qa-24-s1/p27.jpg",
+    "subtopic": "Pie chart"
   },
   {
     "id": "CQA24S1-49",
@@ -1062,20 +1070,21 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the total area goes up by 5% and the area under wheat goes up by 12%, what will be the angle for wheat in the new pie chart?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "76.8 degrees",
+      "80.6 degrees",
+      "62.4 degrees",
+      "84.2 degrees",
+      "10.4 degrees"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (166.67%). 1. E = 15; C − B = 9 ⇒ 15/9 = 166.67%.",
+    "answer": 0,
+    "solution": "Answer: Option A (76.8 degrees). New wheat area = 1.12 x 72 = 80.64 degrees' worth. New total = 1.05 x 360 = 378. Angle = 80.64 / 1.05 = 76.8 degrees.",
     "source": "CrossQ CET 2024 Slot 1, Q49",
-    "image": "/questions/cet-qa-24-s1/p29.jpg"
+    "image": "/questions/cet-qa-24-s1/p27.jpg",
+    "subtopic": "Pie chart"
   },
   {
     "id": "CQA24S1-50",
@@ -1084,19 +1093,20 @@
     "year": 2024,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2024 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the production of wheat is 6 times that of barley, what is the ratio between the yield per acre of wheat and barley?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3 : 1",
+      "12 : 1",
+      "3 : 2",
+      "2 : 3",
+      "6 : 1"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (16464). 1. Boys (% of all): 16 + 9 + 9 + 12 + 3 = 49% of 1,68,000 = 82,320. 2. Average = 82,320/5 = 16,464. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "answer": 0,
+    "solution": "Answer: Option A (3 : 1). Area ratio wheat : barley = 72 : 36 = 2 : 1. Yield ratio = production ratio / area ratio = 6 / 2 = 3 : 1.",
     "source": "CrossQ CET 2024 Slot 1, Q50",
-    "image": "/questions/cet-qa-24-s1/p30.jpg"
+    "image": "/questions/cet-qa-24-s1/p27.jpg",
+    "subtopic": "Pie chart"
   }
 ]
