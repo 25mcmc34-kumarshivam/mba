@@ -6,20 +6,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio of money with Rohan and Sohan is 3 : 4 and that with Sohan and Mohan is 3 : 7. If money with Sohan is Rs 120, how much money does Mohan have?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 280",
+      "Rs 90",
+      "Rs 40",
+      "Rs 120",
+      "Rs 210"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Rs. 280). 1. Sohan : Mohan = 3 : 7 and Sohan = 120. 2. Mohan = 120 × 7/3 = Rs. 280.",
+    "solution": "Answer: Option A (Rs 280). Sohan : Mohan = 3 : 7. Sohan = 120 means 3 parts = 120, so Mohan = 7 x 40 = Rs 280.",
     "source": "CrossQ CET 2024 Slot 3, Q1",
-    "image": "/questions/cet-qa-24-s3/p01.jpg"
+    "subtopic": "Chain ratio"
   },
   {
     "id": "CQA24S3-02",
@@ -28,20 +28,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many terms are there in the A.P. 20, 25, 30, ..., 130?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "23",
+      "21",
+      "25",
+      "20",
+      "22"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (23). 1. Number of terms n = (last − first)/d + 1. 2. (130 − 20)/5 + 1 = 22 + 1 = 23.",
+    "solution": "Answer: Option A (23). n = (130 - 20)/5 + 1 = 23.",
     "source": "CrossQ CET 2024 Slot 3, Q2",
-    "image": "/questions/cet-qa-24-s3/p04.jpg"
+    "subtopic": "Arithmetic progression"
   },
   {
     "id": "CQA24S3-03",
@@ -50,20 +50,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many times does the 29th day of the month occur in 400 consecutive years?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4497",
+      "4498",
+      "4400",
+      "4020",
+      "4687"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (4497). 1. In 400 years there are 4800 months. Every month except February has a 29th: 11 × 400 = 4400. 2. February has a 29th only in leap years: 97 leap years in 400 years. 3. Total = 4400 + 97 = 4497.",
+    "solution": "Answer: Option A (4497). There are 12 x 400 = 4800 month-days numbered 29. February 29 occurs only in the 97 leap years, so 303 February 29s are missing. 4800 - 303 = 4497.",
     "source": "CrossQ CET 2024 Slot 3, Q3",
-    "image": "/questions/cet-qa-24-s3/p05.jpg"
+    "subtopic": "Days of the month"
   },
   {
     "id": "CQA24S3-04",
@@ -74,18 +74,18 @@
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
     "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the last digit of the number obtained by multiplying 81 x 82 x 83 x 84 x 85 x 86 x 87 x 88 x 89?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "0",
+      "2",
+      "3",
+      "4"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (0). 1. The product contains 85 (a factor 5) and even numbers (a factor 2). 2. 5 × 2 = 10, so the last digit is 0.",
+    "solution": "Answer: Option B (0). The product includes 82 and 85, so it is a multiple of 10 and the last digit is 0.",
     "source": "CrossQ CET 2024 Slot 3, Q4",
-    "image": "/questions/cet-qa-24-s3/p05.jpg"
+    "subtopic": "Last digit"
   },
   {
     "id": "CQA24S3-05",
@@ -94,20 +94,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Circles and speed",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are two concentric circular tracks of radii 100 m and 102 m. A runs on the inner track and goes once round in 1 minute 30 seconds, while B runs on the outer track in 1 minute 32 seconds. Who runs faster, and at what speed?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "B runs faster at 133.33 pi m/min",
+      "A runs faster at 133.33 pi m/min",
+      "A runs faster at 135.33 pi m/min",
+      "B runs faster at 133.04 pi m/min",
+      "Both A and B run at 130.33 pi m/min"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (A runs faster at 133.33π m/min). 1. A: 2π × 100 = 200π m in 1.5 min ⇒ 133.33π m/min. 2. B: 2π × 102 = 204π m in 92/60 min ⇒ 133.04π m/min. 3. A is faster, at 133.33π m/min.",
+    "solution": "Answer: Option B (A runs faster at 133.33 pi m/min). A: circumference 200 pi in 1.5 min, speed = 133.33 pi m/min. B: 204 pi in 92/60 min, speed = 133.04 pi m/min. A is faster.",
     "source": "CrossQ CET 2024 Slot 3, Q5",
-    "image": "/questions/cet-qa-24-s3/p06.jpg"
+    "subtopic": "Circular track"
   },
   {
     "id": "CQA24S3-06",
@@ -116,20 +116,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Geometry & mensuration",
+    "topic": "Clocks",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the angle between the hands of a clock at 15 minutes past 5?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "67.5 degrees",
+      "68.5 degrees",
+      "69.5 degrees",
+      "70.5 degrees",
+      "77.5 degrees"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (67.5°). 1. Angle = |30H − 5.5M| = |30 × 5 − 5.5 × 15| = |150 − 82.5| = 67.5°.",
+    "solution": "Answer: Option A (67.5 degrees). At 5:15 the minute hand is at 90 degrees and the hour hand is at 150 + 7.5 = 157.5 degrees. Angle = 67.5 degrees.",
     "source": "CrossQ CET 2024 Slot 3, Q6",
-    "image": "/questions/cet-qa-24-s3/p06.jpg"
+    "subtopic": "Clock angles"
   },
   {
     "id": "CQA24S3-07",
@@ -138,20 +138,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Geometry & mensuration",
+    "topic": "Clocks",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "At what time between 9 o'clock and 10 o'clock will the hands of a clock be in opposite directions?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15(5/11) minutes past 9",
+      "16(4/11) minutes past 9",
+      "16(6/11) minutes past 9",
+      "14(4/11) minutes past 9",
+      "16(5/11) minutes past 9"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (16 4/11 minutes past 9). 1. Opposite hands ⇒ angle 180°: 30 × 9 − 5.5M = 180. 2. 5.5M = 90 ⇒ M = 180/11 = 16 4/11 minutes past 9.",
+    "solution": "Answer: Option B (16(4/11) minutes past 9). At t minutes past 9, the minute hand is at 6t and the hour hand at 270 + 0.5t. Opposite means the difference is 180: 5.5t = 90, so t = 16 4/11 minutes.",
     "source": "CrossQ CET 2024 Slot 3, Q7",
-    "image": "/questions/cet-qa-24-s3/p07.jpg"
+    "subtopic": "Opposite hands"
   },
   {
     "id": "CQA24S3-08",
@@ -160,20 +160,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Simple and compound interest",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There is a 60% increase in an amount in 6 years at simple interest. What will be the compound interest of Rs 12,000 after 3 years at the same rate?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 2962",
+      "Rs 2160",
+      "Rs 2983",
+      "Rs 3972",
+      "Rs 3160"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs. 3972). 1. 60% in 6 years at SI ⇒ rate = 10% p.a. 2. CI = 12000 × (1.1³ − 1) = 12000 × 0.331 = Rs. 3972. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (Rs 3972). Simple interest of 60% in 6 years gives 10% per year. CI on Rs 12,000 for 3 years = 12000 x (1.331 - 1) = Rs 3972.",
     "source": "CrossQ CET 2024 Slot 3, Q8",
-    "image": "/questions/cet-qa-24-s3/p07.jpg"
+    "subtopic": "Compound interest"
   },
   {
     "id": "CQA24S3-09",
@@ -182,20 +182,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the integers a and b are chosen at random from 1 to 100, what is the probability that a number of the form 7^a + 7^b is divisible by 5?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/4",
+      "1/8",
+      "1/2",
+      "1/3",
+      "1/9"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1/4). 1. Last digits of powers of 7 repeat in a cycle of 4: 7, 9, 3, 1. 2. 7ᵃ + 7ᵇ is divisible by 5 only when the last digits add to 10: (7, 3), (3, 7), (9, 1), (1, 9) – 4 of the 16 equally likely pairs. 3. P = 4/16 = 1/4.",
+    "solution": "Answer: Option A (1/4). Powers of 7 mod 5 cycle 2, 4, 3, 1 with period 4. A sum is divisible by 5 when the residues are (2,3), (3,2), (4,1) or (1,4). That is 4 of the 16 equally likely residue pairs, so 1/4.",
     "source": "CrossQ CET 2024 Slot 3, Q9",
-    "image": "/questions/cet-qa-24-s3/p08.jpg"
+    "subtopic": "Divisibility of powers"
   },
   {
     "id": "CQA24S3-10",
@@ -204,20 +204,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A well with 7 m inside diameter is dug 22.5 m deep. The earth taken out is spread around it to a width of 10.5 m to form an embankment. Find the height of the embankment.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1.5 m",
+      "1.6 m",
+      "1.3 m",
+      "1.4 m",
+      "1.8 m"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1.5 m). 1. Earth dug = π × 3.5² × 22.5. 2. Embankment area = π(14² − 3.5²) = π × 183.75 (outer radius 3.5 + 10.5 = 14). 3. Height = 12.25 × 22.5/183.75 = 1.5 m.",
+    "solution": "Answer: Option A (1.5 m). Well volume = pi x 3.5^2 x 22.5 = 275.625 pi. Embankment area = pi(14^2 - 3.5^2) = 183.75 pi. Height = 275.625 / 183.75 = 1.5 m.",
     "source": "CrossQ CET 2024 Slot 3, Q10",
-    "image": "/questions/cet-qa-24-s3/p08.jpg"
+    "subtopic": "Well and embankment"
   },
   {
     "id": "CQA24S3-11",
@@ -226,20 +226,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Time, speed & distance",
+    "topic": "Heights and distances",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "From the top of a tower 100 m high, a person observes that the angle of elevation of the top of another tower is 60 degrees and the angle of depression of the bottom of the tower is 30 degrees. What is the height (in metres) of the second tower, approximately?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "75 m",
+      "70 m",
+      "60 m",
+      "50 m",
+      "55 m"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (75 m – as per key). 1. Using the given angles: distance = 100/tan 30° ≈ 173.2 m; height above the first tower = 173.2 × tan 60° = 300 m. 2. That gives about 400 m, which is not an option. The official key gives 75 m. 3. Note: the question data looks misprinted; 75 m is the key answer.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2024 Slot 3, Q11",
-    "image": "/questions/cet-qa-24-s3/p09.jpg"
+    "subtopic": "Angle of elevation and depression"
   },
   {
     "id": "CQA24S3-12",
@@ -248,20 +248,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Four years ago a man was 6 times as old as his son. After 16 years he will be twice as old as his son. What are the present ages of the man and his son?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "33 and 6",
+      "36 and 8",
+      "34 and 9",
+      "30 and 13",
+      "32 and 8"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (34, 9). 1. M − 4 = 6(S − 4) and M + 16 = 2(S + 16). 2. 6S − 20 = 2S + 16 ⇒ S = 9, M = 34.",
+    "solution": "Answer: Option C (34 and 9). Son s, man m: m - 4 = 6(s - 4) and m + 16 = 2(s + 16). So m = 34 and s = 9.",
     "source": "CrossQ CET 2024 Slot 3, Q12",
-    "image": "/questions/cet-qa-24-s3/p11.jpg"
+    "subtopic": "Present ages"
   },
   {
     "id": "CQA24S3-13",
@@ -270,20 +270,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the first term of an A.P. whose 8th and 12th terms are 39 and 59 respectively.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4",
+      "2",
+      "6",
+      "3",
+      "9"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (4). 1. a + 7d = 39 and a + 11d = 59 ⇒ 4d = 20 ⇒ d = 5. 2. a = 39 − 35 = 4.",
+    "solution": "Answer: Option A (4). 4d = 59 - 39 = 20, so d = 5. a + 7 x 5 = 39, so a = 4.",
     "source": "CrossQ CET 2024 Slot 3, Q13",
-    "image": "/questions/cet-qa-24-s3/p12.jpg"
+    "subtopic": "Arithmetic progression"
   },
   {
     "id": "CQA24S3-14",
@@ -292,20 +292,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio of the ages of Minu and Meera is 4 : 2. If the sum of their ages is 6 years, find the ratio of their ages after 8 years.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 : 5",
+      "3 : 5",
+      "4 : 3",
+      "2 : 5",
+      "3 : 7"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (6 : 5). 1. Ages 4x and 2x with sum 6 ⇒ x = 1 ⇒ 4 and 2 years. 2. After 8 years: 12 and 10 ⇒ 6 : 5.",
+    "solution": "Answer: Option A (6 : 5). Ratio 4 : 2 = 2 : 1 with sum 6, so Minu = 4 and Meera = 2. After 8 years: 12 : 10 = 6 : 5.",
     "source": "CrossQ CET 2024 Slot 3, Q14",
-    "image": "/questions/cet-qa-24-s3/p12.jpg"
+    "subtopic": "Ratio of ages"
   },
   {
     "id": "CQA24S3-15",
@@ -314,20 +314,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The profit earned after selling an article for Rs 1680 is the same as the loss incurred after selling it for Rs 1512. What is the approximate percentage of the profit or loss?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8%",
+      "6%",
+      "9%",
+      "7%",
+      "5%"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (5%). 1. Profit at Rs. 1680 = loss at Rs. 1512 ⇒ CP = (1680 + 1512)/2 = Rs. 1596. 2. Profit = 84 ⇒ 84/1596 × 100 ≈ 5.3% ≈ 5%.",
+    "solution": "Answer: Option E (5%). CP = (1680 + 1512)/2 = 1596. Profit = 84, which is 84/1596 = 5.3%, approximately 5%.",
     "source": "CrossQ CET 2024 Slot 3, Q15",
-    "image": "/questions/cet-qa-24-s3/p13.jpg"
+    "subtopic": "Equal profit and loss"
   },
   {
     "id": "CQA24S3-16",
@@ -338,18 +338,18 @@
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
     "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In measuring the side of a square, an error of 5% in excess is made. What is the error percentage in the calculated area?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10.25%",
+      "10%",
+      "10.5%",
+      "10.75%",
+      "11%"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (10.25%). 1. Area ∝ side²: 1.05² = 1.1025 ⇒ 10.25% error. 2. Shortcut: 5 + 5 + (5 × 5)/100 = 10.25%. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (10.25%). Area factor = 1.05^2 = 1.1025, so the error is 10.25%.",
     "source": "CrossQ CET 2024 Slot 3, Q16",
-    "image": "/questions/cet-qa-24-s3/p13.jpg"
+    "subtopic": "Error in area"
   },
   {
     "id": "CQA24S3-17",
@@ -358,20 +358,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A seller offers his customer a discount of 30%. If the price is 50% above cost price, how much profit does the seller make?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10%",
+      "7%",
+      "5%",
+      "20%",
+      "12.5%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (5%). 1. Take CP = 100: marked price = 150; after 30% discount SP = 105. 2. Profit = 5%.",
+    "solution": "Answer: Option C (5%). Marked price = 1.5c. Selling price = 0.7 x 1.5c = 1.05c, so profit is 5%.",
     "source": "CrossQ CET 2024 Slot 3, Q17",
-    "image": "/questions/cet-qa-24-s3/p14.jpg"
+    "subtopic": "Discount and markup"
   },
   {
     "id": "CQA24S3-18",
@@ -380,20 +380,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A bag contains 5 red, 4 green and 3 black balls. Three balls are drawn at random. What is the probability of drawing exactly 2 red balls?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5/12",
+      "7/21",
+      "7/12",
+      "5/22",
+      "7/22"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (7/22). 1. Exactly 2 red from 5, and 1 non-red from 7: ⁵C₂ × ⁷C₁ = 10 × 7 = 70. 2. Total = ¹²C₃ = 220 ⇒ P = 70/220 = 7/22.",
+    "solution": "Answer: Option E (7/22). P = C(5,2) x C(7,1) / C(12,3) = 10 x 7 / 220 = 7/22.",
     "source": "CrossQ CET 2024 Slot 3, Q18",
-    "image": "/questions/cet-qa-24-s3/p14.jpg"
+    "subtopic": "Balls drawn"
   },
   {
     "id": "CQA24S3-19",
@@ -402,20 +402,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Remainders",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the remainder when 128^1000 is divided by 153?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "52",
+      "103",
+      "64",
+      "145",
+      "118"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (52). 1. 153 = 9 × 17. 128 ≡ 2 (mod 9): 2⁶ ≡ 1, 1000 = 6×166 + 4 ⇒ 2⁴ = 16 ≡ 7 (mod 9). 2. 128 ≡ 9 (mod 17): 9⁸ ≡ 1 and 1000 is a multiple of 8 ⇒ ≡ 1 (mod 17). 3. The number below 153 that is 1 (mod 17) and 7 (mod 9) is 52.",
+    "solution": "Answer: Option A (52). 153 = 9 x 17. Mod 9: 128 = 2 (mod 9), and 2^1000 = 2^4 = 7 (mod 9). Mod 17: 128 = 9 and 9^8 = 1 (mod 17), so the remainder is 1 (mod 17). The number that fits both is 52.",
     "source": "CrossQ CET 2024 Slot 3, Q19",
-    "image": "/questions/cet-qa-24-s3/p15.jpg"
+    "subtopic": "Remainder by cyclicity"
   },
   {
     "id": "CQA24S3-20",
@@ -424,20 +424,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the length of the plank that can be used to measure exactly the lengths 4 m 50 cm, 9 m 90 cm and 16 m 20 cm in the least time.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "60 cm",
+      "80 cm",
+      "90 cm",
+      "70 cm",
+      "100 cm"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (90 cm). 1. Longest plank = HCF(450, 990, 1620) cm. 2. 450 = 90×5, 990 = 90×11, 1620 = 90×18 ⇒ HCF = 90 cm.",
+    "solution": "Answer: Option C (90 cm). Lengths are 450 cm, 990 cm and 1620 cm. HCF = 90 cm.",
     "source": "CrossQ CET 2024 Slot 3, Q20",
-    "image": "/questions/cet-qa-24-s3/p15.jpg"
+    "subtopic": "Plank length"
   },
   {
     "id": "CQA24S3-21",
@@ -448,18 +448,18 @@
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
     "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If 381A is divisible by 9, find the value of the smallest natural number A.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2",
+      "0",
+      "3",
+      "1",
+      "6"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (6). 1. Divisible by 9 ⇒ digit sum divisible by 9: 3 + 8 + 1 + A = 12 + A. 2. Smallest natural A = 6 (sum 18).",
+    "solution": "Answer: Option E (6). Digit sum = 3 + 8 + 1 + A = 12 + A, which must be a multiple of 9. A = 6 gives 18.",
     "source": "CrossQ CET 2024 Slot 3, Q21",
-    "image": "/questions/cet-qa-24-s3/p15.jpg"
+    "subtopic": "Divisibility by 9"
   },
   {
     "id": "CQA24S3-22",
@@ -468,20 +468,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A train passes a station platform in 36 seconds and a man standing on the platform in 20 seconds. If the speed of the train is 54 km/h, what is the length of the platform (in m)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "240",
+      "280",
+      "180",
+      "200",
+      "220"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (240). 1. Speed = 54 km/h = 15 m/s. Train length = 15 × 20 = 300 m. 2. Train + platform = 15 × 36 = 540 m ⇒ platform = 240 m.",
+    "solution": "Answer: Option A (240). Speed = 15 m/s. Train length = 15 x 20 = 300 m. Platform = 15 x 36 - 300 = 240 m.",
     "source": "CrossQ CET 2024 Slot 3, Q22",
-    "image": "/questions/cet-qa-24-s3/p16.jpg"
+    "subtopic": "Platform length"
   },
   {
     "id": "CQA24S3-23",
@@ -490,20 +490,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A rectangular field of dimension 180 m x 105 m is to be paved by identical square tiles. What is the number of tiles required to cover the field fully leaving no area unpaved?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "84",
+      "75",
+      "62",
+      "92",
+      "54"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (84). 1. Largest square tile = HCF(180, 105) = 15 m. 2. Tiles = (180/15) × (105/15) = 12 × 7 = 84.",
+    "solution": "Answer: Option A (84). The largest tile is 15 m (HCF of 180 and 105). Number of tiles = (180/15) x (105/15) = 12 x 7 = 84.",
     "source": "CrossQ CET 2024 Slot 3, Q23",
-    "image": "/questions/cet-qa-24-s3/p16.jpg"
+    "subtopic": "Tiling"
   },
   {
     "id": "CQA24S3-24",
@@ -512,20 +512,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the greatest number which on dividing 70 and 50 leaves remainders 1 and 4 respectively.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "23",
+      "21",
+      "25",
+      "20",
+      "13"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (23). 1. The number divides 70 − 1 = 69 and 50 − 4 = 46 exactly. 2. HCF(69, 46) = 23.",
+    "solution": "Answer: Option A (23). HCF of (70 - 1) = 69 and (50 - 4) = 46 is 23.",
     "source": "CrossQ CET 2024 Slot 3, Q24",
-    "image": "/questions/cet-qa-24-s3/p17.jpg"
+    "subtopic": "Remainders"
   },
   {
     "id": "CQA24S3-25",
@@ -534,20 +534,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A watch which gains 5 seconds in 3 minutes was set right at 7:00 a.m. In the afternoon of the same day, when the watch indicated quarter past 4 o'clock, what was the true time?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4:02 p.m.",
+      "4:00 p.m.",
+      "4:03 p.m.",
+      "4:05 p.m.",
+      "4:08 p.m."
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4:00 p.m.). 1. The watch gains 5 s every 3 min, i.e. it runs 1/36 fast. 2. Watch shows 9 h 15 min = 555 min after 7 a.m. True time = 555 × 36/37 = 540 min = 9 h. 3. True time = 4:00 p.m. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (4:00 p.m.). The watch shows 555 minutes elapsed (9 h 15 min). True elapsed = 555 x 180/185 = 540 minutes. True time = 7:00 a.m. + 9 h = 4:00 p.m.",
     "source": "CrossQ CET 2024 Slot 3, Q25",
-    "image": "/questions/cet-qa-24-s3/p17.jpg"
+    "subtopic": "Watch gains and losses"
   },
   {
     "id": "CQA24S3-26",
@@ -556,20 +556,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man sells three motors for Rs 5,400, Rs 3,300 and Rs 4,350 respectively. He makes 20% profit on the first and 10% profit on the second, but on the whole he loses 75/8%. What did the third motor cost him?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 9200",
+      "Rs 6500",
+      "Rs 8700",
+      "Rs 6900",
+      "Rs 5800"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (₹ 6900). 1. CP1 = 5400/1.2 = 4500; CP2 = 3300/1.1 = 3000. 2. Total SP = 13050 at a loss of 75/8% = 9.375% ⇒ total CP = 13050/0.90625 = 14400. 3. CP3 = 14400 − 7500 = ₹ 6900.",
+    "solution": "Answer: Option D (Rs 6900). Cost of first = 4500, second = 3000. Total cost X satisfies 0.90625 X = 13050, so X = 14400. Third cost = 14400 - 4500 - 3000 = Rs 6900.",
     "source": "CrossQ CET 2024 Slot 3, Q26",
-    "image": "/questions/cet-qa-24-s3/p18.jpg"
+    "subtopic": "Overall loss"
   },
   {
     "id": "CQA24S3-27",
@@ -578,20 +578,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Geometry & mensuration",
+    "topic": "Heights and distances",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The horizontal distance between two towers is 75 m, and the angle of depression of the top of the first tower as seen from the top of the second, which is 160 m high, is 45 degrees. Find the height of the first tower.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "80 m",
+      "85 m",
+      "75 m",
+      "90 m",
+      "95 cm"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (85 m). 1. Angle of depression 45° over 75 m ⇒ height difference = 75 × tan 45° = 75 m. 2. First tower = 160 − 75 = 85 m.",
+    "solution": "Answer: Option B (85 m). At 45 degrees, the vertical drop equals the horizontal distance, 75 m. Height of first tower = 160 - 75 = 85 m.",
     "source": "CrossQ CET 2024 Slot 3, Q27",
-    "image": "/questions/cet-qa-24-s3/p18.jpg"
+    "subtopic": "Angle of depression"
   },
   {
     "id": "CQA24S3-28",
@@ -600,20 +600,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the number of divisors of 1420.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "10",
+      "14",
+      "16",
+      "18"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (12). 1. 1420 = 2² × 5 × 71. 2. Divisors = (2 + 1)(1 + 1)(1 + 1) = 12.",
+    "solution": "Answer: Option A (12). 1420 = 2^2 x 5 x 71, so the number of divisors is 3 x 2 x 2 = 12.",
     "source": "CrossQ CET 2024 Slot 3, Q28",
-    "image": "/questions/cet-qa-24-s3/p19.jpg"
+    "subtopic": "Divisors"
   },
   {
     "id": "CQA24S3-29",
@@ -622,20 +622,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The cost of 8 kg of cashew nuts equals the cost of 50 kg of guavas. The cost of 19 kg of grapes is Rs 456. The cost of 1 kg of guava is twice the cost of 2 kg of grapes. What is the total cost of 3 kg of cashew nuts and 4 kg of guavas together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 2175",
+      "Rs 2480",
+      "Rs 2184",
+      "Rs 3000",
+      "Rs 3200"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 2184). 1. Grapes = 456/19 = Rs. 24/kg. Guava (1 kg) = 2 × (2 × 24) = Rs. 96. 2. 8 kg cashew = 50 × 96 = 4800 ⇒ cashew = Rs. 600/kg. 3. 3 × 600 + 4 × 96 = 1800 + 384 = Rs. 2184.",
+    "solution": "Answer: Option C (Rs 2184). 2 kg grapes = 48, so 1 kg guava = 96. 8 kg cashew = 50 x 96 = 4800, so 1 kg cashew = 600. Total = 3 x 600 + 4 x 96 = 1800 + 384 = Rs 2184.",
     "source": "CrossQ CET 2024 Slot 3, Q29",
-    "image": "/questions/cet-qa-24-s3/p19.jpg"
+    "subtopic": "Price comparison"
   },
   {
     "id": "CQA24S3-30",
@@ -644,20 +644,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "(0.2 x 0.2 + 0.01)(0.1 x 0.1 + 0.02)^(-1) is equal to",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11/5",
+      "5/3",
+      "9/5",
+      "5/7",
+      "5/9"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5/3). 1. (0.04 + 0.01) ÷ (0.01 + 0.02) = 0.05/0.03 = 5/3.",
+    "solution": "Answer: Option B (5/3). Numerator = 0.04 + 0.01 = 0.05. Denominator = 0.01 + 0.02 = 0.03. 0.05/0.03 = 5/3.",
     "source": "CrossQ CET 2024 Slot 3, Q30",
-    "image": "/questions/cet-qa-24-s3/p20.jpg"
+    "subtopic": "Decimals"
   },
   {
     "id": "CQA24S3-31",
@@ -666,20 +666,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The sum of the digits of a two-digit number is 10. When the digits are reversed, the number decreases by 54. Find the changed number.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28",
+      "19",
+      "37",
+      "46",
+      "55"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (28). 1. a + b = 10 and (10a + b) − (10b + a) = 54 ⇒ a − b = 6. 2. a = 8, b = 2 ⇒ original 82; reversed (changed) number = 28.",
+    "solution": "Answer: Option A (28). 9(a - b) = 54 so a - b = 6, and a + b = 10, so a = 8 and b = 2. The original is 82 and the reversed number is 28.",
     "source": "CrossQ CET 2024 Slot 3, Q31",
-    "image": "/questions/cet-qa-24-s3/p20.jpg"
+    "subtopic": "Reversing digits"
   },
   {
     "id": "CQA24S3-32",
@@ -688,20 +688,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a 5000-metre race, runner A runs at 12 m/s and runner B at 15 m/s. How many minutes will it take runner B to finish the race if runner A finishes it in 20 minutes?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16 minutes",
+      "15 minutes",
+      "18 minutes",
+      "20 minutes",
+      "22 minutes"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (16 minutes). 1. For the same distance, time ∝ 1/speed. 2. B's time = 20 × 12/15 = 16 minutes.",
+    "solution": "Answer: Option A (16 minutes). Speeds are in the ratio 12 : 15, so times are in the ratio 15 : 12. B takes 20 x 12/15 = 16 minutes.",
     "source": "CrossQ CET 2024 Slot 3, Q32",
-    "image": "/questions/cet-qa-24-s3/p21.jpg"
+    "subtopic": "Race times"
   },
   {
     "id": "CQA24S3-33",
@@ -710,20 +710,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the largest four-digit number exactly divisible by 15, 21 and 28.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9880",
+      "9990",
+      "9660",
+      "9440",
+      "9770"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (9660). 1. LCM(15, 21, 28) = 420. 2. 9999 ÷ 420 = 23 remainder 339 ⇒ 23 × 420 = 9660.",
+    "solution": "Answer: Option C (9660). LCM(15, 21, 28) = 420. 420 x 23 = 9660, and 420 x 24 = 10080 is too large.",
     "source": "CrossQ CET 2024 Slot 3, Q33",
-    "image": "/questions/cet-qa-24-s3/p21.jpg"
+    "subtopic": "Largest multiple"
   },
   {
     "id": "CQA24S3-34",
@@ -732,20 +732,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The time required by pipes A and B working separately to fill a tank is 36 seconds and 45 seconds. Pipe C can empty the tank in 30 seconds. A and B are opened, and after 7 seconds C is also opened. In how much more time will the tank be completely filled?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "39 seconds",
+      "34 seconds",
+      "33 seconds",
+      "37 seconds",
+      "32 seconds"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (39 seconds). 1. In 7 s, A + B fill 7(1/36 + 1/45) = 7 × 9/180 = 0.35. 2. Then all three: 1/36 + 1/45 − 1/30 = (5 + 4 − 6)/180 = 1/60 per second. 3. Remaining 0.65 ÷ (1/60) = 39 seconds. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (39 seconds). A + B fill 1/20 per second, so 7 seconds fill 7/20. Remaining 13/20 at a net rate of 1/20 - 1/30 = 1/60 per second takes 39 seconds.",
     "source": "CrossQ CET 2024 Slot 3, Q34",
-    "image": "/questions/cet-qa-24-s3/p22.jpg"
+    "subtopic": "Pipes with an outlet"
   },
   {
     "id": "CQA24S3-35",
@@ -754,20 +754,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the 15th term of the sequence 20, 15, 10, ...",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "-45",
+      "-40",
+      "-50",
+      "-55",
+      "-60"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (−50). 1. a = 20, d = −5: T₁₅ = 20 + 14 × (−5) = −50.",
+    "solution": "Answer: Option C (-50). Common difference = -5. 15th term = 20 + 14 x (-5) = -50.",
     "source": "CrossQ CET 2024 Slot 3, Q35",
-    "image": "/questions/cet-qa-24-s3/p22.jpg"
+    "subtopic": "Arithmetic progression"
   },
   {
     "id": "CQA24S3-36",
@@ -776,20 +776,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "21 articles were bought for Rs 6531 and sold for Rs 9954. What was the approximate profit percentage per article?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "52%",
+      "54%",
+      "56%",
+      "58%",
+      "53%"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (52%). 1. Profit = 9954 − 6531 = 3423. 2. Profit % = 3423/6531 × 100 ≈ 52%.",
+    "solution": "Answer: Option A (52%). Profit = 3423 on cost 6531, which is 52.4%, approximately 52%.",
     "source": "CrossQ CET 2024 Slot 3, Q36",
-    "image": "/questions/cet-qa-24-s3/p23.jpg"
+    "subtopic": "Profit percent"
   },
   {
     "id": "CQA24S3-37",
@@ -798,20 +798,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the number of zeroes at the end of 1090!",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "270",
+      "240",
+      "260",
+      "280",
+      "220"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (270). 1. Zeros = ⌊1090/5⌋ + ⌊1090/25⌋ + ⌊1090/125⌋ + ⌊1090/625⌋ = 218 + 43 + 8 + 1 = 270.",
+    "solution": "Answer: Option A (270). Trailing zeroes = floor(1090/5) + floor(1090/25) + floor(1090/125) + floor(1090/625) = 218 + 43 + 8 + 1 = 270.",
     "source": "CrossQ CET 2024 Slot 3, Q37",
-    "image": "/questions/cet-qa-24-s3/p23.jpg"
+    "subtopic": "Trailing zeroes"
   },
   {
     "id": "CQA24S3-38",
@@ -820,20 +820,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Heights and distances",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are two poles, one on each side of the road. The higher pole is 54 m high. From the top of this pole, the angle of depression of the top and bottom of the shorter pole are 30 and 60 degrees respectively. Find the height of the shorter pole.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "36 m",
+      "30 m",
+      "32 m",
+      "38 m",
+      "40 m"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (36 m). 1. Road width = 54/tan 60° = 54/√3 = 18√3 m. 2. Drop to the top of the short pole = 18√3 × tan 30° = 18 m. 3. Short pole = 54 − 18 = 36 m.",
+    "solution": "Answer: Option A (36 m). Horizontal distance d = 54 / tan 60 = 18 x sqrt(3). The drop to the top of the shorter pole is d tan 30 = 18 m, so its height is 54 - 18 = 36 m.",
     "source": "CrossQ CET 2024 Slot 3, Q38",
-    "image": "/questions/cet-qa-24-s3/p24.jpg"
+    "subtopic": "Angle of depression"
   },
   {
     "id": "CQA24S3-39",
@@ -842,20 +842,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The distance from Y to Z is thrice that from X to Y. Two trains A and B travel from X to Z via Y. The speed of train B is double that of train A while travelling from X to Y, and their speeds are interchanged while travelling from Y to Z. What is the ratio of the time taken by train A to that taken by train B in travelling from X to Z?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8 : 7",
+      "5 : 7",
+      "7 : 9",
+      "3 : 5",
+      "4 : 9"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5 : 7). 1. Let XY = d, YZ = 3d. A: speed v then 2v; B: 2v then v. 2. tA = d/v + 3d/2v = 2.5d/v; tB = d/2v + 3d/v = 3.5d/v. 3. tA : tB = 2.5 : 3.5 = 5 : 7.",
+    "solution": "Answer: Option B (5 : 7). Let XY = d and YZ = 3d, with A's speeds a and 2a. A: d/a + 3d/(2a) = 2.5d/a. B: d/(2a) + 3d/a = 3.5d/a. Ratio 2.5 : 3.5 = 5 : 7.",
     "source": "CrossQ CET 2024 Slot 3, Q39",
-    "image": "/questions/cet-qa-24-s3/p24.jpg"
+    "subtopic": "Speed interchange"
   },
   {
     "id": "CQA24S3-40",
@@ -864,20 +864,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "Remainders",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the remainder when 9^100 is divided by 8.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2",
+      "1",
+      "3",
+      "4",
+      "5"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (1). 1. 9 = 8 + 1 ⇒ 9 ≡ 1 (mod 8). 2. 9¹⁰⁰ ≡ 1¹⁰⁰ = 1 ⇒ remainder 1.",
+    "solution": "Answer: Option B (1). 9 = 1 (mod 8), so 9^100 = 1 (mod 8).",
     "source": "CrossQ CET 2024 Slot 3, Q40",
-    "image": "/questions/cet-qa-24-s3/p25.jpg"
+    "subtopic": "Powers"
   },
   {
     "id": "CQA24S3-41",
@@ -886,20 +886,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three pipes A, B and C are connected to a tank. A and B are inlet pipes and C is the outlet pipe. A alone fills the tank in 10 hours and B alone in 30 hours. If all three are opened together it takes 30 minutes more than when only A and B are opened. How much time does C alone take to empty the tank?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "200 hours",
+      "100 hours",
+      "140 hours",
+      "120 hours",
+      "160 hours"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (120 hours). 1. A + B = 1/10 + 1/30 = 2/15 ⇒ 7.5 h. With C it takes 8 h ⇒ 1/8 per hour. 2. C = 2/15 − 1/8 = 1/120 ⇒ C empties the tank in 120 hours.",
+    "solution": "Answer: Option D (120 hours). A and B together fill in 7.5 hours. With C it takes 8 hours, so the net rate is 1/8. C's rate = 4/30 - 1/8 = 1/120. C alone empties in 120 hours.",
     "source": "CrossQ CET 2024 Slot 3, Q41",
-    "image": "/questions/cet-qa-24-s3/p25.jpg"
+    "subtopic": "Inlet and outlet"
   },
   {
     "id": "CQA24S3-42",
@@ -908,20 +908,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If 146! is divisible by 5^n, find the maximum value of n.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35",
+      "32",
+      "37",
+      "36",
+      "30"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (35). 1. Power of 5 in 146! = ⌊146/5⌋ + ⌊146/25⌋ + ⌊146/125⌋ = 29 + 5 + 1 = 35.",
+    "solution": "Answer: Option A (35). Power of 5 in 146! = floor(146/5) + floor(146/25) + floor(146/125) = 29 + 5 + 1 = 35.",
     "source": "CrossQ CET 2024 Slot 3, Q42",
-    "image": "/questions/cet-qa-24-s3/p26.jpg"
+    "subtopic": "Powers of a prime in factorial"
   },
   {
     "id": "CQA24S3-43",
@@ -930,20 +930,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A certain number of capsules were purchased for Rs 216. Fifteen more capsules could have been purchased for the same amount if each capsule was cheaper by Rs 10. What was the number of capsules purchased?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "10",
+      "15",
+      "8",
+      "20"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (12). 1. 216/x − 216/(x + 15) = 10 ⇒ 216 × 15 = 10x(x + 15). 2. x² + 15x − 324 = 0 ⇒ (x + 27)(x − 12) = 0 ⇒ x = 12. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (12). With n capsules at price p: np = 216 and (n + 15)(p - 10) = 216. This gives n^2 + 15n - 324 = 0, so n = 12 (price Rs 18; 27 capsules at Rs 8 also cost Rs 216).",
     "source": "CrossQ CET 2024 Slot 3, Q43",
-    "image": "/questions/cet-qa-24-s3/p26.jpg"
+    "subtopic": "Price and quantity"
   },
   {
     "id": "CQA24S3-44",
@@ -952,20 +952,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The sum of two numbers is 15 and their geometric mean is 20% lower than their arithmetic mean. Find the numbers.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11, 4",
+      "10, 5",
+      "12, 3",
+      "13, 2",
+      "14, 1"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (12, 3). 1. AM = 15/2 = 7.5 ⇒ GM = 0.8 × 7.5 = 6 ⇒ product = 36. 2. Numbers with sum 15 and product 36: 12 and 3.",
+    "solution": "Answer: Option C (12, 3). AM = 7.5 and GM = 0.8 x 7.5 = 6, so the product is 36. The numbers are the roots of x^2 - 15x + 36 = 0, that is 12 and 3.",
     "source": "CrossQ CET 2024 Slot 3, Q44",
-    "image": "/questions/cet-qa-24-s3/p27.jpg"
+    "subtopic": "AM and GM"
   },
   {
     "id": "CQA24S3-45",
@@ -974,20 +974,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Probability & P&C",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Out of a pack of 52 cards, one is lost. From the remainder of the pack, two cards are drawn and both are spades. What is the chance that the missing card is a spade?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11/50",
+      "11/52",
+      "10/49",
+      "10/50",
+      "12/52"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11/50). 1. By Bayes' rule, the chance the missing card is a spade = (13/52 × ¹²C₂/⁵¹C₂) ÷ (total probability of drawing two spades). 2. This simplifies to 11/50 (11 spades left out of 50 unknown cards).",
+    "solution": "Answer: Option A (11/50). P(missing is spade and two spades drawn) = (1/4) x C(12,2) = (1/4) x 66. P(missing is not spade) = (3/4) x C(13,2) = (3/4) x 78. Probability = 66/300 = 11/50.",
     "source": "CrossQ CET 2024 Slot 3, Q45",
-    "image": "/questions/cet-qa-24-s3/p27.jpg"
+    "subtopic": "Conditional probability"
   },
   {
     "id": "CQA24S3-46",
@@ -996,20 +996,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Alligation",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Pure milk costs Rs 16 per litre. After adding water, the milkman sells the mixture at Rs 15 per litre and thereby makes a profit of 25%. In what ratio does he mix milk with water?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3 : 1",
+      "4 : 1",
+      "3 : 2",
+      "5 : 1",
+      "5 : 3"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (3 : 1). 1. SP 15 with 25% profit ⇒ cost of mixture = 15/1.25 = ₹ 12 per litre. 2. Alligation: milk (16) and water (0) give 12 ⇒ milk : water = (12 − 0) : (16 − 12) = 3 : 1.",
+    "solution": "Answer: Option A (3 : 1). Cost of mixture = 15/1.25 = Rs 12 per litre. 16m = 12(m + w), so 4m = 12w and milk : water = 3 : 1.",
     "source": "CrossQ CET 2024 Slot 3, Q46",
-    "image": "/questions/cet-qa-24-s3/p28.jpg"
+    "subtopic": "Milk and water"
   },
   {
     "id": "CQA24S3-47",
@@ -1018,20 +1018,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If A381 is divisible by 11, find the value of the smallest natural number A.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3",
+      "1",
+      "5",
+      "7",
+      "9"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (7). 1. Divisibility by 11: (A + 8) − (3 + 1) = A + 4 must be 0 or 11. 2. A + 4 = 11 ⇒ A = 7.",
+    "solution": "Answer: Option D (7). Alternating sum: (1 - 8 + 3 - A) = -(4 + A), which must be a multiple of 11. A = 7 gives -11.",
     "source": "CrossQ CET 2024 Slot 3, Q47",
-    "image": "/questions/cet-qa-24-s3/p28.jpg"
+    "subtopic": "Divisibility by 11"
   },
   {
     "id": "CQA24S3-48",
@@ -1040,20 +1040,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the day of the week on 16th July, 1776.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Tuesday",
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Tuesday). 1. Odd days to 31 Dec 1775: 1600 yrs = 0, 100 yrs = 5, 75 yrs (18 leap + 57) = 93 = 2 ⇒ 0. 2. 1776 is a leap year: Jan–June = 31+29+31+30+31+30 = 182 days + 16 July ⇒ 198 days = 2 odd days. 3. Total 2 ⇒ Tuesday.",
+    "solution": "Answer: Option A (Tuesday). 4 July 1776 was a Thursday. 16 July is 12 days later, which is a Tuesday.",
     "source": "CrossQ CET 2024 Slot 3, Q48",
-    "image": "/questions/cet-qa-24-s3/p29.jpg"
+    "subtopic": "Day of the week"
   },
   {
     "id": "CQA24S3-49",
@@ -1062,20 +1062,20 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Average",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many numbers less than 100 have exactly four factors?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32",
+      "34",
+      "30",
+      "28",
+      "36"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (32). 1. Exactly 4 factors means p³ or p × q (distinct primes). 2. p³ < 100: 8, 27 (2 numbers). p × q < 100: 30 numbers. 3. Total = 32.",
+    "solution": "Answer: Option A (32). Numbers with exactly four divisors are p x q (distinct primes) or p^3. Products of two distinct primes below 100: 14 + 9 + 5 + 2 = 30. Cubes: 8 and 27. Total 32.",
     "source": "CrossQ CET 2024 Slot 3, Q49",
-    "image": "/questions/cet-qa-24-s3/p29.jpg"
+    "subtopic": "Number of factors"
   },
   {
     "id": "CQA24S3-50",
@@ -1084,19 +1084,19 @@
     "year": 2024,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2024 · Slot 3",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the largest number which divides 64, 136 and 238 to leave the same remainder in each case.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "4",
+      "7",
+      "5",
+      "11"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (6). 1. Required number = HCF of the differences: 136 − 64 = 72, 238 − 136 = 102, 238 − 64 = 174. 2. HCF(72, 102, 174) = 6. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (6). Differences: 136 - 64 = 72, 238 - 136 = 102, 238 - 64 = 174. HCF(72, 102, 174) = 6.",
     "source": "CrossQ CET 2024 Slot 3, Q50",
-    "image": "/questions/cet-qa-24-s3/p29.jpg"
+    "subtopic": "Same remainder"
   }
 ]
