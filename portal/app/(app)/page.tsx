@@ -57,6 +57,20 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-6">
+      <div className="flex flex-wrap items-center gap-3">
+        <span className="text-sm text-slate-600">Exam:</span>
+        <div className="inline-flex overflow-hidden rounded-lg border border-slate-300 text-sm font-semibold">
+          {(["CET", "CMAT"] as const).map((e) => (
+            <button
+              key={e}
+              onClick={() => chooseExam(e)}
+              className={`px-4 py-2 ${exam === e ? "bg-indigo-600 text-white" : "bg-white text-slate-700 hover:bg-slate-50"}`}
+            >
+              {e === "CET" ? "MBA CET" : "CMAT"}
+            </button>
+          ))}
+        </div>
+      </div>
       <div className="flex flex-wrap items-center justify-between gap-4">
         <h1 className="text-2xl font-semibold">Dashboard <span className="ml-2 rounded bg-slate-100 px-2 py-0.5 text-sm font-medium text-slate-600">{exam}</span></h1>
         <Link href="/practice" className="rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-700">
