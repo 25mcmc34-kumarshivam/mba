@@ -1,0 +1,2282 @@
+[
+ {
+  "id": "PRVGR-FILL001",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: The children ____ playing in the park now.",
+  "options": [
+   "am",
+   "are",
+   "was",
+   "be",
+   "is"
+  ],
+  "answer": 1,
+  "solution": "Plural subject 'children' takes 'are'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL002",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: I have ____ my homework already.",
+  "options": [
+   "finish",
+   "finishes",
+   "finished",
+   "to finish",
+   "finishing"
+  ],
+  "answer": 2,
+  "solution": "Present perfect needs the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL003",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: He is ____ than his brother.",
+  "options": [
+   "tall",
+   "taller",
+   "height",
+   "tallest",
+   "tallness"
+  ],
+  "answer": 1,
+  "solution": "Comparison of two people uses the comparative form.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL004",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: We ____ dinner when the guests arrived.",
+  "options": [
+   "had",
+   "have",
+   "were having",
+   "has had",
+   "having"
+  ],
+  "answer": 2,
+  "solution": "Past continuous describes an action in progress when another event happened.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL005",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: The sun ____ in the east.",
+  "options": [
+   "risen",
+   "rise",
+   "rises",
+   "rose",
+   "rising"
+  ],
+  "answer": 2,
+  "solution": "A general truth takes the present simple.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL006",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: She is good ____ mathematics.",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "in",
+   "with"
+  ],
+  "answer": 1,
+  "solution": "The fixed phrase is 'good at'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL007",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: I look forward ____ meeting you.",
+  "options": [
+   "for",
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": 2,
+  "solution": "'Look forward to' is followed by a gerund.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL008",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: There is ____ milk in the glass.",
+  "options": [
+   "several",
+   "little",
+   "few",
+   "fewer",
+   "many"
+  ],
+  "answer": 1,
+  "solution": "'Milk' is uncountable, so 'little' is used.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL009",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: The meeting was ____ because of rain.",
+  "options": [
+   "postponement",
+   "postponing",
+   "postpone",
+   "postponed",
+   "postpones"
+  ],
+  "answer": 3,
+  "solution": "Passive voice needs the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL010",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: He ____ his keys yesterday, so he could not open the door.",
+  "options": [
+   "lost",
+   "loose",
+   "losing",
+   "losed",
+   "loses"
+  ],
+  "answer": 0,
+  "solution": "Past tense of 'lose' is 'lost'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL011",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: Please ____ the door when you leave.",
+  "options": [
+   "closely",
+   "closes",
+   "closed",
+   "close",
+   "closing"
+  ],
+  "answer": 3,
+  "solution": "Imperative uses the base form.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL012",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: I wish I ____ taller.",
+  "options": [
+   "am",
+   "was",
+   "were",
+   "be",
+   "been"
+  ],
+  "answer": 2,
+  "solution": "After 'wish' for an unreal present, use 'were'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL013",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: Each of the boys ____ a bicycle.",
+  "options": [
+   "having",
+   "had",
+   "are",
+   "has",
+   "have"
+  ],
+  "answer": 3,
+  "solution": "'Each' is singular, so it takes 'has'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL014",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: I ____ this film twice.",
+  "options": [
+   "saw",
+   "see",
+   "have seen",
+   "seen",
+   "have saw"
+  ],
+  "answer": 2,
+  "solution": "Present perfect with 'have' + past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL015",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: The shop is ____ than the market.",
+  "options": [
+   "cheaper",
+   "cheapness",
+   "cheap",
+   "more cheap",
+   "cheapest"
+  ],
+  "answer": 0,
+  "solution": "Comparative of 'cheap' is 'cheaper'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL016",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: He doesn't like coffee, ____?",
+  "options": [
+   "does he",
+   "did he",
+   "doesn't he",
+   "is he",
+   "has he"
+  ],
+  "answer": 0,
+  "solution": "A negative statement takes a positive question tag.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL017",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: We went ____ a walk after lunch.",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "to",
+   "in"
+  ],
+  "answer": 2,
+  "solution": "'Go for a walk' is the fixed phrase.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL018",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: The package has ____ delivered.",
+  "options": [
+   "be",
+   "been",
+   "is",
+   "being",
+   "was"
+  ],
+  "answer": 1,
+  "solution": "Present perfect passive uses 'been'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL019",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: It was ____ hot day, so we stayed indoors.",
+  "options": [
+   "some",
+   "the",
+   "one",
+   "an",
+   "a"
+  ],
+  "answer": 4,
+  "solution": "'Hot' starts with a consonant sound, so 'a'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL020",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "easy",
+  "question": "Choose the word or phrase that best completes the sentence: They ____ in London since 2015.",
+  "options": [
+   "have lived",
+   "live",
+   "living",
+   "has lived",
+   "lived"
+  ],
+  "answer": 0,
+  "solution": "Present perfect for an action continuing to now.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL021",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Had I known about the traffic, I ____ earlier.",
+  "options": [
+   "had left",
+   "would have left",
+   "left",
+   "would leave",
+   "will leave"
+  ],
+  "answer": 1,
+  "solution": "Third conditional uses 'would have' + past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL022",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The committee, along with its chairman, ____ the proposal every year.",
+  "options": [
+   "reviews are",
+   "reviews",
+   "reviewed",
+   "review",
+   "reviewing"
+  ],
+  "answer": 1,
+  "solution": "The verb agrees with 'committee' (singular).",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL023",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Not only ____ the exam, but she also topped the class.",
+  "options": [
+   "did she pass",
+   "she did pass",
+   "she passed",
+   "passed she",
+   "did she passed"
+  ],
+  "answer": 0,
+  "solution": "After 'not only' at the start, invert the auxiliary.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL024",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The ____ of the bridge took three years.",
+  "options": [
+   "completed",
+   "completely",
+   "complete",
+   "completing",
+   "completion"
+  ],
+  "answer": 4,
+  "solution": "A noun is needed after 'the'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL025",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: She is ____ to change of any kind.",
+  "options": [
+   "adverse",
+   "aversion",
+   "averse",
+   "avert",
+   "averted"
+  ],
+  "answer": 2,
+  "solution": "'Averse to' means reluctant; 'adverse' means harmful.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL026",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The more you practise, ____ you become.",
+  "options": [
+   "better",
+   "the best",
+   "the better",
+   "more better",
+   "best"
+  ],
+  "answer": 2,
+  "solution": "Pattern 'the more..., the better'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL027",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: He is accustomed ____ early hours.",
+  "options": [
+   "for",
+   "at",
+   "to",
+   "in",
+   "with"
+  ],
+  "answer": 2,
+  "solution": "'Accustomed to' is the fixed phrase.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL028",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The report, together with the charts, ____ ready.",
+  "options": [
+   "be",
+   "were",
+   "is",
+   "are",
+   "have"
+  ],
+  "answer": 2,
+  "solution": "The verb agrees with the subject 'report' (singular).",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL029",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Scarcely had we reached the station ____ the train left.",
+  "options": [
+   "but",
+   "when",
+   "that",
+   "then",
+   "than"
+  ],
+  "answer": 1,
+  "solution": "'Scarcely ... when' is the correct pairing.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL030",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: I would rather you ____ here tomorrow.",
+  "options": [
+   "be",
+   "are",
+   "will be",
+   "were",
+   "was"
+  ],
+  "answer": 3,
+  "solution": "'Would rather' + subjunctive 'were'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL031",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Despite ____ tired, she completed the marathon.",
+  "options": [
+   "be",
+   "is",
+   "been",
+   "to be",
+   "being"
+  ],
+  "answer": 4,
+  "solution": "'Despite' is followed by a gerund.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL032",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Hardly ____ he entered when it started raining.",
+  "options": [
+   "did",
+   "has",
+   "was",
+   "does",
+   "had"
+  ],
+  "answer": 4,
+  "solution": "'Hardly ... when' takes the past perfect with inversion.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL033",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The results were ____ different from our expectations.",
+  "options": [
+   "strikingly",
+   "strikes",
+   "strike",
+   "striking",
+   "struck"
+  ],
+  "answer": 0,
+  "solution": "An adverb modifies the adjective 'different'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL034",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The package must be delivered ____ Friday.",
+  "options": [
+   "to",
+   "since",
+   "by",
+   "within",
+   "until"
+  ],
+  "answer": 2,
+  "solution": "'By Friday' means no later than Friday.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL035",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: They denied ____ the money.",
+  "options": [
+   "taking",
+   "take",
+   "to take",
+   "took",
+   "taken"
+  ],
+  "answer": 0,
+  "solution": "'Deny' is followed by a gerund.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL036",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The manager, as well as the workers, ____ in favour of the plan.",
+  "options": [
+   "be",
+   "have",
+   "is",
+   "were",
+   "are"
+  ],
+  "answer": 2,
+  "solution": "'As well as' does not change the verb; it agrees with 'manager'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL037",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Let us go to the cinema, ____?",
+  "options": [
+   "will we",
+   "shall we",
+   "do we",
+   "would we",
+   "don't we"
+  ],
+  "answer": 1,
+  "solution": "'Let's' takes 'shall we' in the tag.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL038",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: I'm not sure ____ he will attend the meeting.",
+  "options": [
+   "that",
+   "whether",
+   "what",
+   "which",
+   "why"
+  ],
+  "answer": 1,
+  "solution": "'Not sure whether' introduces a yes-or-no clause.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL039",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: The new policy will be implemented ____ next month.",
+  "options": [
+   "till",
+   "from",
+   "on",
+   "during",
+   "since"
+  ],
+  "answer": 1,
+  "solution": "'From next month' marks the starting point.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL040",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "moderate",
+  "question": "Choose the word or phrase that best completes the sentence: Students are ____ to submit the form by Monday.",
+  "options": [
+   "required",
+   "requiring",
+   "require",
+   "requires",
+   "requirement"
+  ],
+  "answer": 0,
+  "solution": "Passive voice needs the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL041",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The reliability of the evidence was disputed.",
+  "options": [
+   "rely",
+   "reliant",
+   "reliably",
+   "reliable",
+   "reliability"
+  ],
+  "answer": 4,
+  "solution": "The subject of the sentence needs a noun.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL042",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The ____ of the argument was lost on most of the audience.",
+  "options": [
+   "subtleness",
+   "subtlety",
+   "subtle",
+   "subtlest",
+   "subtly"
+  ],
+  "answer": 1,
+  "solution": "The subject needs a noun.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL043",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: His behaviour was ____ and unpredictable.",
+  "options": [
+   "capricious",
+   "capriciousness",
+   "capriciously",
+   "capricorn",
+   "caprice"
+  ],
+  "answer": 0,
+  "solution": "An adjective describes 'behaviour'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL044",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The treaty was ____ by both nations after months of negotiation.",
+  "options": [
+   "ratified",
+   "ratify",
+   "ratifies",
+   "ratification",
+   "ratifying"
+  ],
+  "answer": 0,
+  "solution": "Passive voice needs the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL045",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: Her remarks were so ____ that nobody dared to respond.",
+  "options": [
+   "caustic",
+   "casual",
+   "causal",
+   "causative",
+   "casuistic"
+  ],
+  "answer": 0,
+  "solution": "'Caustic' means sharply critical, which fits the effect.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL046",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The poet's ____ language made the poem memorable.",
+  "options": [
+   "evoke",
+   "evokes",
+   "evocative",
+   "evocation",
+   "evoking"
+  ],
+  "answer": 2,
+  "solution": "An adjective is needed before 'language'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL047",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The judge ____ the appeal on the grounds of insufficient evidence.",
+  "options": [
+   "dismissal",
+   "dismisses",
+   "dismissed",
+   "dismissing",
+   "dismiss"
+  ],
+  "answer": 2,
+  "solution": "Past tense of a completed legal action.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL048",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The rules were ____ enforced, so many students were confused.",
+  "options": [
+   "inconsistencies",
+   "consistently",
+   "inconsistent",
+   "inconsistency",
+   "inconsistently"
+  ],
+  "answer": 4,
+  "solution": "An adverb modifies the verb 'enforced'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL049",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The committee's decision was ____ by the higher authority.",
+  "options": [
+   "overturns",
+   "overturning",
+   "overturned",
+   "overturn",
+   "overturnment"
+  ],
+  "answer": 2,
+  "solution": "Passive voice with the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL050",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: He spoke with ____ confidence about the unfamiliar topic.",
+  "options": [
+   "warrant",
+   "unwarranted",
+   "warrantless",
+   "warranted",
+   "warranting"
+  ],
+  "answer": 1,
+  "solution": "The sense is excessive, unjustified confidence.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL051",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The scientist's ____ findings forced a rethink of the theory.",
+  "options": [
+   "anomalous",
+   "anomalously",
+   "anomalousness",
+   "anomaly",
+   "anomalies"
+  ],
+  "answer": 0,
+  "solution": "An adjective describes 'findings'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL052",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The contract ____ the terms of the previous agreement.",
+  "options": [
+   "supersedes",
+   "superseding",
+   "supersession",
+   "supersede",
+   "superseded"
+  ],
+  "answer": 0,
+  "solution": "Present tense for a general statement about the document.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL053",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: Her ____ for detail made her an excellent proofreader.",
+  "options": [
+   "penchanted",
+   "penchanting",
+   "penchants",
+   "penchantly",
+   "penchant"
+  ],
+  "answer": 4,
+  "solution": "A noun for the strong liking is needed.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL054",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The ruling was ____ by the court of appeal.",
+  "options": [
+   "upholds",
+   "upholder",
+   "upheld",
+   "uphold",
+   "upholding"
+  ],
+  "answer": 2,
+  "solution": "Passive voice with the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL055",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The witness's account was ____ by the documents.",
+  "options": [
+   "corroborated",
+   "corroborates",
+   "corroboration",
+   "corroborating",
+   "corroborate"
+  ],
+  "answer": 0,
+  "solution": "Passive voice with the past participle.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL056",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The mayor's ____ remarks about the project offended the council.",
+  "options": [
+   "disparagement",
+   "disparaging",
+   "disparagingly",
+   "disparages",
+   "disparage"
+  ],
+  "answer": 1,
+  "solution": "An adjective describes 'remarks'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL057",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: Despite its ____ appearance, the old building was structurally sound.",
+  "options": [
+   "dilapidated",
+   "dilapidatedly",
+   "dilapidation",
+   "dilapidate",
+   "dilapidating"
+  ],
+  "answer": 0,
+  "solution": "An adjective describes 'appearance'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL058",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The lawyer's ____ questioning exposed the contradictions in the testimony.",
+  "options": [
+   "incision",
+   "incisively",
+   "incisive",
+   "incise",
+   "incisiveness"
+  ],
+  "answer": 2,
+  "solution": "An adjective describes 'questioning'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL059",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The company ____ its profits by cutting costs.",
+  "options": [
+   "augments",
+   "augmented",
+   "augment",
+   "augmentation",
+   "augmenting"
+  ],
+  "answer": 1,
+  "solution": "Past tense of a completed action with 'by'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-FILL060",
+  "subject": "VARC",
+  "topic": "Fill in the Blanks",
+  "difficulty": "difficult",
+  "question": "Choose the word or phrase that best completes the sentence: The speaker's ____ tone suggested that he was not sincere.",
+  "options": [
+   "sanctimoniously",
+   "sanctimoniousness",
+   "sanctimonious",
+   "sanctify",
+   "sanctimony"
+  ],
+  "answer": 2,
+  "solution": "An adjective describes 'tone'.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT001",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "She has finished her homework.",
+   "She has finish her homework.",
+   "She finished has her homework.",
+   "She have finished her homework.",
+   "She has finished her homeworks."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: She has finished her homework.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT002",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "He went to market yesterday the.",
+   "He went to the market yesterday.",
+   "He goes to the market yesterday.",
+   "He go to the market yesterday.",
+   "He gone to the market yesterday."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: He went to the market yesterday.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT003",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "I have not no idea where he is.",
+   "I has no idea where he is.",
+   "I have no idea where he is.",
+   "I have none idea where he is.",
+   "I haven't no idea where he is."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: I have no idea where he is.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT004",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Neither of the answers are correct.",
+   "Neither of the answers is correct.",
+   "Neither of the answer is correct.",
+   "Neither of the answers were correct.",
+   "Neither of the answers be correct."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: Neither of the answers is correct.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT005",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The boy taller is than his sister.",
+   "The boy is taller than his sister.",
+   "The boy is tallest than his sister.",
+   "The boy is taller then his sister.",
+   "The boy is more tall than his sister."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: The boy is taller than his sister.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT006",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "He have been working here for five years.",
+   "He has been work here for five years.",
+   "He has been working here since five years.",
+   "He has working here for five years.",
+   "He has been working here for five years."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: He has been working here for five years.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT007",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The team has winned its first match.",
+   "The team winned its first match.",
+   "The team has won it's first match.",
+   "The team has won its first match.",
+   "The team has win its first match."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: The team has won its first match.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT008",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The children are playing outside.",
+   "The children is playing outside.",
+   "The children are playings outside.",
+   "The children playing outside are.",
+   "The children are play outside."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: The children are playing outside.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT009",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "They enjoys reading novels.",
+   "They enjoy read novels.",
+   "They enjoy to reading novels.",
+   "They enjoying reading novels.",
+   "They enjoy reading novels."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: They enjoy reading novels.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT010",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "We must leaves before the rain starts.",
+   "We must leaving before the rain starts.",
+   "We must leave before the rain start.",
+   "We must left before the rain starts.",
+   "We must leave before the rain starts."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: We must leave before the rain starts.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT011",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "My sister is an doctor.",
+   "My sister is doctor a.",
+   "My sister are a doctor.",
+   "My sister be a doctor.",
+   "My sister is a doctor."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: My sister is a doctor.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT012",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The train arrived on time yesterday tomorrow.",
+   "The train arrived in on time.",
+   "The train arrive on time.",
+   "The train arrived on time.",
+   "The train arrives on time at."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: The train arrived on time.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT013",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "She plays the piano very well.",
+   "She plays piano the very well.",
+   "She plays the piano very good.",
+   "She play the piano very well.",
+   "She playing the piano very well."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: She plays the piano very well.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT014",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Every student must brings a pen.",
+   "Every student must bring a pen.",
+   "Every student must bringing a pen.",
+   "Every students must bring a pen.",
+   "Every student musts bring a pen."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: Every student must bring a pen.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT015",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The key are on the table.",
+   "The keys are in on the table.",
+   "The keys are on the tables.",
+   "The keys are on the table.",
+   "The keys is on the table."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: The keys are on the table.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT016",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "We listened the speech carefully.",
+   "We listened to the speech carefully.",
+   "We listen to the speech carefully.",
+   "We listened to speech the carefully.",
+   "We listening to the speech carefully."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: We listened to the speech carefully.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT017",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Water boiled at 100 degrees Celsius.",
+   "Water boil at 100 degrees Celsius.",
+   "Water boils at 100 degrees Celsius.",
+   "Water boils in 100 degrees Celsius.",
+   "Water boils at 100 degree Celsius."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: Water boils at 100 degrees Celsius.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT018",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "I usually take the bus to work.",
+   "I usually takes the bus to work.",
+   "I usual take the bus to work.",
+   "I usually taking the bus to work.",
+   "I usually take a bus to work the."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: I usually take the bus to work.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT019",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The letter sent was yesterday.",
+   "The letter was sending yesterday.",
+   "The letter was sent yesterday.",
+   "The letters was sent yesterday.",
+   "The letter was send yesterday."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The letter was sent yesterday.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT020",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "easy",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Two of the student were absent.",
+   "Two of the students was absent.",
+   "Two of students were absent.",
+   "Two of the students is absent.",
+   "Two of the students were absent."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: Two of the students were absent.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT021",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Neither the manager nor his assistant were informed of the change.",
+   "Neither the manager or his assistants were informed of the change.",
+   "Neither the manager nor his assistants were inform of the change.",
+   "Neither the manager nor his assistants were informed of the change.",
+   "Neither the manager nor his assistants was informed of the change."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: Neither the manager nor his assistants were informed of the change.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT022",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "I wish I taken the earlier train.",
+   "I wish I had took the earlier train.",
+   "I wish I have taken the earlier train.",
+   "I wish I would take the earlier train.",
+   "I wish I had taken the earlier train."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: I wish I had taken the earlier train.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT023",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The number of applicants has increased this year.",
+   "The number of applicants has increase this year.",
+   "The number of applicants have increased this year.",
+   "The number of applicant has increased this year.",
+   "The numbers of applicants has increased this year."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: The number of applicants has increased this year.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT024",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "He suggested us to leave early.",
+   "He suggested we to leave early.",
+   "He suggested that we left early.",
+   "He suggested that we will leave early.",
+   "He suggested that we leave early."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: He suggested that we leave early.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT025",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Having finished the report, the report was sent to the director by her.",
+   "Having finish the report, she sent it to the director.",
+   "Having finished the report, the director was sent it by her.",
+   "Having finished the report, she sent it to the director.",
+   "Finishing the report, she sent it to the director."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: Having finished the report, she sent it to the director.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT026",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The committee has reached their decision.",
+   "The committee has reached its decisions.",
+   "The committee has reached its decision.",
+   "The committee have reached its decision.",
+   "The committee has reach its decision."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The committee has reached its decision.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT027",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Each of the candidate has submitted an application.",
+   "Each of the candidates has submit an application.",
+   "Each of the candidates has submitted an application.",
+   "Each candidates has submitted an application.",
+   "Each of the candidates have submitted an application."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: Each of the candidates has submitted an application.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT028",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "She insists on paid for dinner.",
+   "She insisted on paying for dinner.",
+   "She insisted on pay for dinner.",
+   "She insisted to pay for dinner.",
+   "She insisted on to pay for dinner."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: She insisted on paying for dinner.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT029",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "No sooner had the match begun than it started to rain.",
+   "No sooner has the match begun than it started to rain.",
+   "No sooner had the match began than it started to rain.",
+   "No sooner had the match begun then it started to rain.",
+   "No sooner the match had begun than it started to rain."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: No sooner had the match begun than it started to rain.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT030",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The children were given new book.",
+   "The children were given a new books.",
+   "The children were given new books.",
+   "The children were give new books.",
+   "The children was given new books."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The children were given new books.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT031",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "She has been teach for ten years.",
+   "She has teaching for ten years.",
+   "She has been teaching for ten years.",
+   "She has been teaching since ten years.",
+   "She have been teaching for ten years."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: She has been teaching for ten years.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT032",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "They have not decided yet.",
+   "They has not decided yet.",
+   "They have no decided yet.",
+   "They have not decide yet.",
+   "They have not decided, yes."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: They have not decided yet.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT033",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Each of the player has a locker.",
+   "Each players has a locker.",
+   "Each of the players has a locker.",
+   "Each of the players have a locker.",
+   "Each of the players has a lockers."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: Each of the players has a locker.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT034",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The numbers of errors was surprising.",
+   "The number of errors were surprising.",
+   "The number of errors was surprising.",
+   "The number of error was surprising.",
+   "The number of errors are surprising."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The number of errors was surprising.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT035",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "I prefer tea rather to coffee.",
+   "I prefer to tea coffee.",
+   "I prefer tea to coffee.",
+   "I prefer tea than coffee.",
+   "I prefer tea over to coffee."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: I prefer tea to coffee.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT036",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The result of the survey were published yesterday.",
+   "The results of the survey was published yesterday.",
+   "The results of the survey were published yesterday.",
+   "The results of the survey published were yesterday.",
+   "The results of survey were published yesterday."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The results of the survey were published yesterday.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT037",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Scarcely the bell had rung when the students rushed out.",
+   "Scarcely had the bell rung when the students rushed out.",
+   "Scarcely had the bell rang when the students rushed out.",
+   "Scarcely had the bell rung than the students rushed out.",
+   "Scarcely has the bell rung when the students rushed out."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: Scarcely had the bell rung when the students rushed out.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT038",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The advices she gave me was useful.",
+   "The advice she gave me were useful.",
+   "The advise she gave me was useful.",
+   "The advice she gave me was use.",
+   "The advice she gave me was useful."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: The advice she gave me was useful.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT039",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Both the teacher and the principal agreed with the decision.",
+   "Both the teacher and the principal agree with the decision.",
+   "Both the teacher and the principal agrees with the decision.",
+   "Both the teacher or the principal agree with the decision.",
+   "Both teacher and principal agree with the decision."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: Both the teacher and the principal agree with the decision.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT040",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "moderate",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "He is the only one of the boys who have passed.",
+   "He is only one of the boys who has passed.",
+   "He is the only one of the boys who has pass.",
+   "He is the only one of the boys who has passed.",
+   "He is the only one of the boy who has passed."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: He is the only one of the boys who has passed.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT041",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Had the committee been inform earlier, the error would have been caught.",
+   "Had the committee been informed earlier, the error would be caught.",
+   "Had the committee informed earlier, the error would have been caught.",
+   "Had the committee been informed earlier, the error would have caught.",
+   "Had the committee been informed earlier, the error would have been caught."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: Had the committee been informed earlier, the error would have been caught.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT042",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "No one, not even the director, was aware the decision.",
+   "No one, not even the director, were aware of the decision.",
+   "No ones, not even the director, was aware of the decision.",
+   "No one, not even the director, is aware of the decision.",
+   "No one, not even the director, was aware of the decision."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: No one, not even the director, was aware of the decision.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT043",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The report, along with the appendix, have been submitted.",
+   "The report, along with the appendices, has been submit.",
+   "The report, along with the appendices, have been submitted.",
+   "The reports, along with the appendices, has been submitted.",
+   "The report, along with the appendices, has been submitted."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: The report, along with the appendices, has been submitted.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT044",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Between you and I, the plan is doomed.",
+   "Between you and me, the plan be doomed.",
+   "Among you and me, the plan is doomed.",
+   "Between you and me, the plan are doomed.",
+   "Between you and me, the plan is doomed."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: Between you and me, the plan is doomed.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT045",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Neither the proposal or the amendments were accepted.",
+   "Neither the proposal nor the amendments is accepted.",
+   "Neither the proposal nor the amendments was accepted.",
+   "Neither the proposal nor the amendments were accepted.",
+   "Neither the proposals nor the amendments were accepted."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: Neither the proposal nor the amendments were accepted.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT046",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "She could hardly to contain her excitement.",
+   "She could hard contain her excitement.",
+   "She could hardly contain her excitement.",
+   "She could hardly contained her excitement.",
+   "She could hardly containing her excitement."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: She could hardly contain her excitement.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT047",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The number of accidents has fallen sharply.",
+   "The numbers of accidents has fallen sharply.",
+   "The number of accidents have fallen sharply.",
+   "The number of accidents have falling sharply.",
+   "The number of accident has fallen sharply."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: The number of accidents has fallen sharply.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT048",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Not until the final round did the favourites began to lose ground.",
+   "Not until the final round the favourites began to lose ground.",
+   "Not until the final round did the favourites begin to lose ground.",
+   "Not until the final round did the favourites beginning to lose ground.",
+   "Not until the final round the favourites did begin to lose ground."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: Not until the final round did the favourites begin to lose ground.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT049",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The manuscript, having rejected twice, was finally accepted.",
+   "The manuscript, having been reject twice, was finally accepted.",
+   "The manuscript, have been rejected twice, was finally accepted.",
+   "The manuscript, having been rejected twice, was finally accept.",
+   "The manuscript, having been rejected twice, was finally accepted."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: The manuscript, having been rejected twice, was finally accepted.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT050",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Had the government acted sooner, the crisis might be averted.",
+   "Had the government act sooner, the crisis might have been averted.",
+   "If the government had act sooner, the crisis might have been averted.",
+   "Had the government acted sooner, the crisis might have been averted.",
+   "Had the government acted sooner, the crisis may have been averted with."
+  ],
+  "answer": 3,
+  "solution": "The correct sentence is: Had the government acted sooner, the crisis might have been averted.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT051",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "It is imperative that every candidate submit the form before the deadline.",
+   "It is imperative that every candidate submission the form before the deadline.",
+   "It is imperative every candidate to submit the form before the deadline.",
+   "It is imperative that every candidate submitted the form before the deadline.",
+   "It is imperative that every candidate submits the form before the deadline."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: It is imperative that every candidate submit the form before the deadline.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT052",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Being man of few words, he rarely commented on the proposal.",
+   "Being a man of few words, he rarely comments on the proposal.",
+   "Being a man of few words, he rarely commented about the proposal on.",
+   "Being a man of few word, he rarely commented on the proposal.",
+   "Being a man of few words, he rarely commented on the proposal."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: Being a man of few words, he rarely commented on the proposal.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT053",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The novel, that the critics had praised, failed to sell.",
+   "The novel, who the critics had praised, failed to sell.",
+   "The novel, which the critics had praised, failed to sell.",
+   "The novel, which the critics had praise, failed to sell.",
+   "The novel, which the critics praised, failed to sold."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The novel, which the critics had praised, failed to sell.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT054",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The more carefully the plans drawn, the fewer errors occurred.",
+   "The more carefully the plans were drawn, the fewer errors occur.",
+   "The more carefully the plans were drawn, the fewer errors occurred.",
+   "The more carefully the plans were drawn, the less errors occurred.",
+   "The carefully the plans were drawn, the fewer errors occurred."
+  ],
+  "answer": 2,
+  "solution": "The correct sentence is: The more carefully the plans were drawn, the fewer errors occurred.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT055",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Hardly has the speaker begun when the audience started to leave.",
+   "Hardly had the speaker begun when the audience started to leave.",
+   "Hardly had the speaker begun than the audience started to leave.",
+   "Hardly had the speaker began when the audience started to leave.",
+   "Hardly the speaker had begun when the audience started to leave."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: Hardly had the speaker begun when the audience started to leave.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT056",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Whichever of the two proposals is chosen, it must be funded in full.",
+   "Whichever of the two proposals is chosen, they must be funded in full.",
+   "Whichever of the two proposal is chosen, it must be funded in full.",
+   "Whichever of the two proposals are chosen, it must be funded in full.",
+   "Whichever of the two proposals is chosen, it must funded in full."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: Whichever of the two proposals is chosen, it must be funded in full.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT057",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The witnesses, unlike the defendant, was willing to testify.",
+   "The witnesses, unlike the defendant, were willing to testify.",
+   "The witnesses, unlike the defendant, were willing testify.",
+   "The witness, unlike the defendant, were willing to testify.",
+   "The witnesses, like the defendant, was willing to testify."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: The witnesses, unlike the defendant, were willing to testify.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT058",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "The engineer, as well as the technicians, has inspected the sites.",
+   "The engineer, as well as the technicians, has inspected the site.",
+   "The engineers, as well as the technician, has inspected the site.",
+   "The engineer, as well as the technicians, have inspected the site.",
+   "The engineer, as well as the technicians, has inspect the site."
+  ],
+  "answer": 1,
+  "solution": "The correct sentence is: The engineer, as well as the technicians, has inspected the site.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT059",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "Not only the students but also the teacher was impressed.",
+   "Not only the students but also the teacher were impressed.",
+   "Not only the students but also the teacher has impressed.",
+   "Not only the students but also the teacher are impressed.",
+   "Not only the students and also the teacher was impressed."
+  ],
+  "answer": 0,
+  "solution": "The correct sentence is: Not only the students but also the teacher was impressed.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ },
+ {
+  "id": "PRVGR-SENT060",
+  "subject": "VARC",
+  "topic": "Sentence Correction",
+  "difficulty": "difficult",
+  "question": "Choose the grammatically correct sentence.",
+  "options": [
+   "If we had known the road closed, we would have taken another route.",
+   "Had we known the road was closed, we would take another route.",
+   "Had we know the road was closed, we would have taken another route.",
+   "Had we known the road was close, we would have taken another route.",
+   "Had we known the road was closed, we would have taken another route."
+  ],
+  "answer": 4,
+  "solution": "The correct sentence is: Had we known the road was closed, we would have taken another route.",
+  "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
+  "origin": "Self-made",
+  "set": "VARC practice · Self-made · grammar"
+ }
+]
