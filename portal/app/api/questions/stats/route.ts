@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
+import { unstable_cache } from "next/cache";
 import { getSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
-import { currentExam } from "@/lib/exam";
+import { currentExam, type Exam } from "@/lib/exam";
 import { buildQuestionFilter } from "@/lib/questions";
 
 // Question bank counts. rows = one entry per (subject, source, year, slot, set, topic, level) with its count.
@@ -10,8 +11,16 @@ export async function GET() {
   const session = await getSession();
   if (!session) return NextResponse.json({ error: "unauthorized" }, { status: 401 });
 
-  const db = await getDb();
   const exam = await currentExam();
+  const groups = await cachedGroups(exam);
+  return buildStats(groups);
+}
+
+// Question counts change only on import, so cache the aggregation per exam for five minutes.
+const cachedGroups = (exam: Exam | null) => unstable_cache(() => loadGroups(exam), ["question-stats", String(exam)], { revalidate: 300 })();
+
+async function loadGroups(exam: Exam | null) {
+  const db = await getDb();
   type Key = { subject: string; origin: string; year: number | null; slot: number | null; set: string; topic: string; difficulty: string };
   const groups = await db
     .collection("questions")
@@ -33,7 +42,11 @@ export async function GET() {
       },
     ])
     .toArray();
+  return groups;
+}
 
+function buildStats(groups: Awaited<ReturnType<typeof loadGroups>>) {
+  type Key = { subject: string; origin: string; year: number | null; slot: number | null; set: string; topic: string; difficulty: string };
   const rows = groups.map((g) => ({
     subject: g._id.subject,
     origin: g._id.origin,

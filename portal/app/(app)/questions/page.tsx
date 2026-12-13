@@ -44,18 +44,25 @@ export default function QuestionBankPage() {
   const [difficulty, setDifficulty] = useState("");
   const [list, setList] = useState<Listed[] | null>(null);
   const [listCount, setListCount] = useState(0);
+  const [page, setPage] = useState(1);
+  const PAGE_SIZE = 25;
 
   useEffect(() => {
     fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
   }, []);
 
+  // Changing a filter goes back to page 1.
+  useEffect(() => { setPage(1); }, [subject, origin, year, slot, topic, difficulty]);
+
   useEffect(() => {
-    const qs = new URLSearchParams({ subjects: subject, origins: origin, years: year, slots: slot, topics: topic, difficulties: difficulty }).toString();
+    const qs = new URLSearchParams({ subjects: subject, origins: origin, years: year, slots: slot, topics: topic, difficulties: difficulty, page: String(page), size: String(PAGE_SIZE) }).toString();
     fetch(`/api/questions/list?${qs}`).then((r) => r.json()).then((d) => {
       setList(d.questions ?? []);
       setListCount(d.count ?? 0);
     });
-  }, [subject, origin, year, slot, topic, difficulty]);
+  }, [subject, origin, year, slot, topic, difficulty, page]);
+
+  const pageCount = Math.max(1, Math.ceil(listCount / PAGE_SIZE));
 
   const rows = stats?.rows ?? [];
 
@@ -195,7 +202,7 @@ export default function QuestionBankPage() {
             <option value="">All levels</option>
             {DIFFS.map((d) => <option key={d} value={d} className="capitalize">{d}</option>)}
           </select>
-          <span className="self-center text-slate-500">Showing {list?.length ?? 0} of {listCount}{listCount > 500 ? " (first 500)" : ""}</span>
+          <span className="self-center text-slate-500">Showing {list?.length ?? 0} of {listCount}</span>
         </div>
 
         <div className="space-y-3">
@@ -217,6 +224,12 @@ export default function QuestionBankPage() {
             </div>
           ))}
           {list && list.length === 0 && <p className="text-slate-500">No questions match these filters.</p>}
+        </div>
+
+        <div className="flex items-center gap-3 text-sm">
+          <button disabled={page <= 1} onClick={() => setPage((p) => Math.max(1, p - 1))} className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 disabled:opacity-40">Previous</button>
+          <span className="text-slate-600">Page {page} of {pageCount}</span>
+          <button disabled={page >= pageCount} onClick={() => setPage((p) => Math.min(pageCount, p + 1))} className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 disabled:opacity-40">Next</button>
         </div>
       </section>
     </div>

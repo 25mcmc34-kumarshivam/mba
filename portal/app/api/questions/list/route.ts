@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
-import { DIFFICULTIES, findQuestions, type Difficulty } from "@/lib/questions";
+import { DIFFICULTIES, findQuestionPage, type Difficulty } from "@/lib/questions";
 import { currentExam } from "@/lib/exam";
 
 // Browse questions: ?subjects=&origins=&years=&slots=&sets=&topics=&difficulties= (comma-separated).
@@ -13,7 +13,9 @@ export async function GET(req: Request) {
   const list = (k: string) => (url.searchParams.get(k) ?? "").split(",").filter(Boolean);
   const difficulties = list("difficulties").filter((d): d is Difficulty => (DIFFICULTIES as readonly string[]).includes(d));
 
-  const all = await findQuestions({
+  const size = Math.min(Math.max(Number(url.searchParams.get("size")) || 25, 1), 100);
+  const page = Math.max(Number(url.searchParams.get("page")) || 1, 1);
+  const { total, docs } = await findQuestionPage({
     subjects: list("subjects"),
     origins: list("origins"),
     years: list("years"),
@@ -22,10 +24,12 @@ export async function GET(req: Request) {
     topics: list("topics"),
     difficulties,
     exam: await currentExam(),
-  });
+  }, page, size);
   return NextResponse.json({
-    count: all.length,
-    questions: all.slice(0, 500).map((q) => ({
+    count: total,
+    page,
+    size,
+    questions: docs.map((q) => ({
       id: q.id,
       subject: q.subject ?? "Unlabelled",
       origin: q.origin ?? "Unlabelled",

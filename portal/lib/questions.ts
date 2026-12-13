@@ -61,6 +61,23 @@ export async function findQuestions(filters: Filters): Promise<Question[]> {
   return docs as unknown as Question[];
 }
 
+// One page of matching questions plus the total count, so only the visible page is loaded.
+export async function findQuestionPage(filters: Filters, page: number, size: number): Promise<{ total: number; docs: Question[] }> {
+  const db = await getDb();
+  const query = buildQuestionFilter(filters);
+  const [total, docs] = await Promise.all([
+    db.collection("questions").countDocuments(query),
+    db
+      .collection("questions")
+      .find(query, { projection: { _id: 0, sourceFile: 0, updatedAt: 0 } })
+      .sort({ subject: 1, origin: 1, year: 1, slot: 1, topic: 1, difficulty: 1, id: 1 })
+      .skip((page - 1) * size)
+      .limit(size)
+      .toArray(),
+  ]);
+  return { total, docs: docs as unknown as Question[] };
+}
+
 export function shuffle<T>(items: T[]): T[] {
   const copy = [...items];
   for (let i = copy.length - 1; i > 0; i--) {
