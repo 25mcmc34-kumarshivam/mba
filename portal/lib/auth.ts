@@ -2,9 +2,10 @@ import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
 
 export const SESSION_COOKIE = "session";
-const MAX_AGE_SECONDS = 7 * 24 * 60 * 60; // 7 days
+const MAX_AGE_SECONDS = 30 * 24 * 60 * 60; // stay signed in for 30 days
 
-export type Session = { userId: string; username: string };
+export type Role = "admin" | "student";
+export type Session = { userId: string; name: string; role: Role };
 
 function secretKey(): Uint8Array {
   const secret = process.env.AUTH_SECRET;
@@ -14,8 +15,8 @@ function secretKey(): Uint8Array {
   return new TextEncoder().encode(secret);
 }
 
-export async function createSession(userId: string, username: string) {
-  const token = await new SignJWT({ username })
+export async function createSession(userId: string, name: string, role: Role) {
+  const token = await new SignJWT({ name, role })
     .setProtectedHeader({ alg: "HS256" })
     .setSubject(userId)
     .setIssuedAt()
@@ -43,7 +44,11 @@ export async function getSession(): Promise<Session | null> {
   if (!token) return null;
   try {
     const { payload } = await jwtVerify(token, secretKey());
-    return { userId: String(payload.sub), username: String(payload.username) };
+    return {
+      userId: String(payload.sub),
+      name: String(payload.name ?? ""),
+      role: payload.role === "admin" ? "admin" : "student",
+    };
   } catch {
     return null;
   }

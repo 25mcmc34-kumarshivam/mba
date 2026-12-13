@@ -6,7 +6,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 function LoginForm() {
   const router = useRouter();
   const params = useSearchParams();
-  const [username, setUsername] = useState("");
+  const [identifier, setIdentifier] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -18,7 +18,7 @@ function LoginForm() {
     const res = await fetch("/api/auth/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ username, password }),
+      body: JSON.stringify({ identifier, password }),
     });
     setBusy(false);
     if (!res.ok) {
@@ -32,20 +32,22 @@ function LoginForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="w-full max-w-sm space-y-4 rounded-xl bg-white p-8 shadow">
+    <form onSubmit={onSubmit} method="post" className="w-full max-w-sm space-y-4 rounded-xl bg-white p-8 shadow">
       <h1 className="text-2xl font-semibold">Sign in</h1>
       <input
         className="w-full rounded border border-slate-300 px-3 py-2"
-        placeholder="Username"
+        placeholder="Email or mobile number"
+        name="username"
         autoComplete="username"
-        value={username}
-        onChange={(e) => setUsername(e.target.value)}
+        value={identifier}
+        onChange={(e) => setIdentifier(e.target.value)}
         required
       />
       <input
         className="w-full rounded border border-slate-300 px-3 py-2"
         type="password"
         placeholder="Password"
+        name="password"
         autoComplete="current-password"
         value={password}
         onChange={(e) => setPassword(e.target.value)}

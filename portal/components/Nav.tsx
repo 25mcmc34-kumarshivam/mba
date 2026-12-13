@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 const links = [
@@ -12,6 +13,11 @@ const links = [
 
 export default function Nav() {
   const router = useRouter();
+  const [role, setRole] = useState<string | null>(null);
+
+  useEffect(() => {
+    fetch("/api/auth/me").then((r) => (r.ok ? r.json() : null)).then((d) => setRole(d?.role ?? null));
+  }, []);
 
   async function logout() {
     await fetch("/api/auth/logout", { method: "POST" });
@@ -19,20 +25,23 @@ export default function Nav() {
     router.refresh();
   }
 
+  const all = [...links, ...(role === "admin" ? [{ href: "/admin", label: "Admin" }] : [])];
+
   return (
     <header className="border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-4 py-3">
         <Link href="/" className="font-semibold text-indigo-700">MBA Prep</Link>
         <nav className="flex flex-wrap gap-3 text-sm">
-          {links.map((l) => (
+          {all.map((l) => (
             <Link key={l.href} href={l.href} className="text-slate-600 hover:text-indigo-700">
               {l.label}
             </Link>
           ))}
         </nav>
-        <button onClick={logout} className="ml-auto text-sm text-slate-500 hover:text-red-600">
-          Sign out
-        </button>
+        <div className="ml-auto flex gap-4 text-sm">
+          <Link href="/settings" className="text-slate-600 hover:text-indigo-700">Password</Link>
+          <button onClick={logout} className="text-slate-500 hover:text-red-600">Sign out</button>
+        </div>
       </div>
     </header>
   );

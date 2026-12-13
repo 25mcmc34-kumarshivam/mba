@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "import:questions": "tsx scripts/import-questions.ts",
-    "create-user": "tsx scripts/create-user.ts"
+    "seed:users": "tsx scripts/seed-users.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
