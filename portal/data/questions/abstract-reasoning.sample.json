@@ -1,0 +1,38 @@
+[
+  {
+    "id": "AR-SAMPLE-001",
+    "topic": "Number Series",
+    "subtopic": "Multiplication pattern",
+    "difficulty": "easy",
+    "question": "Find the next term: 2, 4, 8, 16, ?",
+    "options": ["24", "30", "32", "36"],
+    "answer": 2,
+    "solution": "Each term is double the previous one: 2x2=4, 4x2=8, 8x2=16, so the next term is 16x2=32.",
+    "tricks": "If the ratio between consecutive terms is constant, it is a geometric series. Test the ratio first.",
+    "source": "SAMPLE - replace with verified questions from the CET PDFs"
+  },
+  {
+    "id": "AR-SAMPLE-002",
+    "topic": "Number Series",
+    "subtopic": "Difference pattern",
+    "difficulty": "moderate",
+    "question": "Find the next term: 3, 6, 11, 18, ?",
+    "options": ["25", "26", "27", "29"],
+    "answer": 2,
+    "solution": "Differences are 3, 5, 7, so the next difference is 9. Next term = 18 + 9 = 27.",
+    "tricks": "Write the first differences. If they form a simple pattern (here +2 each time), extend that pattern.",
+    "source": "SAMPLE - replace with verified questions from the CET PDFs"
+  },
+  {
+    "id": "AR-SAMPLE-003",
+    "topic": "Odd One Out",
+    "subtopic": "Perfect squares",
+    "difficulty": "difficult",
+    "question": "Find the odd one out: 9, 16, 25, 36, 40",
+    "options": ["9", "16", "25", "40"],
+    "answer": 3,
+    "solution": "9=3^2, 16=4^2, 25=5^2 and 36=6^2 are all perfect squares. 40 is not a perfect square, so it is the odd one out.",
+    "tricks": "Check for perfect squares, cubes, primes and multiples first. Look at the whole set before deciding.",
+    "source": "SAMPLE - replace with verified questions from the CET PDFs"
+  }
+]
