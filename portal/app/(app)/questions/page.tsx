@@ -30,6 +30,8 @@ type Listed = {
   difficulty: string;
   question: string;
   options: string[];
+  image?: string;
+  imageContinued?: string;
 };
 const LETTERS = ["A", "B", "C", "D", "E"];
 const DIFFS = ["easy", "moderate", "difficult"] as const;
@@ -216,6 +218,8 @@ export default function QuestionBankPage() {
                 <span className="px-2 py-0.5">{q.id}</span>
               </div>
               <p className="whitespace-pre-line text-base font-bold text-black">{q.question}</p>
+              {q.image && <img src={q.image} alt={`Figure for ${q.id}`} loading="lazy" className="mt-2 w-full rounded border border-slate-200" />}
+              {q.imageContinued && <img src={q.imageContinued} alt="" loading="lazy" className="mt-2 w-full rounded border border-slate-200" />}
               <ul className="mt-2 grid grid-cols-1 gap-1 text-slate-700 sm:grid-cols-2">
                 {q.options.map((o, i) => (
                   <li key={i}>{LETTERS[i]}) {o}</li>
