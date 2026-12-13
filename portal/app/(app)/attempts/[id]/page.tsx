@@ -55,12 +55,12 @@ function AttemptReviewPageInner() {
           const status = !r || r.chosen === null ? "Skipped" : r.isCorrect ? "Correct" : "Wrong";
           const color = status === "Correct" ? "text-emerald-700" : status === "Wrong" ? "text-red-600" : "text-slate-500";
           return (
-            <li key={q.id} className="rounded-xl bg-white p-5 shadow-sm">
+            <li key={q.id} className="rounded-xl bg-white p-5 text-slate-900 shadow-sm">
               <div className="mb-1 flex justify-between text-xs uppercase tracking-wide text-slate-500">
                 <span>{q.topic} | {q.difficulty}</span>
                 <span className={`font-semibold ${color}`}>{status}</span>
               </div>
-              <p className="mb-3 font-medium">Q{i + 1}. {q.question}</p>
+              <p className="mb-3 text-base font-bold text-black">Q{i + 1}. {q.question}</p>
               {q.image && <img src={q.image} alt={`Figure for Q${i + 1}`} className="mb-3 w-full rounded border border-slate-200" />}
               {q.imageContinued && <img src={q.imageContinued} alt="" className="mb-3 w-full rounded border border-slate-200" />}
               <div className="space-y-1 text-sm">

@@ -200,7 +200,7 @@ export default function QuestionBankPage() {
 
         <div className="space-y-3">
           {list?.map((q) => (
-            <div key={q.id} className="rounded-xl bg-white p-4 text-sm shadow-sm">
+            <div key={q.id} className="rounded-xl bg-white p-4 text-sm text-slate-900 shadow-sm">
               <div className="mb-1 flex flex-wrap gap-2 text-xs text-slate-500">
                 <span className="rounded bg-indigo-50 px-2 py-0.5 text-indigo-700">{q.subject}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5">{q.origin}{q.year ? ` ${q.year}` : ""}{q.slot ? ` · Slot ${q.slot}` : ""}</span>
@@ -208,7 +208,7 @@ export default function QuestionBankPage() {
                 <span className="rounded bg-slate-100 px-2 py-0.5 capitalize">{q.difficulty}</span>
                 <span className="px-2 py-0.5">{q.id}</span>
               </div>
-              <p className="whitespace-pre-line font-medium">{q.question}</p>
+              <p className="whitespace-pre-line text-base font-bold text-black">{q.question}</p>
               <ul className="mt-2 grid grid-cols-1 gap-1 text-slate-700 sm:grid-cols-2">
                 {q.options.map((o, i) => (
                   <li key={i}>{LETTERS[i]}) {o}</li>
