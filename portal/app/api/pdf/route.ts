@@ -38,7 +38,8 @@ export async function GET(req: Request) {
       .split(",")
       .filter((d): d is Difficulty => (DIFFICULTIES as readonly string[]).includes(d));
     const limit = Math.min(Math.max(Number(url.searchParams.get("limit")) || 500, 1), 1000);
-    questions = (await findQuestions({ topics, difficulties })).slice(0, limit);
+    const sets = (url.searchParams.get("sets") ?? "").split(",").filter(Boolean);
+    questions = (await findQuestions({ topics, difficulties, sets })).slice(0, limit);
     if (questions.length === 0) return NextResponse.json({ error: "No questions match" }, { status: 404 });
     title = `MBA Prep - ${topics.length ? topics.join(", ") : "All topics"}${difficulties.length ? ` (${difficulties.join(", ")})` : ""}`;
   }

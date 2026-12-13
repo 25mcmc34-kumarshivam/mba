@@ -15,14 +15,16 @@ export type Question = {
   solution: string;
   tricks?: string;
   source?: string;
+  set?: string; // which set the question belongs to, e.g. "CET 2026 Slot 1 - Abstract Reasoning"
 };
 
-export type Filters = { topics?: string[]; difficulties?: Difficulty[] };
+export type Filters = { topics?: string[]; difficulties?: Difficulty[]; sets?: string[] };
 
 export function buildQuestionFilter(filters: Filters): Filter<Document> {
   const q: Filter<Document> = {};
   if (filters.topics?.length) q.topic = { $in: filters.topics };
   if (filters.difficulties?.length) q.difficulty = { $in: filters.difficulties };
+  if (filters.sets?.length) q.set = { $in: filters.sets };
   return q;
 }
 

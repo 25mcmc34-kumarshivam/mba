@@ -17,7 +17,8 @@
     "tricks": "Check one rule (for example, whether two dots are joined) across every figure, then find the one that breaks it.",
     "image": "/questions/slot1-ar/p01.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning (CrossQ practice paper), Q1"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning (CrossQ practice paper), Q1",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-02",
@@ -38,7 +39,8 @@
     "image": "/questions/slot1-ar/p04.png",
     "reDerived": false,
     "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q2",
-    "imageContinued": "/questions/slot1-ar/p05.png"
+    "imageContinued": "/questions/slot1-ar/p05.png",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-03",
@@ -58,7 +60,8 @@
     "tricks": "Note the position of the dot relative to the L in each figure, then look for the two that do not follow the common position.",
     "image": "/questions/slot1-ar/p05.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q3"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q3",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-04",
@@ -78,7 +81,8 @@
     "tricks": "Count one feature (hatch lines, dots or sides) in each figure in order and look for the two that break the step-by-step pattern.",
     "image": "/questions/slot1-ar/p06.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q4"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q4",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-05",
@@ -98,7 +102,8 @@
     "tricks": "Track the direction of the arrow and the order of the shapes separately. Find the figure where one of them breaks the pattern.",
     "image": "/questions/slot1-ar/p07.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q5"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q5",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-06",
@@ -118,7 +123,8 @@
     "tricks": "Look at how the parts turn (clockwise or anticlockwise) and find the figure where all parts match when the others do not.",
     "image": "/questions/slot1-ar/p08.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q6"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q6",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-07",
@@ -138,7 +144,8 @@
     "tricks": "Look for the most distinctive line (a sharp angle or a long slope) in the given figure and find it in the options first.",
     "image": "/questions/slot1-ar/p09.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q7"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q7",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-08",
@@ -158,7 +165,8 @@
     "tricks": "Label every vertex first. Count the smallest triangles, then the ones made of two or more smaller triangles, and check that no arc is counted as a side.",
     "image": "/questions/slot1-ar/p10.png",
     "reDerived": true,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q8"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q8",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-09",
@@ -178,7 +186,8 @@
     "tricks": "Count the points first, then count the larger triangles formed by two points and the centre area.",
     "image": "/questions/slot1-ar/p11.png",
     "reDerived": true,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q9"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q9",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-10",
@@ -198,7 +207,8 @@
     "tricks": "Count by size, from smallest to largest, and make a list. Do not skip the big square that spans the whole figure.",
     "image": "/questions/slot1-ar/p12.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q10"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q10",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-11",
@@ -218,7 +228,8 @@
     "tricks": "Look at the number of arms and where each arm ends. Find the figure where one arm does not match the others.",
     "image": "/questions/slot1-ar/p13.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q11"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q11",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-12",
@@ -238,7 +249,8 @@
     "tricks": "Describe the change from A to B in words (mirror, rotate, shade), then apply the same change to C.",
     "image": "/questions/slot1-ar/p15.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q12"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q12",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-13",
@@ -258,7 +270,8 @@
     "tricks": "Compare each problem figure with the one before it, noting what swaps between big and small, and apply the same swap to the last figure.",
     "image": "/questions/slot1-ar/p16.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q13"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q13",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-14",
@@ -278,7 +291,8 @@
     "tricks": "In a strip of four faces, the 1st and 3rd are opposite, and the 2nd and 4th are opposite. The faces left out of the strip pair with each other.",
     "image": "/questions/slot1-ar/p17.png",
     "reDerived": true,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q14"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q14",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-15",
@@ -298,7 +312,8 @@
     "tricks": "Count the small units first, then add the larger triangles that span neighbouring units. A short formula: 10n minus 2 for n boxes in a row.",
     "image": "/questions/slot1-ar/p18.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q15"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q15",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-16",
@@ -318,7 +333,8 @@
     "tricks": "Count by size, one size at a time, and write each count down so none are missed or double-counted.",
     "image": "/questions/slot1-ar/p19.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q16"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q16",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-17",
@@ -338,7 +354,8 @@
     "tricks": "Count from the centre outwards, ring by ring, so no circle is missed.",
     "image": "/questions/slot1-ar/p20.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q17"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q17",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-18",
@@ -359,7 +376,8 @@
     "image": "/questions/slot1-ar/p21.png",
     "reDerived": false,
     "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q18",
-    "imageContinued": "/questions/slot1-ar/p22.png"
+    "imageContinued": "/questions/slot1-ar/p22.png",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-19",
@@ -380,7 +398,8 @@
     "image": "/questions/slot1-ar/p23.png",
     "reDerived": false,
     "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q19",
-    "imageContinued": "/questions/slot1-ar/p24.png"
+    "imageContinued": "/questions/slot1-ar/p24.png",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-20",
@@ -401,7 +420,8 @@
     "image": "/questions/slot1-ar/p25.png",
     "reDerived": false,
     "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q20",
-    "imageContinued": "/questions/slot1-ar/p26.png"
+    "imageContinued": "/questions/slot1-ar/p26.png",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-21",
@@ -421,7 +441,8 @@
     "tricks": "Count the lines by direction (horizontal, vertical, each diagonal direction) and add them up.",
     "image": "/questions/slot1-ar/p26.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q21"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q21",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-22",
@@ -441,7 +462,8 @@
     "tricks": "Join segments that lie on the same straight line into one line, then count each line once.",
     "image": "/questions/slot1-ar/p27.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q22"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q22",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-23",
@@ -461,7 +483,8 @@
     "tricks": "Look for pairs whose edges match exactly. The piece that has no matching edge is the odd one out.",
     "image": "/questions/slot1-ar/p27.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q23"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q23",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-24",
@@ -481,7 +504,8 @@
     "tricks": "Check for mirror symmetry across the middle line for each figure. The figure that does not match is the odd one out.",
     "image": "/questions/slot1-ar/p28.png",
     "reDerived": false,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q24"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q24",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   },
   {
     "id": "S1AR-25",
@@ -501,6 +525,7 @@
     "tricks": "Find the number that touches the most others across the views. Its opposite face is the one that is hidden, and the opposite of the bottom number is the top.",
     "image": "/questions/slot1-ar/p28.png",
     "reDerived": true,
-    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q25"
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q25",
+    "set": "CET 2026 Slot 1 - Abstract Reasoning"
   }
 ]

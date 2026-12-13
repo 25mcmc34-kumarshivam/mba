@@ -15,7 +15,8 @@
     "solution": "Each term increases by 2, so the next term is 8 + 2 = 10.",
     "tricks": "Find the difference between neighbouring terms first. If it is constant, add it again.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E02",
@@ -33,7 +34,8 @@
     "solution": "Each term doubles, so the next term is 24 × 2 = 48.",
     "tricks": "Check the ratio between terms. If it is the same each time, multiply by it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E03",
@@ -51,7 +53,8 @@
     "solution": "Each term increases by 5, so the next term is 20 + 5 = 25.",
     "tricks": "Look for the times table the series belongs to (here, 5 times 1, 2, 3, 4, 5).",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E04",
@@ -69,7 +72,8 @@
     "solution": "These are square numbers: 1², 2², 3², 4², so the next is 5² = 25.",
     "tricks": "Test whether each term is a square (1, 4, 9, 16, 25, 36, ...) before trying other rules.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E05",
@@ -87,7 +91,8 @@
     "solution": "Each term decreases by 10, so the next term is 70 − 10 = 60.",
     "tricks": "Read the series from right to left as well, to see whether it goes up or down by the same step.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E06",
@@ -105,7 +110,8 @@
     "solution": "The differences are 1, 2, 3, 4, so the next difference is 5 and the next term is 12 + 5 = 17.",
     "tricks": "Write the differences underneath the series. If they form a simple pattern, extend that pattern.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E07",
@@ -123,7 +129,8 @@
     "solution": "Every second letter is taken: A, C, E, G, I. So the next letter is I.",
     "tricks": "Write the alphabet with numbers (A=1, B=2, ...). Then the gaps between numbers are easy to see.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E08",
@@ -141,7 +148,8 @@
     "solution": "Every second letter is taken: B, D, F, H, J. So the next letter is J.",
     "tricks": "Write the alphabet with numbers (A=1, B=2, ...). Then the gaps between numbers are easy to see.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E09",
@@ -159,7 +167,8 @@
     "solution": "4, 9, 16 and 25 are perfect squares (2², 3², 4², 5²). 21 is not.",
     "tricks": "Test each number against a rule (square, prime, even, multiple of 3) and find the one that fails.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E10",
@@ -177,7 +186,8 @@
     "solution": "Apple, Mango and Banana are fruits. Carrot is a vegetable.",
     "tricks": "Name the category of each item. The one from a different category is the answer.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E11",
@@ -195,7 +205,8 @@
     "solution": "2, 3, 5 and 11 are prime. 9 = 3 × 3 is not.",
     "tricks": "Check for primes first. Any number with a factor other than 1 and itself breaks the group.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E12",
@@ -213,7 +224,8 @@
     "solution": "Triangle, square and circle are flat (2D). A cube is solid (3D).",
     "tricks": "Ask whether each item is flat or solid, and whether it has sides or curves.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E13",
@@ -231,7 +243,8 @@
     "solution": "A glove covers a hand. A shoe covers a foot.",
     "tricks": "Say the relation as a sentence: 'X covers Y'. Then apply the same sentence to the new pair.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E14",
@@ -249,7 +262,8 @@
     "solution": "A bird moves by flying. A fish moves by swimming.",
     "tricks": "Ask how the first item moves or works, then find the matching action for the second.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E15",
@@ -267,7 +281,8 @@
     "solution": "A reader uses a book. A painter uses a brush.",
     "tricks": "The second item is the person who uses the first item.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E16",
@@ -285,7 +300,8 @@
     "solution": "D → E, O → P, G → H. So DOG is coded as EPH.",
     "tricks": "Shift the first letter, then check the code on the second and third letters to confirm the rule.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E17",
@@ -303,7 +319,8 @@
     "solution": "In each row, the third number is 3 times the first (2 × 3 = 6, 3 × 3 = 9). So 4 × 3 = 12.",
     "tricks": "Compare the first and last number in each row. Find the multiplier and apply it to the last row.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E18",
@@ -321,7 +338,8 @@
     "solution": "Each sum is 15 when you add the two numbers in the last group. 7 + 8 = 15.",
     "tricks": "Add the numbers in each group and compare the sums. Look for a pattern in the results.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E19",
@@ -339,7 +357,8 @@
     "solution": "10 days is 1 week and 3 days. Monday + 3 days = Thursday.",
     "tricks": "Remove full weeks (multiples of 7) and count forward the remaining days.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-E20",
@@ -357,7 +376,8 @@
     "solution": "Turning right 90° from north faces east. Turning right 180° more faces west.",
     "tricks": "Add the turns clockwise from north: 90 faces east, 180 faces south, 270 faces west. Here the total is 270°.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M01",
@@ -375,7 +395,8 @@
     "solution": "The differences are 4, 6, 8, 10, so the next difference is 12 and the next term is 30 + 12 = 42. (Each term is n × (n + 1).)",
     "tricks": "Check the differences first. If they increase by 2 each time, the terms are products of two consecutive numbers.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M02",
@@ -393,7 +414,8 @@
     "solution": "The differences are 1, 2, 3, 4, so the next difference is 5 and the next term is 11 + 5 = 16.",
     "tricks": "Write the differences in a second row. A steady increase there means the series grows by one more each step.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M03",
@@ -411,7 +433,8 @@
     "solution": "Each term is the sum of the two before it: 4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29.",
     "tricks": "Add the two previous terms first. If that works for one step, it works for the next.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M04",
@@ -429,7 +452,8 @@
     "solution": "Each term is the previous term divided by 3, so 3 ÷ 3 = 1.",
     "tricks": "Check whether each term divides into the one before it by the same number.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M05",
@@ -447,7 +471,8 @@
     "solution": "Each term is twice the previous term plus 1: 2 × 23 + 1 = 47.",
     "tricks": "Test the rule 'double, then add a constant' against the first two steps before using it.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M06",
@@ -465,7 +490,8 @@
     "solution": "Positions are 1, 3, 6, 10, 15 (gaps +2, +3, +4, +5). The next gap is +6: 15 + 6 = 21, which is U.",
     "tricks": "Convert the letters to positions (A=1). Then the gaps are simple numbers.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M07",
@@ -483,7 +509,8 @@
     "solution": "Positions are 26, 24, 21, 17, 12 (steps −2, −3, −4, −5). So the next letter is position 12, which is L.",
     "tricks": "Convert the letters to positions. Then find the steps, which here grow by one each time.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M08",
@@ -501,7 +528,8 @@
     "solution": "8 = 2³, 27 = 3³, 64 = 4³ and 125 = 5³. 100 is not a cube.",
     "tricks": "Test each number for the rule (cube, square, prime). Check the cube roots of the numbers first.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M09",
@@ -519,7 +547,8 @@
     "solution": "121 = 11², 144 = 12², 169 = 13² and 196 = 14². 185 is not a square.",
     "tricks": "Estimate the square root of each number. A whole-number root confirms the square.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M10",
@@ -537,7 +566,8 @@
     "solution": "Each number is squared: 12² = 144, so 9² = 81.",
     "tricks": "Test the common operation (square, cube, double, add) on the first pair, then apply it to the second.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M11",
@@ -555,7 +585,8 @@
     "solution": "Each number is cubed: 2³ = 8, so 3³ = 27.",
     "tricks": "Check whether the second number is a square or a cube of the first.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M12",
@@ -573,7 +604,8 @@
     "solution": "Each number is square-rooted: √36 = 6, so √81 = 9.",
     "tricks": "Reverse the relation: is the second number the square of the first, or the square root?",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M13",
@@ -591,7 +623,8 @@
     "solution": "W → X, A → B, L → M, L → M. So WALL is written as XBMM.",
     "tricks": "Apply the shift to every letter, including repeated ones. Repeated letters stay repeated.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M14",
@@ -609,7 +642,8 @@
     "solution": "Row sums are 6, 15 and 24, which rise by 9 each time. So 7 + 8 + ? = 24, giving ? = 9.",
     "tricks": "Add the rows, not the columns, when the sums follow a simple rise.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M15",
@@ -627,7 +661,8 @@
     "solution": "Let Ravi be r. Then 2r + 5 = 1.5(r + 5), so r = 5 and Asha is 10. Check: in 5 years Asha is 15 and Ravi is 10, and 15 = 1.5 × 10.",
     "tricks": "Write both ages in terms of one unknown, then check the answer in both situations.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M16",
@@ -645,7 +680,8 @@
     "solution": "The other groups are three consecutive letters. KMN skips L, so it does not belong.",
     "tricks": "Check whether each group is three consecutive letters. The one that skips a letter is the answer.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M17",
@@ -663,7 +699,8 @@
     "solution": "Food satisfies hunger. Water satisfies thirst.",
     "tricks": "Say the relation as a sentence: 'X satisfies Y'. Then apply it to the second pair.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M18",
@@ -681,7 +718,8 @@
     "solution": "Each term is the sum of the two before it: 5 + 8 = 13.",
     "tricks": "Add the last two terms. This series is the Fibonacci series.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M19",
@@ -699,7 +737,8 @@
     "solution": "The series alternates: ×2, −2, ×2, −2, ×2, −2. So 20 − 2 = 18.",
     "tricks": "Split the series into odd-position and even-position terms. Each part usually follows a simple rule.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-M20",
@@ -717,7 +756,8 @@
     "solution": "60 minutes is a full circle of 360°, so 1 minute is 6°. 20 minutes is 20 × 6 = 120°.",
     "tricks": "Remember: 1 minute = 6°, and 1 hour = 30° for the hour hand.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D01",
@@ -735,7 +775,8 @@
     "solution": "The differences are 1, 2, 4, 8, 16, 32, doubling each time. The next difference is 32 and the next term is 33 + 32 = 65.",
     "tricks": "Write the differences. Once they double, extend them as powers of 2.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D02",
@@ -753,7 +794,8 @@
     "solution": "Each term is twice the previous term plus 2: 2 × 62 + 2 = 126. (Check: 2 × 2 + 2 = 6, 2 × 6 + 2 = 14.)",
     "tricks": "Test 'double, then add a constant' on the first two steps. The constant is the same at each step.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D03",
@@ -771,7 +813,8 @@
     "solution": "Two series are interleaved. The odd positions are A, C, E, G (positions 1, 3, 5, 7, each +2 in the alphabet). The even positions are Z, X, V (positions 2, 4, 6, each −2). The next letter is position 8, which is even, so it continues the second series: V − 2 = T.",
     "tricks": "Split the series into odd and even positions and find each rule separately.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D04",
@@ -789,7 +832,8 @@
     "solution": "Each term is n³ + 2 for n = 1, 2, 3, 4: 1 + 2 = 3, 8 + 2 = 10, 27 + 2 = 29, 64 + 2 = 66. So the next is 5³ + 2 = 127.",
     "tricks": "Look at the differences (7, 19, 37) and also the cubes of 1, 2, 3, 4. Check which rule fits all terms.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D05",
@@ -807,7 +851,8 @@
     "solution": "1, 4, 9, 16, 25, 36 and 49 are perfect squares. 48 is not, so it is the answer.",
     "tricks": "Look for the one number in a long list that breaks a simple rule. Check the square roots quickly.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D06",
@@ -825,7 +870,8 @@
     "solution": "The numbers are n² + 1 for n = 1 to 7: 2, 5, 10, 17, 26, 37, 50. The next one would be 65, so 64 breaks the pattern.",
     "tricks": "Test n² + 1 and n² − 1 on each term. The one that fails both is the answer.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D07",
@@ -843,7 +889,8 @@
     "solution": "C = 3, A = 1, T = 20, sum 24. D = 4, O = 15, G = 7, sum 26.",
     "tricks": "Convert each letter to its position first, then add. Check your method on the first pair.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D08",
@@ -861,7 +908,8 @@
     "solution": "Row sums are 9, 18 and 27 (each rising by 9). So 8 + 9 + ? = 27, giving ? = 10.",
     "tricks": "Add each row. Find the step between row sums, then find the missing entry from the target sum.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D09",
@@ -879,7 +927,8 @@
     "solution": "Let the son be s. Then s + 4s = 60, so 5s = 60 and s = 12. The father is 48, which is 4 times 12.",
     "tricks": "Write both ages as multiples of the son's age, then add them to the given total.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D10",
@@ -897,7 +946,8 @@
     "solution": "The differences are 2, 4, 8, 16, doubling each time. The next difference is 32, so the next term is 37 + 32 = 69.",
     "tricks": "Write the differences. When they double, the next difference is double the last one.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D11",
@@ -915,7 +965,8 @@
     "solution": "Each term is double the previous term plus 1: 2 × 31 + 1 = 63. These are 2ⁿ − 1.",
     "tricks": "Add 1 to each term. The results are powers of 2 (2, 4, 8, 16, 32, 64).",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D12",
@@ -933,7 +984,8 @@
     "solution": "Each letter in the first group moves one step forward to give the second group. M → N, O → P, Q → R, S → T. So the answer is NPRT.",
     "tricks": "Compare the first letters of each group, then check the rule on every letter.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D13",
@@ -951,7 +1003,8 @@
     "solution": "The series alternates: +1, ×2, +1, ×2, +1, ×2. So 15 × 2 = 30.",
     "tricks": "Split into odd and even positions. Each part follows a simple rule (+1 and ×2).",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D14",
@@ -969,7 +1022,8 @@
     "solution": "In each row the third number is the product of the first two: 2 × 3 = 6, 4 × 5 = 20, so 3 × 7 = 21.",
     "tricks": "Test the product rule first. A row that fails it means another rule applies.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D15",
@@ -987,7 +1041,8 @@
     "solution": "At 3:15 the minute hand is at 90° (15 × 6). The hour hand is at 90° + 15 × 0.5 = 97.5°. The angle is 97.5° − 90° = 7.5°.",
     "tricks": "Minute hand = 6° per minute. Hour hand = 30° per hour + 0.5° per minute. Subtract the two positions.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D16",
@@ -1005,7 +1060,8 @@
     "solution": "B → D, L → N, U → W, E → G. So BLUE is written as DNWG.",
     "tricks": "Find the shift from the example, then apply the same shift to every letter of the new word.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D17",
@@ -1023,7 +1079,8 @@
     "solution": "Mercury, Venus and Mars are planets. The Moon is a natural satellite of Earth.",
     "tricks": "Check the exact category (planet, satellite, mineral). Items that look alike may sit in different categories.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D18",
@@ -1041,7 +1098,8 @@
     "solution": "Let the son be s now and the father f. Then f − 3 = 5(s − 3) and f = 3s. So 3s − 3 = 5s − 15, giving s = 6. Check: 3 years ago the son was 3 and the father 15 (5 times). Now the father is 18 (3 times 6).",
     "tricks": "Write both conditions as equations. Check the answer in both the past and the present.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D19",
@@ -1059,7 +1117,8 @@
     "solution": "The differences are 3, 5, 7, 9, 11 (rising by 2). The next difference is 11, so the next term is 28 + 11 = 39.",
     "tricks": "Write the differences. If they rise by a constant amount, extend them by that amount.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   },
   {
     "id": "AR-GEN-D20",
@@ -1077,6 +1136,7 @@
     "solution": "The series alternates +5, −3, +5, −3, +5, −3. So 13 − 3 = 10.",
     "tricks": "Look at each step (the difference between neighbouring terms). If the steps alternate, apply them in turn.",
     "source": "Authored (text only), re-solved",
-    "reDerived": true
+    "reDerived": true,
+    "set": "Self-made - Abstract Reasoning"
   }
 ]

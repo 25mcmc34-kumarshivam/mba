@@ -19,8 +19,9 @@ export async function POST(req: Request) {
   const mode = body?.mode === "timed" ? "timed" : "practice";
   const timeLimitMin = mode === "timed" ? Math.min(Math.max(Number(body?.timeLimitMin) || 30, 1), 300) : null;
   const unseenFirst = Boolean(body?.unseenFirst);
+  const sets: string[] = Array.isArray(body?.sets) ? body.sets : [];
 
-  const pool = await findQuestions({ topics, difficulties });
+  const pool = await findQuestions({ topics, difficulties, sets });
   if (pool.length === 0) {
     return NextResponse.json({ error: "No questions match these filters yet." }, { status: 400 });
   }
@@ -47,7 +48,7 @@ export async function POST(req: Request) {
     title,
     mode,
     timeLimitMin,
-    filters: { topics, difficulties },
+    filters: { topics, difficulties, sets },
     questionIds: picked.map((q) => q.id),
     draft: {},
     status: "in_progress",
