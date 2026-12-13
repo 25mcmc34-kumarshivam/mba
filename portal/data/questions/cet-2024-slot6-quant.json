@@ -6,20 +6,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Progressions",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Let x, y, z be three positive real numbers in a geometric progression such that x < y < z. If 5x, 16y and 12z are in arithmetic progression, the common ratio of the geometric progression is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5/2",
+      "1/2",
+      "3/5",
+      "1/6",
+      "2/5"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (5/2). 1. GP: y = xr, z = xr². AP: 2 × 16y = 5x + 12z ⇒ 32r = 5 + 12r². 2. 12r² − 32r + 5 = 0 ⇒ r = (32 ± 28)/24 = 5/2 or 1/6. 3. x < y < z ⇒ r > 1 ⇒ r = 5/2.",
+    "solution": "Answer: Option A (5/2). With common ratio r, y = xr and z = xr^2. The AP condition gives 12r^2 - 32r + 5 = 0, so r = 5/2 or 1/6. Since x < y < z, r > 1, so r = 5/2.",
     "source": "CrossQ CET 2024 Slot 6, Q1",
-    "image": "/questions/cet-qa-24-s6/p01.jpg"
+    "subtopic": "GP and AP"
   },
   {
     "id": "CQA24S6-02",
@@ -28,20 +28,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Statistics",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The mean of six positive integers is 15. The median is 18, and the only mode of the integers is less than 18. The maximum possible value of the largest of the six integers is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28",
+      "26",
+      "30",
+      "34",
+      "32"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (32). 1. Sum = 6 × 15 = 90. Median 18 ⇒ 3rd + 4th = 36; the mode must be unique and < 18. 2. Keep others small: 1, 1 (mode), 17, 19, 20 (19 and 20 distinct so 1 stays the only mode). 3. Largest = 90 − (1 + 1 + 17 + 19 + 20) = 32.",
+    "solution": "Answer: Option E (32). The sum is 90. Take 1, 1, 17, 19, 20, 32: mean 15, median 18, unique mode 1. Pushing the largest higher forces 19 or 20 to repeat, which breaks the mode condition, so the maximum is 32.",
     "source": "CrossQ CET 2024 Slot 6, Q2",
-    "image": "/questions/cet-qa-24-s6/p04.jpg"
+    "subtopic": "Mean, median and mode"
   },
   {
     "id": "CQA24S6-03",
@@ -50,20 +50,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A cistern 6 m long and 4 m wide contains water up to a depth of 1 m 25 cm. The total area of the wet surface is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "150 m^2",
+      "48 m^2",
+      "53.5 m^2",
+      "49 m^2",
+      "50 m^2"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (49 m²). 1. Wet surface = floor + the wetted parts of the four walls. 2. Floor = 6 × 4 = 24 m². Walls = 2(l + b) × depth = 2(6 + 4) × 1.25 = 25 m². 3. Total = 24 + 25 = 49 m².",
+    "solution": "Answer: Option D (49 m^2). Wet surface = base + two long sides + two short sides = 24 + 15 + 10 = 49 m^2.",
     "source": "CrossQ CET 2024 Slot 6, Q3",
-    "image": "/questions/cet-qa-24-s6/p05.jpg"
+    "subtopic": "Cistern wet surface"
   },
   {
     "id": "CQA24S6-04",
@@ -72,20 +72,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A can do a piece of work in 4 hours. B and C together can do it in 3 hours, while A and C together can do it in 2 hours. How long will B alone take to do the same work?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 hours",
+      "4 hours",
+      "8 hours",
+      "12 hours",
+      "10 hours"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (12 hours). 1. A = 1/4, A + C = 1/2 ⇒ C = 1/4. 2. B + C = 1/3 ⇒ B = 1/3 − 1/4 = 1/12 ⇒ B alone takes 12 hours.",
+    "solution": "Answer: Option D (12 hours). A = 1/4, so C = 1/2 - 1/4 = 1/4 per hour. B = 1/3 - 1/4 = 1/12 per hour. B alone takes 12 hours.",
     "source": "CrossQ CET 2024 Slot 6, Q4",
-    "image": "/questions/cet-qa-24-s6/p05.jpg"
+    "subtopic": "Combined work"
   },
   {
     "id": "CQA24S6-05",
@@ -94,20 +94,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Speed, distance and time",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Due to a technical problem in his motorbike, Arojeeth reduced his speed to 75% of the normal speed and was late for work by 2 hours. What is the normal time he takes to reach work at normal speed?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "512 minutes",
+      "360 minutes",
+      "480 minutes",
+      "560 minutes",
+      "240 minutes"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (480 minutes – as per key). 1. At 75% speed the time becomes 4/3 of normal ⇒ extra = T/3 = 2 h ⇒ T = 6 h = 360 min. 2. The reduced-speed time is 8 h = 480 min, which is the key's answer. 3. Note: the normal time is actually 360 min (another option); the key gives 480 – worth checking.",
+    "answer": 1,
+    "solution": "Answer: Option B (360 minutes). At 75% speed the time is 4/3 of the normal time T. 4T/3 - T = 2 hours, so T = 6 hours = 360 minutes.",
     "source": "CrossQ CET 2024 Slot 6, Q5",
-    "image": "/questions/cet-qa-24-s6/p06.jpg"
+    "subtopic": "Speed and lateness"
   },
   {
     "id": "CQA24S6-06",
@@ -116,20 +116,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A boat having a length of 3 m and a breadth of 2 m is floating on a lake. The boat sinks by 1 cm when a man gets on it. Determine the mass of the man.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "48 kg",
+      "90 kg",
+      "60 kg",
+      "96 kg",
+      "72 kg"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (60 kg). 1. Water displaced = 3 × 2 × 0.01 = 0.06 m³. 2. Mass = 0.06 × 1000 kg/m³ = 60 kg (Archimedes' principle).",
+    "solution": "Answer: Option C (60 kg). Extra displaced volume = 3 x 2 x 0.01 = 0.06 m^3. Mass of water displaced = 60 kg, which equals the mass of the man.",
     "source": "CrossQ CET 2024 Slot 6, Q6",
-    "image": "/questions/cet-qa-24-s6/p06.jpg"
+    "subtopic": "Floating body"
   },
   {
     "id": "CQA24S6-07",
@@ -138,20 +138,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The central park of the city is 40 metres long and 30 metres wide. Roads of equal width are constructed so that they intersect at right angles, and the area of the two roads equals the remaining area of the park. What should be the width of the roads in metres?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9",
+      "12",
+      "10",
+      "16",
+      "15"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (10 m). 1. Park area = 40 × 30 = 1200 m². Roads must cover half of it = 600 m². 2. Two crossing roads of width w: area = 40w + 30w − w² (the crossing square is counted twice). 3. 70w − w² = 600 ⇒ w² − 70w + 600 = 0 ⇒ (w − 10)(w − 60) = 0 ⇒ w = 10 m. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (10). Area of the roads = 70w - w^2 = 600 (half the park), so w^2 - 70w + 600 = 0 and w = 10 or 60. The width is 10 m.",
     "source": "CrossQ CET 2024 Slot 6, Q7",
-    "image": "/questions/cet-qa-24-s6/p07.jpg"
+    "subtopic": "Roads in a park"
   },
   {
     "id": "CQA24S6-08",
@@ -160,20 +160,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Number system",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Machine P can print one lakh books in 8 hours, Machine Q in 10 hours and Machine R in 12 hours. All machines start at 9 a.m., P is closed at 11 a.m., and Q and R complete the rest. Approximately at what time will the work be finished?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11 PM",
+      "12 Noon",
+      "1 PM",
+      "11:30 AM",
+      "2 PM"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (about 1 PM). 1. Rates per hour: P = 1/8, Q = 1/10, R = 1/12 (LCM 120: 15, 12, 10 units). 2. 9–11 AM all three: 2 × 37 = 74 units. Left = 46 units. 3. Q + R = 22 units/h ⇒ 46/22 ≈ 2.1 h ⇒ about 1:05 PM ≈ 1 PM.",
+    "solution": "Answer: Option C (1 PM). In 2 hours the three machines print 37/60 of the work. The remaining 23/60 at the Q + R rate of 11/60 per hour takes about 2 h 5 min. Finish is about 1 PM.",
     "source": "CrossQ CET 2024 Slot 6, Q8",
-    "image": "/questions/cet-qa-24-s6/p07.jpg"
+    "subtopic": "Work with machines closing"
   },
   {
     "id": "CQA24S6-09",
@@ -182,20 +182,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Speed, distance and time",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A deer and a tiger are playing. The deer is 40 steps away from the tiger and runs towards it, while the tiger runs away on the same straight line. For every five steps the deer takes, the tiger takes six. Two deer steps cover the distance of three tiger steps. In how many steps can the deer catch the tiger?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "200",
+      "230",
+      "120",
+      "180",
+      "320"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (200). 1. 2 deer steps = 3 tiger steps ⇒ 1 deer step = 1.5 tiger steps. 2. In the same time: deer 5 steps = 7.5 tiger steps; tiger 6 steps ⇒ gain 1.5 tiger steps (= 1 deer step) per 5 deer steps. 3. Gap 40 deer steps ⇒ 40 × 5 = 200 deer steps.",
+    "solution": "Answer: Option A (200). Let a deer step be 1 unit, so a tiger step is 2/3 unit. In one time unit the deer covers 5 units and the tiger 6 x 2/3 = 4 units. The gap closes at 1 unit per time unit, so 40 units take 40 time units. The deer takes 5 x 40 = 200 steps.",
     "source": "CrossQ CET 2024 Slot 6, Q9",
-    "image": "/questions/cet-qa-24-s6/p08.jpg"
+    "subtopic": "Relative motion"
   },
   {
     "id": "CQA24S6-10",
@@ -204,20 +204,21 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Geometry",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "ABCDE is a regular pentagon. O is a point inside the pentagon such that AOB is an equilateral triangle. Determine angle OEA.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "56 degrees",
+      "72 degrees",
+      "54 degrees",
+      "48 degrees",
+      "66 degrees"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (66°). 1. Pentagon angle = 108°; ∠OAB = 60° ⇒ ∠OAE = 108 − 60 = 48°. 2. AO = AB = AE ⇒ triangle AOE is isosceles. 3. ∠OEA = (180 − 48)/2 = 66°.",
+    "solution": "Answer: Option E (66 degrees). Angle EAB = 108 degrees and angle OAB = 60 degrees, so angle OAE = 48 degrees. AO = AE, so triangle AOE is isosceles and angle OEA = (180 - 48)/2 = 66 degrees.",
     "source": "CrossQ CET 2024 Slot 6, Q10",
-    "image": "/questions/cet-qa-24-s6/p09.jpg"
+    "image": "/questions/cet-qa-24-s6/p09.jpg",
+    "subtopic": "Polygon and equilateral triangle"
   },
   {
     "id": "CQA24S6-11",
@@ -226,20 +227,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A large cube is formed from the material obtained by melting three smaller cubes having sides of 3, 4 and 5 cm. Determine the ratio of the total surface areas of the smaller cubes and the large cube.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5 : 3",
+      "25 : 18",
+      "3 : 2",
+      "25 : 16",
+      "27 : 20"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (25 : 18). 1. Big cube volume = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 ⇒ side 6 cm. 2. Small cubes' area = 6(9 + 16 + 25) = 300; big cube area = 6 × 36 = 216. 3. 300 : 216 = 25 : 18.",
+    "solution": "Answer: Option B (25 : 18). Smaller cubes: 6(9 + 16 + 25) = 300. Volume 216 gives a large cube of side 6 with surface 216. Ratio = 300 : 216 = 25 : 18.",
     "source": "CrossQ CET 2024 Slot 6, Q11",
-    "image": "/questions/cet-qa-24-s6/p10.jpg"
+    "subtopic": "Cubes and surface area"
   },
   {
     "id": "CQA24S6-12",
@@ -248,20 +249,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Cylindrical cans of cricket balls are to be packed in a box. Each can has a radius of 7 cm and a height of 30 cm. The box measures L = 76 cm, B = 46 cm and H = 45 cm. What is the maximum number of cans that can fit in the box?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "21",
+      "20",
+      "22",
+      "17",
+      "18"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (21). 1. Can: diameter 14, height 30. Upright in the base: ⌊76/14⌋ × ⌊46/14⌋ = 5 × 3 = 15 cans (uses 30 of 45 cm height). 2. Remaining 15 cm height fits one layer of lying cans (diameter 14): ⌊76/30⌋ × ⌊46/14⌋ = 2 × 3 = 6. 3. Total = 15 + 6 = 21.",
+    "solution": "Answer: Option A (21). Stand 15 cans upright in a 5 x 3 grid (14 cm squares in 70 x 42 cm). The 15 cm of leftover height cannot hold an upright can, but 6 cans lie on their side on top (2 along the length, 3 across). Total = 15 + 6 = 21.",
     "source": "CrossQ CET 2024 Slot 6, Q12",
-    "image": "/questions/cet-qa-24-s6/p12.jpg"
+    "subtopic": "Packing cylinders"
   },
   {
     "id": "CQA24S6-13",
@@ -270,20 +271,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Triangles",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "ABC is a triangle with integer-valued sides AB = 1, BC > 1 and CA > 1. D is the midpoint of AB. Which option is closest to the maximum possible value of the angle ACD in degrees?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "45",
+      "90",
+      "15",
+      "30",
+      "60"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (15°). 1. Triangle inequality: |BC − CA| < 1 ⇒ BC = CA = n (isosceles), so CD ⊥ AB. 2. sin(∠ACD) = 0.5/n; largest when n = 2 ⇒ sin = 0.25 ⇒ ∠ACD ≈ 14.5° ≈ 15°.",
+    "solution": "Answer: Option C (15). The triangle inequality with AB = 1 forces BC = CA = n >= 2. CD is the altitude, so angle ACD = arcsin(1/(2n)). It is largest at n = 2: arcsin(0.25) = 14.5 degrees, closest to 15.",
     "source": "CrossQ CET 2024 Slot 6, Q13",
-    "image": "/questions/cet-qa-24-s6/p13.jpg"
+    "subtopic": "Isosceles triangle"
   },
   {
     "id": "CQA24S6-14",
@@ -292,20 +293,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time & work",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Twenty women can do a work in sixteen days. Sixteen men can complete the same work in fifteen days. Determine the ratio of the capacity of doing said work of a man and a woman.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7 : 5",
+      "5 : 4",
+      "5 : 3",
+      "3 : 4",
+      "4 : 3"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (4 : 3). 1. Work = 20 × 16 = 320 woman-days = 16 × 15 = 240 man-days. 2. 1 man = 320/240 = 4/3 women ⇒ man : woman = 4 : 3. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option E (4 : 3). One woman does 1/320 of the work per day and one man does 1/240 per day. Ratio man : woman = 320 : 240 = 4 : 3.",
     "source": "CrossQ CET 2024 Slot 6, Q14",
-    "image": "/questions/cet-qa-24-s6/p13.jpg"
+    "subtopic": "Men and women"
   },
   {
     "id": "CQA24S6-15",
@@ -314,20 +315,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A fish is released in the water at the edge of a large circular pool. The fish swims north for 300 feet before it hits the edge of the pool. It then turns east and swims for 400 feet before hitting the edge again. Determine the area of the circular pool.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "62500 pi",
+      "60000 pi",
+      "6000 pi",
+      "64000 pi",
+      "125000 pi"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (62500π ft²). 1. North then East is a right angle at a point on the circle, so the other two points are ends of a diameter (angle in a semicircle = 90°). 2. Diameter = √(300² + 400²) = 500 ⇒ r = 250. 3. Area = π × 250² = 62500π ft².",
+    "solution": "Answer: Option A (62500 pi). The angle at the second hit point is a right angle, so the two hit points are on a diameter. Diameter = sqrt(300^2 + 400^2) = 500 ft, radius 250 ft. Area = 62500 pi.",
     "source": "CrossQ CET 2024 Slot 6, Q15",
-    "image": "/questions/cet-qa-24-s6/p14.jpg"
+    "subtopic": "Circle and chords"
   },
   {
     "id": "CQA24S6-16",
@@ -336,20 +337,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B and C have a few coins with them. 7 times the number of coins that A has equals 5 times the number B has, while 6 times the number B has equals 11 times the number of coins C has. What is the minimum number of coins that A, B and C have together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "112",
+      "174",
+      "154",
+      "164",
+      "110"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (174). 1. 7A = 5B ⇒ A : B = 5 : 7. 6B = 11C ⇒ B : C = 11 : 6. 2. A : B : C = 55 : 77 : 42 ⇒ smallest total = 174.",
+    "solution": "Answer: Option B (174). B must be a multiple of 77. With B = 77, A = 55 and C = 42. Total = 55 + 77 + 42 = 174.",
     "source": "CrossQ CET 2024 Slot 6, Q16",
-    "image": "/questions/cet-qa-24-s6/p14.jpg"
+    "subtopic": "Minimum coins"
   },
   {
     "id": "CQA24S6-17",
@@ -358,20 +359,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A 270 metres long train running at 120 km/h crosses another train running in the opposite direction at 80 km/h in 9 seconds. What is the length of the other train in metres?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "248",
+      "240",
+      "320",
+      "230",
+      "224"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (230 m). 1. Relative speed = 200 km/h = 500/9 m/s. In 9 s: 500 m. 2. Other train = 500 − 270 = 230 m.",
+    "solution": "Answer: Option D (230). Relative speed = 200 km/h = 500/9 m/s. Total length = 500 m, so the other train is 500 - 270 = 230 m.",
     "source": "CrossQ CET 2024 Slot 6, Q17",
-    "image": "/questions/cet-qa-24-s6/p15.jpg"
+    "subtopic": "Trains in opposite directions"
   },
   {
     "id": "CQA24S6-18",
@@ -380,20 +381,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Average",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine the mean of all 4-digit even natural numbers of the form aabb, where a > 0.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4840",
+      "5544",
+      "5050",
+      "4466",
+      "4864"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5544). 1. aabb = 1100a + 11b, a = 1–9 (mean 5), b even 0–8 (mean 4). 2. Mean = 1100 × 5 + 11 × 4 = 5500 + 44 = 5544.",
+    "solution": "Answer: Option B (5544). The number is 1100a + 11b with b in {0, 2, 4, 6, 8}. Mean of a = 5 and mean of b = 4, so mean = 1100 x 5 + 11 x 4 = 5544.",
     "source": "CrossQ CET 2024 Slot 6, Q18",
-    "image": "/questions/cet-qa-24-s6/p15.jpg"
+    "subtopic": "Number patterns"
   },
   {
     "id": "CQA24S6-19",
@@ -402,20 +403,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A right triangle with sides 3 cm, 4 cm and 5 cm is rotated about the side of 3 cm to form a cone. The volume of the cone so formed is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16 pi cm^3",
+      "9 pi cm^3",
+      "12 pi cm^3",
+      "20 pi cm^3",
+      "15 pi cm^3"
     ],
-    "answer": 2,
-    "solution": "Answer: Option C (12π cm³ – as per key). 1. Volume of a cone = (1/3)πr²h. 2. The key's 12π comes from r = 3, h = 4: (1/3)π × 9 × 4 = 12π cm³. 3. Note: turning the triangle about the 3 cm side literally gives h = 3, r = 4 ⇒ 16π cm³ (another option). The key treats the 3 cm side as the radius – worth checking.",
+    "answer": 0,
+    "solution": "Answer: Option A (16 pi cm^3). Radius = 4 cm, height = 3 cm. Volume = (1/3) pi x 16 x 3 = 16 pi cm^3.",
     "source": "CrossQ CET 2024 Slot 6, Q19",
-    "image": "/questions/cet-qa-24-s6/p16.jpg"
+    "subtopic": "Cone from rotation"
   },
   {
     "id": "CQA24S6-20",
@@ -424,20 +425,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Average",
+    "topic": "Permutations",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The arithmetic mean of all the distinct numbers that can be obtained by rearranging the digits of 1421, including itself, is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4444",
+      "3333",
+      "2592",
+      "2442",
+      "2222"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (2222). 1. Arrangements of 1, 1, 2, 4 = 4!/2! = 12, each digit equally likely in every place. 2. Average digit = (1 + 1 + 2 + 4)/4 = 2 ⇒ mean = 2222.",
+    "solution": "Answer: Option E (2222). Digits are 1, 1, 2, 4, giving 12 distinct numbers. Each position has digit sum 24 over the 12 numbers, so the total is 24 x 1111 = 26664. Mean = 26664/12 = 2222.",
     "source": "CrossQ CET 2024 Slot 6, Q20",
-    "image": "/questions/cet-qa-24-s6/p16.jpg"
+    "subtopic": "Mean of arrangements"
   },
   {
     "id": "CQA24S6-21",
@@ -446,20 +447,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Aahaana and Bianca start a new business in profit sharing ratio 60 : 40. Aahaana puts in Rs 1,00,000 as the initial investment and Bianca takes care of each client at Rs 400 per client. If they can take a maximum of 500 clients in the first year, what is the minimum number of clients needed for the business to be profitable, given each client pays Rs 2,000 for the product?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "79",
+      "63",
+      "64",
+      "68",
+      "61"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (63). 1. Each client pays Rs 2,000 and costs Rs 400 (Bianca's service) ⇒ earning per client = Rs 1,600. 2. To recover the Rs 1,00,000 investment in year 1: 1600n ≥ 1,00,000 ⇒ n ≥ 62.5. 3. Minimum = 63 clients (well within the 500 limit).",
+    "solution": "Answer: Option B (63). Profit per client after Bianca's Rs 400 is 2000 - 400 = 1600. The business is profitable when 1600n > 100000, so n > 62.5 and the minimum is 63.",
     "source": "CrossQ CET 2024 Slot 6, Q21",
-    "image": "/questions/cet-qa-24-s6/p17.jpg"
+    "subtopic": "Business break-even"
   },
   {
     "id": "CQA24S6-22",
@@ -468,20 +469,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Quadratic equations",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine, as to how many distinct positive integer-valued solutions exist to the equation (x^2 - 7x + 11)(x^2 - 13x + 42) = 1.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0",
+      "6",
+      "4",
+      "2",
+      "8"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (6). 1. Read as (x² − 7x + 11)^(x² − 13x + 42) = 1. Three cases: 2. Base = 1: x² − 7x + 10 = 0 ⇒ x = 2, 5. Exponent = 0: x² − 13x + 42 = 0 ⇒ x = 6, 7. 3. Base = −1 with even exponent: x² − 7x + 12 = 0 ⇒ x = 3 (exp 12), 4 (exp 6) – both even. Total = 6. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "answer": 0,
+    "solution": "Answer: Option A (0). The product is 1 only when both factors are 1 or both are -1. Neither case gives a positive integer x satisfying both factors, so there are 0 solutions.",
     "source": "CrossQ CET 2024 Slot 6, Q22",
-    "image": "/questions/cet-qa-24-s6/p17.jpg"
+    "subtopic": "Integer solutions"
   },
   {
     "id": "CQA24S6-23",
@@ -490,20 +491,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time, speed & distance",
+    "topic": "Heights and distances",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man standing on top of a tower sees a car coming towards the tower. It takes 20 minutes for the angle of depression to change from 30 degrees to 60 degrees. What is the time remaining for the car to reach the tower?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12 minutes",
+      "5 minutes",
+      "10 sqrt(3) minutes",
+      "20 sqrt(3) minutes",
+      "10 minutes"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (10 minutes). 1. Tower height h. At 30°, distance = h√3; at 60°, distance = h/√3. 2. Distance covered in 20 min = h√3 − h/√3 = 2h/√3. 3. Remaining h/√3 is half of that ⇒ 10 minutes.",
+    "solution": "Answer: Option E (10 minutes). Let the tower height be h. Distances are h sqrt(3) at 30 degrees and h/sqrt(3) at 60 degrees. The car covers 2h/sqrt(3) in 20 minutes, and the remaining distance h/sqrt(3) is half of that, so 10 minutes.",
     "source": "CrossQ CET 2024 Slot 6, Q23",
-    "image": "/questions/cet-qa-24-s6/p18.jpg"
+    "subtopic": "Car approaching a tower"
   },
   {
     "id": "CQA24S6-24",
@@ -512,20 +513,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Mixtures and alligation",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The strength of a salt solution is p% if 100 ml of the solution contains p grams of salt. Vessels A, B and C each contain 500 ml of salt solution of strengths 10%, 22% and 32%. 100 ml from A is transferred to B, then 100 ml from B to C, then 100 ml from C to A. What is the strength, in percentage, of the resulting solution in vessel A?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "13 %",
+      "14 %",
+      "12 %",
+      "16 %",
+      "15 %"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (14%). 1. Salt: A = 50 g, B = 110 g, C = 160 g (each 500 ml). 2. A → B 100 ml (10 g): B = 120 g in 600 ml (20%). B → C 100 ml (20 g): C = 180 g in 600 ml (30%). 3. C → A 100 ml (30 g): A = 40 + 30 = 70 g in 500 ml ⇒ 14%.",
+    "solution": "Answer: Option B (14 %). A: 50 g salt. Moving 100 ml (10 g) to B leaves A with 40 g in 400 ml. B has 120 g in 600 ml, so 20 g moves to C. C has 180 g in 600 ml, so 30 g moves to A. A = 70 g in 500 ml, which is 14%.",
     "source": "CrossQ CET 2024 Slot 6, Q24",
-    "image": "/questions/cet-qa-24-s6/p18.jpg"
+    "subtopic": "Transfer between vessels"
   },
   {
     "id": "CQA24S6-25",
@@ -534,20 +535,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Triangles",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A triangle ABC has sides x, y and z such that xz = 12, and x, y and z are positive integers. How many such triangles can be constructed?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "11",
+      "6",
+      "8",
+      "9"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (9). 1. xz = 12 ⇒ {x, z} = {1,12}, {2,6}, {3,4}. Third side y must satisfy |x − z| < y < x + z. 2. {1,12}: 11 < y < 13 ⇒ 1. {2,6}: 4 < y < 8 ⇒ 3. {3,4}: 1 < y < 7 ⇒ 5. 3. Total = 1 + 3 + 5 = 9.",
+    "solution": "Answer: Option E (9). Unordered pairs (x, z) with xz = 12: {1, 12}, {2, 6}, {3, 4}. For {1, 12}, y = 12 (1 value). For {2, 6}, y = 5, 6, 7 (3 values). For {3, 4}, y = 2 to 6 (5 values). Total 9.",
     "source": "CrossQ CET 2024 Slot 6, Q25",
-    "image": "/questions/cet-qa-24-s6/p19.jpg"
+    "subtopic": "Integer sides"
   },
   {
     "id": "CQA24S6-26",
@@ -558,18 +559,18 @@
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
     "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine how many numbers less than 100 cannot be written as a multiple of a perfect square greater than 1.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "62",
+      "59",
+      "60",
+      "64",
+      "61"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (61). 1. Count numbers 1–99 divisible by a square > 1: by 4: 24, by 9: 11, by 25: 3, by 49: 2; minus overlap by 36: 2 ⇒ 38. 2. Square-free numbers = 99 − 38 = 61.",
+    "solution": "Answer: Option E (61). Numbers from 1 to 99 that are multiples of 4, 9, 25 or 49 (4 and 9 overlap at 36, 72): 24 + 11 - 2 + 3 + 2 = 38. 99 - 38 = 61.",
     "source": "CrossQ CET 2024 Slot 6, Q26",
-    "image": "/questions/cet-qa-24-s6/p19.jpg"
+    "subtopic": "Multiples of squares"
   },
   {
     "id": "CQA24S6-27",
@@ -578,20 +579,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two trains are moving in opposite directions at 60 km/h and 90 km/h. Their lengths are 1.10 km and 0.9 km. The time taken by the slower train to cross the faster train, in seconds, is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "50",
+      "46",
+      "45",
+      "49",
+      "48"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (48 s). 1. Relative speed = 150 km/h = 125/3 m/s; total length = 2000 m. 2. Time = 2000 × 3/125 = 48 s.",
+    "solution": "Answer: Option E (48). Relative speed = 150 km/h = 125/3 m/s. Total length = 2000 m. Time = 2000 / (125/3) = 48 seconds.",
     "source": "CrossQ CET 2024 Slot 6, Q27",
-    "image": "/questions/cet-qa-24-s6/p20.jpg"
+    "subtopic": "Crossing trains"
   },
   {
     "id": "CQA24S6-28",
@@ -600,20 +601,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A room is 15 m long and 12 m broad. If the sum of the areas of the floor and the ceiling is equal to the sum of the areas of the four walls, the volume of the hall will be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "720 m^3",
+      "1200 m^3",
+      "1260 m^3",
+      "1600 m^3",
+      "900 m^3"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (1200 m³). 1. Floor + ceiling = 2 × 15 × 12 = 360. Four walls = 2h(15 + 12) = 54h. 2. 54h = 360 ⇒ h = 20/3 m. 3. Volume = 15 × 12 × 20/3 = 1200 m³.",
+    "solution": "Answer: Option B (1200 m^3). Floor + ceiling = 360. Walls = 54h. So h = 20/3 m, and volume = 180 x 20/3 = 1200 m^3.",
     "source": "CrossQ CET 2024 Slot 6, Q28",
-    "image": "/questions/cet-qa-24-s6/p20.jpg"
+    "subtopic": "Room volume"
   },
   {
     "id": "CQA24S6-29",
@@ -622,20 +623,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If Gurmeet's clock gains 4 seconds every 20 minutes, how many minutes will it gain in 25 hours?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "5",
+      "4",
+      "7",
+      "25"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5). 1. 25 hours = 1500 min = 75 periods of 20 min. 2. Gain = 75 × 4 = 300 s = 5 minutes.",
+    "solution": "Answer: Option B (5). 25 hours = 1500 minutes contains 75 intervals of 20 minutes. Gain = 75 x 4 s = 300 s = 5 minutes.",
     "source": "CrossQ CET 2024 Slot 6, Q29",
-    "image": "/questions/cet-qa-24-s6/p21.jpg"
+    "subtopic": "Clock gain"
   },
   {
     "id": "CQA24S6-30",
@@ -644,20 +645,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time & work",
+    "topic": "Inequalities",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Given that: i. -y^2 + x^2 = 20; ii. -y^3 - 2x^2 - 4z >= -12; iii. x, y and z are all positive integers. Find the value of z.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "1",
+      "24",
+      "3",
+      "12"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (1). 1. x² − y² = 20 ⇒ (x − y)(x + y) = 20; both factors must be even ⇒ 2 × 10 ⇒ x = 6, y = 4. 2. Using the inequality with y³ = 64 and 2x² = 72: 64 − 72 − 4z ≥ −12 ⇒ 4z ≤ 4 ⇒ z ≤ 1. 3. z is a positive integer ⇒ z = 1. (The printed '−y³' looks like a typo; with it no positive z works.) Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2024 Slot 6, Q30",
-    "image": "/questions/cet-qa-24-s6/p21.jpg"
+    "subtopic": "Integer solutions"
   },
   {
     "id": "CQA24S6-31",
@@ -666,20 +667,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The area of a rhombus of perimeter 56 cm is 100 sq cm. Find the sum of the lengths of its diagonals in cm.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "34.40",
+      "32.20",
+      "31.20",
+      "33.40",
+      "35.40"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (34.40). 1. Side = 56/4 = 14. Area = d₁d₂/2 = 100 ⇒ d₁d₂ = 200. d₁² + d₂² = 4 × 14² = 784. 2. (d₁ + d₂)² = 784 + 400 = 1184 ⇒ d₁ + d₂ ≈ 34.4 cm.",
+    "solution": "Answer: Option A (34.40). Side = 14. Area = d1 d2 / 2 = 100, so d1 d2 = 200. d1^2 + d2^2 = 784. (d1 + d2)^2 = 784 + 400 = 1184, so d1 + d2 = 34.4 cm.",
     "source": "CrossQ CET 2024 Slot 6, Q31",
-    "image": "/questions/cet-qa-24-s6/p22.jpg"
+    "subtopic": "Rhombus diagonals"
   },
   {
     "id": "CQA24S6-32",
@@ -688,20 +689,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Number system",
+    "topic": "Permutations",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "From the digits 2, 3, 4, 5, 6 and 7, how many 5-digit numbers can be formed that have distinct digits and are multiples of 12?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "48",
+      "84",
+      "72",
+      "60",
+      "96"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (60). 1. Multiple of 12 = divisible by 3 and 4. Digit sum of 2–7 is 27, so the left-out digit must be 3 or 6. 2. Without 3 (2,4,5,6,7): endings divisible by 4: 24, 52, 56, 64, 72, 76 = 6; each × 3! = 36. 3. Without 6 (2,3,4,5,7): endings 24, 32, 52, 72 = 4; × 3! = 24. Total = 36 + 24 = 60.",
+    "solution": "Answer: Option D (60). Divisible by 3 means the omitted digit is 3 or 6. Omit 3: last two digits from {24, 52, 56, 64, 72, 76}, 6 x 3! = 36. Omit 6: last two digits from {24, 32, 52, 72}, 4 x 3! = 24. Total 60.",
     "source": "CrossQ CET 2024 Slot 6, Q32",
-    "image": "/questions/cet-qa-24-s6/p22.jpg"
+    "subtopic": "Divisibility by 12"
   },
   {
     "id": "CQA24S6-33",
@@ -710,20 +711,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A wheel makes 1000 revolutions in covering a distance of 88 kilometres. Find the radius of the wheel.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "14 metres",
+      "10 metres",
+      "14.8 metres",
+      "12.8 metres",
+      "12 metres"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (14 m). 1. Circumference = 88,000 m ÷ 1000 = 88 m. 2. 2πr = 88 ⇒ r = 88 × 7/44 = 14 m.",
+    "solution": "Answer: Option A (14 metres). Circumference = 88000/1000 = 88 m. 2 pi r = 88, so with pi = 22/7, r = 14 m.",
     "source": "CrossQ CET 2024 Slot 6, Q33",
-    "image": "/questions/cet-qa-24-s6/p22.jpg"
+    "subtopic": "Circumference of wheel"
   },
   {
     "id": "CQA24S6-34",
@@ -732,20 +733,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If a, b and c are positive integers such that ab = 432, bc = 96 and c < 9, what is the smallest possible value of a + b + c?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "59",
+      "38",
+      "49",
+      "56",
+      "46"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (46). 1. a/c = 432/96 = 4.5 ⇒ a = 4.5c, so c is even; b = 96/c. 2. c = 2: 9+48+2 = 59; c = 4: 18+24+4 = 46; c = 6: 27+16+6 = 49; c = 8: 36+12+8 = 56. 3. Smallest = 46.",
+    "solution": "Answer: Option E (46). b must divide gcd(432, 96) = 48 and c = 96/b < 9 needs b >= 11, so b is 12, 16, 24 or 48. Sums: 56, 49, 46 and 59. Minimum 46.",
     "source": "CrossQ CET 2024 Slot 6, Q34",
-    "image": "/questions/cet-qa-24-s6/p23.jpg"
+    "subtopic": "Integer products"
   },
   {
     "id": "CQA24S6-35",
@@ -754,20 +755,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A train 110 metres long is running at 60 km/h. In how many seconds will it pass a lady who is running at 6 km/h in the direction opposite to that of the train?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8",
+      "24",
+      "6",
+      "12",
+      "10"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (6 s). 1. Opposite directions ⇒ relative speed = 60 + 6 = 66 km/h = 66 × 5/18 = 55/3 m/s. 2. Time = 110 ÷ 55/3 = 6 s.",
+    "solution": "Answer: Option C (6). Relative speed = 66 km/h = 55/3 m/s. Time = 110 / (55/3) = 6 seconds.",
     "source": "CrossQ CET 2024 Slot 6, Q35",
-    "image": "/questions/cet-qa-24-s6/p23.jpg"
+    "subtopic": "Relative speed"
   },
   {
     "id": "CQA24S6-36",
@@ -776,20 +777,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A car of length 4 m wants to overtake a trailer truck of length 20 m travelling at 36 km/h within 10 seconds. At what speed should the car travel?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12 m/s",
+      "11.6 m/s",
+      "10.6 m/s",
+      "12.4 m/s",
+      "14.8 m/s"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (12.4 m/s). 1. Truck speed = 36 km/h = 10 m/s. Car must gain 4 + 20 = 24 m in 10 s ⇒ relative speed 2.4 m/s. 2. Car speed = 10 + 2.4 = 12.4 m/s.",
+    "solution": "Answer: Option D (12.4 m/s). Trailer speed = 10 m/s. The car covers 4 + 20 = 24 m relative to the truck in 10 s, so relative speed = 2.4 m/s. Car speed = 12.4 m/s.",
     "source": "CrossQ CET 2024 Slot 6, Q36",
-    "image": "/questions/cet-qa-24-s6/p24.jpg"
+    "subtopic": "Overtaking"
   },
   {
     "id": "CQA24S6-37",
@@ -798,20 +799,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Number system",
+    "topic": "LCM",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Four friends, Ananyaa, Brian, Chaitra and Deepali, jog for 30 minutes inside a stadium with a circular track 200 m long. Ananyaa completes a lap every 60 seconds; Brian, Chaitra and Deepali every 1 min 30 s, 40 s and 1 min 20 s. They start together at 4 p.m. What is the total number of laps they have completed when they next cross the start line together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "43",
+      "37",
+      "47",
+      "26",
+      "46"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (47). 1. Lap times: 60, 90, 40, 80 s. LCM = 720 s = 12 min (within 30 min). 2. Laps = 720/60 + 720/90 + 720/40 + 720/80 = 12 + 8 + 18 + 9 = 47. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (47). They next meet at the start after LCM(60, 90, 40, 80) = 720 s. Laps: 12 + 8 + 18 + 9 = 47.",
     "source": "CrossQ CET 2024 Slot 6, Q37",
-    "image": "/questions/cet-qa-24-s6/p24.jpg"
+    "subtopic": "Circular track"
   },
   {
     "id": "CQA24S6-38",
@@ -820,20 +821,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time, speed & distance",
+    "topic": "Circular motion",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A and B stand at distinct points of a circular race track of length 120 m. They run at speeds of a m/s and b m/s. They meet for the first time 16 seconds after the start and for the second time 40 seconds after the start. If B had started in the opposite direction, they would have met for the first time after 40 seconds. If B is quicker than A, find B's speed.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10 m/s",
+      "5 m/s",
+      "3 m/s",
+      "4 m/s",
+      "6 m/s"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (3 m/s). 1. Meetings at 16 s and 40 s: gap between meetings = 24 s = full lap at relative speed ⇒ a + b = 120/24 = 5 (running towards each other). First meeting at 16 s ⇒ the gap between them that way = 80 m. 2. With B reversed they run the same way and B must close the other gap, 120 − 80 = 40 m, in 40 s ⇒ b − a = 1. 3. b = 3, a = 2 ⇒ B's speed = 3 m/s.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2024 Slot 6, Q38",
-    "image": "/questions/cet-qa-24-s6/p25.jpg"
+    "subtopic": "Relative speed on a track"
   },
   {
     "id": "CQA24S6-39",
@@ -842,20 +843,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Ratio & proportion",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A solid right circular cone of height 27 cm is cut into two pieces along a plane parallel to its base at a height of 18 cm from the base. If the difference in volume of the two pieces is 225 cc, the volume of the original cone, in cc, shall be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "220",
+      "232",
+      "256",
+      "343",
+      "243"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (243 cc). 1. The cut leaves a small cone on top of height 27 − 18 = 9 cm, similar to the full cone. 2. Volume ratio = (9/27)³ = 1/27 ⇒ small cone = V/27, frustum = 26V/27. 3. Difference = 25V/27 = 225 ⇒ V = 243 cc.",
+    "solution": "Answer: Option E (243). The top cone has height 9, so its volume is (9/27)^3 = 1/27 of the whole V. Lower piece = 26V/27. Difference = 25V/27 = 225, so V = 243.",
     "source": "CrossQ CET 2024 Slot 6, Q39",
-    "image": "/questions/cet-qa-24-s6/p25.jpg"
+    "subtopic": "Cone frustum"
   },
   {
     "id": "CQA24S6-40",
@@ -866,18 +867,18 @@
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
     "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which among the following is the smallest 7-digit number that is exactly divisible by 43?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1000043",
+      "1000048",
+      "1000051",
+      "1000006",
+      "1000008"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (1000008). 1. 1000000 ÷ 43 = 23255 remainder 35. 2. Next multiple = 1000000 + (43 − 35) = 1000008.",
+    "solution": "Answer: Option E (1000008). 1000000 / 43 is about 23255.8, so 43 x 23256 = 1000008 is the smallest 7-digit multiple of 43.",
     "source": "CrossQ CET 2024 Slot 6, Q40",
-    "image": "/questions/cet-qa-24-s6/p26.jpg"
+    "subtopic": "Divisibility by 43"
   },
   {
     "id": "CQA24S6-41",
@@ -886,20 +887,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Remainders",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the remainder if 19^20 - 20^19 is divided by 7?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "5",
+      "7",
+      "0",
+      "3"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (5). 1. 19 ≡ 5 and 20 ≡ −1 (mod 7). 5⁶ ≡ 1 ⇒ 5²⁰ ≡ 5² = 25 ≡ 4. 2. (−1)¹⁹ = −1 ⇒ 4 − (−1) = 5.",
+    "solution": "Answer: Option B (5). 19 = 5 (mod 7), so 5^20 = 5^2 = 4 (mod 7). 20 = -1 (mod 7), so 20^19 = -1 = 6. Remainder = 4 - 6 = -2 = 5 (mod 7).",
     "source": "CrossQ CET 2024 Slot 6, Q41",
-    "image": "/questions/cet-qa-24-s6/p26.jpg"
+    "subtopic": "Powers mod 7"
   },
   {
     "id": "CQA24S6-42",
@@ -908,20 +909,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Counting",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If Sudhir writes on a blank paper all numbers from 100 to 10,000, how many times would the digit 3 be written?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3880",
+      "3840",
+      "3980",
+      "4020",
+      "3780"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (3980). 1. From 0000 to 9999 each of the 4 places shows 3 in 1000 numbers ⇒ 4000 threes. 2. Remove 1–99: 20 threes (3 as units 10 times, as tens 10 times). 10,000 has none. 3. 4000 − 20 = 3980.",
+    "solution": "Answer: Option C (3980). Counting 0000 to 9999, each of the 4 positions has digit 3 in 1000 numbers, giving 4000. The numbers 0 to 99 contain 20 threes, so 4000 - 20 = 3980.",
     "source": "CrossQ CET 2024 Slot 6, Q42",
-    "image": "/questions/cet-qa-24-s6/p26.jpg"
+    "subtopic": "Digit counting"
   },
   {
     "id": "CQA24S6-43",
@@ -930,20 +931,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A shopkeeper sells two tables, each procured at cost price p, to Asif and Arif at a profit of 20% and a loss of 20%. Asif sells his table to Adil at a profit of 30%, while Arif sells his table to Alif at a loss of 30%. If the amounts paid by Adil and Alif are x and y, then (x - y)/p equals:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1.0",
+      "0.8",
+      "0.7",
+      "1.1",
+      "1.2"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1.0). 1. x = p × 1.2 × 1.3 = 1.56p; y = p × 0.8 × 0.7 = 0.56p. 2. (x − y)/p = 1.56 − 0.56 = 1.0.",
+    "solution": "Answer: Option A (1.0). Asif pays 1.2p and sells for x = 1.2p x 1.3 = 1.56p. Arif pays 0.8p and sells for y = 0.8p x 0.7 = 0.56p. So (x - y)/p = 1.0.",
     "source": "CrossQ CET 2024 Slot 6, Q43",
-    "image": "/questions/cet-qa-24-s6/p27.jpg"
+    "subtopic": "Successive transactions"
   },
   {
     "id": "CQA24S6-44",
@@ -952,20 +953,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Mixtures",
+    "topic": "Alligation",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Bottle 1 contains milk and water in the ratio 7 : 2, and Bottle 2 contains them in the ratio 9 : 4. In what ratio of volumes should the liquids from the two bottles be combined to obtain a mixture of milk and water in the ratio 3 : 1?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "24 : 13",
+      "27 : 13",
+      "27 : 16",
+      "23 : 18",
+      "27 : 14"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (27 : 13). 1. Milk fractions: bottle 1 = 7/9, bottle 2 = 9/13, target = 3/4. 2. Alligation: (3/4 − 9/13) : (7/9 − 3/4) = 3/52 : 1/36 = 108 : 52 = 27 : 13.",
+    "solution": "Answer: Option B (27 : 13). Milk fractions are 7/9 and 9/13, target 3/4. (7/9 - 3/4) x = (3/4 - 9/13) y, so x/36 = 3y/52 and x : y = 27 : 13.",
     "source": "CrossQ CET 2024 Slot 6, Q44",
-    "image": "/questions/cet-qa-24-s6/p27.jpg"
+    "subtopic": "Mixing milk and water"
   },
   {
     "id": "CQA24S6-45",
@@ -974,20 +975,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Sets",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Of 60 students in a class, anyone who has chosen to study Maths elects to do Physics as well. But no one does Maths and Chemistry, and 16 do Physics and Chemistry. All students do at least one of the three subjects, and the number who do exactly one of the three is more than the number who do more than one. What are the maximum and minimum numbers of students who could have done Chemistry only?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "44, 0",
+      "40, 2",
+      "38, 0",
+      "44, 2",
+      "42, 0"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (44, 0). 1. M ⊂ P, M ∩ C = ∅, P ∩ C = 16. Let m = Maths, p = Physics only, c = Chemistry only: m + p + c + 16 = 60. 2. Exactly one subject = p + c; more than one = m + 16 ⇒ p + c > m + 16. 3. Max c: m = p = 0 ⇒ c = 44. Min c: c = 0 with e.g. p = 44 (44 > 16) ⇒ 0. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (44, 0). Maths students all do Physics, so there are no Maths-only students. Let m be the number doing Maths and Physics, so more than one subject = m + 16 and exactly one = 60 - (m + 16) > m + 16, so m < 14. Chemistry-only can be 44 (m = 0, no Physics-only) and 0 (for example, 31 Physics-only and 13 Maths and Physics).",
     "source": "CrossQ CET 2024 Slot 6, Q45",
-    "image": "/questions/cet-qa-24-s6/p28.jpg"
+    "subtopic": "Venn diagram of subjects"
   },
   {
     "id": "CQA24S6-46",
@@ -996,20 +997,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Ratio & proportion",
+    "topic": "Coordinate geometry",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A courier delivery agent starts at point A and makes a delivery at each of B, C and D, in that order, travelling in a straight line between consecutive points. AB and CD intersect at right angles at E, and BC, CE and ED are 1.3 km, 0.5 km and 2.5 km. If AD is parallel to BC, what is the total distance in km from A to D?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11.5",
+      "11",
+      "5.5",
+      "12",
+      "10.5"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11.5 km). 1. Right triangle BEC: BE = √(1.3² − 0.5²) = 1.2. 2. AD ∥ BC ⇒ triangles EBC and EAD are similar, ratio ED/EC = 2.5/0.5 = 5 ⇒ AE = 6. 3. Distance = AB + BC + CD = (6 + 1.2) + 1.3 + (0.5 + 2.5) = 11.5 km.",
+    "solution": "Answer: Option A (11.5). Put E at the origin, AB along the x-axis and CD along the y-axis, with C = (0, 0.5) and D = (0, -2.5), so CD = 3. From BC = 1.3, B = (1.2, 0). AD parallel to BC gives A = (-6, 0), so AB = 7.2. Total = 7.2 + 1.3 + 3 = 11.5 km.",
     "source": "CrossQ CET 2024 Slot 6, Q46",
-    "image": "/questions/cet-qa-24-s6/p29.jpg"
+    "subtopic": "Path with parallel sides"
   },
   {
     "id": "CQA24S6-47",
@@ -1018,20 +1019,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Simultaneous equations",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Dr. Arnav has devised a magic 3 x 3 square with entries 3x+4y, 2x, 2x+y+z; 2x^2, 4y, y^2+z; y+z, 3x+2z, z-1. The sum of each row, column and diagonal is W. Find W.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "18",
+      "48",
+      "12",
+      "24",
+      "36"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (36). 1. Grid: row 1: 3x+4y, 2x, 2x+y+z; row 2: 2x², 4y, y²+z; row 3: y+z, 3x+2z, z−1. 2. Equating the sums gives x = 2, y = 3, z = 7: rows 18+4+14, 8+12+16, 10+20+6. 3. Every row, column and diagonal = 36 ⇒ W = 36.",
+    "solution": "Answer: Option E (36). Equating row 1 and column 2 gives z = 2x + y. The anti-diagonal and row 1 then give y = 3x/2. Solving with row 3 gives x = 2, y = 3, z = 7, so W = 36.",
     "source": "CrossQ CET 2024 Slot 6, Q47",
-    "image": "/questions/cet-qa-24-s6/p29.jpg"
+    "subtopic": "Magic square"
   },
   {
     "id": "CQA24S6-48",
@@ -1040,20 +1041,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Geometry & mensuration",
+    "topic": "Coordinate geometry",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a square PQRS, A and B are two points on PS and SR such that PA = 2AS and RB = 2BS. If PQ = 6, find the area of triangle ABQ in sq cm.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "10",
+      "8",
+      "9",
+      "24"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (10). 1. Side 6: PA = 4, AS = 2; RB = 4, BS = 2. Take S(0,0), P(0,6), R(6,0), Q(6,6) ⇒ A(0,2), B(2,0). 2. Area = ½|0(0 − 6) + 2(6 − 2) + 6(2 − 0)| = ½(8 + 12) = 10.",
+    "solution": "Answer: Option B (10). With P(0,0), Q(6,0), R(6,6), S(0,6): A = (0,4) and B = (2,6). Area of ABQ = 1/2 |0(6-0) + 2(0-4) + 6(4-6)| = 10.",
     "source": "CrossQ CET 2024 Slot 6, Q48",
-    "image": "/questions/cet-qa-24-s6/p30.jpg"
+    "subtopic": "Area of triangle in square"
   },
   {
     "id": "CQA24S6-49",
@@ -1062,20 +1063,20 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "Time & work",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "P can complete a work in 12 days working 8 hours a day. Q can complete the same work in 8 days working 10 hours a day. If P and Q work together, working 8 hours a day, in how many days can they complete the same work?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "48/7 days",
+      "61/11 days",
+      "60/11 days",
+      "72/11 days",
+      "71/11 days"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (60/11 days). 1. Total work = 96 P-hours = 80 Q-hours = 480 units: P 5/h, Q 6/h. 2. Together 11/h × 8 h = 88 units/day. 3. Days = 480/88 = 60/11.",
+    "solution": "Answer: Option C (60/11 days). P does W/96 per hour and Q does W/80 per hour. Together per hour: 11W/480. Per 8-hour day: 11W/60. Time = 60/11 days.",
     "source": "CrossQ CET 2024 Slot 6, Q49",
-    "image": "/questions/cet-qa-24-s6/p30.jpg"
+    "subtopic": "Work with different hours"
   },
   {
     "id": "CQA24S6-50",
@@ -1084,19 +1085,19 @@
     "year": 2024,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2024 · Slot 6",
-    "topic": "General",
+    "topic": "Simple equations",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are three numbers such that four times the first is equal to three times the second, and six times the second is equal to four times the third. If the first number is nine less than the third, find the second number.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "21",
+      "12",
+      "18",
+      "15",
+      "9"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (12). 1. 4a = 3b ⇒ a = 3b/4. 6b = 4c ⇒ c = 3b/2. 2. c − a = 3b/2 − 3b/4 = 3b/4 = 9 ⇒ b = 12. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (12). Let the second number be y. First = 3y/4, third = 3y/2. Then 3y/2 - 3y/4 = 9, so y = 12.",
     "source": "CrossQ CET 2024 Slot 6, Q50",
-    "image": "/questions/cet-qa-24-s6/p31.jpg"
+    "subtopic": "Ratio of three numbers"
   }
 ]

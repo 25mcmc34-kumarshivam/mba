@@ -567,7 +567,7 @@
       "320"
     ],
     "answer": 1,
-    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
+    "solution": "Answer: Option B (200). Let a deer step be 1 unit, so a tiger step is 2/3 unit. In one time unit the deer covers 5 units and the tiger 6 x 2/3 = 4 units. The gap closes at 1 unit per time unit, so 40 units take 40 time units. The deer takes 5 x 40 = 200 steps.",
     "source": "CrossQ CET 2024 Slot 4, Q26",
     "subtopic": "Relative motion"
   },
