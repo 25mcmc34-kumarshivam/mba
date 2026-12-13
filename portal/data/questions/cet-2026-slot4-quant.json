@@ -6,20 +6,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If A : B = 2 : 3 and B : C = 4 : 5, find the ratio A : C.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2:5",
+      "8:15",
+      "3:5",
+      "8:12",
+      "6:15"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (8 : 15). 1. A : B = 8 : 12, B : C = 12 : 15 ⇒ 8 : 15.",
+    "solution": "Answer: Option B (8:15). Take B = 12. Then A = 8 and C = 15, so A : C = 8 : 15.",
     "source": "CrossQ CET 2026 Slot 4, Q1",
-    "image": "/questions/cet-qa-26-s4/p01.jpg"
+    "subtopic": "Chain ratio"
   },
   {
     "id": "CQA26S4-02",
@@ -28,20 +28,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio of the present ages of a mother and her daughter is 7 : 1. Four years ago, the ratio of their ages was 19 : 1. What will be the mother's age 4 years from now?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "42 years",
+      "38 years",
+      "46 years",
+      "36 years",
+      "40 years"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (46 years). 1. 7x − 4 = 19(x − 4) ⇒ x = 6 ⇒ mother 42 ⇒ 46 in 4 years.",
+    "solution": "Answer: Option C (46 years). Let the daughter be d and the mother 7d. Four years ago: (7d - 4) = 19(d - 4), so 12d = 72 and d = 6. The mother is 42 now, so in 4 years she will be 46.",
     "source": "CrossQ CET 2026 Slot 4, Q2",
-    "image": "/questions/cet-qa-26-s4/p04.jpg"
+    "subtopic": "Ratio of ages over time"
   },
   {
     "id": "CQA26S4-03",
@@ -50,20 +50,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the difference between the place value and the face value of the digit 7 in the number 4782.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "700",
+      "7",
+      "693",
+      "782",
+      "707"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (693). 1. 700 − 7 = 693.",
+    "solution": "Answer: Option C (693). The digit 7 is in the hundreds place. Place value = 700 and face value = 7. Difference = 693.",
     "source": "CrossQ CET 2026 Slot 4, Q3",
-    "image": "/questions/cet-qa-26-s4/p05.jpg"
+    "subtopic": "Place value and face value"
   },
   {
     "id": "CQA26S4-04",
@@ -72,20 +72,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the units digit of the product 15 x 22 x 37 x 44?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2",
+      "5",
+      "0",
+      "4",
+      "8"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (0). 1. 15 × 22 contains 5 × 2 ⇒ ends in 0.",
+    "solution": "Answer: Option C (0). The product contains 15 (ending in 5) and 22 (even). Their product ends in 0, so the whole product ends in 0.",
     "source": "CrossQ CET 2026 Slot 4, Q4",
-    "image": "/questions/cet-qa-26-s4/p05.jpg"
+    "subtopic": "Units digit"
   },
   {
     "id": "CQA26S4-05",
@@ -94,20 +94,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Number system",
+    "topic": "LCM and HCF",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Six bells commence tolling together and toll at intervals of 2, 4, 6, 8, 10 and 12 seconds respectively. In 30 minutes, how many times do they toll together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15",
+      "16",
+      "30",
+      "31",
+      "12"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (16). 1. LCM = 120 s ⇒ every 2 min: 15 times + the first = 16.",
+    "answer": 0,
+    "solution": "Answer: Option A (15). The bells toll together every LCM(2, 4, 6, 8, 10, 12) = 120 seconds. In 1800 seconds there are 1800/120 = 15 joint tolls after the start.",
     "source": "CrossQ CET 2026 Slot 4, Q5",
-    "image": "/questions/cet-qa-26-s4/p06.jpg"
+    "subtopic": "Bells tolling together"
   },
   {
     "id": "CQA26S4-06",
@@ -116,20 +116,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Number system",
+    "topic": "LCM and HCF",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three numbers are in the ratio of 3 : 4 : 5, and their least common multiple (LCM) is 2400. Their highest common factor (HCF) is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "40",
+      "80",
+      "120",
+      "200",
+      "15"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (40). 1. LCM = 60k = 2400 ⇒ k = 40 = HCF.",
+    "solution": "Answer: Option A (40). Numbers are 3k, 4k and 5k. Their LCM is 60k = 2400, so k = 40. HCF = k = 40.",
     "source": "CrossQ CET 2026 Slot 4, Q6",
-    "image": "/questions/cet-qa-26-s4/p06.jpg"
+    "subtopic": "Ratio with LCM and HCF"
   },
   {
     "id": "CQA26S4-07",
@@ -138,20 +138,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Solve: 15% of 200 + 20% of 150 =",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "50",
+      "55",
+      "60",
+      "65",
+      "70"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (60). 1. 30 + 30 = 60.",
+    "solution": "Answer: Option C (60). 15% of 200 = 30 and 20% of 150 = 30. Sum = 60.",
     "source": "CrossQ CET 2026 Slot 4, Q7",
-    "image": "/questions/cet-qa-26-s4/p07.jpg"
+    "subtopic": "Percent of a number"
   },
   {
     "id": "CQA26S4-08",
@@ -160,20 +160,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Arithmetic",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Solve: 0.2 x 0.2 + 0.3 x 0.3 + 2 x 0.2 x 0.3",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0.025",
+      "0.25",
+      "0.5",
+      "0.05",
+      "0.6"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (0.25). 1. (0.2 + 0.3)² = 0.25.",
+    "solution": "Answer: Option B (0.25). 0.04 + 0.09 + 0.12 = 0.25. This is the expansion of (0.2 + 0.3)^2 = 0.25.",
     "source": "CrossQ CET 2026 Slot 4, Q8",
-    "image": "/questions/cet-qa-26-s4/p07.jpg"
+    "subtopic": "Decimal identities"
   },
   {
     "id": "CQA26S4-09",
@@ -182,20 +182,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the smallest number by which 675 should be multiplied to obtain a perfect cube?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2",
+      "3",
+      "5",
+      "6",
+      "9"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (5). 1. 675 = 3³ × 5² ⇒ × 5 = 15³.",
+    "solution": "Answer: Option C (5). 675 = 3^3 x 5^2. To make the power of 5 a multiple of 3, multiply by 5, giving 3^3 x 5^3, a perfect cube.",
     "source": "CrossQ CET 2026 Slot 4, Q9",
-    "image": "/questions/cet-qa-26-s4/p07.jpg"
+    "subtopic": "Perfect cube"
   },
   {
     "id": "CQA26S4-10",
@@ -204,20 +204,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which of the following numbers is a perfect square?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4410",
+      "2362",
+      "7921",
+      "5688",
+      "1253"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (7921). 1. 89² = 7921. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (7921). 7921 = 89 x 89 = 89^2. The other numbers are not perfect squares.",
     "source": "CrossQ CET 2026 Slot 4, Q10",
-    "image": "/questions/cet-qa-26-s4/p08.jpg"
+    "subtopic": "Perfect square"
   },
   {
     "id": "CQA26S4-11",
@@ -226,20 +226,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Calculate the average of the first 50 natural numbers.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25",
+      "25.5",
+      "26",
+      "50.5",
+      "51"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (25.5). 1. (n + 1)/2 = 25.5.",
+    "solution": "Answer: Option B (25.5). Average of the first n natural numbers = (n + 1)/2 = 51/2 = 25.5.",
     "source": "CrossQ CET 2026 Slot 4, Q11",
-    "image": "/questions/cet-qa-26-s4/p08.jpg"
+    "subtopic": "Average of natural numbers"
   },
   {
     "id": "CQA26S4-12",
@@ -248,20 +248,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A batsman has a certain average of runs for 11 innings. In the 12th inning, he makes a score of 90 runs, thereby increasing his average by 5. His new average is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "30",
+      "40",
+      "45",
+      "50",
+      "35"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (35). 1. 11(x − 5) + 90 = 12x ⇒ x = 35.",
+    "solution": "Answer: Option E (35). Let the old average be A. 12(A + 5) = 11A + 90, so A = 30. The new average is 35.",
     "source": "CrossQ CET 2026 Slot 4, Q12",
-    "image": "/questions/cet-qa-26-s4/p10.jpg"
+    "subtopic": "Average after an innings"
   },
   {
     "id": "CQA26S4-13",
@@ -270,20 +270,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Remainders",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A number when divided by 5 leaves a remainder of 3. What is the remainder when the square of that number is divided by 5?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "2",
+      "3",
+      "4",
+      "0"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (4). 1. n ≡ 3 ⇒ n² ≡ 9 ≡ 4 (mod 5).",
+    "solution": "Answer: Option D (4). If the number is 5k + 3, its square is 25k^2 + 30k + 9. Dividing by 5 leaves remainder 9 mod 5 = 4.",
     "source": "CrossQ CET 2026 Slot 4, Q13",
-    "image": "/questions/cet-qa-26-s4/p10.jpg"
+    "subtopic": "Remainder of a square"
   },
   {
     "id": "CQA26S4-14",
@@ -292,20 +292,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Fractions",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which of the following fractions is the smallest?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7/6",
+      "7/9",
+      "4/5",
+      "5/7",
+      "9/11"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (5/7). 1. 5/7 ≈ 0.71 is the smallest.",
+    "solution": "Answer: Option D (5/7). Decimal values: 7/6 = 1.167, 7/9 = 0.778, 4/5 = 0.8, 5/7 = 0.714, 9/11 = 0.818. The smallest is 5/7.",
     "source": "CrossQ CET 2026 Slot 4, Q14",
-    "image": "/questions/cet-qa-26-s4/p11.jpg"
+    "subtopic": "Comparing fractions"
   },
   {
     "id": "CQA26S4-15",
@@ -314,20 +314,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio of the ages of A and B is 3 : 4. After 10 years, the ratio of their ages will be 4 : 5. What is the sum of their present ages?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "60 years",
+      "70 years",
+      "80 years",
+      "50 years",
+      "90 years"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (70 years). 1. 5(3x + 10) = 4(4x + 10) ⇒ x = 10 ⇒ 7x = 70.",
+    "solution": "Answer: Option B (70 years). Let ages be 3x and 4x. (3x + 10)/(4x + 10) = 4/5 gives 15x + 50 = 16x + 40, so x = 10. The sum = 70 years.",
     "source": "CrossQ CET 2026 Slot 4, Q15",
-    "image": "/questions/cet-qa-26-s4/p11.jpg"
+    "subtopic": "Ratio of ages over time"
   },
   {
     "id": "CQA26S4-16",
@@ -336,20 +336,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The average age of 15 students is 18 years. If the teacher's age is added, the average increases by 1 year. What is the teacher's age?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32 years",
+      "34 years",
+      "35 years",
+      "33 years",
+      "30 years"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (34 years). 1. 16 × 19 − 15 × 18 = 304 − 270 = 34.",
+    "solution": "Answer: Option B (34 years). Total of 15 students = 270. With the teacher, 16 persons have average 19, total 304. Teacher's age = 304 - 270 = 34 years.",
     "source": "CrossQ CET 2026 Slot 4, Q16",
-    "image": "/questions/cet-qa-26-s4/p12.jpg"
+    "subtopic": "Teacher's age"
   },
   {
     "id": "CQA26S4-17",
@@ -360,18 +360,18 @@
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
     "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The price of sugar is increased by 20%. By how much percent must a household reduce its consumption so as not to increase the expenditure?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20.33%",
+      "16.66%",
+      "25.50%",
+      "15.33%",
+      "10.66%"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (16.66%). 1. 20/120 = 16.66%.",
+    "solution": "Answer: Option B (16.66%). Reduction = 1 - 1/1.2 = 1/6 = 16.66%.",
     "source": "CrossQ CET 2026 Slot 4, Q17",
-    "image": "/questions/cet-qa-26-s4/p12.jpg"
+    "subtopic": "Price and consumption"
   },
   {
     "id": "CQA26S4-18",
@@ -382,18 +382,18 @@
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
     "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man spends 35% of his income on food, 25% on children's education, and 80% of the remaining on house rent. What percent of his income is he left with?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8%",
+      "10%",
+      "12%",
+      "15%",
+      "6%"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (8%). 1. 40% left; rent 32% ⇒ 8%.",
+    "solution": "Answer: Option A (8%). Income 100: food 35 and education 25 leave 40. Rent = 80% of 40 = 32. Left = 40 - 32 = 8%.",
     "source": "CrossQ CET 2026 Slot 4, Q18",
-    "image": "/questions/cet-qa-26-s4/p13.jpg"
+    "subtopic": "Successive expenses"
   },
   {
     "id": "CQA26S4-19",
@@ -402,20 +402,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "By selling 12 oranges for a rupee, a man loses 20%. How many for a rupee should he sell to gain 20%?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8",
+      "10",
+      "15",
+      "16",
+      "9"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (8). 1. Cost of 12 = 1.25; SP for 20% gain = 1.5 ⇒ 12/1.5 = 8 for Re 1.",
+    "solution": "Answer: Option A (8). SP for 12 oranges = Rs. 1, so 0.8 CP = 1/12 per orange and CP = 1/9.6 per orange. For a 20% gain, SP = 1.2 x 1/9.6 = 0.125 rupee per orange, so 8 oranges per rupee.",
     "source": "CrossQ CET 2026 Slot 4, Q19",
-    "image": "/questions/cet-qa-26-s4/p13.jpg"
+    "subtopic": "Selling quantity for a rupee"
   },
   {
     "id": "CQA26S4-20",
@@ -424,20 +424,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man bought an article and sold it at a gain of 5%. If he had bought it at 5% less and sold it for Rs. 1 less, he would have made a profit of 10%. The cost price of the article is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 100",
+      "Rs. 150",
+      "Rs. 200",
+      "Rs. 250",
+      "Rs. 300"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 200). 1. 1.05x − 1 = 1.10 × 0.95x ⇒ 0.005x = 1 ⇒ x = 200.",
+    "solution": "Answer: Option C (Rs. 200). Let CP = x. The new SP = 1.05x - 1 and the new CP = 0.95x. Then 1.05x - 1 = 1.1 x 0.95x = 1.045x, so 0.005x = 1 and x = Rs. 200.",
     "source": "CrossQ CET 2026 Slot 4, Q20",
-    "image": "/questions/cet-qa-26-s4/p14.jpg"
+    "subtopic": "Cost price from two cases"
   },
   {
     "id": "CQA26S4-21",
@@ -446,20 +446,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Profit & loss",
+    "topic": "Partnership",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B and C enter into a partnership with a capital in which A's contribution is Rs. 10,000. If out of a total profit of Rs. 1000, A gets Rs. 500 and B gets Rs. 300, then C's capital is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 4000",
+      "Rs. 5000",
+      "Rs. 6000",
+      "Rs. 9000",
+      "Rs. 4500"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Rs. 4000). 1. Profit 500 : 300 : 200 ⇒ C = 10,000 × 200/500 = 4000. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (Rs. 4000). Profit shares are A : B : C = 500 : 300 : 200 = 5 : 3 : 2. With A = 10000, B = 6000 and C = 4000.",
     "source": "CrossQ CET 2026 Slot 4, Q21",
-    "image": "/questions/cet-qa-26-s4/p14.jpg"
+    "subtopic": "Profit share to capital"
   },
   {
     "id": "CQA26S4-22",
@@ -468,20 +468,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Partnership",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A and B started a partnership business investing some amount in the ratio of 3 : 5. C joined them after six months with an amount equal to that of B. In what proportion should the profit at the end of one year be distributed among A, B and C?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3 : 5 : 2",
+      "3 : 5 : 5",
+      "6 : 10 : 5",
+      "3 : 7 : 8",
+      "6 : 10 : 3"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (6 : 10 : 5). 1. 36 : 60 : 30 = 6 : 10 : 5.",
+    "solution": "Answer: Option C (6 : 10 : 5). Capital-months: A = 3 x 12 = 36, B = 5 x 12 = 60, C = 5 x 6 = 30. Ratio = 36 : 60 : 30 = 6 : 10 : 5.",
     "source": "CrossQ CET 2026 Slot 4, Q22",
-    "image": "/questions/cet-qa-26-s4/p15.jpg"
+    "subtopic": "Capital and time"
   },
   {
     "id": "CQA26S4-23",
@@ -490,20 +490,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Work and efficiency",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If 12 carpenters working 6 hours a day can make 460 chairs in 24 days, how many chairs will 18 carpenters make in 36 days working 8 hours a day?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1260",
+      "1320",
+      "1400",
+      "1380",
+      "1200"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (1380). 1. 460 × (18/12)(8/6)(36/24) = 460 × 3 = 1380.",
+    "solution": "Answer: Option D (1380). Carpenter-hours for 460 chairs = 12 x 6 x 24 = 1728. Carpenter-hours in the new case = 18 x 8 x 36 = 5184. Chairs = 460 x 5184/1728 = 1380.",
     "source": "CrossQ CET 2026 Slot 4, Q23",
-    "image": "/questions/cet-qa-26-s4/p15.jpg"
+    "subtopic": "Man-hours"
   },
   {
     "id": "CQA26S4-24",
@@ -512,20 +512,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A contractor undertook to do a certain piece of work in 9 days. He employed a certain number of men, but 6 of them were absent from the very first day, and the rest could finish the work in 15 days. The number of men originally employed were?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "15",
+      "18",
+      "20",
+      "24"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (15). 1. 9x = 15(x − 6) ⇒ x = 15.",
+    "solution": "Answer: Option B (15). Let M men be employed. The rest (M - 6) finish the whole work in 15 days, so 15(M - 6) = 9M, giving 6M = 90 and M = 15.",
     "source": "CrossQ CET 2026 Slot 4, Q24",
-    "image": "/questions/cet-qa-26-s4/p16.jpg"
+    "subtopic": "Absent workers"
   },
   {
     "id": "CQA26S4-25",
@@ -534,20 +534,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A cistern has a leak which would empty it in 8 hours. A tap is turned on which admits 6 litres a minute into the cistern and it is now emptied in 12 hours. What is the capacity of the cistern?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8000 litres",
+      "8240 litres",
+      "8640 litres",
+      "9000 litres",
+      "9600 litres"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (8640 litres). 1. Tap = 1/8 − 1/12 = 1/24 per hour = 360 L ⇒ 8640 L.",
+    "solution": "Answer: Option C (8640 litres). Tap = 360 litres per hour. Leak rate = C/8 per hour. Net emptying rate = C/12. So C/8 - 360 = C/12, giving C(1/24) = 360 and C = 8640 litres.",
     "source": "CrossQ CET 2026 Slot 4, Q25",
-    "image": "/questions/cet-qa-26-s4/p16.jpg"
+    "subtopic": "Leak and tap"
   },
   {
     "id": "CQA26S4-26",
@@ -556,20 +556,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A tank is filled in 5 hours by three pipes A, B, and C. The pipe C is twice as fast as B, and B is twice as fast as A. How much time will pipe A alone take to fill the tank?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20 hours",
+      "25 hours",
+      "30 hours",
+      "35 hours",
+      "40 hours"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (35 hours). 1. a + 2a + 4a = 7a = 1/5 ⇒ a = 1/35.",
+    "solution": "Answer: Option D (35 hours). Let A's rate be x, so B = 2x and C = 4x. Combined rate = 7x. Tank volume = 5 x 7x = 35x. A alone takes 35x/x = 35 hours.",
     "source": "CrossQ CET 2026 Slot 4, Q26",
-    "image": "/questions/cet-qa-26-s4/p17.jpg"
+    "subtopic": "Rates in ratio"
   },
   {
     "id": "CQA26S4-27",
@@ -578,20 +578,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B and C can do a piece of work in 20, 30 and 60 days respectively. In how many days can A do the work if he is assisted by B and C on every third day?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10 days",
+      "12 days",
+      "15 days",
+      "16 days",
+      "18 days"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (15 days). 1. 3-day cycle = 9/60 + 2/60 + 1/60 = 1/5 ⇒ 5 cycles = 15 days.",
+    "solution": "Answer: Option C (15 days). In each 3-day cycle, A works alone for 2 days (2/20 = 1/10) and all three work on day 3 (1/20 + 1/30 + 1/60 = 1/10). Total per cycle = 1/5. So 5 cycles, which is 15 days.",
     "source": "CrossQ CET 2026 Slot 4, Q27",
-    "image": "/questions/cet-qa-26-s4/p17.jpg"
+    "subtopic": "Work with alternate days"
   },
   {
     "id": "CQA26S4-28",
@@ -600,20 +600,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If 6 men and 8 boys can do a piece of work in 10 days while 26 men and 48 boys can do the same in 2 days, the time taken by 15 men and 20 boys in doing the same type of work will be?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (4 days). 1. m = 1/100, b = 1/200 ⇒ 15m + 20b = 0.25 ⇒ 4 days.",
+    "solution": "Answer: Option A (4). Let a man = 2b (from 10(6m + 8b) = 2(26m + 48b) gives m = 2b). Work = 10(12b + 8b) = 200b. Daily rate of 15 men and 20 boys = 30b + 20b = 50b. Days = 200b/50b = 4.",
     "source": "CrossQ CET 2026 Slot 4, Q28",
-    "image": "/questions/cet-qa-26-s4/p18.jpg"
+    "subtopic": "Men and boys equivalence"
   },
   {
     "id": "CQA26S4-29",
@@ -622,20 +622,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A train 108 m long moving at a speed of 50 km/hr crosses a train 112 m long coming from the opposite direction in 6 seconds. The speed of the second train is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "48 km/hr",
+      "54 km/hr",
+      "66 km/hr",
+      "82 km/hr",
+      "90 km/hr"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (82 km/hr). 1. 220/6 m/s = 132 km/h ⇒ 132 − 50 = 82.",
+    "solution": "Answer: Option D (82 km/hr). Relative speed = (108 + 112)/6 = 36.67 m/s = 132 km/h. Second train = 132 - 50 = 82 km/h.",
     "source": "CrossQ CET 2026 Slot 4, Q29",
-    "image": "/questions/cet-qa-26-s4/p18.jpg"
+    "subtopic": "Opposite direction crossing"
   },
   {
     "id": "CQA26S4-30",
@@ -644,20 +644,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A train overtakes two persons who are walking in the same direction in which the train is going, at the rate of 2 km/hr and 4 km/hr, and passes them completely in 9 and 10 seconds respectively. The length of the train is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "45 m",
+      "50 m",
+      "54 m",
+      "72 m",
+      "60 m"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (50 m). 1. (v − 2) × 9 = (v − 4) × 10 ⇒ v = 22 ⇒ L = 20 × 5/18 × 9 = 50 m.",
+    "solution": "Answer: Option B (50 m). Let train speed be v km/h. L = (v - 2) x 9 x 5/18 = (v - 4) x 10 x 5/18. Solving gives v = 22 km/h and L = 2.5 x 20 = 50 m.",
     "source": "CrossQ CET 2026 Slot 4, Q30",
-    "image": "/questions/cet-qa-26-s4/p19.jpg"
+    "subtopic": "Overtaking persons"
   },
   {
     "id": "CQA26S4-31",
@@ -666,20 +666,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A merchant has 1000 kg of sugar, part of which he sells at 8% profit and the rest at 18% profit. He gains 14% on the whole. The quantity sold at 18% profit is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "400 kg",
+      "500 kg",
+      "600 kg",
+      "640 kg",
+      "700 kg"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (600 kg). 1. Alligation 4 : 6 ⇒ 18% part = 600 kg.",
+    "solution": "Answer: Option C (600 kg). Let x kg be sold at 18%. 0.18x + 0.08(1000 - x) = 140, so 0.10x = 60 and x = 600 kg.",
     "source": "CrossQ CET 2026 Slot 4, Q31",
-    "image": "/questions/cet-qa-26-s4/p19.jpg"
+    "subtopic": "Mixed profit"
   },
   {
     "id": "CQA26S4-32",
@@ -688,20 +688,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Mixtures and alligations",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A vessel is filled with liquid, 3 parts of which are water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture may be half water and half syrup?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/3",
+      "1/4",
+      "2/7",
+      "1/7",
+      "1/5"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (1/5). 1. 5/8(1 − x) = 1/2 ⇒ x = 1/5. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option E (1/5). The vessel has 8 parts with 5 parts syrup. Drawing off x parts and adding water gives syrup = 5 - 5x/8 = 4, so x = 8/5. The fraction drawn off = (8/5)/8 = 1/5.",
     "source": "CrossQ CET 2026 Slot 4, Q32",
-    "image": "/questions/cet-qa-26-s4/p20.jpg"
+    "subtopic": "Replacement in mixture"
   },
   {
     "id": "CQA26S4-33",
@@ -710,20 +710,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Simple interest",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A sum of money at simple interest doubles itself in 8 years. What is the rate of interest per annum?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10.50%",
+      "12%",
+      "12.50%",
+      "15%",
+      "20%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (12.5%). 1. Doubling in 8 years ⇒ R = 100/8 = 12.5%.",
+    "solution": "Answer: Option C (12.50%). Simple interest equal to the principal in 8 years gives rate = 100/8 = 12.5% per annum.",
     "source": "CrossQ CET 2026 Slot 4, Q33",
-    "image": "/questions/cet-qa-26-s4/p20.jpg"
+    "subtopic": "Doubling time"
   },
   {
     "id": "CQA26S4-34",
@@ -732,20 +732,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Compound interest",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What will be the compound interest on Rs. 1000 at 10% per annum for 1 year, when the interest is compounded half-yearly?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 100",
+      "Rs. 110",
+      "Rs. 105",
+      "Rs. 102.50",
+      "Rs. 112.50"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs. 102.50). 1. 1000 × 1.05² − 1000 = 102.50.",
+    "solution": "Answer: Option D (Rs. 102.50). Half-yearly rate = 5%. Amount = 1000 x 1.05^2 = 1102.50. CI = Rs. 102.50.",
     "source": "CrossQ CET 2026 Slot 4, Q34",
-    "image": "/questions/cet-qa-26-s4/p21.jpg"
+    "subtopic": "Half-yearly compounding"
   },
   {
     "id": "CQA26S4-35",
@@ -754,20 +754,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The diagonals of a rhombus are 24 cm and 10 cm. The perimeter of the rhombus is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "52 cm",
+      "56 cm",
+      "68 cm",
+      "72 cm",
+      "60 cm"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (52 cm). 1. Side = √(12² + 5²) = 13 ⇒ 52 cm.",
+    "solution": "Answer: Option A (52 cm). Half diagonals are 12 and 5. Side = sqrt(12^2 + 5^2) = 13 cm. Perimeter = 4 x 13 = 52 cm.",
     "source": "CrossQ CET 2026 Slot 4, Q35",
-    "image": "/questions/cet-qa-26-s4/p21.jpg"
+    "subtopic": "Rhombus"
   },
   {
     "id": "CQA26S4-36",
@@ -776,20 +776,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three solid cubes of sides 3 cm, 4 cm, and 5 cm are melted to form a new solid cube. The side of the new cube is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 cm",
+      "8 cm",
+      "9 cm",
+      "12 cm",
+      "7 cm"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (6 cm). 1. 27 + 64 + 125 = 216 = 6³.",
+    "solution": "Answer: Option A (6 cm). Volume = 27 + 64 + 125 = 216 = 6^3, so the side is 6 cm.",
     "source": "CrossQ CET 2026 Slot 4, Q36",
-    "image": "/questions/cet-qa-26-s4/p22.jpg"
+    "subtopic": "Melting cubes"
   },
   {
     "id": "CQA26S4-37",
@@ -798,20 +798,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Races",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a 500 m race, the ratio of the speeds of two contestants A and B is 3 : 4. A has a start of 140 m. Then, A wins by?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10 m",
+      "20 m",
+      "30 m",
+      "40 m",
+      "60 m"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (20 m). 1. A runs 360 m; B runs 480 m in that time ⇒ 20 m short.",
+    "solution": "Answer: Option B (20 m). A must cover 360 m and B must cover 500 m. Let B's speed be 4v, so A's speed is 3v. A finishes in 120/v. In that time B covers 480 m, so A wins by 20 m.",
     "source": "CrossQ CET 2026 Slot 4, Q37",
-    "image": "/questions/cet-qa-26-s4/p22.jpg"
+    "subtopic": "Head start in race"
   },
   {
     "id": "CQA26S4-38",
@@ -820,20 +820,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Races",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three runners A, B and C run a race, with runner A finishing 12 metres ahead of runner B and 18 metres ahead of runner C, while runner B finishes 8 metres ahead of runner C. Each runner travels the entire distance at a constant speed. What was the length of the race?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "36 m",
+      "24 m",
+      "60 m",
+      "72 m",
+      "48 m"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (48 m). 1. (L − 18)/(L − 12) = (L − 8)/L ⇒ L = 48 m.",
+    "solution": "Answer: Option E (48 m). Let the race length be L. Then L/(L - 12) x L/(L - 8) = L/(L - 18). This gives L(L - 18) = (L - 12)(L - 8), so 2L = 96 and L = 48 m.",
     "source": "CrossQ CET 2026 Slot 4, Q38",
-    "image": "/questions/cet-qa-26-s4/p23.jpg"
+    "subtopic": "Race with three runners"
   },
   {
     "id": "CQA26S4-39",
@@ -842,20 +842,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Probability & P&C",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a single throw of two dice, find the probability of getting a sum of 7 or 11.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/6",
+      "1/9",
+      "7/36",
+      "5/36",
+      "2/9"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (2/9). 1. 7 in 6 ways + 11 in 2 ways = 8/36 = 2/9.",
+    "solution": "Answer: Option E (2/9). Sum 7 has 6 outcomes and sum 11 has 2 outcomes. Total = 8/36 = 2/9.",
     "source": "CrossQ CET 2026 Slot 4, Q39",
-    "image": "/questions/cet-qa-26-s4/p23.jpg"
+    "subtopic": "Two dice"
   },
   {
     "id": "CQA26S4-40",
@@ -864,20 +864,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Permutations and combinations",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many 3-digit numbers can be formed from the digits 2, 3, 5, 6, 7 and 9, which are divisible by 5 and none of the digits is repeated?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (20). 1. Ends in 5; other places 5 × 4 = 20.",
+    "solution": "Answer: Option D (20). The number must end in 5. The first two digits are chosen from {2, 3, 6, 7, 9} without repetition: 5 x 4 = 20.",
     "source": "CrossQ CET 2026 Slot 4, Q40",
-    "image": "/questions/cet-qa-26-s4/p24.jpg"
+    "subtopic": "Divisibility with restrictions"
   },
   {
     "id": "CQA26S4-41",
@@ -886,20 +886,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The bar graph shows quarterly sales performance by product (in thousands). What is the average sales of Product B across all four quarters?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "50",
+      "55",
+      "60",
+      "65",
+      "52.5"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (55). 1. Chart: A 45, 60, 55, 80; B 30, 50, 65, 75; C 55, 40, 70, 60 (Q1–Q4). 2. B: 220/4 = 55.",
+    "solution": "Answer: Option B (55). Product B sales: Q1 = 30, Q2 = 50, Q3 = 65, Q4 = 75. Sum = 220, so the average = 55.",
     "source": "CrossQ CET 2026 Slot 4, Q41",
-    "image": "/questions/cet-qa-26-s4/p25.jpg"
+    "image": "/questions/cet-qa-26-s4/p24.jpg",
+    "subtopic": "Bar graph: average"
   },
   {
     "id": "CQA26S4-42",
@@ -908,20 +909,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The bar graph shows quarterly sales performance by product. Which quarter witnessed the highest total sales for all three products combined?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q3 and Q4 have equal sales"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Q4). 1. Chart: A 45, 60, 55, 80; B 30, 50, 65, 75; C 55, 40, 70, 60 (Q1–Q4). 2. Totals 130, 150, 190, 215 ⇒ Q4.",
+    "solution": "Answer: Option D (Q4). Quarter totals: Q1 = 130, Q2 = 150, Q3 = 190, Q4 = 215. The highest is Q4.",
     "source": "CrossQ CET 2026 Slot 4, Q42",
-    "image": "/questions/cet-qa-26-s4/p25.jpg"
+    "image": "/questions/cet-qa-26-s4/p24.jpg",
+    "subtopic": "Bar graph: totals"
   },
   {
     "id": "CQA26S4-43",
@@ -930,20 +932,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The bar graph shows quarterly sales performance by product. What is the percentage increase in sales of Product A from Q1 to Q4?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "75%",
+      "80%",
+      "77.78%",
+      "43.75%",
+      "56.25%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (77.78%). 1. Chart: A 45, 60, 55, 80; B 30, 50, 65, 75; C 55, 40, 70, 60 (Q1–Q4). 2. 35/45 = 77.78%. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (77.78%). Product A: Q1 = 45, Q4 = 80. Increase = 35, and 35/45 = 77.78%.",
     "source": "CrossQ CET 2026 Slot 4, Q43",
-    "image": "/questions/cet-qa-26-s4/p26.jpg"
+    "image": "/questions/cet-qa-26-s4/p24.jpg",
+    "subtopic": "Bar graph: percentage change"
   },
   {
     "id": "CQA26S4-44",
@@ -952,20 +955,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The bar graph shows quarterly sales performance by product. What is the ratio of the total sales of Product C to the total sales of Product A?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4 : 11",
+      "15 : 16",
+      "16 : 15",
+      "7 : 11",
+      "8 : 15"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (15 : 16). 1. Chart: A 45, 60, 55, 80; B 30, 50, 65, 75; C 55, 40, 70, 60 (Q1–Q4). 2. 225 : 240 = 15 : 16.",
+    "solution": "Answer: Option B (15 : 16). Product C total = 55 + 40 + 70 + 60 = 225. Product A total = 45 + 60 + 55 + 80 = 240. Ratio = 225 : 240 = 15 : 16.",
     "source": "CrossQ CET 2026 Slot 4, Q44",
-    "image": "/questions/cet-qa-26-s4/p26.jpg"
+    "image": "/questions/cet-qa-26-s4/p24.jpg",
+    "subtopic": "Bar graph: ratio of totals"
   },
   {
     "id": "CQA26S4-45",
@@ -974,20 +978,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The bar graph shows quarterly sales performance by product. In which quarter did Product B have the lowest share of the total sales?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q1 and Q2"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Q1). 1. Chart: A 45, 60, 55, 80; B 30, 50, 65, 75; C 55, 40, 70, 60 (Q1–Q4). 2. B's share: Q1 23% (lowest).",
+    "solution": "Answer: Option A (Q1). Product B share: Q1 = 30/130 = 23%, Q2 = 50/150 = 33%, Q3 = 65/190 = 34%, Q4 = 75/215 = 35%. The lowest is Q1.",
     "source": "CrossQ CET 2026 Slot 4, Q45",
-    "image": "/questions/cet-qa-26-s4/p27.jpg"
+    "image": "/questions/cet-qa-26-s4/p24.jpg",
+    "subtopic": "Bar graph: share"
   },
   {
     "id": "CQA26S4-46",
@@ -996,20 +1001,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The pie chart shows the budget allocation of a startup company for the financial year 2024. If the total budget of the company is Rs. 20 Crores, what is the difference between the amount spent on Salaries and Infrastructure?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 3 Crores",
+      "Rs. 4 Crores",
+      "Rs. 5 Crores",
+      "Rs. 2.5 Crores",
+      "Rs. 3.5 Crores"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Rs. 4 Crores). 1. Budget (₹20 crore): Salaries 35%, Marketing 25%, R&D 15%, Infrastructure 15%, Misc 10%. 2. 20% of 20 = 4 crore.",
+    "solution": "Answer: Option B (Rs. 4 Crores). Salaries = 35% of 20 = Rs. 7 crores. Infrastructure = 15% of 20 = Rs. 3 crores. Difference = Rs. 4 crores.",
     "source": "CrossQ CET 2026 Slot 4, Q46",
-    "image": "/questions/cet-qa-26-s4/p28.jpg"
+    "image": "/questions/cet-qa-26-s4/p27.jpg",
+    "subtopic": "Pie chart: budget values"
   },
   {
     "id": "CQA26S4-47",
@@ -1018,20 +1024,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The pie chart shows the budget allocation of a startup company for the financial year 2024. The expenditure on R&D is what percent less than the expenditure on Marketing?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10%",
+      "40%",
+      "60%",
+      "25%",
+      "33.33%"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (40%). 1. Budget (₹20 crore): Salaries 35%, Marketing 25%, R&D 15%, Infrastructure 15%, Misc 10%. 2. (25 − 15)/25 = 40%.",
+    "solution": "Answer: Option B (40%). R&D = 15%, Marketing = 25%. Reduction = 10/25 = 40%.",
     "source": "CrossQ CET 2026 Slot 4, Q47",
-    "image": "/questions/cet-qa-26-s4/p28.jpg"
+    "image": "/questions/cet-qa-26-s4/p27.jpg",
+    "subtopic": "Pie chart: percent less"
   },
   {
     "id": "CQA26S4-48",
@@ -1040,20 +1047,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The pie chart shows the budget allocation of a startup company for the financial year 2024. What is the central angle corresponding to the sector for Salaries?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "108 degrees",
+      "120 degrees",
+      "135 degrees",
+      "126 degrees",
+      "144 degrees"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (126 degrees). 1. Budget (₹20 crore): Salaries 35%, Marketing 25%, R&D 15%, Infrastructure 15%, Misc 10%. 2. 35% of 360° = 126°.",
+    "solution": "Answer: Option D (126 degrees). Salaries = 35% of 360 degrees = 126 degrees.",
     "source": "CrossQ CET 2026 Slot 4, Q48",
-    "image": "/questions/cet-qa-26-s4/p29.jpg"
+    "image": "/questions/cet-qa-26-s4/p27.jpg",
+    "subtopic": "Pie chart: angle from percentage"
   },
   {
     "id": "CQA26S4-49",
@@ -1062,20 +1070,21 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The pie chart shows the budget allocation of a startup company for the financial year 2024. If the company decides to cut the Miscellaneous budget by half and add that amount to R&D, what will be the new percentage share of R&D?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "18%",
+      "25%",
+      "20%",
+      "22.5%",
+      "17.5%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (20%). 1. Budget (₹20 crore): Salaries 35%, Marketing 25%, R&D 15%, Infrastructure 15%, Misc 10%. 2. 15% + 5% = 20%.",
+    "solution": "Answer: Option C (20%). Miscellaneous is 10%. Half of it (5%) moves to R&D, so R&D becomes 15 + 5 = 20%.",
     "source": "CrossQ CET 2026 Slot 4, Q49",
-    "image": "/questions/cet-qa-26-s4/p29.jpg"
+    "image": "/questions/cet-qa-26-s4/p27.jpg",
+    "subtopic": "Pie chart: reallocation"
   },
   {
     "id": "CQA26S4-50",
@@ -1084,19 +1093,20 @@
     "year": 2026,
     "slot": 4,
     "set": "DI and Quant · CET PYQ 2026 · Slot 4",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions: The pie chart shows the budget allocation of a startup company for the financial year 2024. What is the ratio of expenditure on Marketing and Miscellaneous together to the expenditure on Salaries?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3 : 5",
+      "1 : 1",
+      "5 : 7",
+      "4 : 5",
+      "7 : 5"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (1 : 1). 1. Budget (₹20 crore): Salaries 35%, Marketing 25%, R&D 15%, Infrastructure 15%, Misc 10%. 2. 35 : 35 = 1 : 1. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (1 : 1). Marketing + Miscellaneous = 25% + 10% = 35%. Salaries = 35%. Ratio = 1 : 1.",
     "source": "CrossQ CET 2026 Slot 4, Q50",
-    "image": "/questions/cet-qa-26-s4/p30.jpg"
+    "image": "/questions/cet-qa-26-s4/p27.jpg",
+    "subtopic": "Pie chart: ratio of sectors"
   }
 ]
