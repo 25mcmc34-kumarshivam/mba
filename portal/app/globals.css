@@ -1,8 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #f5f7fb;
   --foreground: #171717;
+  /* Accent for the chosen exam. CET = indigo (default), CMAT = emerald (set by Nav). */
+  --accent: #4f46e5;
+  --accent-strong: #4338ca;
+  --accent-text: #4338ca;
+  --accent-soft: #eef2ff;
+}
+
+html[data-exam="CMAT"] {
+  --accent: #059669;
+  --accent-strong: #047857;
+  --accent-text: #047857;
+  --accent-soft: #ecfdf5;
 }
 
 @theme inline {
@@ -12,12 +24,7 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+
 
 body {
   background: var(--background);

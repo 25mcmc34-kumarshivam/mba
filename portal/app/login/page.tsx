@@ -56,7 +56,7 @@ function LoginForm() {
       {error && <p className="text-sm text-red-600">{error}</p>}
       <button
         disabled={busy}
-        className="w-full rounded bg-indigo-600 py-2 font-medium text-white disabled:opacity-60"
+        className="w-full rounded bg-[var(--accent)] py-2 font-medium text-white disabled:opacity-60"
       >
         {busy ? "Signing in..." : "Sign in"}
       </button>

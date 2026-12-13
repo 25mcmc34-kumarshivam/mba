@@ -43,7 +43,7 @@ export default function AdminPage() {
             <div className="mt-3 flex flex-wrap gap-2">
               <input className="rounded border border-slate-300 px-3 py-2" type="text" placeholder="New password (6+ characters)"
                 value={drafts[u.id] ?? ""} onChange={(e) => setDrafts((d) => ({ ...d, [u.id]: e.target.value }))} />
-              <button onClick={() => reset(u.id)} className="rounded bg-indigo-600 px-4 py-2 text-white">Reset password</button>
+              <button onClick={() => reset(u.id)} className="rounded bg-[var(--accent)] px-4 py-2 text-white">Reset password</button>
             </div>
             {notice?.id === u.id && (
               <p className={`mt-2 text-sm ${notice.ok ? "text-emerald-700" : "text-red-600"}`}>{notice.text}</p>

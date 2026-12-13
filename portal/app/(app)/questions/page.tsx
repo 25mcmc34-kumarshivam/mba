@@ -129,7 +129,7 @@ export default function QuestionBankPage() {
             <div key={s.set} className="space-y-2">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h3 className="font-medium">{s.set} <span className="text-slate-400">({s.total} questions)</span></h3>
-                <a className="text-sm text-indigo-700 hover:underline"
+                <a className="text-sm text-[var(--accent-text)] hover:underline"
                   href={`/api/pdf?sets=${encodeURIComponent(s.set)}&limit=1000`}>
                   Download this set as PDF
                 </a>
@@ -202,7 +202,7 @@ export default function QuestionBankPage() {
           {list?.map((q) => (
             <div key={q.id} className="rounded-xl bg-white p-4 text-sm text-slate-900 shadow-sm">
               <div className="mb-1 flex flex-wrap gap-2 text-xs text-slate-500">
-                <span className="rounded bg-indigo-50 px-2 py-0.5 text-indigo-700">{q.subject}</span>
+                <span className="rounded bg-[var(--accent-soft)] px-2 py-0.5 text-[var(--accent-text)]">{q.subject}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5">{q.origin}{q.year ? ` ${q.year}` : ""}{q.slot ? ` · Slot ${q.slot}` : ""}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5">{q.topic}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5 capitalize">{q.difficulty}</span>

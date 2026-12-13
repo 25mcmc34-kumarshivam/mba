@@ -149,7 +149,7 @@ function TakeTestPageInner() {
               if (confirm("Submit this test now? You can still review it afterwards.")) submit();
             }}
             disabled={submitting}
-            className="rounded bg-indigo-600 px-4 py-2 font-medium text-white disabled:opacity-60"
+            className="rounded bg-[var(--accent)] px-4 py-2 font-medium text-white disabled:opacity-60"
           >
             {submitting ? "Submitting..." : "Submit test"}
           </button>

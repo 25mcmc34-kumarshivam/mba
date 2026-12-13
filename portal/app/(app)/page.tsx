@@ -45,7 +45,7 @@ export default function DashboardPage() {
       <div className="mx-auto max-w-xl space-y-6 pt-10 text-center">
         <h1 className="text-2xl font-semibold">Which exam are you preparing for?</h1>
         <div className="grid grid-cols-2 gap-4">
-          <button onClick={() => chooseExam("CET")} className="rounded-xl bg-indigo-600 p-8 text-xl font-semibold text-white shadow hover:bg-indigo-700">
+          <button onClick={() => chooseExam("CET")} className="rounded-xl bg-[var(--accent)] p-8 text-xl font-semibold text-white shadow hover:bg-[var(--accent-strong)]">
             MBA CET
             <span className="mt-1 block text-sm font-normal opacity-90">Maharashtra CET</span>
           </button>
@@ -73,7 +73,7 @@ export default function DashboardPage() {
             <button
               key={e}
               onClick={() => chooseExam(e)}
-              className={`px-4 py-2 ${exam === e ? (e === "CMAT" ? "bg-emerald-600 text-white" : "bg-indigo-600 text-white") : "bg-white text-slate-700 hover:bg-slate-50"}`}
+              className={`px-4 py-2 ${exam === e ? (e === "CMAT" ? "bg-emerald-600 text-white" : "bg-[var(--accent)] text-white") : "bg-white text-slate-700 hover:bg-slate-50"}`}
             >
               {e === "CET" ? "MBA CET" : "CMAT"}
             </button>
@@ -82,7 +82,7 @@ export default function DashboardPage() {
       </div>
       <div className="flex flex-wrap items-center justify-between gap-4">
         <h1 className="text-2xl font-semibold">Dashboard <span className="ml-2 rounded bg-slate-100 px-2 py-0.5 text-sm font-medium text-slate-600">{exam}</span></h1>
-        <Link href="/practice" className={`rounded-lg px-4 py-2 font-semibold text-white shadow-sm ${exam === "CMAT" ? "bg-emerald-600 hover:bg-emerald-700" : "bg-indigo-600 hover:bg-indigo-700"}`}>
+        <Link href="/practice" className={`rounded-lg px-4 py-2 font-semibold text-white shadow-sm ${exam === "CMAT" ? "bg-emerald-600 hover:bg-emerald-700" : "bg-[var(--accent)] hover:bg-[var(--accent-strong)]"}`}>
           Start a new test
         </Link>
       </div>
@@ -110,7 +110,7 @@ export default function DashboardPage() {
           <ul className="divide-y divide-slate-100">
             {recent.map((a) => (
               <li key={a.id} className="flex items-center justify-between py-2">
-                <Link href={`/attempts/${a.id}`} className="text-indigo-700 hover:underline">
+                <Link href={`/attempts/${a.id}`} className="text-[var(--accent-text)] hover:underline">
                   {a.title}
                 </Link>
                 <span className="text-sm text-slate-600">
@@ -127,9 +127,9 @@ export default function DashboardPage() {
 
 function Card({ label, value, accent = "indigo" }: { label: string; value: string; accent?: "indigo" | "emerald" }) {
   return (
-    <div className={`rounded-xl border-t-4 bg-white p-5 shadow-sm ${accent === "emerald" ? "border-emerald-500" : "border-indigo-500"}`}>
+    <div className={`rounded-xl border-t-4 bg-white p-5 shadow-sm ${accent === "emerald" ? "border-emerald-500" : "border-[var(--accent)]"}`}>
       <p className="text-sm text-slate-500">{label}</p>
-      <p className={`mt-1 text-3xl font-bold ${accent === "emerald" ? "text-emerald-700" : "text-indigo-700"}`}>{value}</p>
+      <p className={`mt-1 text-3xl font-bold ${accent === "emerald" ? "text-emerald-700" : "text-[var(--accent-text)]"}`}>{value}</p>
     </div>
   );
 }

@@ -118,7 +118,7 @@ export default function ProgressPage() {
                   <td className="px-4 py-2 text-right font-semibold">{a.percent}%</td>
                   <td className="px-4 py-2 text-right">{Math.floor(a.timeTakenSec / 60)}m {a.timeTakenSec % 60}s</td>
                   <td className="px-4 py-2">
-                    <Link href={`/attempts/${a.id}`} className="text-indigo-700 hover:underline">Open</Link>
+                    <Link href={`/attempts/${a.id}`} className="text-[var(--accent-text)] hover:underline">Open</Link>
                   </td>
                 </tr>
               ))}

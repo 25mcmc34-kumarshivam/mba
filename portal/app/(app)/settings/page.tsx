@@ -39,7 +39,7 @@ export default function SettingsPage() {
         <input className="w-full rounded border border-slate-300 px-3 py-2" type="password" placeholder="Confirm new password"
           autoComplete="new-password" value={confirm} onChange={(e) => setConfirm(e.target.value)} required />
         {message && <p className={`text-sm ${message.ok ? "text-emerald-700" : "text-red-600"}`}>{message.text}</p>}
-        <button disabled={busy} className="rounded bg-indigo-600 px-4 py-2 font-medium text-white disabled:opacity-60">
+        <button disabled={busy} className="rounded bg-[var(--accent)] px-4 py-2 font-medium text-white disabled:opacity-60">
           {busy ? "Saving..." : "Change password"}
         </button>
       </form>

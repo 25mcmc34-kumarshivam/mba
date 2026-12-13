@@ -21,7 +21,11 @@ export default function Nav() {
 
   useEffect(() => {
     // Re-read the chosen exam whenever it changes anywhere on the site.
-    const sync = () => setExam(localStorage.getItem("exam"));
+    const sync = () => {
+      const e = localStorage.getItem("exam");
+      setExam(e);
+      document.documentElement.dataset.exam = e === "CMAT" ? "CMAT" : "CET";
+    };
     sync();
     window.addEventListener("exam-change", sync);
     return () => window.removeEventListener("exam-change", sync);
@@ -48,11 +52,11 @@ export default function Nav() {
 
   // Each exam has its own colour: CET indigo, CMAT emerald.
   const cmat = exam === "CMAT";
-  const accentActive = cmat ? "bg-emerald-600" : "bg-indigo-600";
-  const accentText = cmat ? "text-emerald-700" : "text-indigo-700";
+  const accentActive = cmat ? "bg-emerald-600" : "bg-[var(--accent)]";
+  const accentText = cmat ? "text-emerald-700" : "text-[var(--accent-text)]";
 
   return (
-    <header className={`border-b-4 bg-white ${cmat ? "border-emerald-500" : "border-indigo-500"}`}>
+    <header className={`border-b-4 bg-white ${cmat ? "border-emerald-500" : "border-[var(--accent)]"}`}>
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-4 py-3">
         <Link href="/" className={`font-semibold ${accentText}`}>MBA Prep</Link>
         <nav className="flex flex-wrap gap-3 text-sm">
@@ -72,7 +76,7 @@ export default function Nav() {
         </nav>
         <div className="ml-auto flex gap-4 text-sm">
           <Link href="/" className={`rounded px-2 py-0.5 font-semibold text-white ${exam ? accentActive : "bg-slate-500"}`}>{exam ?? "Choose exam"}</Link>
-          <Link href="/settings" className="text-slate-600 hover:text-indigo-700">Password</Link>
+          <Link href="/settings" className="text-slate-600 hover:text-[var(--accent-text)]">Password</Link>
           <button onClick={logout} className="text-slate-500 hover:text-red-600">Sign out</button>
         </div>
       </div>
