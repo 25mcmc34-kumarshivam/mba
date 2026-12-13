@@ -6,15 +6,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Counting",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many 3-digit positive integers, with digits a, b and c exist such that a < b and c < b? Assume that a is in hundred's place, b is in ten's place, c is in unit's place and that a is a non-zero digit.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "256",
+      "240",
+      "648",
+      "302",
+      "364"
     ],
     "answer": 1,
     "solution": "Answer: Option B (240). 1. For middle digit b: a can be 1…b−1 (b − 1 ways), c can be 0…b−1 (b ways). 2. Total = Σ b(b − 1) for b = 2…9 = 2 + 6 + 12 + 20 + 30 + 42 + 56 + 72 = 240.",
@@ -28,18 +28,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A card is drawn from a well shuffled pack of cards. What is the probability that it is a red card or a face card?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "37 / 52",
+      "9 / 13",
+      "31 / 52",
+      "8 / 27",
+      "8 / 13"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (8/13). 1. Red = 26, face = 12, red face cards = 6. 2. P = (26 + 12 − 6)/52 = 32/52 = 8/13.",
+    "solution": "Answer: Option E (8 / 13). 1. Red = 26, face = 12, red face cards = 6. 2. P = (26 + 12 − 6)/52 = 32/52 = 8/13.",
     "source": "CrossQ CET 2024 Slot 4, Q2",
     "image": "/questions/cet-lr-24-s4/p04.jpg"
   },
@@ -50,15 +50,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What will be the last two digits of the number 7^45?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35",
+      "45",
+      "07",
+      "49",
+      "21"
     ],
     "answer": 2,
     "solution": "Answer: Option C (07). 1. 7⁴ = 2401 ends in 01 ⇒ 7⁴⁴ ends in 01. 2. 7⁴⁵ = 7⁴⁴ × 7 ⇒ last two digits 07.",
@@ -72,15 +72,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A company offers five types of successive discounts: Offer I: 5% and 30%; Offer II: 10% and 25%; Offer III: 40% and 5%; Offer IV: 20% and 15%; Offer V: 10% and 10%. Determine which offer is the best for a customer.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Offer IV",
+      "Offer I",
+      "Offer III",
+      "Offer V",
+      "Offer II"
     ],
     "answer": 2,
     "solution": "Answer: Option C (Offer III). 1. Net discount = 1 − (1 − d₁)(1 − d₂). 2. I: 33.5%, II: 32.5%, III: 1 − 0.6 × 0.95 = 43%, IV: 32%, V: 19%. 3. Best = Offer III.",
@@ -94,15 +94,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Time and distance",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two ants A and B start from a point P on a circle at the same time, with A moving clockwise and B moving anti-clockwise. They meet for the first time at 10:00 am when A has covered 60% of the track. If A returns to P at 10:12 am, then B returns to P at?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10:23 AM",
+      "10:49 AM",
+      "10:27 AM",
+      "10:39 AM",
+      "10:45 AM"
     ],
     "answer": 2,
     "solution": "Answer: Option C (10:27 AM). 1. A covers the remaining 40% in 12 min ⇒ A's lap = 30 min, so they started 18 min before 10:00. 2. B covered 40% in 18 min ⇒ B's lap = 45 min. 3. B still needs 60% = 27 min ⇒ 10:27 AM.",
@@ -116,18 +116,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two unbiased dice D1 and D2 are rolled and the number appearing on the uppermost face is noted as S1 and S2 respectively. What is the probability that (S1 + S2) > 10?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 / 18",
+      "7 / 36",
+      "5 / 36",
+      "1 / 8",
+      "1 / 12"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (1/12). 1. Sum > 10 means 11 or 12: (5,6), (6,5), (6,6) = 3 outcomes. 2. P = 3/36 = 1/12.",
+    "solution": "Answer: Option E (1 / 12). 1. Sum > 10 means 11 or 12: (5,6), (6,5), (6,6) = 3 outcomes. 2. P = 3/36 = 1/12.",
     "source": "CrossQ CET 2024 Slot 4, Q6",
     "image": "/questions/cet-lr-24-s4/p06.jpg"
   },
@@ -138,18 +138,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Ratio and mixture",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two tanks of similar volume are full of a mixture of oil and water. In the first, the ratio of oil and water is 5:8 and in the second, it is 7:19. If both these tanks are poured in a larger tank, what would be the resultant ratio of oil and water?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17 : 35",
+      "17 : 53",
+      "151 : 304",
+      "17 : 52",
+      "1 : 3"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (17 : 35). 1. Equal volumes: take the LCM 26. Tank 1 = 10 oil : 16 water; tank 2 = 7 oil : 19 water. 2. Oil = 17, water = 35 ⇒ 17 : 35. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (17 : 35). 1. Equal volumes: take the LCM 26. Tank 1 = 10 oil : 16 water; tank 2 = 7 oil : 19 water. 2. Oil = 17, water = 35 ⇒ 17 : 35.",
     "source": "CrossQ CET 2024 Slot 4, Q7",
     "image": "/questions/cet-lr-24-s4/p07.jpg"
   },
@@ -160,15 +160,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A small store has five units of a new phone model in stock: two white, two black, and one red. Three customers arrive at the shop to buy a unit each. Each one has a pre-determined choice of the colour and will not buy a unit of any other colour. All three customers are equally likely to have chosen any of the three colours. What is the probability that the store will be able to satisfy all three customers?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4/5",
+      "7/9",
+      "1/3",
+      "8/9",
+      "2/3"
     ],
     "answer": 4,
     "solution": "Answer: Option E (2/3). 1. 3 customers × 3 colours = 27 equally likely choices. 2. Fails when red is wanted by ≥ 2 (3 × 2 + 1 = 7 cases) or all three want white (1) or black (1) ⇒ 9 failures. 3. P = 18/27 = 2/3.",
@@ -182,18 +182,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "At any point of time, let x be the smaller of the two angles made by the hour hand with the minute hand on an analogue clock (in degrees). During the time interval from 2:30 p.m. to 3:00 p.m., determine what is the minimum possible value of x in the given case?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "360",
+      "90",
+      "45",
+      "180",
+      "75"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (90°). 1. Angle = |60 − 5.5m| for 2:m. At 2:30 it is 105°, it rises to 180° (≈2:43:38) and falls to 90° at 3:00. 2. Minimum on the interval = 90°.",
+    "solution": "Answer: Option B (90). 1. Angle = |60 − 5.5m| for 2:m. At 2:30 it is 105°, it rises to 180° (≈2:43:38) and falls to 90° at 3:00. 2. Minimum on the interval = 90°.",
     "source": "CrossQ CET 2024 Slot 4, Q9",
     "image": "/questions/cet-lr-24-s4/p08.jpg"
   },
@@ -204,15 +204,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If India celebrated its Republic Day on a Thursday in the year 1989, then on which day of the week would the Indians be celebrating their Independence Day in the year 1993?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Friday",
+      "Tuesday",
+      "Monday",
+      "Sunday",
+      "Thursday"
     ],
     "answer": 3,
     "solution": "Answer: Option D (Sunday). 1. 26 Jan 1989 Thursday → 15 Aug 1989 is 201 days later; 201 = 7×28 + 5 ⇒ Tuesday. 2. Each normal year adds 1 day, the leap year 1992 adds 2: 1990 Wed, 1991 Thu, 1992 Sat, 1993 Sun.",
@@ -226,15 +226,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Coding-decoding",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Here are some words translated from an artificial language: gorblflur means fan belt; pixngorbl means ceiling fan; arthtusl means tile roof. Which word could mean 'ceiling tile' in the given language?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "gorblgorbl",
+      "pixnarth",
+      "arthflur",
+      "gorbltusl",
+      "flurgorbl"
     ],
     "answer": 1,
     "solution": "Answer: Option B (pixnarth). 1. gorbi-flur = fan-belt, pixn-gorbl = ceiling-fan ⇒ pixn = ceiling, gorb = fan. arth-tusl = tile-roof ⇒ arth = tile. 2. Ceiling tile = pixn + arth = pixnarth.",
@@ -248,18 +248,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "G's father's mother-in-law's great-grandchild's mother is Y. How is Y related to G?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Sister",
+      "Niece",
+      "Grandmother",
+      "Daughter",
+      "Aunt"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Sister – as per key). 1. G's father's mother-in-law = G's maternal grandmother. 2. Her great-grandchild's mother is one of her granddaughters – taken as G's sister (the great-grandchild is G's nephew/niece).",
+    "solution": "Answer: Option A (Sister). 1. G's father's mother-in-law = G's maternal grandmother. 2. Her great-grandchild's mother is one of her granddaughters – taken as G's sister (the great-grandchild is G's nephew/niece).",
     "source": "CrossQ CET 2024 Slot 4, Q12",
     "image": "/questions/cet-lr-24-s4/p11.jpg"
   },
@@ -270,18 +270,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In the country of Four there are four cities A, B, C and D. B is to the East of A, C is to the South of B, D is to the West of C and A is to the North of D. The Government plans to connect these four cities by road so that it is possible to go from a city to any of the other three cities, with minimum total road length. The distances between A to B, B to C, C to D and D to A are all equal to 10 km. What should be the total length of the road in kilometres?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28.30",
+      "30.30",
+      "29.50",
+      "25.50",
+      "26.30"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (28.30 km – as per key). 1. The four cities form a 10 km square. Joining them with the two diagonals uses 2 × 10√2 ≈ 28.28 ≈ 28.30 km. 2. Note: the true minimum (a Steiner network with two junctions) is 10(1 + √3) ≈ 27.3 km, which is not among the options; the key takes the diagonal layout.",
+    "solution": "Answer: Option A (28.30). 1. The four cities form a 10 km square. Joining them with the two diagonals uses 2 × 10√2 ≈ 28.28 ≈ 28.30 km. 2. Note: the true minimum (a Steiner network with two junctions) is 10(1 + √3) ≈ 27.3 km, which is not among the options; the key takes the diagonal layout.",
     "source": "CrossQ CET 2024 Slot 4, Q13",
     "image": "/questions/cet-lr-24-s4/p12.jpg"
   },
@@ -292,18 +292,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If: A + B = A is the son of B; A * B = A is the wife of B; A # B = A is the father of B; A @ B = A is the brother of B. Then P @ L + M # N * Q shall mean that:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "L is the sister of N",
+      "N is the sister of L",
+      "Q is the wife of N",
+      "N is the brother of L",
+      "Q is the brother of N"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (N is the sister of L). 1. P @ L: P is L's brother. L + M: L is M's son. M # N: M is N's father. N * Q: N is Q's wife (so N is female). 2. L and N are both M's children and N is female ⇒ N is L's sister. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (N is the sister of L). 1. P @ L: P is L's brother. L + M: L is M's son. M # N: M is N's father. N * Q: N is Q's wife (so N is female). 2. L and N are both M's children and N is female ⇒ N is L's sister.",
     "source": "CrossQ CET 2024 Slot 4, Q14",
     "image": "/questions/cet-lr-24-s4/p13.jpg"
   },
@@ -314,15 +314,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Cube",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The six faces of a wooden cube of side 6 cm are labelled A, B, C, D, E and F. Faces A, B and C are each adjacent to the other two and are painted red. The other three faces are not painted. The cube is then neatly cut into 216 little cubes of equal size. How many of the little cubes have no sides painted at all?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "125",
+      "96",
+      "108",
+      "222",
+      "16"
     ],
     "answer": 0,
     "solution": "Answer: Option A (125). 1. The 3 painted faces meet at one corner. Cut into 6 × 6 × 6. 2. Unpainted cubes = (6 − 1)³ = 125.",
@@ -336,18 +336,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The salaries of Ajay, Abhay and Ashay were in the ratio 6:5:7 in 2018, and in the ratio 3:4:3 in 2023. If Ajay's salary increased by 25% during 2018 - 2023, then the percentage increase in Ashay's salary during this period is closest to:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7 %",
+      "6 %",
+      "5 %",
+      "9 %",
+      "4 %"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (7%). 1. 2018: Ajay 6k, Ashay 7k. 2023: Ajay = 6k × 1.25 = 7.5k = 3 parts ⇒ 1 part = 2.5k ⇒ Ashay = 7.5k. 2. Increase = 0.5k/7k ≈ 7.1% ≈ 7%.",
+    "solution": "Answer: Option A (7 %). 1. 2018: Ajay 6k, Ashay 7k. 2023: Ajay = 6k × 1.25 = 7.5k = 3 parts ⇒ 1 part = 2.5k ⇒ Ashay = 7.5k. 2. Increase = 0.5k/7k ≈ 7.1% ≈ 7%.",
     "source": "CrossQ CET 2024 Slot 4, Q16",
     "image": "/questions/cet-lr-24-s4/p14.jpg"
   },
@@ -358,15 +358,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Counting",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine the total whole numbers that lie between 100 and 800 which contain the digit 2.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "240",
+      "232",
+      "224",
+      "230",
+      "214"
     ],
     "answer": 4,
     "solution": "Answer: Option E (214). 1. Numbers 100–799: 700 numbers. 2. Without any 2: hundreds digit from {1,3,4,5,6,7} (6) × 9 × 9 = 486. 3. With a 2 = 700 − 486 = 214.",
@@ -380,18 +380,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find how many times in the given series, a number is preceded by an even number but not followed by 0 or a multiple of 3.\n\n7 5 9 4 6 1 8 0 3 9 6 7 3 8 9 2 0 1 3 9 3 0 4 3 9 1 2",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7",
+      "5",
+      "4",
+      "3",
+      "6"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (4 – as per key). 1. Check each digit: preceded by an even digit and followed by a digit that is not 0, 3, 6 or 9. 2. Qualifying: 9 (6_4), 6 (4_1), 1 (6_8), 9 (8_2) = 4. 3. Note: 0 (2_1) also qualifies if 0 is counted as a number, giving 5; the key does not count it.",
+    "solution": "Answer: Option C (4). 1. Check each digit: preceded by an even digit and followed by a digit that is not 0, 3, 6 or 9. 2. Qualifying: 9 (6_4), 6 (4_1), 1 (6_8), 9 (8_2) = 4. 3. Note: 0 (2_1) also qualifies if 0 is counted as a number, giving 5; the key does not count it.",
     "source": "CrossQ CET 2024 Slot 4, Q18",
     "image": "/questions/cet-lr-24-s4/p15.jpg"
   },
@@ -402,18 +402,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Sets and counting",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "70% of the students in a school play football, 75% play cricket, 80% play basketball and 85% play carrom. The minimum percentage of students who play all four games is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20",
+      "10",
+      "66.66",
+      "15",
+      "33.33"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (10%). 1. Minimum overlap of all four = sum − 3 × 100. 2. 70 + 75 + 80 + 85 − 300 = 10%.",
+    "solution": "Answer: Option B (10). 1. Minimum overlap of all four = sum − 3 × 100. 2. 70 + 75 + 80 + 85 − 300 = 10%.",
     "source": "CrossQ CET 2024 Slot 4, Q19",
     "image": "/questions/cet-lr-24-s4/p16.jpg"
   },
@@ -424,15 +424,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Counting",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In how many ways 11 identical toys be placed in 3 distinct boxes such that no box is empty?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "33",
+      "44",
+      "42",
+      "72",
+      "45"
     ],
     "answer": 4,
     "solution": "Answer: Option E (45). 1. Identical items, distinct boxes, none empty: C(n − 1, k − 1). 2. C(10, 2) = 45.",
@@ -448,13 +448,13 @@
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
     "topic": "Coding-decoding",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Given below is a detailing of a particular code language: Number 9 8 7 6 5 4 3 2 1 0 corresponds to Letter Q U I C K L Y R O D. How shall 3060589404 be written in that language?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "YDCDKUQLDL",
+      "YDCDKULQDL",
+      "YDCKDQLUDL",
+      "YDCDKUDLQL",
+      "YDCDKQULDL"
     ],
     "answer": 0,
     "solution": "Answer: Option A (YDCDKUQLDL). 1. Code: 9Q 8U 7I 6C 5K 4L 3Y 2R 1O 0D. 2. 3 0 6 0 5 8 9 4 0 4 ⇒ Y D C D K U Q L D L.",
@@ -468,18 +468,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Time and distance",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Leaving home at the same time, Amal reaches office at 10:15 am if he travels at 8 km/hr, and at 9:40 am if he travels at 15 km/hr. Leaving home at 9:10 am, at what speed, in km/hr, must he travel so as to reach office exactly at 10 am?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "14",
+      "13",
+      "15",
+      "11"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (12 km/h). 1. d/8 − d/15 = 35 min = 7/12 h ⇒ d × 7/120 = 7/12 ⇒ d = 10 km. 2. He needs 10 km in 50 min ⇒ 10 ÷ 5/6 = 12 km/h. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (12). 1. d/8 − d/15 = 35 min = 7/12 h ⇒ d × 7/120 = 7/12 ⇒ d = 10 km. 2. He needs 10 km in 50 min ⇒ 10 ÷ 5/6 = 12 km/h.",
     "source": "CrossQ CET 2024 Slot 4, Q22",
     "image": "/questions/cet-lr-24-s4/p17.jpg"
   },
@@ -490,15 +490,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Cube",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the outer border of width 1 cm of a cube with side 5 cm is painted green on each side and the remaining space enclosed by this 1 cm path is painted black. This cube then gets cut into 125 smaller cubes of each side 1 cm. If the smaller cube so obtained is separated, then how many such smaller cubes shall have one face coloured green and the adjacent face coloured black?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2",
+      "16",
+      "0",
+      "8",
+      "1"
     ],
     "answer": 2,
     "solution": "Answer: Option C (0). 1. Each face: outer 1 cm border green, centre 3 × 3 black. 2. A small cube with a green face is on the border of that face; its other faces lie on adjacent big faces at their borders too (green) – no small cube has a black face next to a green face. 3. Answer 0.",
@@ -512,15 +512,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Alphabet series",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the alphabet that should come in place of $$ from the following: B F L P R $$ H D",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "A",
+      "J",
+      "Z",
+      "N",
+      "M"
     ],
     "answer": 3,
     "solution": "Answer: Option D (N). 1. Positions: B 2, F 6, L 12, P 16, R 18, ?, H 8. 2. Differences +4, +6, +4, +2, then −4, −6: 18 − 4 = 14 = N, and 14 − 6 = 8 = H ✓.",
@@ -534,15 +534,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Complete the series given below: 149, 162536, 496481, 100121144, ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "169196200",
+      "16819225",
+      "144289324",
+      "169169225",
+      "169196225"
     ],
     "answer": 4,
     "solution": "Answer: Option E (169196225). 1. Each term joins three consecutive squares: 1,4,9 | 16,25,36 | 49,64,81 | 100,121,144. 2. Next: 169, 196, 225.",
@@ -556,15 +556,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Average",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Five scores in a classroom are broken into five respective different ranges: 51-60, 61-70, 71-80, 81-90 and 91-100. The number of students in each range is 51-60: 3, 61-70: 8, 71-80: 7, 81-90: 4, 91-100: 3. Furthermore, the number of students who scored 76 or more is at least one more than those who scored below 75. What is the minimum possible average overall of this class?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "75",
+      "74.2",
+      "69.2",
+      "70.6",
+      "72.6"
     ],
     "answer": 3,
     "solution": "Answer: Option D (70.6). 1. Lowest marks in each band: 3×51 + 8×61 + 7×71 + 4×81 + 3×91 = 1735. 2. Students ≥ 76 must exceed those < 75 by 1: 7 (81+) + k ≥ 11 + j + 1 where k of the 71–80 group score ≥ 76 and j score 71–74. 3. Cheapest: j = 1 at 71, k = 6 at 76 ⇒ extra 6 × 5 = 30. Total 1765 ⇒ average = 1765/25 = 70.6.",
@@ -578,18 +578,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Manda walks to the market and comes back in an auto. It takes her 90 minutes to make the round trip. If she takes an auto both ways it takes her 30 minutes. On a Sunday, she decides to walk both ways. How long would it take her?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "120 Minutes",
+      "150 Minutes",
+      "100 Minutes",
+      "140 Minutes",
+      "130 Minutes"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (150 minutes). 1. Auto both ways 30 ⇒ auto one way 15. 2. Walk + auto = 90 ⇒ walk one way 75 ⇒ walk both ways 150 min.",
+    "solution": "Answer: Option B (150 Minutes). 1. Auto both ways 30 ⇒ auto one way 15. 2. Walk + auto = 90 ⇒ walk one way 75 ⇒ walk both ways 150 min.",
     "source": "CrossQ CET 2024 Slot 4, Q27",
     "image": "/questions/cet-lr-24-s4/p21.jpg"
   },
@@ -600,15 +600,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Ratio",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In an examination, Rama's score was one-twelfth of the sum of the scores of Mohan and Anjali. After a review, the score of each of them increased by 6. The revised scores of Anjali, Mohan and Rama were in the ratio 11:10:3. Then Anjali's score exceeded Rama's score by:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32",
+      "29",
+      "26",
+      "27",
+      "31"
     ],
     "answer": 0,
     "solution": "Answer: Option A (32). 1. After +6: A + 6 = 11k, M + 6 = 10k, R + 6 = 3k. 2. R = (M + A)/12 ⇒ 3k − 6 = (21k − 12)/12 ⇒ 15k = 60 ⇒ k = 4. 3. A − R = 11k − 3k = 8k = 32.",
@@ -622,18 +622,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Average",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The average age of a couple was 24 years. After their 1st and 2nd children (twins) were born, the average age of the family became 13.5 years. The average age of the family just after 3rd child was born was 13.2 years. The average age of the family after 4th child was born was 16 years. The current average age of the family is 19 years. Determine what is the current age of the twin children?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10 years",
+      "12 years",
+      "14 years",
+      "13 years",
+      "15 years"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (12 years). 1. Couple total 48. Twins born after t₁: 48 + 2t₁ = 4 × 13.5 = 54 ⇒ t₁ = 3. 2. 3rd child: 54 + 4t₂ = 66 ⇒ t₂ = 3. 4th child: 66 + 5t₃ = 96 ⇒ t₃ = 6. Now: 96 + 6t₄ = 114 ⇒ t₄ = 3. 3. Twins' age = 3 + 6 + 3 = 12 years. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (12 years). 1. Couple total 48. Twins born after t₁: 48 + 2t₁ = 4 × 13.5 = 54 ⇒ t₁ = 3. 2. 3rd child: 54 + 4t₂ = 66 ⇒ t₂ = 3. 4th child: 66 + 5t₃ = 96 ⇒ t₃ = 6. Now: 96 + 6t₄ = 114 ⇒ t₄ = 3. 3. Twins' age = 3 + 6 + 3 = 12 years.",
     "source": "CrossQ CET 2024 Slot 4, Q29",
     "image": "/questions/cet-lr-24-s4/p22.jpg"
   },
@@ -644,15 +644,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "'Ranjan' is the father of 'Amit' but 'Amit' is not his son. 'Manjula' is the daughter of 'Amit'. 'Sangeeta' is the spouse of 'Ranjan'. 'Gurpal' is the brother of 'Amit'. 'Harry' is the son of 'Gurpal'. 'Mini' is the spouse of 'Gurpal'. 'Gurtej' is the father of 'Mini'. Who is the grandchild of 'Sangeeta'?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Mini",
+      "Gurpal",
+      "Harry",
+      "Amit",
+      "Ranjan"
     ],
     "answer": 2,
     "solution": "Answer: Option C (Harry). 1. Sangeeta is Ranjan's wife; Gurpal is Ranjan's son. 2. Harry is Gurpal's son ⇒ Sangeeta's grandchild.",
@@ -666,15 +666,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Dice",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two normal dice are thrown on a game board, the face of the two dice show the numbers 3 and 2 respectively. What shall be the total of faces that lie exactly opposite to the face of the dice?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "9",
+      "6",
+      "7",
+      "10"
     ],
     "answer": 1,
     "solution": "Answer: Option B (9). 1. Opposite faces of a die add to 7. 2. (7 − 3) + (7 − 2) = 4 + 5 = 9.",
@@ -688,15 +688,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Ranking",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There is a lot of interest in the first five ranks for Class XI students. One student guessed the rank order as Ankita, Bhagyashree, Chanchal, Devroopa and Esha. None of the guessed positions are correct, and none of the students in that ranking correctly followed her immediate predecessor. Another student guessed Devroopa, Ankita, Esha, Chanchal and Bhagyashree. He had two positions correct, and two students in his ranking correctly followed their immediate predecessors. Which of the following is true about the correct rank order?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Esha got the fourth position",
+      "Devroopa got the first position",
+      "Bhagyashree got the fourth position",
+      "Chanchal got the second position",
+      "Ankita got the third position"
     ],
     "answer": 4,
     "solution": "Answer: Option E (Ankita got the third position). 1. Checking all orders against both guesses leaves only: Esha, Devroopa, Ankita, Chanchal, Bhagyashree. 2. Ankita is 3rd.",
@@ -710,18 +710,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Simple interest",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Dutta is planning to invest on annual simple interest plans, a sum of Rs. 15 lakhs for the higher education of his two daughters, Deepali and Neena. Neena is 15 years and Deepali is 12 years old. Datta wishes that when Neena and Deepali turn 21 years old, they get Rs. 21 lakhs each. What should be the rate of interest at which Datta should invest the sum for Neena and Deepali respectively?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10 % and 28 %",
+      "20 % and 28 %",
+      "7 % and 25 %",
+      "18 % and 28 %",
+      "20 % and 30 %"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (20% and 30%). 1. Split Rs 15 lakh equally: 7.5 lakh each, each must grow to 21 lakh ⇒ interest 13.5 lakh. 2. Neena (6 years): r = 13.5/(7.5 × 6) = 30%; Deepali (9 years): r = 13.5/(7.5 × 9) = 20%. 3. The key lists the pair as '20% and 30%'.",
+    "solution": "Answer: Option E (20 % and 30 %). 1. Split Rs 15 lakh equally: 7.5 lakh each, each must grow to 21 lakh ⇒ interest 13.5 lakh. 2. Neena (6 years): r = 13.5/(7.5 × 6) = 30%; Deepali (9 years): r = 13.5/(7.5 × 9) = 20%. 3. The key lists the pair as '20% and 30%'.",
     "source": "CrossQ CET 2024 Slot 4, Q33",
     "image": "/questions/cet-lr-24-s4/p24.jpg"
   },
@@ -732,18 +732,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Partnership",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Rizz and Suzz invested INR 36,000 and INR 54,000 respectively to start a business together. At the end of every year, Rizz got a fixed amount as annual salary from out of the year's profit, for managing the business. After Rizz was paid his salary, the remaining profit was distributed to both of them in the ratio of their investments. If at the end of the first year, the total amounts received by Rizz and Suzz was to be in the ratio of 3:2, then determine as to what percent of profit Rizz received as salary.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25 %",
+      "66.66 %",
+      "33.33 %",
+      "50 %",
+      "20.33 %"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (33.33%). 1. Investment ratio 36 : 54 = 2 : 3. Profit P, salary s. 2. Rizz = s + 0.4(P − s), Suzz = 0.6(P − s). Ratio 3 : 2 ⇒ 2s + 0.8(P − s) = 1.8(P − s) ⇒ 3s = P. 3. Salary = P/3 = 33.33%.",
+    "solution": "Answer: Option C (33.33 %). 1. Investment ratio 36 : 54 = 2 : 3. Profit P, salary s. 2. Rizz = s + 0.4(P − s), Suzz = 0.6(P − s). Ratio 3 : 2 ⇒ 2s + 0.8(P − s) = 1.8(P − s) ⇒ 3s = P. 3. Salary = P/3 = 33.33%.",
     "source": "CrossQ CET 2024 Slot 4, Q34",
     "image": "/questions/cet-lr-24-s4/p24.jpg"
   },
@@ -754,15 +754,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Seating arrangement",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 35-37): At a factory having its own premises, parking spaces are reserved for the top executives: CEO, president, vice president, secretary and treasurer, with the spaces lined up in that order. The cars are yellow, green, purple, red and blue, and the executives are Alice, Cheryl, David, Bert and Enid. The car in the first space is red. A blue car is parked between the red car and the green car. The car in the last space is purple. The secretary drives a yellow car. Alice's car is parked next to David's. Enid drives a green car. Bert's car is parked between Cheryl's and Enid's. David's car is parked in the last space.\n\nWho amongst the following is the CEO?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Cheryl",
+      "Enid",
+      "Alice",
+      "Bert",
+      "David"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Cheryl). 1. Positions 1 red, 5 purple (David). Blue lies between red and green ⇒ 2 blue, 3 green (Enid). Yellow = 4 = secretary. 2. Bert is between Cheryl and Enid ⇒ Cheryl 1, Bert 2. Alice is next to David ⇒ Alice 4. So: CEO Cheryl (red), President Bert (blue), VP Enid (green), Secretary Alice (yellow), Treasurer David (purple). 3. CEO = Cheryl.",
@@ -776,18 +776,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Seating arrangement",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 35-37): The same parking arrangement applies as in Q35.\n\nWho amongst the following is the Secretary?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Alice",
+      "Bert",
+      "Enid",
+      "David",
+      "Cheryl"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Alice). 1. Positions 1 red, 5 purple (David). Blue lies between red and green ⇒ 2 blue, 3 green (Enid). Yellow = 4 = secretary. 2. Bert is between Cheryl and Enid ⇒ Cheryl 1, Bert 2. Alice is next to David ⇒ Alice 4. So: CEO Cheryl (red), President Bert (blue), VP Enid (green), Secretary Alice (yellow), Treasurer David (purple). 3. Secretary = Alice. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (Alice). 1. Positions 1 red, 5 purple (David). Blue lies between red and green ⇒ 2 blue, 3 green (Enid). Yellow = 4 = secretary. 2. Bert is between Cheryl and Enid ⇒ Cheryl 1, Bert 2. Alice is next to David ⇒ Alice 4. So: CEO Cheryl (red), President Bert (blue), VP Enid (green), Secretary Alice (yellow), Treasurer David (purple). 3. Secretary = Alice.",
     "source": "CrossQ CET 2024 Slot 4, Q36",
     "image": "/questions/cet-lr-24-s4/p26.jpg"
   },
@@ -798,15 +798,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Seating arrangement",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 35-37): The same parking arrangement applies as in Q35.\n\nWhat colour is the Vice President's car?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Red",
+      "Blue",
+      "Yellow",
+      "Green",
+      "Purple"
     ],
     "answer": 3,
     "solution": "Answer: Option D (Green). 1. Positions 1 red, 5 purple (David). Blue lies between red and green ⇒ 2 blue, 3 green (Enid). Yellow = 4 = secretary. 2. Bert is between Cheryl and Enid ⇒ Cheryl 1, Bert 2. Alice is next to David ⇒ Alice 4. So: CEO Cheryl (red), President Bert (blue), VP Enid (green), Secretary Alice (yellow), Treasurer David (purple). 3. Vice President (space 3) drives green.",
@@ -820,20 +820,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Analytical reasoning",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 38-39): Churna is a peaceful village surrounded by thickly forested high hills that isolate it from the rest of the world. Agriculture is the main occupation of the Churna villagers. The forests provide seasonal fruits, tubers, medicinal herbs and other forest produce in abundance. For all material needs not produced locally, the Churna villagers depend on Tendua, a faraway town. Once a month, the Churna women trek with the surplus produce to Tendua, where they convey the virtues of their produce through a beautiful song and dance routine. Reputed for their hard-bargaining skills, they always manage to extract a premium barter from the traders, more than fulfilling all their other material needs.\n\nDamu, an ambitious trader of Tendua, wants to have exclusive access to all the surplus produce from Churna.\n\nWhich of the following offers to the Churna village will help Damu achieve her objective most successfully?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Damu should offer to provide colourful sarees that the women of Churna fancy.",
+      "Damu should offer to set up a barter shop in Churna, which will barter all the material requirements of the village.",
+      "Damu should offer to educate the Churna villagers about cash transactions.",
+      "Damu should offer novel products, unseen by the Churna villagers.",
+      "Damu should offer to transport the villagers' monthly material purchases from Tendua to Churna for free."
     ],
     "answer": 1,
-    "solution": "Answer: Option B (set up a barter shop in Churna). 1. The women trek to Tendua to barter for all their needs. 2. A shop in Churna that barters for all their needs removes the reason to go to Tendua, so all surplus goes to Damu.",
+    "solution": "Answer: Option B (Damu should offer to set up a barter shop in Churna, which will barter all the material requirements of the village.). 1. The women trek to Tendua to barter for all their needs. 2. A shop in Churna that barters for all their needs removes the reason to go to Tendua, so all surplus goes to Damu.",
     "source": "CrossQ CET 2024 Slot 4, Q38",
-    "image": "/questions/cet-lr-24-s4/p27.jpg"
+    "image": "/questions/cet-lr-24-s4/p26.jpg"
   },
   {
     "id": "CLR24S4-39",
@@ -842,20 +842,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Analytical reasoning",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 38-39): The Churna scenario is the same as in Q38.\n\nA few months after granting exclusive access to Damu, the village council of Churna meets to discuss the progress. After much debate, the Village Council decides to terminate the contract with Damu. The Council feels that if the contract continues, then:\n1. Over time, Churna's produce will lose its association with Churna.\n2. Churna's people will be ignorant of new developments in the market.\n3. Churna's dance and song will lose their identity.\n4. Churna's people will lose social interaction with the outer world.\n5. Churna's people will lose their hard bargaining skills.\n\nWhich of the above concerns, when arranged in descending order of significance, will correctly support the decision to terminate the contractual relationship with Damu?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1, 2, 5, 3, 4",
+      "1, 2, 5, 4, 3",
+      "1, 2, 3, 4, 5",
+      "2, 1, 5, 3, 4",
+      "5, 1, 2, 4, 3"
     ],
     "answer": 0,
     "solution": "Answer: Option A (1, 2, 5, 3, 4). 1. Most serious: Churna's produce losing its identity (1), then ignorance of market developments (2), then loss of bargaining skills (5). 2. Loss of song/dance identity (3) and social interaction (4) matter least to the trade decision.",
     "source": "CrossQ CET 2024 Slot 4, Q39",
-    "image": "/questions/cet-lr-24-s4/p28.jpg"
+    "image": "/questions/cet-lr-24-s4/p26.jpg"
   },
   {
     "id": "CLR24S4-40",
@@ -864,20 +864,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 40-42): A company awards incentives to its employees for successful project performances. It rates successful project performance in categories A*, A, B and C. Employees in solo projects rated A*, A, B and C are awarded incentives Rs 6 lakh, Rs 5 lakh, Rs 3 lakh and Rs 1 lakh respectively. When a project has multiple team members, the team lead and the other members receive a percentage of the solo incentive, as per the table in the figure (100% for one member; 90% lead and 70% for the other member for two; 80% lead and 50% each for three; 70% lead and 40% each for four; for more than four, every member gets (200/n)%, where n is the number of team members). A project always has a single team lead.\n\nSix employees, Altaf, Bose, Chakrabarthi, Dipa, Ernie and Fatima, receive a total of Rs 45 lakh by participating in a total of eight different projects that do not involve any other person. Not all six employees are involved in all eight projects. The following are additionally known about these eight projects: 1. One project involves all six employees. Four projects involve three each, and the rest, two each. 2. Exactly three projects are rated C, for which a total of Rs 4.8 lakh is paid. 3. Only one project is rated A*.\n\nWhat is known correctly about the team composition for the projects rated A*?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "It comprises of a two-member team.",
+      "It comprises of either a two-member team or a three-member team.",
+      "It comprises of a three-member team.",
+      "It comprises of either a three-member team or a six-member team.",
+      "It comprises of a six-member team."
     ],
     "answer": 2,
-    "solution": "Answer: Option C (three-member team). 1. Pay as % of the solo amount: 2-member team = 90% + 70% = 160%, 3-member = 80% + 2×50% = 180%, 6-member = 6 × 200/6 = 200%. 2. Projects: one 6-member, four 3-member, three 2-member. 3. Three C projects (solo C = 1 lakh) paid 4.8 lakh = 3 × 1.6 ⇒ all three C projects are the 2-member teams. 4. Left: 45 − 4.8 = 40.2 lakh for the 6-member and four 3-member projects, one of them A* (6). If A* is the 6-member team (12), the 3-member teams need 28.2/1.8 – not a whole sum. So A* is a 3-member team (10.8), and 2×(6-member base) + 1.8×(other three bases) = 29.4 ⇒ 6-member = B (3), others = 5, 5, 3.",
+    "solution": "Answer: Option C (It comprises of a three-member team.). 1. Pay as % of the solo amount: 2-member team = 90% + 70% = 160%, 3-member = 80% + 2×50% = 180%, 6-member = 6 × 200/6 = 200%. 2. Projects: one 6-member, four 3-member, three 2-member. 3. Three C projects (solo C = 1 lakh) paid 4.8 lakh = 3 × 1.6 ⇒ all three C projects are the 2-member teams. 4. Left: 45 − 4.8 = 40.2 lakh for the 6-member and four 3-member projects, one of them A* (6). If A* is the 6-member team (12), the 3-member teams need 28.2/1.8 – not a whole sum. So A* is a 3-member team (10.8), and 2×(6-member base) + 1.8×(other three bases) = 29.4 ⇒ 6-member = B (3), others = 5, 5, 3.",
     "source": "CrossQ CET 2024 Slot 4, Q40",
-    "image": "/questions/cet-lr-24-s4/p30.jpg"
+    "image": "/questions/cet-lr-24-s4/p29.jpg"
   },
   {
     "id": "CLR24S4-41",
@@ -886,20 +886,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 40-42): The incentive scheme and the eight projects are the same as in Q40.\n\nWhat is correctly known about the team compositions for the projects rated C?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "The three teams have two, three and six members respectively.",
+      "All are three-member teams.",
+      "All are two-member teams.",
+      "One is the six-member team, the rest are two-member teams.",
+      "All are either two-member or three-member teams."
     ],
     "answer": 2,
-    "solution": "Answer: Option C (all are two-member teams). 1. Pay as % of the solo amount: 2-member team = 90% + 70% = 160%, 3-member = 80% + 2×50% = 180%, 6-member = 6 × 200/6 = 200%. 2. Projects: one 6-member, four 3-member, three 2-member. 3. Three C projects (solo C = 1 lakh) paid 4.8 lakh = 3 × 1.6 ⇒ all three C projects are the 2-member teams. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (All are two-member teams.). 1. Pay as % of the solo amount: 2-member team = 90% + 70% = 160%, 3-member = 80% + 2×50% = 180%, 6-member = 6 × 200/6 = 200%. 2. Projects: one 6-member, four 3-member, three 2-member. 3. Three C projects (solo C = 1 lakh) paid 4.8 lakh = 3 × 1.6 ⇒ all three C projects are the 2-member teams.",
     "source": "CrossQ CET 2024 Slot 4, Q41",
-    "image": "/questions/cet-lr-24-s4/p30.jpg"
+    "image": "/questions/cet-lr-24-s4/p29.jpg"
   },
   {
     "id": "CLR24S4-42",
@@ -908,20 +908,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 40-42): The incentive scheme and the eight projects are the same as in Q40.\n\nTotal amount of money paid for projects rated A (in lakhs of Rupees) is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16",
+      "19",
+      "17",
+      "18",
+      "15"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (18 lakh). 1. Pay as % of the solo amount: 2-member team = 90% + 70% = 160%, 3-member = 80% + 2×50% = 180%, 6-member = 6 × 200/6 = 200%. 2. Projects: one 6-member, four 3-member, three 2-member. 3. Three C projects (solo C = 1 lakh) paid 4.8 lakh = 3 × 1.6 ⇒ all three C projects are the 2-member teams. 4. Left: 45 − 4.8 = 40.2 lakh for the 6-member and four 3-member projects, one of them A* (6). If A* is the 6-member team (12), the 3-member teams need 28.2/1.8 – not a whole sum. So A* is a 3-member team (10.8), and 2×(6-member base) + 1.8×(other three bases) = 29.4 ⇒ 6-member = B (3), others = 5, 5, 3. 5. A-rated: two 3-member teams × 1.8 × 5 = 18 lakh.",
+    "solution": "Answer: Option D (18). 1. Pay as % of the solo amount: 2-member team = 90% + 70% = 160%, 3-member = 80% + 2×50% = 180%, 6-member = 6 × 200/6 = 200%. 2. Projects: one 6-member, four 3-member, three 2-member. 3. Three C projects (solo C = 1 lakh) paid 4.8 lakh = 3 × 1.6 ⇒ all three C projects are the 2-member teams. 4. Left: 45 − 4.8 = 40.2 lakh for the 6-member and four 3-member projects, one of them A* (6). If A* is the 6-member team (12), the 3-member teams need 28.2/1.8 – not a whole sum. So A* is a 3-member team (10.8), and 2×(6-member base) + 1.8×(other three bases) = 29.4 ⇒ 6-member = B (3), others = 5, 5, 3. 5. A-rated: two 3-member teams × 1.8 × 5 = 18 lakh.",
     "source": "CrossQ CET 2024 Slot 4, Q42",
-    "image": "/questions/cet-lr-24-s4/p31.jpg"
+    "image": "/questions/cet-lr-24-s4/p29.jpg"
   },
   {
     "id": "CLR24S4-43",
@@ -930,20 +930,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Survey data",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 43-45): Read the information given below carefully and answer the questions that follow. A quick survey at the end of a purchase at buyagain.com asks the following three questions to each shopper: 1. Are you shopping at the website for the first time? (YES or NO); 2. Specify your gender: (MALE or FEMALE); 3. How satisfied are you? (HAPPY, NEUTRAL or UNHAPPY). 240 shoppers answer the survey, among whom 65 are first time shoppers. Furthermore: i. The ratio of the numbers of male to female shoppers is 1:2 while the ratio of the numbers of unhappy, happy and neutral shoppers is 3:4:5. ii. The ratio of the numbers of happy first-time male shoppers, happy returning male shoppers, unhappy male shoppers, neutral male shoppers, neutral female shoppers and happy female shoppers is 1:1:4:4:6:6. iii. Among the first-time shoppers, the ratio of the numbers of happy male, neutral male, unhappy female and the remaining female shoppers is 1:1:1:2, while the number of happy first-time female shoppers is equal to the number of unhappy first-time male shoppers.\n\nDetermine the number of happy male shoppers:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "18",
+      "19",
+      "10",
+      "20",
+      "22"
     ],
     "answer": 3,
     "solution": "Answer: Option D (20). 1. Total 240: male 80, female 160; unhappy 60, happy 80, neutral 100. 2. Ratio 1:1:4:4:6:6 with happy = 1 + 1 + 6 = 8 parts = 80 ⇒ 1 part = 10: happy first-time male 10, happy returning male 10, unhappy female 40, neutral male 40, neutral female 60, happy female 60; unhappy male = 60 − 40 = 20. 3. First-time (65): happy male 10, neutral male 10, unhappy female 10, other females 20. Unhappy first-time male = x = happy first-time female: 10 + 10 + x + 10 + 20 = 65 ⇒ x = 15 ⇒ neutral first-time female = 20 − 15 = 5. 4. Happy male = 10 + 10 = 20.",
     "source": "CrossQ CET 2024 Slot 4, Q43",
-    "image": "/questions/cet-lr-24-s4/p32.jpg"
+    "image": "/questions/cet-lr-24-s4/p31.jpg"
   },
   {
     "id": "CLR24S4-44",
@@ -952,20 +952,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Survey data",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 43-45): The survey data is the same as in Q43.\n\nWhich among the following cannot be determined uniquely?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "The number of first-time happy male shoppers.",
+      "All the numerical data can be determined uniquely.",
+      "The number of returning male shoppers.",
+      "The number of first-time neutral male shoppers.",
+      "The number of returning unhappy female shoppers."
     ],
     "answer": 1,
-    "solution": "Answer: Option B (all data can be determined). 1. Total 240: male 80, female 160; unhappy 60, happy 80, neutral 100. 2. Ratio 1:1:4:4:6:6 with happy = 1 + 1 + 6 = 8 parts = 80 ⇒ 1 part = 10: happy first-time male 10, happy returning male 10, unhappy female 40, neutral male 40, neutral female 60, happy female 60; unhappy male = 60 − 40 = 20. 3. First-time (65): happy male 10, neutral male 10, unhappy female 10, other females 20. Unhappy first-time male = x = happy first-time female: 10 + 10 + x + 10 + 20 = 65 ⇒ x = 15 ⇒ neutral first-time female = 20 − 15 = 5. 4. Every cell is fixed by the ratios ⇒ everything is unique.",
+    "solution": "Answer: Option B (All the numerical data can be determined uniquely.). 1. Total 240: male 80, female 160; unhappy 60, happy 80, neutral 100. 2. Ratio 1:1:4:4:6:6 with happy = 1 + 1 + 6 = 8 parts = 80 ⇒ 1 part = 10: happy first-time male 10, happy returning male 10, unhappy female 40, neutral male 40, neutral female 60, happy female 60; unhappy male = 60 − 40 = 20. 3. First-time (65): happy male 10, neutral male 10, unhappy female 10, other females 20. Unhappy first-time male = x = happy first-time female: 10 + 10 + x + 10 + 20 = 65 ⇒ x = 15 ⇒ neutral first-time female = 20 − 15 = 5. 4. Every cell is fixed by the ratios ⇒ everything is unique.",
     "source": "CrossQ CET 2024 Slot 4, Q44",
-    "image": "/questions/cet-lr-24-s4/p32.jpg"
+    "image": "/questions/cet-lr-24-s4/p31.jpg"
   },
   {
     "id": "CLR24S4-45",
@@ -974,20 +974,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Survey data",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 43-45): The survey data is the same as in Q43.\n\nWhich amongst the following is the lowest in number?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Number of neutral first-time male shoppers",
+      "Number of happy returning male shoppers",
+      "Number of unhappy first-time female shoppers",
+      "Number of unhappy first-time male shoppers",
+      "Number of neutral first-time female shoppers"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (neutral first-time female). 1. Total 240: male 80, female 160; unhappy 60, happy 80, neutral 100. 2. Ratio 1:1:4:4:6:6 with happy = 1 + 1 + 6 = 8 parts = 80 ⇒ 1 part = 10: happy first-time male 10, happy returning male 10, unhappy female 40, neutral male 40, neutral female 60, happy female 60; unhappy male = 60 − 40 = 20. 3. First-time (65): happy male 10, neutral male 10, unhappy female 10, other females 20. Unhappy first-time male = x = happy first-time female: 10 + 10 + x + 10 + 20 = 65 ⇒ x = 15 ⇒ neutral first-time female = 20 − 15 = 5. 4. Neutral first-time female = 5, the smallest. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option E (Number of neutral first-time female shoppers). 1. Total 240: male 80, female 160; unhappy 60, happy 80, neutral 100. 2. Ratio 1:1:4:4:6:6 with happy = 1 + 1 + 6 = 8 parts = 80 ⇒ 1 part = 10: happy first-time male 10, happy returning male 10, unhappy female 40, neutral male 40, neutral female 60, happy female 60; unhappy male = 60 − 40 = 20. 3. First-time (65): happy male 10, neutral male 10, unhappy female 10, other females 20. Unhappy first-time male = x = happy first-time female: 10 + 10 + x + 10 + 20 = 65 ⇒ x = 15 ⇒ neutral first-time female = 20 − 15 = 5. 4. Neutral first-time female = 5, the smallest.",
     "source": "CrossQ CET 2024 Slot 4, Q45",
-    "image": "/questions/cet-lr-24-s4/p32.jpg"
+    "image": "/questions/cet-lr-24-s4/p31.jpg"
   },
   {
     "id": "CLR24S4-46",
@@ -996,20 +996,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 46-49): In a certain board examination, students were to appear for examination in five subjects: English, Hindi, Mathematics, Science and Social Science. Some students missed one examination and some others missed two examinations; nobody missed more than two. Marks were awarded as follows: if a student appeared in all five examinations, marks equal their scores; if a student missed one examination, that examination's marks equal the average of the best three of the four scores they appeared for; if a student missed two examinations, each of those marks equals the average of the best two of the three scores they appeared for. The marks of six students (Alva, Bal, Cardy, Deepali, Elgar and Foxxy) are in the table in the figure. Known facts: I. Four of these students appeared in each of the English, Hindi, Science and Social Science examinations. II. The student who missed the Mathematics examination did not miss any other examination. III. One of the students who missed the Hindi examination did not miss any other examination; the other student who missed the Hindi examination also missed the Science examination.\n\nWhich amongst the following students did not appear for Hindi examination?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "ALVA AND BAL",
+      "BAL AND FOXXY",
+      "ALVA AND DEEPALI",
+      "DEEPALI AND BAL",
+      "CARDY AND DEEPALI"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Alva and Deepali). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. Hindi was missed by Alva and Deepali.",
+    "solution": "Answer: Option C (ALVA AND DEEPALI). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. Hindi was missed by Alva and Deepali.",
     "source": "CrossQ CET 2024 Slot 4, Q46",
-    "image": "/questions/cet-lr-24-s4/p34.jpg"
+    "image": "/questions/cet-lr-24-s4/p33.jpg"
   },
   {
     "id": "CLR24S4-47",
@@ -1018,20 +1018,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 46-49): The information and table are the same as in Q46.\n\nWho among the following did not appear for the Maths examination?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "ELGAR",
+      "FOXXY",
+      "DEEPALI",
+      "BAL",
+      "CARDY"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (Cardy). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. Maths was missed only by Cardy.",
+    "solution": "Answer: Option E (CARDY). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. Maths was missed only by Cardy.",
     "source": "CrossQ CET 2024 Slot 4, Q47",
-    "image": "/questions/cet-lr-24-s4/p34.jpg"
+    "image": "/questions/cet-lr-24-s4/p33.jpg"
   },
   {
     "id": "CLR24S4-48",
@@ -1040,20 +1040,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 46-49): The information and table are the same as in Q46.\n\nWhich of the following students might have missed the General Sciences examination?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "CARDY",
+      "FOXXY",
+      "DEEPALI",
+      "EITHER CARDY OR FOXXY",
+      "CANNOT BE DETERMINED"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Deepali – as per key). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. The Hindi + Science student is Alva or Deepali – the key takes Deepali (Bal's G is fixed). Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (DEEPALI). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. The Hindi + Science student is Alva or Deepali – the key takes Deepali (Bal's G is fixed).",
     "source": "CrossQ CET 2024 Slot 4, Q48",
-    "image": "/questions/cet-lr-24-s4/p34.jpg"
+    "image": "/questions/cet-lr-24-s4/p33.jpg"
   },
   {
     "id": "CLR24S4-49",
@@ -1062,20 +1062,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 46-49): The information and table are the same as in Q46.\n\nWhich of the following students did not appear for the English examination?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "FOXXY AND ELGAR",
+      "ALVA AND BAL",
+      "DEEPALI AND CARDY",
+      "BAL AND FOXXY",
+      "CAN NOT BE DETERMINED"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Foxxy and Elgar). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. English was missed by Elgar and Foxxy.",
+    "solution": "Answer: Option A (FOXXY AND ELGAR). 1. Award rules: missing one exam ⇒ average of best 3 of 4; missing two ⇒ average of best 2 of 3. Check which blank marks equal such an average. 2. Possible: Alva – H or G or (H,G); Bal – G or S or (G,S); Cardy – M or S or (M,S); Deepali – H or G or (H,G); Elgar – E only; Foxxy – E or S or (E,S). 3. Fact II: someone missed Maths (alone) ⇒ Cardy missed only Maths. Fact I: exactly 2 students missed each of E, H, G, S. 4. Fact III: one Hindi-misser missed only Hindi, the other missed Hindi + Science ⇒ Alva and Deepali missed Hindi (one also G). Then English: Elgar and Foxxy; Social: Bal and Foxxy; Bal also G. 5. English was missed by Elgar and Foxxy.",
     "source": "CrossQ CET 2024 Slot 4, Q49",
-    "image": "/questions/cet-lr-24-s4/p35.jpg"
+    "image": "/questions/cet-lr-24-s4/p33.jpg"
   },
   {
     "id": "CLR24S4-50",
@@ -1084,20 +1084,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 50-53): There are only four neighbourhoods in a city: Levmisto, Tyhrmisto, Pesmisto and Kitmisto. During the onset of a pandemic, the number of new cases of a disease in each neighbourhood was recorded over five days. On each day, the number of new cases recorded in any neighbourhood was either 0, 1, 2 or 3. Facts: 1. There was at least one new case in every neighbourhood on Day 1. 2. On each of the five days, there were more new cases in Kitmisto than in Pesmisto. 3. The number of new cases in the city in a day kept increasing during the five-day period; the number on Day 3 was exactly one more than on Day 2. 4. The maximum number of new cases in a day in Pesmisto was 2, and this happened only once. 5. Kitmisto is the only place to have 3 new cases on Day 2. 6. The total numbers of new cases in Levmisto, Tyhrmisto, Pesmisto and Kitmisto over the five days were 12, 12, 5 and 14 respectively.\n\nOn how many days did Levmisto and Tyhrmisto have the same number of new cases?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Two",
+      "Five",
+      "One",
+      "Six",
+      "Nil"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (five). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Levmisto and Tyhrmisto are equal on all 5 days.",
+    "solution": "Answer: Option B (Five). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Levmisto and Tyhrmisto are equal on all 5 days.",
     "source": "CrossQ CET 2024 Slot 4, Q50",
-    "image": "/questions/cet-lr-24-s4/p36.jpg"
+    "image": "/questions/cet-lr-24-s4/p35.jpg"
   },
   {
     "id": "CLR24S4-51",
@@ -1106,20 +1106,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q51. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 50-53): The passage is the same as in Q50.\n\nWhat can be concluded most correctly about the total number of new cases in the city on Day 2?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "There have been exactly 8 cases on Day 2",
+      "There have been exactly 6 cases on Day 2",
+      "There have been exactly 7 cases on Day 2",
+      "There have been either 6 or 7 cases on Day 2",
+      "There have been exactly 13 cases on Day 2"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (exactly 8). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Day 2 total = 8.",
+    "solution": "Answer: Option A (There have been exactly 8 cases on Day 2). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Day 2 total = 8.",
     "source": "CrossQ CET 2024 Slot 4, Q51",
-    "image": "/questions/cet-lr-24-s4/p36.jpg"
+    "image": "/questions/cet-lr-24-s4/p35.jpg"
   },
   {
     "id": "CLR24S4-52",
@@ -1128,20 +1128,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q52. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 50-53): The passage is the same as in Q50.\n\nOn which day(s) did Pesmisto have no new case at all?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Only on Day 2",
+      "On Day 1 and Day 2",
+      "Only on Day 1",
+      "On Day 1 and Day 4",
+      "Only on Day 3"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (only on Day 3). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Pesmisto has 0 only on Day 3.",
+    "solution": "Answer: Option E (Only on Day 3). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Pesmisto has 0 only on Day 3.",
     "source": "CrossQ CET 2024 Slot 4, Q52",
-    "image": "/questions/cet-lr-24-s4/p36.jpg"
+    "image": "/questions/cet-lr-24-s4/p35.jpg"
   },
   {
     "id": "CLR24S4-53",
@@ -1150,20 +1150,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q53. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 50-53): The passage is the same as in Q50.\n\nWhich of the following can be correctly concluded about the number of new cases in Levmisto on Day 3?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "There have been exactly 3 cases in Levmisto on Day 3",
+      "There have been exactly 1 case in Levmisto on Day 3",
+      "There have been exactly 7 cases in Levmisto on Day 3",
+      "There have been exactly 4 cases in Levmisto on Day 3",
+      "There have been either 4 or 7 cases in Levmisto on Day 3"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (exactly 3). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Levmisto on Day 3 = 3.",
+    "solution": "Answer: Option A (There have been exactly 3 cases in Levmisto on Day 3). 1. Brute-forcing all the conditions gives a single table (days 1–5): 2. Levmisto 1,2,3,3,3; Tyhrmisto 1,2,3,3,3; Pesmisto 1,1,0,1,2; Kitmisto 2,3,3,3,3. 3. Daily totals 5, 8, 9, 10, 11 (increasing; Day 3 = Day 2 + 1). 4. Levmisto on Day 3 = 3.",
     "source": "CrossQ CET 2024 Slot 4, Q53",
-    "image": "/questions/cet-lr-24-s4/p37.jpg"
+    "image": "/questions/cet-lr-24-s4/p35.jpg"
   },
   {
     "id": "CLR24S4-54",
@@ -1172,20 +1172,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Scheduling",
     "difficulty": "difficult",
-    "question": "Q54. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 54): Arnav has to go to the country of Ten to work on a series of tasks. He must get a permit from the Government of Ten. Once the permit is issued, Arnav can enter the country within ten days of the date of issuance. Once he enters Ten, he can stay for a maximum of ten days. Each task has a priority and takes a certain number of days to complete. Arnav cannot work on more than one task at a time. Tasks: T1 (priority 1, 3 days), T2 (priority 2, 5 days), T3 (priority 5, 3 days), T4 (priority 3, 4 days), T5 (priority 4, 2 days). Arnav's first priority is to complete as many tasks as possible, then to complete the higher priority tasks. His last priority is to go back as soon as possible.\n\nWhich of the following tasks should Arnav complete earliest?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "T1 and T3",
+      "T3, T4 and T5",
+      "T1 and T2",
+      "T1, T2 and T5",
+      "T2, T3 and T5"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (T1, T2 and T5). 1. He has at most 10 days. Most tasks possible = 3 (no 4 tasks fit: smallest four = 2+3+3+4 = 12). 2. 3-task sets within 10 days: {T1,T3,T5} = 8 days (priorities 1,5,4) and {T1,T2,T5} = 10 days (priorities 1,2,4). 3. Higher priority wins over returning early ⇒ T1, T2, T5. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (T1, T2 and T5). 1. He has at most 10 days. Most tasks possible = 3 (no 4 tasks fit: smallest four = 2+3+3+4 = 12). 2. 3-task sets within 10 days: {T1,T3,T5} = 8 days (priorities 1,5,4) and {T1,T2,T5} = 10 days (priorities 1,2,4). 3. Higher priority wins over returning early ⇒ T1, T2, T5.",
     "source": "CrossQ CET 2024 Slot 4, Q54",
-    "image": "/questions/cet-lr-24-s4/p38.jpg"
+    "image": "/questions/cet-lr-24-s4/p37.jpg"
   },
   {
     "id": "CLR24S4-55",
@@ -1194,20 +1194,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q55. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 55-57): The break-up of the students in a University by subject major is given in the pie-chart (History 10%, Economics 12%, Chemistry 14%, Mathematics 16%, Physics 18%, Engineering and Others make up the rest). The bar chart shows the number of students who major in Physics by geographic location: Delhi 18, Mumbai 36, Kolkata 80, Chennai 40, Hyderabad 23, Others 28.\n\n12 percent of all students are from Chennai. What is the largest possible percentage of Economics students (rounded off to the nearest integer) that can be from Chennai?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "68",
+      "12",
+      "70",
+      "73",
+      "77"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (73%). 1. Physics majors = 18 + 36 + 80 + 40 + 23 + 28 = 225 = 18% ⇒ total = 1250 students. 2. Chennai = 12% = 150; Physics from Chennai = 40 ⇒ up to 110 others. Economics = 12% = 150. 3. Max share of Economics from Chennai = 110/150 ≈ 73%.",
+    "solution": "Answer: Option D (73). 1. Physics majors = 18 + 36 + 80 + 40 + 23 + 28 = 225 = 18% ⇒ total = 1250 students. 2. Chennai = 12% = 150; Physics from Chennai = 40 ⇒ up to 110 others. Economics = 12% = 150. 3. Max share of Economics from Chennai = 110/150 ≈ 73%.",
     "source": "CrossQ CET 2024 Slot 4, Q55",
-    "image": "/questions/cet-lr-24-s4/p39.jpg"
+    "image": "/questions/cet-lr-24-s4/p38.jpg"
   },
   {
     "id": "CLR24S4-56",
@@ -1216,20 +1216,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q56. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 55-57): The pie-chart and bar chart are the same as in Q55.\n\nIf the proportion of Physics majors who are from Delhi is the same as the proportion of Engineering majors who are from Delhi, then determine how many Engineering majors are there from Delhi?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "18",
+      "20",
+      "24",
+      "22",
+      "28"
     ],
     "answer": 1,
     "solution": "Answer: Option B (20). 1. Total 1250; Engineering = 100 − (10+12+14+16+18+10 others) = 20% = 250. 2. Delhi share of Physics = 18/225 = 8% ⇒ Engineering from Delhi = 8% × 250 = 20.",
     "source": "CrossQ CET 2024 Slot 4, Q56",
-    "image": "/questions/cet-lr-24-s4/p39.jpg"
+    "image": "/questions/cet-lr-24-s4/p38.jpg"
   },
   {
     "id": "CLR24S4-57",
@@ -1238,20 +1238,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q57. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 55-57): The pie-chart and bar chart are the same as in Q55.\n\nDetermine the number of students who major in Chemistry.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "180",
+      "190",
+      "200",
+      "170",
+      "175"
     ],
     "answer": 4,
     "solution": "Answer: Option E (175). 1. Total students = 225/0.18 = 1250. 2. Chemistry = 14% × 1250 = 175.",
     "source": "CrossQ CET 2024 Slot 4, Q57",
-    "image": "/questions/cet-lr-24-s4/p40.jpg"
+    "image": "/questions/cet-lr-24-s4/p38.jpg"
   },
   {
     "id": "CLR24S4-58",
@@ -1260,20 +1260,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q58. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 58-59): In a square layout of size 5 m x 5 m, 25 equal sized square platforms of different heights are built. The heights (in metres) of the platforms are given in the figure. Individuals (all of same height) are seated on these platforms. Individual A can reach individual B if: i) A and B are in the same row or column; ii) A is at a lower height than B; iii) if there are any individuals between A and B, they must be at a height lower than that of A. Rows are numbered top to bottom and columns left to right.\n\nWhich of the following is true for any individual at a platform of height 1 m in this layout?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "They can be reached by a maximum of two individuals",
+      "They can be reached by all the individuals in their own row and column.",
+      "They can be reached by at least one individual.",
+      "They cannot be reached by anyone.",
+      "They can be reached by at least four individuals."
     ],
     "answer": 3,
-    "solution": "Answer: Option D (cannot be reached by anyone). 1. Grid rows: 6 1 2 4 3 / 9 5 3 2 8 / 7 8 4 6 5 / 3 9 5 1 2 / 1 7 6 3 9. Check each person's four directions: a lower person reaches him only if everyone in between is lower still. 2. To reach someone you must be lower than him; no one is lower than 1 m, so a person at height 1 can never be reached.",
+    "solution": "Answer: Option D (They cannot be reached by anyone.). 1. Grid rows: 6 1 2 4 3 / 9 5 3 2 8 / 7 8 4 6 5 / 3 9 5 1 2 / 1 7 6 3 9. Check each person's four directions: a lower person reaches him only if everyone in between is lower still. 2. To reach someone you must be lower than him; no one is lower than 1 m, so a person at height 1 can never be reached.",
     "source": "CrossQ CET 2024 Slot 4, Q58",
-    "image": "/questions/cet-lr-24-s4/p42.jpg"
+    "image": "/questions/cet-lr-24-s4/p41.jpg"
   },
   {
     "id": "CLR24S4-59",
@@ -1282,20 +1282,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q59. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 58-59): The layout is the same as in Q58.\n\nHow many individuals in this layout can be reached by just one individual?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4",
+      "6",
+      "3",
+      "7",
+      "8"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (7). 1. Grid rows: 6 1 2 4 3 / 9 5 3 2 8 / 7 8 4 6 5 / 3 9 5 1 2 / 1 7 6 3 9. Check each person's four directions: a lower person reaches him only if everyone in between is lower still. 2. Counting reachers for all 25 people, exactly 7 people can be reached by just one individual: the 2 in row 1; the 7, 4 and 5 in row 3; the 3 and the 2 in row 4; and the 3 in row 5.",
+    "solution": "Answer: Option E (8). 1. Grid rows: 6 1 2 4 3 / 9 5 3 2 8 / 7 8 4 6 5 / 3 9 5 1 2 / 1 7 6 3 9. Check each person's four directions: a lower person reaches him only if everyone in between is lower still. 2. Counting reachers for all 25 people, exactly 7 people can be reached by just one individual: the 2 in row 1; the 7, 4 and 5 in row 3; the 3 and the 2 in row 4; and the 3 in row 5.",
     "source": "CrossQ CET 2024 Slot 4, Q59",
-    "image": "/questions/cet-lr-24-s4/p42.jpg"
+    "image": "/questions/cet-lr-24-s4/p41.jpg"
   },
   {
     "id": "CLR24S4-60",
@@ -1304,20 +1304,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q60. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 60-61): An old woman had the following assets: (a) Rs 70 lakh in bank deposits; (b) 1 house worth Rs 50 lakh; (c) 3 flats, each worth Rs 30 lakh; (d) a certain number of gold coins, each worth Rs 1 lakh. She wanted to distribute her assets among her three children, Neeta, Seeta and Geeta. The house, any of the flats or any of the coins were not to be split: the house went entirely to one child, a flat went to one child, and gold coins went to one child. Among the three, Neeta received the least amount in bank deposits, while Geeta received the highest. The value of the assets was distributed equally among the children, as were the gold coins.\n\nHow many gold coins in all did the old woman have?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "81",
+      "99",
+      "72",
+      "102",
+      "90"
     ],
     "answer": 4,
     "solution": "Answer: Option E (90). 1. Coins 2k, 3k, 4k; total value 210 + 9k split 1 : 2 : 3. Geeta (largest share) takes the 3 flats, Seeta the house. 2. Non-Geeta child with 30 lakh bank ⇒ Neeta: (210 + 9k)/6 = 30 + 2k ⇒ k = 10. 3. Coins = 9k = 90.",
     "source": "CrossQ CET 2024 Slot 4, Q60",
-    "image": "/questions/cet-lr-24-s4/p44.jpg"
+    "image": "/questions/cet-lr-24-s4/p43.jpg"
   },
   {
     "id": "CLR24S4-61",
@@ -1326,20 +1326,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q61. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 60-61): The information is the same as in Q60.\n\nHow much did Seeta receive in bank deposits?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 40 Lakhs",
+      "Rs. 48 Lakhs",
+      "Rs. 30 Lakhs",
+      "Rs. 20 Lakhs",
+      "Rs. 10 Lakhs"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs 20 lakh). 1. Each child gets equal coins, so non-coin assets are equal: (70 + 50 + 90)/3 = 70 lakh each. 2. House 50 + 20 bank; 2 flats 60 + 10 bank; 1 flat 30 + 40 bank (bank 20 + 10 + 40 = 70 ✓). 3. Neeta least bank (10), Geeta most (40) ⇒ Seeta gets the house + Rs 20 lakh. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (Rs. 20 Lakhs). 1. Each child gets equal coins, so non-coin assets are equal: (70 + 50 + 90)/3 = 70 lakh each. 2. House 50 + 20 bank; 2 flats 60 + 10 bank; 1 flat 30 + 40 bank (bank 20 + 10 + 40 = 70 ✓). 3. Neeta least bank (10), Geeta most (40) ⇒ Seeta gets the house + Rs 20 lakh.",
     "source": "CrossQ CET 2024 Slot 4, Q61",
-    "image": "/questions/cet-lr-24-s4/p44.jpg"
+    "image": "/questions/cet-lr-24-s4/p43.jpg"
   },
   {
     "id": "CLR24S4-62",
@@ -1348,20 +1348,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Seating / arrangement",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q62. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 62-64): Eight friends, Ajit, Byomkesh, Gargi, Jayanta, Kikira, Manik, Prodosh and Tapesh, are going to Delhi from Kolkata by a CLP Air flight. The seating has 30 rows with 6 seats each, marked A to F from left to right. Seats A to C are left of the aisle; D to F right of the aisle. A and F are window seats; C and D are aisle seats; B and E are middle seats. A seat number is a row number followed by the position letter (for example 1A). CLP Air charges Rs 1000 extra for rows 1, 12 and 13. For rows 2-10 it charges Rs 300 extra for window seats and Rs 500 for aisle seats. For rows 11 and 14-20 it charges Rs 200 for window seats and Rs 400 for aisle seats. All other seats are free. The friends are in six different rows; they occupied 3 window seats, 4 aisle seats and 1 middle seat. Seven of them paid extra amounts totalling Rs 4600; one paid nothing. Jayanta, Ajit and Byomkesh sit in the same letter, consecutive rows in increasing order, and all paid different amounts. Gargi sits next to Kikira and Manik sits next to Jayanta. Prodosh and Tapesh sit in the same letter, consecutive rows in increasing order, and paid different amounts, one of which may be zero.\n\nWho among the following did not pay any extra amount for his/her choice of seat?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Tapesh",
+      "Ajit",
+      "Manik",
+      "Gargi",
+      "Kikira"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Tapesh). 1. J, A, B: same letter, rows in a row, all paying different amounts ⇒ rows 10, 11, 12 aisle: 500, 400, 1000. Manik is next to Jayanta ⇒ the other aisle seat in row 10 (500). 2. Tapesh pays nothing: a free seat in rows 21–30; Prodosh is just ahead of him in row 20 (window, 200), with Tapesh in the same window letter in row 21. 3. Gargi & Kikira sit side by side (window + the one middle seat) in a 1000 row (1 or 13) ⇒ 2000. Total = 1900 + 500 + 200 + 2000 = 4600 ✓, 3 windows, 4 aisles, 1 middle, six rows ✓. 4. The only person paying nothing is Tapesh.",
     "source": "CrossQ CET 2024 Slot 4, Q62",
-    "image": "/questions/cet-lr-24-s4/p46.jpg"
+    "image": "/questions/cet-lr-24-s4/p45.jpg"
   },
   {
     "id": "CLR24S4-63",
@@ -1370,20 +1370,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Seating / arrangement",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q63. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 62-64): The seating information is the same as in Q62.\n\nManik is seated in which of the following rows?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10",
+      "13",
+      "1",
+      "12",
+      "11"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (row 10). 1. J, A, B: same letter, rows in a row, all paying different amounts ⇒ rows 10, 11, 12 aisle: 500, 400, 1000. Manik is next to Jayanta ⇒ the other aisle seat in row 10 (500). 2. Tapesh pays nothing: a free seat in rows 21–30; Prodosh is just ahead of him in row 20 (window, 200), with Tapesh in the same window letter in row 21. 3. Gargi & Kikira sit side by side (window + the one middle seat) in a 1000 row (1 or 13) ⇒ 2000. Total = 1900 + 500 + 200 + 2000 = 4600 ✓, 3 windows, 4 aisles, 1 middle, six rows ✓. 4. Manik sits beside Jayanta in row 10.",
+    "solution": "Answer: Option A (10). 1. J, A, B: same letter, rows in a row, all paying different amounts ⇒ rows 10, 11, 12 aisle: 500, 400, 1000. Manik is next to Jayanta ⇒ the other aisle seat in row 10 (500). 2. Tapesh pays nothing: a free seat in rows 21–30; Prodosh is just ahead of him in row 20 (window, 200), with Tapesh in the same window letter in row 21. 3. Gargi & Kikira sit side by side (window + the one middle seat) in a 1000 row (1 or 13) ⇒ 2000. Total = 1900 + 500 + 200 + 2000 = 4600 ✓, 3 windows, 4 aisles, 1 middle, six rows ✓. 4. Manik sits beside Jayanta in row 10.",
     "source": "CrossQ CET 2024 Slot 4, Q63",
-    "image": "/questions/cet-lr-24-s4/p46.jpg"
+    "image": "/questions/cet-lr-24-s4/p45.jpg"
   },
   {
     "id": "CLR24S4-64",
@@ -1392,20 +1392,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Seating / arrangement",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q64. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 62-64): The seating information is the same as in Q62.\n\nHow much extra did Jayanta pay for his choice of seat?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs.300",
+      "Rs.500",
+      "Rs. 400",
+      "Rs. 800",
+      "Rs.1000"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Rs 500). 1. J, A, B: same letter, rows in a row, all paying different amounts ⇒ rows 10, 11, 12 aisle: 500, 400, 1000. Manik is next to Jayanta ⇒ the other aisle seat in row 10 (500). 2. Tapesh pays nothing: a free seat in rows 21–30; Prodosh is just ahead of him in row 20 (window, 200), with Tapesh in the same window letter in row 21. 3. Gargi & Kikira sit side by side (window + the one middle seat) in a 1000 row (1 or 13) ⇒ 2000. Total = 1900 + 500 + 200 + 2000 = 4600 ✓, 3 windows, 4 aisles, 1 middle, six rows ✓. 4. Jayanta: row 10 aisle = Rs 500.",
+    "solution": "Answer: Option B (Rs.500). 1. J, A, B: same letter, rows in a row, all paying different amounts ⇒ rows 10, 11, 12 aisle: 500, 400, 1000. Manik is next to Jayanta ⇒ the other aisle seat in row 10 (500). 2. Tapesh pays nothing: a free seat in rows 21–30; Prodosh is just ahead of him in row 20 (window, 200), with Tapesh in the same window letter in row 21. 3. Gargi & Kikira sit side by side (window + the one middle seat) in a 1000 row (1 or 13) ⇒ 2000. Total = 1900 + 500 + 200 + 2000 = 4600 ✓, 3 windows, 4 aisles, 1 middle, six rows ✓. 4. Jayanta: row 10 aisle = Rs 500.",
     "source": "CrossQ CET 2024 Slot 4, Q64",
-    "image": "/questions/cet-lr-24-s4/p46.jpg"
+    "image": "/questions/cet-lr-24-s4/p45.jpg"
   },
   {
     "id": "CLR24S4-65",
@@ -1414,18 +1414,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q65. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 65-67): Five companies A, B, C, D and E saw growth rates ranging from 10% to 50% in the year 2015. Company A with the least revenues of Rs 600 crores in 2015 saw the maximum growth rate of 50%, and Company D with the highest revenue saw the least growth rate of 10%. Company B's revenue in 2016 was equal to that of Company D in 2015, Company C's revenue in 2016 was equal to that of Company B in 2015, and Company A's 2016 revenue was equal to that of Company E in 2015. Ananyaa observes that one company has twice the growth rate of another; Mushtaq says this is the case in two different instances. Company E has a revenue equal to the average seen in Company A and D, and a growth rate equal to the average growth rate of A and D. Ravinder says that if company C had grown at the rate seen by company A in 2015, it would have reached the revenues seen by Company B in 2016.\n\nWhat is the overall average growth rate seen by all 5 companies put together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28.5 %",
+      "23.5 %",
+      "24.2 %",
+      "27 %",
+      "18.5 %"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (24.2%). 1. A: 600 → 900 (50%), so E(2015) = 900. E = average of A and D ⇒ D = 1200 (10% ⇒ 1320); E grows (50+10)/2 = 30% ⇒ 1170. 2. C at 50% would reach B(2016) = D(2015) = 1200 ⇒ C(2015) = 800. C(2016) = B(2015). 3. Two 'double growth' pairs: B = 20% (= 2 × D's 10%) and C = 25% (= ½ × A's 50%) ⇒ B: 1000 → 1200, C: 800 → 1000. (This is the version that matches the key.) 4. 2015 total = 600 + 1000 + 800 + 1200 + 900 = 4500; 2016 = 900 + 1200 + 1000 + 1320 + 1170 = 5590. 5. Growth = 1090/4500 ≈ 24.2%. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (24.2 %). 1. A: 600 → 900 (50%), so E(2015) = 900. E = average of A and D ⇒ D = 1200 (10% ⇒ 1320); E grows (50+10)/2 = 30% ⇒ 1170. 2. C at 50% would reach B(2016) = D(2015) = 1200 ⇒ C(2015) = 800. C(2016) = B(2015). 3. Two 'double growth' pairs: B = 20% (= 2 × D's 10%) and C = 25% (= ½ × A's 50%) ⇒ B: 1000 → 1200, C: 800 → 1000. (This is the version that matches the key.) 4. 2015 total = 600 + 1000 + 800 + 1200 + 900 = 4500; 2016 = 900 + 1200 + 1000 + 1320 + 1170 = 5590. 5. Growth = 1090/4500 ≈ 24.2%.",
     "source": "CrossQ CET 2024 Slot 4, Q65",
     "image": "/questions/cet-lr-24-s4/p47.jpg"
   },
@@ -1436,20 +1436,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q66. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 65-67): The information is the same as in Q65.\n\nIn absolute terms, which Company added the maximum revenue in the year 2016?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Company D",
+      "Company A",
+      "Company C",
+      "Company E",
+      "Company B"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Company A). 1. A: 600 → 900 (50%), so E(2015) = 900. E = average of A and D ⇒ D = 1200 (10% ⇒ 1320); E grows (50+10)/2 = 30% ⇒ 1170. 2. C at 50% would reach B(2016) = D(2015) = 1200 ⇒ C(2015) = 800. C(2016) = B(2015). 3. Two 'double growth' pairs: B = 20% (= 2 × D's 10%) and C = 25% (= ½ × A's 50%) ⇒ B: 1000 → 1200, C: 800 → 1000. (This is the version that matches the key.) 4. Added: A 300, B 200, C 200, D 120, E 270 ⇒ A added the most.",
     "source": "CrossQ CET 2024 Slot 4, Q66",
-    "image": "/questions/cet-lr-24-s4/p48.jpg"
+    "image": "/questions/cet-lr-24-s4/p47.jpg"
   },
   {
     "id": "CLR24S4-67",
@@ -1458,20 +1458,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q67. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 65-67): The information is the same as in Q65.\n\nWhich Company had the third highest growth rate?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Company E",
+      "Company D",
+      "Company A",
+      "Company C",
+      "Company B"
     ],
     "answer": 3,
     "solution": "Answer: Option D (Company C). 1. A: 600 → 900 (50%), so E(2015) = 900. E = average of A and D ⇒ D = 1200 (10% ⇒ 1320); E grows (50+10)/2 = 30% ⇒ 1170. 2. C at 50% would reach B(2016) = D(2015) = 1200 ⇒ C(2015) = 800. C(2016) = B(2015). 3. Two 'double growth' pairs: B = 20% (= 2 × D's 10%) and C = 25% (= ½ × A's 50%) ⇒ B: 1000 → 1200, C: 800 → 1000. (This is the version that matches the key.) 4. Growth: A 50, E 30, C 25, B 20, D 10 ⇒ third highest = C.",
     "source": "CrossQ CET 2024 Slot 4, Q67",
-    "image": "/questions/cet-lr-24-s4/p48.jpg"
+    "image": "/questions/cet-lr-24-s4/p47.jpg"
   },
   {
     "id": "CLR24S4-68",
@@ -1480,20 +1480,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q68. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 68-69): Simple Happiness index (SHI) of a country is computed on three parameters, Social Support (S), Freedom to Life choices (F) and Corruption Perception (C), each measured on a scale of 0 to 8 (integers). Total score 0-4 is Very Unhappy, 5-8 Unhappy, 9-13 Neutral, 14-19 Happy, 20-24 Very Happy. A frequency chart shows the scores in S, F and C of 10 countries: Amda, Benga, Calla, Delma, Eppa, Varsa, Wanna, Xanda, Yanga and Zooma. Further: 1. Amda and Calla jointly have the lowest total score, 7, with identical scores in all three parameters. 2. Zooma has a total score of 17. 3. All the 3 countries which are categorised as happy have the highest score in exactly one parameter.\n\nBenga and Delma, two countries categorized as happy, are tied with the same total score. What is the maximum score they can achieve?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17",
+      "13",
+      "15",
+      "17",
+      "16"
     ],
     "answer": 2,
     "solution": "Answer: Option C (15). 1. From the frequency chart and the facts (Amda, Calla = 7 each; Zooma = 17; each of the 3 happy countries tops exactly one parameter), fit the scores to the countries. 2. Benga and Delma are happy (14–19) and tied; the remaining high scores in the chart only allow both to reach 15 each (as per key).",
     "source": "CrossQ CET 2024 Slot 4, Q68",
-    "image": "/questions/cet-lr-24-s4/p50.jpg"
+    "image": "/questions/cet-lr-24-s4/p49.jpg"
   },
   {
     "id": "CLR24S4-69",
@@ -1502,20 +1502,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "difficult",
-    "question": "Q69. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 68-69): The information and frequency chart are the same as in Q68.\n\nWhat is Zooma's score in S?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "3",
+      "7",
+      "8",
+      "5"
     ],
     "answer": 0,
     "solution": "Answer: Option A (6). 1. From the frequency chart and the facts (Amda, Calla = 7 each; Zooma = 17; each of the 3 happy countries tops exactly one parameter), fit the scores to the countries. 2. Zooma (17) must take one top score and the leftover values; this fixes its S score at 6 (as per key).",
     "source": "CrossQ CET 2024 Slot 4, Q69",
-    "image": "/questions/cet-lr-24-s4/p50.jpg"
+    "image": "/questions/cet-lr-24-s4/p49.jpg"
   },
   {
     "id": "CLR24S4-70",
@@ -1524,15 +1524,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q70. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 70-73): The rainfall of five cities, Last Stand, Mile City, New Town, Olliopolis and Polberg, is given for a particular year. The cities are in five different geographical areas of Bulbula: the mountains, the forest, the coast, the desert and the valley. The rainfall amounts were 12, 27, 32, 44 and 65 inches. The city in the desert got the least rain; the city in the forest got the most. New Town is in the mountains. Last Stand got more rain than Olliopolis. Mile City got more rain than Polberg, but less than New Town. Olliopolis got 44 inches. The city in the mountains got 32 inches; the city on the coast got 27 inches.\n\nWhich city is located in the desert?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Polberg",
+      "Last Stand",
+      "New Town",
+      "Mile City",
+      "Olliopolis"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Polberg). 1. Rainfall: desert 12 (least), forest 65 (most), mountains 32 (New Town), coast 27. 2. Olliopolis = 44 ⇒ valley. Last Stand > 44 ⇒ 65, forest. 3. Mile City < New Town (32) and > Polberg ⇒ Mile City 27 (coast), Polberg 12 (desert). 4. Desert = Polberg.",
@@ -1546,20 +1546,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q71. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 70-73): The information is the same as in Q70.\n\nWhich city of Bulbula got the most rain in the given year?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Polberg",
+      "New Town",
+      "Olliopolis",
+      "Mile City",
+      "Last Stand"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (Last Stand). 1. Rainfall: desert 12 (least), forest 65 (most), mountains 32 (New Town), coast 27. 2. Olliopolis = 44 ⇒ valley. Last Stand > 44 ⇒ 65, forest. 3. Mile City < New Town (32) and > Polberg ⇒ Mile City 27 (coast), Polberg 12 (desert). 4. Most rain = Last Stand (65). Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option E (Last Stand). 1. Rainfall: desert 12 (least), forest 65 (most), mountains 32 (New Town), coast 27. 2. Olliopolis = 44 ⇒ valley. Last Stand > 44 ⇒ 65, forest. 3. Mile City < New Town (32) and > Polberg ⇒ Mile City 27 (coast), Polberg 12 (desert). 4. Most rain = Last Stand (65).",
     "source": "CrossQ CET 2024 Slot 4, Q71",
-    "image": "/questions/cet-lr-24-s4/p52.jpg"
+    "image": "/questions/cet-lr-24-s4/p51.jpg"
   },
   {
     "id": "CLR24S4-72",
@@ -1568,20 +1568,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q72. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 70-73): The information is the same as in Q70.\n\nWhich amongst the following city is situated in the valley?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "New Town",
+      "Polberg",
+      "Mile City",
+      "Last Stand",
+      "Olliopolis"
     ],
     "answer": 4,
     "solution": "Answer: Option E (Olliopolis). 1. Rainfall: desert 12 (least), forest 65 (most), mountains 32 (New Town), coast 27. 2. Olliopolis = 44 ⇒ valley. Last Stand > 44 ⇒ 65, forest. 3. Mile City < New Town (32) and > Polberg ⇒ Mile City 27 (coast), Polberg 12 (desert). 4. Valley = Olliopolis.",
     "source": "CrossQ CET 2024 Slot 4, Q72",
-    "image": "/questions/cet-lr-24-s4/p52.jpg"
+    "image": "/questions/cet-lr-24-s4/p51.jpg"
   },
   {
     "id": "CLR24S4-73",
@@ -1590,20 +1590,20 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q73. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 70-73): The information is the same as in Q70.\n\nHow much rain did the Mile City receive in the given year?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "65 inches",
+      "44 inches",
+      "12 inches",
+      "27 inches",
+      "32 inches"
     ],
     "answer": 3,
     "solution": "Answer: Option D (27 inches). 1. Rainfall: desert 12 (least), forest 65 (most), mountains 32 (New Town), coast 27. 2. Olliopolis = 44 ⇒ valley. Last Stand > 44 ⇒ 65, forest. 3. Mile City < New Town (32) and > Polberg ⇒ Mile City 27 (coast), Polberg 12 (desert). 4. Mile City = 27 inches.",
     "source": "CrossQ CET 2024 Slot 4, Q73",
-    "image": "/questions/cet-lr-24-s4/p52.jpg"
+    "image": "/questions/cet-lr-24-s4/p51.jpg"
   },
   {
     "id": "CLR24S4-74",
@@ -1612,15 +1612,15 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q74. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 74-75): Five roommates Randy, Sally, Terry, Uma and Vernon each do one housekeeping task amongst mopping, sweeping, laundry, vacuuming or dusting, one day a week, Monday through Friday. Vernon does not vacuum and does not do his task on Tuesday. Sally does the dusting, and does not do it on Monday or Friday. The mopping is done on Thursday. Terry does his task, which is not vacuuming, on Wednesday. The laundry is done on Friday, and not by Uma. Randy does his task on Monday.\n\nWhat day is vacuuming done in the room?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Monday",
+      "Thursday",
+      "Wednesday",
+      "Tuesday",
+      "Friday"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Monday). 1. Randy Mon, Terry Wed. Mopping Thu, laundry Fri. Sally dusts, not Mon/Fri, and Thu is mopping ⇒ Sally Tue. 2. Vernon not Tue ⇒ Thu or Fri; laundry (Fri) is not Uma ⇒ Vernon Fri (laundry), Uma Thu (mopping). 3. Randy and Terry share sweeping/vacuuming; Terry doesn't vacuum ⇒ Terry sweeps, Randy vacuums (Monday). 4. Vacuuming = Monday.",
@@ -1634,18 +1634,18 @@
     "year": 2024,
     "slot": 4,
     "set": "Logical Reasoning · CET PYQ 2024 · Slot 4",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q75. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 74-75): The information is the same as in Q74.\n\nWhat task does Terry do on Wednesday?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Mopping",
+      "Dusting",
+      "Sweeping",
+      "Vacuuming",
+      "Laundry"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Sweeping). 1. Randy Mon, Terry Wed. Mopping Thu, laundry Fri. Sally dusts, not Mon/Fri, and Thu is mopping ⇒ Sally Tue. 2. Vernon not Tue ⇒ Thu or Fri; laundry (Fri) is not Uma ⇒ Vernon Fri (laundry), Uma Thu (mopping). 3. Randy and Terry share sweeping/vacuuming; Terry doesn't vacuum ⇒ Terry sweeps, Randy vacuums (Monday). 4. Terry sweeps on Wednesday. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (Sweeping). 1. Randy Mon, Terry Wed. Mopping Thu, laundry Fri. Sally dusts, not Mon/Fri, and Thu is mopping ⇒ Sally Tue. 2. Vernon not Tue ⇒ Thu or Fri; laundry (Fri) is not Uma ⇒ Vernon Fri (laundry), Uma Thu (mopping). 3. Randy and Terry share sweeping/vacuuming; Terry doesn't vacuum ⇒ Terry sweeps, Randy vacuums (Monday). 4. Terry sweeps on Wednesday.",
     "source": "CrossQ CET 2024 Slot 4, Q75",
     "image": "/questions/cet-lr-24-s4/p53.jpg"
   }
