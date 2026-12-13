@@ -10,6 +10,7 @@ const links = [
   { href: "/progress", label: "Progress" },
   { href: "/questions", label: "Question bank" },
   { href: "/targets", label: "Targets" },
+  { href: "/syllabus", label: "Syllabus" },
 ];
 
 export default function Nav() {
@@ -18,8 +19,12 @@ export default function Nav() {
   const [exam, setExam] = useState<string | null>(null);
 
   useEffect(() => {
+    setExam(localStorage.getItem("exam"));
     fetch("/api/auth/me").then((r) => (r.ok ? r.json() : null)).then((d) => setRole(d?.role ?? null));
-    fetch("/api/exam").then((r) => (r.ok ? r.json() : null)).then((d) => setExam(d?.exam ?? null));
+    fetch("/api/exam").then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (d?.exam) localStorage.setItem("exam", d.exam);
+      setExam(d?.exam ?? null);
+    });
   }, []);
 
   async function logout() {
@@ -28,7 +33,9 @@ export default function Nav() {
     router.refresh();
   }
 
-  const all = [...links, ...(role === "admin" ? [{ href: "/admin", label: "Admin" }] : [])];
+  // CET-only pages (phase targets) are hidden while CMAT is chosen.
+  const visible = links.filter((l) => !(exam === "CMAT" && l.href === "/targets"));
+  const all = [...visible, ...(role === "admin" ? [{ href: "/admin", label: "Admin" }] : [])];
 
   return (
     <header className="border-b border-slate-200 bg-white">

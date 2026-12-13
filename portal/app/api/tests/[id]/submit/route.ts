@@ -36,6 +36,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
     testId: id,
     title: test.title,
     mode: test.mode,
+    exam: test.exam ?? "CET",
     filters: test.filters,
     timeTakenSec,
     timeLimitMin: test.timeLimitMin,

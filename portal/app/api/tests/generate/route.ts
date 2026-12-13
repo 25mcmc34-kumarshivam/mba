@@ -54,6 +54,7 @@ export async function POST(req: Request) {
     userId: session.userId,
     title,
     mode,
+    exam: exam ?? "CET",
     timeLimitMin,
     filters: { topics, difficulties, sets, subjects, origins, years, slots },
     questionIds: picked.map((q) => q.id),

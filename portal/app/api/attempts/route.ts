@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
+import { currentExam, examFilter } from "@/lib/exam";
 
 // Every attempt this user has ever submitted, oldest first (used for progress graphs).
 export async function GET() {
@@ -10,7 +11,7 @@ export async function GET() {
   const db = await getDb();
   const attempts = await db
     .collection("attempts")
-    .find({ userId: session.userId })
+    .find({ userId: session.userId, ...examFilter(await currentExam()) })
     .sort({ submittedAt: 1 })
     .toArray();
 

@@ -19,15 +19,23 @@ export default function DashboardPage() {
   const [exam, setExam] = useState<string | null | undefined>(undefined);
 
   useEffect(() => {
+    // Show the last choice at once, then confirm with the server.
+    const cached = localStorage.getItem("exam");
+    if (cached === "CET" || cached === "CMAT") setExam(cached);
     fetch("/api/exam").then((r) => r.json()).then((d) => setExam(d.exam ?? null));
     fetch("/api/attempts").then((r) => r.json()).then(setAttempts);
     fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
   }, []);
 
-  async function chooseExam(next: "CET" | "CMAT" | null) {
-    await fetch("/api/exam", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ exam: next }) });
+  // Instant: update the screen and cache at once, save the cookie in the background, then refresh the data for that exam.
+  function chooseExam(next: "CET" | "CMAT") {
     setExam(next);
-    fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
+    localStorage.setItem("exam", next);
+    fetch("/api/exam", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ exam: next }) })
+      .then(() => {
+        fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
+        fetch("/api/attempts").then((r) => r.json()).then(setAttempts);
+      });
   }
 
   if (exam === undefined) return <p className="text-slate-500">Loading...</p>;
