@@ -3,7 +3,20 @@
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 
-type Q = { id: string; topic: string; subtopic?: string; difficulty: string; question: string; options: string[]; image?: string; imageContinued?: string };
+type Q = {
+  id: string;
+  subject?: string;
+  origin?: string;
+  year?: number;
+  slot?: number;
+  topic: string;
+  subtopic?: string;
+  difficulty: string;
+  question: string;
+  options: string[];
+  image?: string;
+  imageContinued?: string;
+};
 type TestData = {
   id: string;
   title: string;
@@ -16,6 +29,27 @@ type TestData = {
 };
 
 const LETTERS = ["A", "B", "C", "D", "E"];
+
+// Summarises where a test's questions come from: PYQ vs self-made, years/slots, topics, levels.
+function describeTest(qs: Q[]) {
+  const pyq = qs.filter((q) => q.origin?.includes("PYQ"));
+  const selfMade = qs.filter((q) => q.origin === "Self-made");
+  const other = qs.length - pyq.length - selfMade.length;
+  const count = (items: string[]) => {
+    const m = new Map<string, number>();
+    for (const k of items) m.set(k, (m.get(k) ?? 0) + 1);
+    return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  };
+  return {
+    total: qs.length,
+    pyq: pyq.length,
+    selfMade: selfMade.length,
+    other,
+    pyqSources: count(pyq.map((q) => (q.year ? `${q.year}${q.slot ? ` Slot ${q.slot}` : ""}` : "Unknown year"))),
+    topics: count(qs.map((q) => q.topic)),
+    levels: count(qs.map((q) => q.difficulty)),
+  };
+}
 
 function TakeTestPageInner() {
   const { id } = useParams<{ id: string }>();
@@ -121,6 +155,39 @@ function TakeTestPageInner() {
           </button>
         </div>
       </div>
+
+      {(() => {
+        const d = describeTest(test.questions);
+        return (
+          <details className="rounded-xl bg-white p-4 text-sm text-slate-900 shadow-sm">
+            <summary className="cursor-pointer font-semibold">Test details</summary>
+            <div className="mt-3 space-y-3">
+              <p>
+                <span className="font-semibold">{d.total}</span> questions: <span className="font-semibold">{d.pyq}</span> from previous-year papers (PYQ),{" "}
+                <span className="font-semibold">{d.selfMade}</span> self-made{d.other ? `, ${d.other} other` : ""}.
+              </p>
+              {d.pyqSources.length > 0 && (
+                <p>
+                  <span className="font-semibold">PYQ papers used: </span>
+                  {d.pyqSources.map(([k, n]) => `${k} (${n})`).join(", ")}
+                </p>
+              )}
+              <div>
+                <p className="font-semibold">Topics</p>
+                <ul className="mt-1 grid grid-cols-1 gap-x-6 gap-y-1 sm:grid-cols-2">
+                  {d.topics.map(([t, n]) => (
+                    <li key={t}>{t}: {n}</li>
+                  ))}
+                </ul>
+              </div>
+              <p>
+                <span className="font-semibold">Levels: </span>
+                {d.levels.map(([k, n]) => `${k} ${n}`).join(", ")}
+              </p>
+            </div>
+          </details>
+        );
+      })()}
 
       <ol className="space-y-5">
         {test.questions.map((q, i) => (

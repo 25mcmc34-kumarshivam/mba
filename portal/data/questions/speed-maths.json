@@ -1,0 +1,7202 @@
+[
+  {
+    "id": "SM-PCT-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 10% of 400?",
+    "options": [
+      "30",
+      "40",
+      "35",
+      "42",
+      "36"
+    ],
+    "answer": 1,
+    "solution": "10% of 400 = 400 x 10 / 100 = 40."
+  },
+  {
+    "id": "SM-PCT-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 480 by 75%. What do you get?",
+    "options": [
+      "840",
+      "830",
+      "924",
+      "837",
+      "842"
+    ],
+    "answer": 0,
+    "solution": "480 x (100 + 75)/100 = 480 + 360 = 840."
+  },
+  {
+    "id": "SM-PCT-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 30% of 720?",
+    "options": [
+      "215",
+      "196",
+      "216",
+      "214",
+      "204"
+    ],
+    "answer": 2,
+    "solution": "30% of 720 = 720 x 30 / 100 = 216."
+  },
+  {
+    "id": "SM-PCT-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 360 by 50%. What do you get?",
+    "options": [
+      "540",
+      "535",
+      "490",
+      "542",
+      "529"
+    ],
+    "answer": 0,
+    "solution": "360 x (100 + 50)/100 = 360 + 180 = 540."
+  },
+  {
+    "id": "SM-PCT-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 35% of 120?",
+    "options": [
+      "41",
+      "62",
+      "38",
+      "42",
+      "30"
+    ],
+    "answer": 3,
+    "solution": "35% of 120 = 120 x 35 / 100 = 42."
+  },
+  {
+    "id": "SM-PCT-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 200 by 45%. What do you get?",
+    "options": [
+      "285",
+      "290",
+      "302",
+      "293",
+      "295"
+    ],
+    "answer": 1,
+    "solution": "200 x (100 + 45)/100 = 200 + 90 = 290."
+  },
+  {
+    "id": "SM-PCT-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 20% of 720?",
+    "options": [
+      "194",
+      "144",
+      "146",
+      "124",
+      "143"
+    ],
+    "answer": 1,
+    "solution": "20% of 720 = 720 x 20 / 100 = 144."
+  },
+  {
+    "id": "SM-PCT-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 200 by 40%. What do you get?",
+    "options": [
+      "255",
+      "275",
+      "285",
+      "280",
+      "282"
+    ],
+    "answer": 3,
+    "solution": "200 x (100 + 40)/100 = 200 + 80 = 280."
+  },
+  {
+    "id": "SM-PCT-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 30% of 300?",
+    "options": [
+      "140",
+      "70",
+      "93",
+      "99",
+      "90"
+    ],
+    "answer": 4,
+    "solution": "30% of 300 = 300 x 30 / 100 = 90."
+  },
+  {
+    "id": "SM-PCT-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 40 by 15%. What do you get?",
+    "options": [
+      "71",
+      "26",
+      "58",
+      "35",
+      "46"
+    ],
+    "answer": 4,
+    "solution": "40 x (100 + 15)/100 = 40 + 6 = 46."
+  },
+  {
+    "id": "SM-PCT-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 45% of 300?",
+    "options": [
+      "140",
+      "138",
+      "110",
+      "135",
+      "124"
+    ],
+    "answer": 3,
+    "solution": "45% of 300 = 300 x 45 / 100 = 135."
+  },
+  {
+    "id": "SM-PCT-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 300 by 30%. What do you get?",
+    "options": [
+      "370",
+      "351",
+      "380",
+      "388",
+      "390"
+    ],
+    "answer": 4,
+    "solution": "300 x (100 + 30)/100 = 300 + 90 = 390."
+  },
+  {
+    "id": "SM-PCT-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "What is 30% of 120?",
+    "options": [
+      "48",
+      "25",
+      "33",
+      "16",
+      "36"
+    ],
+    "answer": 4,
+    "solution": "30% of 120 = 120 x 30 / 100 = 36."
+  },
+  {
+    "id": "SM-PCT-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "easy",
+    "question": "Increase 120 by 60%. What do you get?",
+    "options": [
+      "204",
+      "189",
+      "202",
+      "192",
+      "194"
+    ],
+    "answer": 3,
+    "solution": "120 x (100 + 60)/100 = 120 + 72 = 192."
+  },
+  {
+    "id": "SM-PCT-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 50% of 800?",
+    "options": [
+      "395",
+      "389",
+      "405",
+      "410",
+      "400"
+    ],
+    "answer": 4,
+    "solution": "50% of 800 = 800 x 50 / 100 = 400."
+  },
+  {
+    "id": "SM-PCT-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 40 by 5%. What do you get?",
+    "options": [
+      "17",
+      "41",
+      "43",
+      "53",
+      "42"
+    ],
+    "answer": 4,
+    "solution": "40 x (100 + 5)/100 = 40 + 2 = 42."
+  },
+  {
+    "id": "SM-PCT-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 15% of 160?",
+    "options": [
+      "24",
+      "22",
+      "49",
+      "4",
+      "14"
+    ],
+    "answer": 0,
+    "solution": "15% of 160 = 160 x 15 / 100 = 24."
+  },
+  {
+    "id": "SM-PCT-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 60 by 45%. What do you get?",
+    "options": [
+      "90",
+      "89",
+      "92",
+      "87",
+      "107"
+    ],
+    "answer": 3,
+    "solution": "60 x (100 + 45)/100 = 60 + 27 = 87."
+  },
+  {
+    "id": "SM-PCT-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 30% of 200?",
+    "options": [
+      "48",
+      "59",
+      "55",
+      "60",
+      "35"
+    ],
+    "answer": 3,
+    "solution": "30% of 200 = 200 x 30 / 100 = 60."
+  },
+  {
+    "id": "SM-PCT-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 240 by 45%. What do you get?",
+    "options": [
+      "358",
+      "347",
+      "337",
+      "359",
+      "348"
+    ],
+    "answer": 4,
+    "solution": "240 x (100 + 45)/100 = 240 + 108 = 348."
+  },
+  {
+    "id": "SM-PCT-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 75% of 80?",
+    "options": [
+      "10",
+      "49",
+      "60",
+      "85",
+      "40"
+    ],
+    "answer": 2,
+    "solution": "75% of 80 = 80 x 75 / 100 = 60."
+  },
+  {
+    "id": "SM-PCT-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 960 by 35%. What do you get?",
+    "options": [
+      "1301",
+      "1295",
+      "1294",
+      "1284",
+      "1296"
+    ],
+    "answer": 4,
+    "solution": "960 x (100 + 35)/100 = 960 + 336 = 1296."
+  },
+  {
+    "id": "SM-PCT-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 30% of 40?",
+    "options": [
+      "12",
+      "23",
+      "32",
+      "17",
+      "7"
+    ],
+    "answer": 0,
+    "solution": "30% of 40 = 40 x 30 / 100 = 12."
+  },
+  {
+    "id": "SM-PCT-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 400 by 12%. What do you get?",
+    "options": [
+      "423",
+      "448",
+      "445",
+      "443",
+      "438"
+    ],
+    "answer": 1,
+    "solution": "400 x (100 + 12)/100 = 400 + 48 = 448."
+  },
+  {
+    "id": "SM-PCT-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 10% of 150?",
+    "options": [
+      "17",
+      "15",
+      "20",
+      "13",
+      "65"
+    ],
+    "answer": 1,
+    "solution": "10% of 150 = 150 x 10 / 100 = 15."
+  },
+  {
+    "id": "SM-PCT-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 720 by 40%. What do you get?",
+    "options": [
+      "1008",
+      "1011",
+      "1033",
+      "983",
+      "997"
+    ],
+    "answer": 0,
+    "solution": "720 x (100 + 40)/100 = 720 + 288 = 1008."
+  },
+  {
+    "id": "SM-PCT-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "What is 45% of 60?",
+    "options": [
+      "32",
+      "2",
+      "17",
+      "16",
+      "27"
+    ],
+    "answer": 4,
+    "solution": "45% of 60 = 60 x 45 / 100 = 27."
+  },
+  {
+    "id": "SM-PCT-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "moderate",
+    "question": "Increase 120 by 50%. What do you get?",
+    "options": [
+      "169",
+      "178",
+      "230",
+      "191",
+      "180"
+    ],
+    "answer": 4,
+    "solution": "120 x (100 + 50)/100 = 120 + 60 = 180."
+  },
+  {
+    "id": "SM-PCT-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "What is 60% of 150?",
+    "options": [
+      "92",
+      "70",
+      "91",
+      "90",
+      "80"
+    ],
+    "answer": 3,
+    "solution": "60% of 150 = 150 x 60 / 100 = 90."
+  },
+  {
+    "id": "SM-PCT-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "Increase 240 by 20%. What do you get?",
+    "options": [
+      "263",
+      "299",
+      "276",
+      "288",
+      "238"
+    ],
+    "answer": 3,
+    "solution": "240 x (100 + 20)/100 = 240 + 48 = 288."
+  },
+  {
+    "id": "SM-PCT-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "What is 50% of 500?",
+    "options": [
+      "248",
+      "250",
+      "275",
+      "238",
+      "260"
+    ],
+    "answer": 1,
+    "solution": "50% of 500 = 500 x 50 / 100 = 250."
+  },
+  {
+    "id": "SM-PCT-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "Increase 80 by 10%. What do you get?",
+    "options": [
+      "88",
+      "38",
+      "79",
+      "86",
+      "113"
+    ],
+    "answer": 0,
+    "solution": "80 x (100 + 10)/100 = 80 + 8 = 88."
+  },
+  {
+    "id": "SM-PCT-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "What is 40% of 240?",
+    "options": [
+      "99",
+      "96",
+      "76",
+      "146",
+      "94"
+    ],
+    "answer": 1,
+    "solution": "40% of 240 = 240 x 40 / 100 = 96."
+  },
+  {
+    "id": "SM-PCT-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "Increase 960 by 30%. What do you get?",
+    "options": [
+      "1243",
+      "1228",
+      "1248",
+      "1246",
+      "1268"
+    ],
+    "answer": 2,
+    "solution": "960 x (100 + 30)/100 = 960 + 288 = 1248."
+  },
+  {
+    "id": "SM-PCT-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "What is 25% of 600?",
+    "options": [
+      "150",
+      "147",
+      "149",
+      "153",
+      "130"
+    ],
+    "answer": 0,
+    "solution": "25% of 600 = 600 x 25 / 100 = 150."
+  },
+  {
+    "id": "SM-PCT-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "Increase 720 by 80%. What do you get?",
+    "options": [
+      "1293",
+      "1307",
+      "1296",
+      "1166",
+      "1316"
+    ],
+    "answer": 2,
+    "solution": "720 x (100 + 80)/100 = 720 + 576 = 1296."
+  },
+  {
+    "id": "SM-PCT-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "What is 20% of 160?",
+    "options": [
+      "82",
+      "33",
+      "42",
+      "29",
+      "32"
+    ],
+    "answer": 4,
+    "solution": "20% of 160 = 160 x 20 / 100 = 32."
+  },
+  {
+    "id": "SM-PCT-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "Increase 360 by 5%. What do you get?",
+    "options": [
+      "373",
+      "367",
+      "366",
+      "398",
+      "378"
+    ],
+    "answer": 4,
+    "solution": "360 x (100 + 5)/100 = 360 + 18 = 378."
+  },
+  {
+    "id": "SM-PCT-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "What is 35% of 80?",
+    "options": [
+      "17",
+      "48",
+      "28",
+      "31",
+      "23"
+    ],
+    "answer": 2,
+    "solution": "35% of 80 = 80 x 35 / 100 = 28."
+  },
+  {
+    "id": "SM-PCT-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Percentages",
+    "difficulty": "difficult",
+    "question": "Increase 80 by 35%. What do you get?",
+    "options": [
+      "98",
+      "58",
+      "96",
+      "108",
+      "103"
+    ],
+    "answer": 3,
+    "solution": "80 x (100 + 35)/100 = 80 + 28 = 108."
+  },
+  {
+    "id": "SM-SQ-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 43^2.",
+    "options": [
+      "1799",
+      "1852",
+      "1849",
+      "1861",
+      "1854"
+    ],
+    "answer": 2,
+    "solution": "43^2 = 1849. Split as (40 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 21^2.",
+    "options": [
+      "444",
+      "430",
+      "441",
+      "440",
+      "461"
+    ],
+    "answer": 2,
+    "solution": "21^2 = 441. Split as (20 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 31^2.",
+    "options": [
+      "961",
+      "865",
+      "986",
+      "981",
+      "941"
+    ],
+    "answer": 0,
+    "solution": "31^2 = 961. Split as (30 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 17^2.",
+    "options": [
+      "269",
+      "289",
+      "314",
+      "239",
+      "260"
+    ],
+    "answer": 1,
+    "solution": "17^2 = 289. Split as (10 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 38^2.",
+    "options": [
+      "1441",
+      "1588",
+      "1444",
+      "1300",
+      "1445"
+    ],
+    "answer": 2,
+    "solution": "38^2 = 1444. Split as (30 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 11^2.",
+    "options": [
+      "119",
+      "110",
+      "121",
+      "133",
+      "146"
+    ],
+    "answer": 2,
+    "solution": "11^2 = 121. Split as (10 + 1)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 34^2.",
+    "options": [
+      "1181",
+      "1156",
+      "1151",
+      "1157",
+      "1146"
+    ],
+    "answer": 1,
+    "solution": "34^2 = 1156. Split as (30 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 23^2.",
+    "options": [
+      "529",
+      "476",
+      "479",
+      "504",
+      "526"
+    ],
+    "answer": 0,
+    "solution": "23^2 = 529. Split as (20 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 33^2.",
+    "options": [
+      "1091",
+      "1089",
+      "1084",
+      "1094",
+      "1088"
+    ],
+    "answer": 1,
+    "solution": "33^2 = 1089. Split as (30 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 37^2.",
+    "options": [
+      "1370",
+      "1319",
+      "1369",
+      "1379",
+      "1372"
+    ],
+    "answer": 2,
+    "solution": "37^2 = 1369. Split as (30 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 24^2.",
+    "options": [
+      "626",
+      "578",
+      "579",
+      "551",
+      "576"
+    ],
+    "answer": 4,
+    "solution": "24^2 = 576. Split as (20 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 39^2.",
+    "options": [
+      "1546",
+      "1673",
+      "1509",
+      "1532",
+      "1521"
+    ],
+    "answer": 4,
+    "solution": "39^2 = 1521. Split as (30 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 27^2.",
+    "options": [
+      "730",
+      "731",
+      "729",
+      "734",
+      "754"
+    ],
+    "answer": 2,
+    "solution": "27^2 = 729. Split as (20 + 7)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "easy",
+    "question": "Find the value of 15^2.",
+    "options": [
+      "223",
+      "248",
+      "230",
+      "222",
+      "225"
+    ],
+    "answer": 4,
+    "solution": "15^2 = 225. Split as (10 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 14^2.",
+    "options": [
+      "196",
+      "193",
+      "186",
+      "198",
+      "216"
+    ],
+    "answer": 0,
+    "solution": "14^2 = 196. Split as (10 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 40^2.",
+    "options": [
+      "1620",
+      "1600",
+      "1610",
+      "1595",
+      "1603"
+    ],
+    "answer": 1,
+    "solution": "40^2 = 1600. Split as (40 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 19^2.",
+    "options": [
+      "397",
+      "363",
+      "372",
+      "362",
+      "361"
+    ],
+    "answer": 4,
+    "solution": "19^2 = 361. Split as (10 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 25^2.",
+    "options": [
+      "636",
+      "605",
+      "625",
+      "675",
+      "627"
+    ],
+    "answer": 2,
+    "solution": "25^2 = 625. Split as (20 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 29^2.",
+    "options": [
+      "861",
+      "842",
+      "843",
+      "839",
+      "841"
+    ],
+    "answer": 4,
+    "solution": "29^2 = 841. Split as (20 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 32^2.",
+    "options": [
+      "1012",
+      "1029",
+      "1027",
+      "1024",
+      "1004"
+    ],
+    "answer": 3,
+    "solution": "32^2 = 1024. Split as (30 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 18^2.",
+    "options": [
+      "335",
+      "313",
+      "324",
+      "322",
+      "312"
+    ],
+    "answer": 2,
+    "solution": "18^2 = 324. Split as (10 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 16^2.",
+    "options": [
+      "251",
+      "266",
+      "257",
+      "256",
+      "276"
+    ],
+    "answer": 3,
+    "solution": "16^2 = 256. Split as (10 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 13^2.",
+    "options": [
+      "158",
+      "194",
+      "174",
+      "219",
+      "169"
+    ],
+    "answer": 4,
+    "solution": "13^2 = 169. Split as (10 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 28^2.",
+    "options": [
+      "764",
+      "784",
+      "789",
+      "804",
+      "862"
+    ],
+    "answer": 1,
+    "solution": "28^2 = 784. Split as (20 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 12^2.",
+    "options": [
+      "149",
+      "144",
+      "133",
+      "145",
+      "141"
+    ],
+    "answer": 1,
+    "solution": "12^2 = 144. Split as (10 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 30^2.",
+    "options": [
+      "888",
+      "920",
+      "911",
+      "899",
+      "900"
+    ],
+    "answer": 4,
+    "solution": "30^2 = 900. Split as (30 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 35^2.",
+    "options": [
+      "1225",
+      "1237",
+      "1222",
+      "1348",
+      "1214"
+    ],
+    "answer": 0,
+    "solution": "35^2 = 1225. Split as (30 + 5)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "moderate",
+    "question": "Find the value of 22^2.",
+    "options": [
+      "484",
+      "504",
+      "479",
+      "481",
+      "486"
+    ],
+    "answer": 0,
+    "solution": "22^2 = 484. Split as (20 + 2)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 76^2.",
+    "options": [
+      "5764",
+      "5786",
+      "5801",
+      "5787",
+      "5776"
+    ],
+    "answer": 4,
+    "solution": "76^2 = 5776. Split as (70 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 53^2.",
+    "options": [
+      "2814",
+      "2829",
+      "2809",
+      "2808",
+      "2859"
+    ],
+    "answer": 2,
+    "solution": "53^2 = 2809. Split as (50 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 56^2.",
+    "options": [
+      "3146",
+      "3124",
+      "3125",
+      "3116",
+      "3136"
+    ],
+    "answer": 4,
+    "solution": "56^2 = 3136. Split as (50 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 60^2.",
+    "options": [
+      "3589",
+      "3650",
+      "3600",
+      "3240",
+      "3603"
+    ],
+    "answer": 2,
+    "solution": "60^2 = 3600. Split as (60 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 79^2.",
+    "options": [
+      "6239",
+      "6231",
+      "6251",
+      "6241",
+      "6865"
+    ],
+    "answer": 3,
+    "solution": "79^2 = 6241. Split as (70 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 58^2.",
+    "options": [
+      "3339",
+      "3369",
+      "3314",
+      "3359",
+      "3364"
+    ],
+    "answer": 4,
+    "solution": "58^2 = 3364. Split as (50 + 8)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 80^2.",
+    "options": [
+      "6400",
+      "6388",
+      "6395",
+      "6411",
+      "5760"
+    ],
+    "answer": 0,
+    "solution": "80^2 = 6400. Split as (80 + 0)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 54^2.",
+    "options": [
+      "2918",
+      "2917",
+      "2916",
+      "2891",
+      "2913"
+    ],
+    "answer": 2,
+    "solution": "54^2 = 2916. Split as (50 + 4)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 59^2.",
+    "options": [
+      "3482",
+      "3481",
+      "3829",
+      "3483",
+      "3461"
+    ],
+    "answer": 1,
+    "solution": "59^2 = 3481. Split as (50 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 63^2.",
+    "options": [
+      "3944",
+      "3969",
+      "4019",
+      "3967",
+      "3958"
+    ],
+    "answer": 1,
+    "solution": "63^2 = 3969. Split as (60 + 3)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 46^2.",
+    "options": [
+      "2118",
+      "2066",
+      "2141",
+      "2116",
+      "2117"
+    ],
+    "answer": 3,
+    "solution": "46^2 = 2116. Split as (40 + 6)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQ-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Squares",
+    "difficulty": "difficult",
+    "question": "Find the value of 99^2.",
+    "options": [
+      "9821",
+      "9813",
+      "9801",
+      "9851",
+      "9789"
+    ],
+    "answer": 2,
+    "solution": "99^2 = 9801. Split as (90 + 9)^2 or use (a+b)^2 = a^2 + 2ab + b^2."
+  },
+  {
+    "id": "SM-SQR-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 729.",
+    "options": [
+      "30",
+      "77",
+      "39",
+      "27",
+      "26"
+    ],
+    "answer": 3,
+    "solution": "729 = 27 x 27, so the square root is 27."
+  },
+  {
+    "id": "SM-SQR-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 1296.",
+    "options": [
+      "36",
+      "32",
+      "16",
+      "26",
+      "37"
+    ],
+    "answer": 0,
+    "solution": "1296 = 36 x 36, so the square root is 36."
+  },
+  {
+    "id": "SM-SQR-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 169.",
+    "options": [
+      "13",
+      "12",
+      "1",
+      "15",
+      "8"
+    ],
+    "answer": 0,
+    "solution": "169 = 13 x 13, so the square root is 13."
+  },
+  {
+    "id": "SM-SQR-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 1600.",
+    "options": [
+      "38",
+      "15",
+      "43",
+      "40",
+      "41"
+    ],
+    "answer": 3,
+    "solution": "1600 = 40 x 40, so the square root is 40."
+  },
+  {
+    "id": "SM-SQR-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 256.",
+    "options": [
+      "17",
+      "16",
+      "27",
+      "28",
+      "41"
+    ],
+    "answer": 1,
+    "solution": "256 = 16 x 16, so the square root is 16."
+  },
+  {
+    "id": "SM-SQR-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 1089.",
+    "options": [
+      "58",
+      "44",
+      "33",
+      "32",
+      "22"
+    ],
+    "answer": 2,
+    "solution": "1089 = 33 x 33, so the square root is 33."
+  },
+  {
+    "id": "SM-SQR-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 625.",
+    "options": [
+      "25",
+      "22",
+      "37",
+      "15",
+      "50"
+    ],
+    "answer": 0,
+    "solution": "625 = 25 x 25, so the square root is 25."
+  },
+  {
+    "id": "SM-SQR-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 1024.",
+    "options": [
+      "33",
+      "27",
+      "29",
+      "42",
+      "32"
+    ],
+    "answer": 4,
+    "solution": "1024 = 32 x 32, so the square root is 32."
+  },
+  {
+    "id": "SM-SQR-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 961.",
+    "options": [
+      "81",
+      "28",
+      "31",
+      "29",
+      "36"
+    ],
+    "answer": 2,
+    "solution": "961 = 31 x 31, so the square root is 31."
+  },
+  {
+    "id": "SM-SQR-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 196.",
+    "options": [
+      "11",
+      "15",
+      "14",
+      "4",
+      "12"
+    ],
+    "answer": 2,
+    "solution": "196 = 14 x 14, so the square root is 14."
+  },
+  {
+    "id": "SM-SQR-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 361.",
+    "options": [
+      "19",
+      "22",
+      "21",
+      "69",
+      "17"
+    ],
+    "answer": 0,
+    "solution": "361 = 19 x 19, so the square root is 19."
+  },
+  {
+    "id": "SM-SQR-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 484.",
+    "options": [
+      "2",
+      "22",
+      "72",
+      "47",
+      "32"
+    ],
+    "answer": 1,
+    "solution": "484 = 22 x 22, so the square root is 22."
+  },
+  {
+    "id": "SM-SQR-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 400.",
+    "options": [
+      "23",
+      "19",
+      "22",
+      "17",
+      "20"
+    ],
+    "answer": 4,
+    "solution": "400 = 20 x 20, so the square root is 20."
+  },
+  {
+    "id": "SM-SQR-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "easy",
+    "question": "Find the square root of 324.",
+    "options": [
+      "21",
+      "16",
+      "23",
+      "29",
+      "18"
+    ],
+    "answer": 4,
+    "solution": "324 = 18 x 18, so the square root is 18."
+  },
+  {
+    "id": "SM-SQR-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 441.",
+    "options": [
+      "23",
+      "20",
+      "21",
+      "41",
+      "31"
+    ],
+    "answer": 2,
+    "solution": "441 = 21 x 21, so the square root is 21."
+  },
+  {
+    "id": "SM-SQR-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 1225.",
+    "options": [
+      "37",
+      "46",
+      "35",
+      "25",
+      "10"
+    ],
+    "answer": 2,
+    "solution": "1225 = 35 x 35, so the square root is 35."
+  },
+  {
+    "id": "SM-SQR-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 289.",
+    "options": [
+      "5",
+      "16",
+      "12",
+      "17",
+      "37"
+    ],
+    "answer": 3,
+    "solution": "289 = 17 x 17, so the square root is 17."
+  },
+  {
+    "id": "SM-SQR-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 784.",
+    "options": [
+      "18",
+      "16",
+      "8",
+      "53",
+      "28"
+    ],
+    "answer": 4,
+    "solution": "784 = 28 x 28, so the square root is 28."
+  },
+  {
+    "id": "SM-SQR-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 841.",
+    "options": [
+      "34",
+      "29",
+      "39",
+      "30",
+      "32"
+    ],
+    "answer": 1,
+    "solution": "841 = 29 x 29, so the square root is 29."
+  },
+  {
+    "id": "SM-SQR-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 144.",
+    "options": [
+      "9",
+      "13",
+      "23",
+      "7",
+      "12"
+    ],
+    "answer": 4,
+    "solution": "144 = 12 x 12, so the square root is 12."
+  },
+  {
+    "id": "SM-SQR-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 676.",
+    "options": [
+      "26",
+      "38",
+      "37",
+      "51",
+      "25"
+    ],
+    "answer": 0,
+    "solution": "676 = 26 x 26, so the square root is 26."
+  },
+  {
+    "id": "SM-SQR-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 225.",
+    "options": [
+      "15",
+      "65",
+      "4",
+      "26",
+      "17"
+    ],
+    "answer": 0,
+    "solution": "225 = 15 x 15, so the square root is 15."
+  },
+  {
+    "id": "SM-SQR-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 529.",
+    "options": [
+      "11",
+      "12",
+      "22",
+      "43",
+      "23"
+    ],
+    "answer": 4,
+    "solution": "529 = 23 x 23, so the square root is 23."
+  },
+  {
+    "id": "SM-SQR-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 1444.",
+    "options": [
+      "13",
+      "35",
+      "63",
+      "49",
+      "38"
+    ],
+    "answer": 4,
+    "solution": "1444 = 38 x 38, so the square root is 38."
+  },
+  {
+    "id": "SM-SQR-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 1521.",
+    "options": [
+      "40",
+      "36",
+      "19",
+      "38",
+      "39"
+    ],
+    "answer": 4,
+    "solution": "1521 = 39 x 39, so the square root is 39."
+  },
+  {
+    "id": "SM-SQR-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 1369.",
+    "options": [
+      "38",
+      "87",
+      "37",
+      "34",
+      "26"
+    ],
+    "answer": 2,
+    "solution": "1369 = 37 x 37, so the square root is 37."
+  },
+  {
+    "id": "SM-SQR-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 576.",
+    "options": [
+      "44",
+      "25",
+      "24",
+      "13",
+      "26"
+    ],
+    "answer": 2,
+    "solution": "576 = 24 x 24, so the square root is 24."
+  },
+  {
+    "id": "SM-SQR-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "moderate",
+    "question": "Find the square root of 900.",
+    "options": [
+      "27",
+      "31",
+      "80",
+      "30",
+      "29"
+    ],
+    "answer": 3,
+    "solution": "900 = 30 x 30, so the square root is 30."
+  },
+  {
+    "id": "SM-SQR-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 9604.",
+    "options": [
+      "98",
+      "86",
+      "110",
+      "109",
+      "95"
+    ],
+    "answer": 0,
+    "solution": "9604 = 98 x 98, so the square root is 98."
+  },
+  {
+    "id": "SM-SQR-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 5476.",
+    "options": [
+      "74",
+      "24",
+      "63",
+      "124",
+      "75"
+    ],
+    "answer": 0,
+    "solution": "5476 = 74 x 74, so the square root is 74."
+  },
+  {
+    "id": "SM-SQR-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 2809.",
+    "options": [
+      "73",
+      "52",
+      "43",
+      "64",
+      "53"
+    ],
+    "answer": 4,
+    "solution": "2809 = 53 x 53, so the square root is 53."
+  },
+  {
+    "id": "SM-SQR-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 2304.",
+    "options": [
+      "68",
+      "51",
+      "46",
+      "48",
+      "58"
+    ],
+    "answer": 3,
+    "solution": "2304 = 48 x 48, so the square root is 48."
+  },
+  {
+    "id": "SM-SQR-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 6889.",
+    "options": [
+      "83",
+      "33",
+      "81",
+      "72",
+      "108"
+    ],
+    "answer": 0,
+    "solution": "6889 = 83 x 83, so the square root is 83."
+  },
+  {
+    "id": "SM-SQR-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 9409.",
+    "options": [
+      "117",
+      "72",
+      "97",
+      "86",
+      "147"
+    ],
+    "answer": 2,
+    "solution": "9409 = 97 x 97, so the square root is 97."
+  },
+  {
+    "id": "SM-SQR-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 2401.",
+    "options": [
+      "49",
+      "39",
+      "29",
+      "44",
+      "74"
+    ],
+    "answer": 0,
+    "solution": "2401 = 49 x 49, so the square root is 49."
+  },
+  {
+    "id": "SM-SQR-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 2916.",
+    "options": [
+      "34",
+      "44",
+      "54",
+      "29",
+      "56"
+    ],
+    "answer": 2,
+    "solution": "2916 = 54 x 54, so the square root is 54."
+  },
+  {
+    "id": "SM-SQR-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 1936.",
+    "options": [
+      "54",
+      "56",
+      "44",
+      "39",
+      "47"
+    ],
+    "answer": 2,
+    "solution": "1936 = 44 x 44, so the square root is 44."
+  },
+  {
+    "id": "SM-SQR-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 7921.",
+    "options": [
+      "77",
+      "84",
+      "80",
+      "89",
+      "139"
+    ],
+    "answer": 3,
+    "solution": "7921 = 89 x 89, so the square root is 89."
+  },
+  {
+    "id": "SM-SQR-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 8649.",
+    "options": [
+      "88",
+      "104",
+      "93",
+      "68",
+      "143"
+    ],
+    "answer": 2,
+    "solution": "8649 = 93 x 93, so the square root is 93."
+  },
+  {
+    "id": "SM-SQR-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Square Roots",
+    "difficulty": "difficult",
+    "question": "Find the square root of 1764.",
+    "options": [
+      "22",
+      "53",
+      "42",
+      "43",
+      "46"
+    ],
+    "answer": 2,
+    "solution": "1764 = 42 x 42, so the square root is 42."
+  },
+  {
+    "id": "SM-CUB-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 15^3.",
+    "options": [
+      "3395",
+      "3376",
+      "3375",
+      "3378",
+      "3380"
+    ],
+    "answer": 2,
+    "solution": "15^3 = 15 x 15 x 15 = 3375."
+  },
+  {
+    "id": "SM-CUB-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 1728.",
+    "options": [
+      "12",
+      "14",
+      "7",
+      "9",
+      "23"
+    ],
+    "answer": 0,
+    "solution": "1728 = 12 x 12 x 12, so the cube root is 12."
+  },
+  {
+    "id": "SM-CUB-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 16^3.",
+    "options": [
+      "4086",
+      "4099",
+      "4084",
+      "4096",
+      "4108"
+    ],
+    "answer": 3,
+    "solution": "16^3 = 16 x 16 x 16 = 4096."
+  },
+  {
+    "id": "SM-CUB-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 27.",
+    "options": [
+      "10",
+      "14",
+      "15",
+      "23",
+      "3"
+    ],
+    "answer": 4,
+    "solution": "27 = 3 x 3 x 3, so the cube root is 3."
+  },
+  {
+    "id": "SM-CUB-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 6^3.",
+    "options": [
+      "221",
+      "219",
+      "211",
+      "204",
+      "216"
+    ],
+    "answer": 4,
+    "solution": "6^3 = 6 x 6 x 6 = 216."
+  },
+  {
+    "id": "SM-CUB-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 64.",
+    "options": [
+      "54",
+      "6",
+      "24",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "solution": "64 = 4 x 4 x 4, so the cube root is 4."
+  },
+  {
+    "id": "SM-CUB-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 5^3.",
+    "options": [
+      "114",
+      "125",
+      "128",
+      "175",
+      "115"
+    ],
+    "answer": 1,
+    "solution": "5^3 = 5 x 5 x 5 = 125."
+  },
+  {
+    "id": "SM-CUB-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 729.",
+    "options": [
+      "10",
+      "7",
+      "12",
+      "9",
+      "34"
+    ],
+    "answer": 3,
+    "solution": "729 = 9 x 9 x 9, so the cube root is 9."
+  },
+  {
+    "id": "SM-CUB-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 9^3.",
+    "options": [
+      "729",
+      "731",
+      "719",
+      "740",
+      "717"
+    ],
+    "answer": 0,
+    "solution": "9^3 = 9 x 9 x 9 = 729."
+  },
+  {
+    "id": "SM-CUB-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 4913.",
+    "options": [
+      "17",
+      "14",
+      "18",
+      "15",
+      "67"
+    ],
+    "answer": 0,
+    "solution": "4913 = 17 x 17 x 17, so the cube root is 17."
+  },
+  {
+    "id": "SM-CUB-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 14^3.",
+    "options": [
+      "2764",
+      "2741",
+      "2719",
+      "2743",
+      "2744"
+    ],
+    "answer": 4,
+    "solution": "14^3 = 14 x 14 x 14 = 2744."
+  },
+  {
+    "id": "SM-CUB-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 512.",
+    "options": [
+      "58",
+      "5",
+      "8",
+      "33",
+      "10"
+    ],
+    "answer": 2,
+    "solution": "512 = 8 x 8 x 8, so the cube root is 8."
+  },
+  {
+    "id": "SM-CUB-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the value of 7^3.",
+    "options": [
+      "343",
+      "309",
+      "393",
+      "340",
+      "318"
+    ],
+    "answer": 0,
+    "solution": "7^3 = 7 x 7 x 7 = 343."
+  },
+  {
+    "id": "SM-CUB-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "easy",
+    "question": "Find the cube root of 216.",
+    "options": [
+      "26",
+      "1",
+      "8",
+      "11",
+      "6"
+    ],
+    "answer": 4,
+    "solution": "216 = 6 x 6 x 6, so the cube root is 6."
+  },
+  {
+    "id": "SM-CUB-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 23^3.",
+    "options": [
+      "12167",
+      "12142",
+      "12217",
+      "12155",
+      "12165"
+    ],
+    "answer": 0,
+    "solution": "23^3 = 23 x 23 x 23 = 12167."
+  },
+  {
+    "id": "SM-CUB-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 9261.",
+    "options": [
+      "11",
+      "41",
+      "71",
+      "21",
+      "19"
+    ],
+    "answer": 3,
+    "solution": "9261 = 21 x 21 x 21, so the cube root is 21."
+  },
+  {
+    "id": "SM-CUB-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 8^3.",
+    "options": [
+      "502",
+      "512",
+      "507",
+      "500",
+      "523"
+    ],
+    "answer": 1,
+    "solution": "8^3 = 8 x 8 x 8 = 512."
+  },
+  {
+    "id": "SM-CUB-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 1000.",
+    "options": [
+      "60",
+      "13",
+      "10",
+      "8",
+      "21"
+    ],
+    "answer": 2,
+    "solution": "1000 = 10 x 10 x 10, so the cube root is 10."
+  },
+  {
+    "id": "SM-CUB-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 24^3.",
+    "options": [
+      "13813",
+      "13821",
+      "13822",
+      "13824",
+      "13819"
+    ],
+    "answer": 3,
+    "solution": "24^3 = 24 x 24 x 24 = 13824."
+  },
+  {
+    "id": "SM-CUB-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 12167.",
+    "options": [
+      "34",
+      "24",
+      "13",
+      "43",
+      "23"
+    ],
+    "answer": 4,
+    "solution": "12167 = 23 x 23 x 23, so the cube root is 23."
+  },
+  {
+    "id": "SM-CUB-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 10^3.",
+    "options": [
+      "1003",
+      "950",
+      "1012",
+      "1000",
+      "1025"
+    ],
+    "answer": 3,
+    "solution": "10^3 = 10 x 10 x 10 = 1000."
+  },
+  {
+    "id": "SM-CUB-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 5832.",
+    "options": [
+      "13",
+      "38",
+      "18",
+      "15",
+      "21"
+    ],
+    "answer": 2,
+    "solution": "5832 = 18 x 18 x 18, so the cube root is 18."
+  },
+  {
+    "id": "SM-CUB-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 19^3.",
+    "options": [
+      "6869",
+      "6859",
+      "6884",
+      "6857",
+      "6854"
+    ],
+    "answer": 1,
+    "solution": "19^3 = 19 x 19 x 19 = 6859."
+  },
+  {
+    "id": "SM-CUB-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 343.",
+    "options": [
+      "10",
+      "7",
+      "6",
+      "17",
+      "4"
+    ],
+    "answer": 1,
+    "solution": "343 = 7 x 7 x 7, so the cube root is 7."
+  },
+  {
+    "id": "SM-CUB-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 20^3.",
+    "options": [
+      "8000",
+      "8025",
+      "8010",
+      "8020",
+      "7989"
+    ],
+    "answer": 0,
+    "solution": "20^3 = 20 x 20 x 20 = 8000."
+  },
+  {
+    "id": "SM-CUB-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 4096.",
+    "options": [
+      "41",
+      "16",
+      "66",
+      "28",
+      "4"
+    ],
+    "answer": 1,
+    "solution": "4096 = 16 x 16 x 16, so the cube root is 16."
+  },
+  {
+    "id": "SM-CUB-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the value of 25^3.",
+    "options": [
+      "14062",
+      "15613",
+      "15614",
+      "15625",
+      "15637"
+    ],
+    "answer": 3,
+    "solution": "25^3 = 25 x 25 x 25 = 15625."
+  },
+  {
+    "id": "SM-CUB-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "moderate",
+    "question": "Find the cube root of 1331.",
+    "options": [
+      "11",
+      "1",
+      "21",
+      "12",
+      "8"
+    ],
+    "answer": 0,
+    "solution": "1331 = 11 x 11 x 11, so the cube root is 11."
+  },
+  {
+    "id": "SM-CUB-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the value of 18^3.",
+    "options": [
+      "5857",
+      "5829",
+      "5820",
+      "5832",
+      "5807"
+    ],
+    "answer": 3,
+    "solution": "18^3 = 18 x 18 x 18 = 5832."
+  },
+  {
+    "id": "SM-CUB-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the cube root of 2744.",
+    "options": [
+      "11",
+      "14",
+      "4",
+      "64",
+      "26"
+    ],
+    "answer": 1,
+    "solution": "2744 = 14 x 14 x 14, so the cube root is 14."
+  },
+  {
+    "id": "SM-CUB-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the value of 13^3.",
+    "options": [
+      "2197",
+      "2147",
+      "2196",
+      "1977",
+      "2207"
+    ],
+    "answer": 0,
+    "solution": "13^3 = 13 x 13 x 13 = 2197."
+  },
+  {
+    "id": "SM-CUB-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the cube root of 6859.",
+    "options": [
+      "29",
+      "44",
+      "8",
+      "19",
+      "30"
+    ],
+    "answer": 3,
+    "solution": "6859 = 19 x 19 x 19, so the cube root is 19."
+  },
+  {
+    "id": "SM-CUB-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the value of 12^3.",
+    "options": [
+      "1738",
+      "1728",
+      "1778",
+      "1717",
+      "1753"
+    ],
+    "answer": 1,
+    "solution": "12^3 = 12 x 12 x 12 = 1728."
+  },
+  {
+    "id": "SM-CUB-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the cube root of 13824.",
+    "options": [
+      "44",
+      "12",
+      "23",
+      "24",
+      "29"
+    ],
+    "answer": 3,
+    "solution": "13824 = 24 x 24 x 24, so the cube root is 24."
+  },
+  {
+    "id": "SM-CUB-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the value of 4^3.",
+    "options": [
+      "62",
+      "64",
+      "39",
+      "67",
+      "52"
+    ],
+    "answer": 1,
+    "solution": "4^3 = 4 x 4 x 4 = 64."
+  },
+  {
+    "id": "SM-CUB-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the cube root of 8000.",
+    "options": [
+      "40",
+      "70",
+      "18",
+      "31",
+      "20"
+    ],
+    "answer": 4,
+    "solution": "8000 = 20 x 20 x 20, so the cube root is 20."
+  },
+  {
+    "id": "SM-CUB-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the value of 22^3.",
+    "options": [
+      "10648",
+      "10643",
+      "10651",
+      "11713",
+      "10659"
+    ],
+    "answer": 0,
+    "solution": "22^3 = 22 x 22 x 22 = 10648."
+  },
+  {
+    "id": "SM-CUB-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the cube root of 2197.",
+    "options": [
+      "15",
+      "1",
+      "2",
+      "13",
+      "24"
+    ],
+    "answer": 3,
+    "solution": "2197 = 13 x 13 x 13, so the cube root is 13."
+  },
+  {
+    "id": "SM-CUB-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the value of 11^3.",
+    "options": [
+      "1311",
+      "1336",
+      "1331",
+      "1330",
+      "1333"
+    ],
+    "answer": 2,
+    "solution": "11^3 = 11 x 11 x 11 = 1331."
+  },
+  {
+    "id": "SM-CUB-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Cubes and Cube Roots",
+    "difficulty": "difficult",
+    "question": "Find the cube root of 10648.",
+    "options": [
+      "10",
+      "47",
+      "33",
+      "22",
+      "19"
+    ],
+    "answer": 3,
+    "solution": "10648 = 22 x 22 x 22, so the cube root is 22."
+  },
+  {
+    "id": "SM-MUL-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 22 x 38.",
+    "options": [
+      "837",
+      "836",
+      "848",
+      "838",
+      "833"
+    ],
+    "answer": 1,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 30^2 - 8^2 = 900 - 64 = 836."
+  },
+  {
+    "id": "SM-MUL-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 60 x 11.",
+    "options": [
+      "649",
+      "680",
+      "660",
+      "672",
+      "663"
+    ],
+    "answer": 2,
+    "solution": "Write the digits 6, 6, 0: first digit 6, middle 6+0 = 6, last 0. Answer 660 = 660."
+  },
+  {
+    "id": "SM-MUL-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 92 x 108.",
+    "options": [
+      "9911",
+      "8942",
+      "9939",
+      "9931",
+      "9936"
+    ],
+    "answer": 4,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 8^2 = 10000 - 64 = 9936."
+  },
+  {
+    "id": "SM-MUL-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 18 x 11.",
+    "options": [
+      "218",
+      "248",
+      "200",
+      "198",
+      "186"
+    ],
+    "answer": 3,
+    "solution": "Write the digits 1, 9, 8: first digit 1, middle 1+8 = 9, last 8. Answer 198 = 198."
+  },
+  {
+    "id": "SM-MUL-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 64 x 76.",
+    "options": [
+      "4853",
+      "4844",
+      "4876",
+      "4864",
+      "4814"
+    ],
+    "answer": 3,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 6^2 = 4900 - 36 = 4864."
+  },
+  {
+    "id": "SM-MUL-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 52 x 11.",
+    "options": [
+      "561",
+      "522",
+      "515",
+      "572",
+      "584"
+    ],
+    "answer": 3,
+    "solution": "Write the digits 5, 7, 2: first digit 5, middle 5+2 = 7, last 2. Answer 572 = 572."
+  },
+  {
+    "id": "SM-MUL-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 47 x 53.",
+    "options": [
+      "2486",
+      "2488",
+      "2492",
+      "2491",
+      "2494"
+    ],
+    "answer": 3,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 50^2 - 3^2 = 2500 - 9 = 2491."
+  },
+  {
+    "id": "SM-MUL-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 51 x 11.",
+    "options": [
+      "561",
+      "556",
+      "564",
+      "617",
+      "563"
+    ],
+    "answer": 0,
+    "solution": "Write the digits 5, 6, 1: first digit 5, middle 5+1 = 6, last 1. Answer 561 = 561."
+  },
+  {
+    "id": "SM-MUL-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 32 x 48.",
+    "options": [
+      "1536",
+      "1516",
+      "1525",
+      "1486",
+      "1586"
+    ],
+    "answer": 0,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 8^2 = 1600 - 64 = 1536."
+  },
+  {
+    "id": "SM-MUL-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 21 x 11.",
+    "options": [
+      "231",
+      "229",
+      "226",
+      "242",
+      "233"
+    ],
+    "answer": 0,
+    "solution": "Write the digits 2, 3, 1: first digit 2, middle 2+1 = 3, last 1. Answer 231 = 231."
+  },
+  {
+    "id": "SM-MUL-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 59 x 61.",
+    "options": [
+      "3239",
+      "3599",
+      "3611",
+      "3959",
+      "3588"
+    ],
+    "answer": 1,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 1^2 = 3600 - 1 = 3599."
+  },
+  {
+    "id": "SM-MUL-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 50 x 11.",
+    "options": [
+      "525",
+      "575",
+      "495",
+      "550",
+      "600"
+    ],
+    "answer": 3,
+    "solution": "Write the digits 5, 5, 0: first digit 5, middle 5+0 = 5, last 0. Answer 550 = 550."
+  },
+  {
+    "id": "SM-MUL-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 55 x 65.",
+    "options": [
+      "3555",
+      "3578",
+      "3575",
+      "3586",
+      "3563"
+    ],
+    "answer": 2,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 5^2 = 3600 - 25 = 3575."
+  },
+  {
+    "id": "SM-MUL-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "easy",
+    "question": "Find 12 x 11.",
+    "options": [
+      "107",
+      "119",
+      "132",
+      "129",
+      "112"
+    ],
+    "answer": 2,
+    "solution": "Write the digits 1, 3, 2: first digit 1, middle 1+2 = 3, last 2. Answer 132 = 132."
+  },
+  {
+    "id": "SM-MUL-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 68 x 72.",
+    "options": [
+      "4921",
+      "4916",
+      "4885",
+      "4894",
+      "4896"
+    ],
+    "answer": 4,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 2^2 = 4900 - 4 = 4896."
+  },
+  {
+    "id": "SM-MUL-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 25 x 11.",
+    "options": [
+      "248",
+      "275",
+      "276",
+      "270",
+      "286"
+    ],
+    "answer": 1,
+    "solution": "Write the digits 2, 7, 5: first digit 2, middle 2+5 = 7, last 5. Answer 275 = 275."
+  },
+  {
+    "id": "SM-MUL-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 87 x 93.",
+    "options": [
+      "8041",
+      "8091",
+      "8089",
+      "8079",
+      "8088"
+    ],
+    "answer": 1,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 90^2 - 3^2 = 8100 - 9 = 8091."
+  },
+  {
+    "id": "SM-MUL-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 45 x 11.",
+    "options": [
+      "495",
+      "475",
+      "497",
+      "492",
+      "507"
+    ],
+    "answer": 0,
+    "solution": "Write the digits 4, 9, 5: first digit 4, middle 4+5 = 9, last 5. Answer 495 = 495."
+  },
+  {
+    "id": "SM-MUL-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 34 x 46.",
+    "options": [
+      "1564",
+      "1559",
+      "1614",
+      "1554",
+      "1574"
+    ],
+    "answer": 0,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 6^2 = 1600 - 36 = 1564."
+  },
+  {
+    "id": "SM-MUL-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 63 x 11.",
+    "options": [
+      "705",
+      "690",
+      "693",
+      "682",
+      "696"
+    ],
+    "answer": 2,
+    "solution": "Write the digits 6, 9, 3: first digit 6, middle 6+3 = 9, last 3. Answer 693 = 693."
+  },
+  {
+    "id": "SM-MUL-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 41 x 59.",
+    "options": [
+      "2177",
+      "2369",
+      "2420",
+      "2444",
+      "2419"
+    ],
+    "answer": 4,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 50^2 - 9^2 = 2500 - 81 = 2419."
+  },
+  {
+    "id": "SM-MUL-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 80 x 11.",
+    "options": [
+      "890",
+      "879",
+      "855",
+      "880",
+      "877"
+    ],
+    "answer": 3,
+    "solution": "Write the digits 8, 8, 0: first digit 8, middle 8+0 = 8, last 0. Answer 880 = 880."
+  },
+  {
+    "id": "SM-MUL-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 98 x 102.",
+    "options": [
+      "8996",
+      "10016",
+      "9991",
+      "9994",
+      "9996"
+    ],
+    "answer": 4,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 2^2 = 10000 - 4 = 9996."
+  },
+  {
+    "id": "SM-MUL-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 43 x 11.",
+    "options": [
+      "473",
+      "475",
+      "478",
+      "474",
+      "484"
+    ],
+    "answer": 0,
+    "solution": "Write the digits 4, 7, 3: first digit 4, middle 4+3 = 7, last 3. Answer 473 = 473."
+  },
+  {
+    "id": "SM-MUL-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 89 x 91.",
+    "options": [
+      "8149",
+      "8909",
+      "7289",
+      "8099",
+      "8100"
+    ],
+    "answer": 3,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 90^2 - 1^2 = 8100 - 1 = 8099."
+  },
+  {
+    "id": "SM-MUL-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 62 x 11.",
+    "options": [
+      "682",
+      "662",
+      "632",
+      "681",
+      "694"
+    ],
+    "answer": 0,
+    "solution": "Write the digits 6, 8, 2: first digit 6, middle 6+2 = 8, last 2. Answer 682 = 682."
+  },
+  {
+    "id": "SM-MUL-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 36 x 44.",
+    "options": [
+      "1584",
+      "1534",
+      "1589",
+      "1582",
+      "1586"
+    ],
+    "answer": 0,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 40^2 - 4^2 = 1600 - 16 = 1584."
+  },
+  {
+    "id": "SM-MUL-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "moderate",
+    "question": "Find 32 x 11.",
+    "options": [
+      "351",
+      "352",
+      "302",
+      "347",
+      "402"
+    ],
+    "answer": 1,
+    "solution": "Write the digits 3, 5, 2: first digit 3, middle 3+2 = 5, last 2. Answer 352 = 352."
+  },
+  {
+    "id": "SM-MUL-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 62 x 78.",
+    "options": [
+      "4835",
+      "4847",
+      "4836",
+      "4841",
+      "4839"
+    ],
+    "answer": 2,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 70^2 - 8^2 = 4900 - 64 = 4836."
+  },
+  {
+    "id": "SM-MUL-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 81 x 11.",
+    "options": [
+      "879",
+      "911",
+      "891",
+      "802",
+      "896"
+    ],
+    "answer": 2,
+    "solution": "Write the digits 8, 9, 1: first digit 8, middle 8+1 = 9, last 1. Answer 891 = 891."
+  },
+  {
+    "id": "SM-MUL-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 97 x 103.",
+    "options": [
+      "9941",
+      "10990",
+      "10002",
+      "10003",
+      "9991"
+    ],
+    "answer": 4,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 3^2 = 10000 - 9 = 9991."
+  },
+  {
+    "id": "SM-MUL-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 53 x 11.",
+    "options": [
+      "584",
+      "583",
+      "558",
+      "608",
+      "593"
+    ],
+    "answer": 1,
+    "solution": "Write the digits 5, 8, 3: first digit 5, middle 5+3 = 8, last 3. Answer 583 = 583."
+  },
+  {
+    "id": "SM-MUL-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 93 x 107.",
+    "options": [
+      "9961",
+      "9976",
+      "10946",
+      "9953",
+      "9951"
+    ],
+    "answer": 4,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 100^2 - 7^2 = 10000 - 49 = 9951."
+  },
+  {
+    "id": "SM-MUL-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 33 x 11.",
+    "options": [
+      "360",
+      "363",
+      "383",
+      "368",
+      "352"
+    ],
+    "answer": 1,
+    "solution": "Write the digits 3, 6, 3: first digit 3, middle 3+3 = 6, last 3. Answer 363 = 363."
+  },
+  {
+    "id": "SM-MUL-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 56 x 64.",
+    "options": [
+      "3583",
+      "3584",
+      "3586",
+      "3609",
+      "3596"
+    ],
+    "answer": 1,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 60^2 - 4^2 = 3600 - 16 = 3584."
+  },
+  {
+    "id": "SM-MUL-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 34 x 11.",
+    "options": [
+      "364",
+      "411",
+      "377",
+      "374",
+      "337"
+    ],
+    "answer": 3,
+    "solution": "Write the digits 3, 7, 4: first digit 3, middle 3+4 = 7, last 4. Answer 374 = 374."
+  },
+  {
+    "id": "SM-MUL-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 75 x 85.",
+    "options": [
+      "6386",
+      "6373",
+      "6375",
+      "6350",
+      "6380"
+    ],
+    "answer": 2,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 80^2 - 5^2 = 6400 - 25 = 6375."
+  },
+  {
+    "id": "SM-MUL-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 17 x 11.",
+    "options": [
+      "237",
+      "197",
+      "167",
+      "184",
+      "187"
+    ],
+    "answer": 4,
+    "solution": "Write the digits 1, 8, 7: first digit 1, middle 1+7 = 8, last 7. Answer 187 = 187."
+  },
+  {
+    "id": "SM-MUL-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 26 x 34.",
+    "options": [
+      "884",
+      "885",
+      "873",
+      "872",
+      "895"
+    ],
+    "answer": 0,
+    "solution": "Use (a-b)(a+b) = a^2 - b^2: 30^2 - 4^2 = 900 - 16 = 884."
+  },
+  {
+    "id": "SM-MUL-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Multiplication Shortcuts",
+    "difficulty": "difficult",
+    "question": "Find 36 x 11.",
+    "options": [
+      "421",
+      "371",
+      "407",
+      "396",
+      "376"
+    ],
+    "answer": 3,
+    "solution": "Write the digits 3, 9, 6: first digit 3, middle 3+6 = 9, last 6. Answer 396 = 396."
+  },
+  {
+    "id": "SM-FRC-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 1/8 of 40.",
+    "options": [
+      "3",
+      "17",
+      "55",
+      "5",
+      "15"
+    ],
+    "answer": 3,
+    "solution": "1/8 of 40 = 40 / 8 x 1 = 5 x 1 = 5."
+  },
+  {
+    "id": "SM-FRC-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 4/9 of 225.",
+    "options": [
+      "103",
+      "75",
+      "90",
+      "100",
+      "125"
+    ],
+    "answer": 3,
+    "solution": "4/9 of 225 = 225 / 9 x 4 = 25 x 4 = 100."
+  },
+  {
+    "id": "SM-FRC-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 3/4 of 112.",
+    "options": [
+      "84",
+      "72",
+      "92",
+      "59",
+      "81"
+    ],
+    "answer": 0,
+    "solution": "3/4 of 112 = 112 / 4 x 3 = 28 x 3 = 84."
+  },
+  {
+    "id": "SM-FRC-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 3/4 of 84.",
+    "options": [
+      "73",
+      "63",
+      "57",
+      "51",
+      "113"
+    ],
+    "answer": 1,
+    "solution": "3/4 of 84 = 84 / 4 x 3 = 21 x 3 = 63."
+  },
+  {
+    "id": "SM-FRC-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 3/5 of 130.",
+    "options": [
+      "66",
+      "28",
+      "75",
+      "78",
+      "103"
+    ],
+    "answer": 3,
+    "solution": "3/5 of 130 = 130 / 5 x 3 = 26 x 3 = 78."
+  },
+  {
+    "id": "SM-FRC-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 2/5 of 65.",
+    "options": [
+      "21",
+      "15",
+      "25",
+      "27",
+      "26"
+    ],
+    "answer": 4,
+    "solution": "2/5 of 65 = 65 / 5 x 2 = 13 x 2 = 26."
+  },
+  {
+    "id": "SM-FRC-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 5/6 of 96.",
+    "options": [
+      "105",
+      "69",
+      "75",
+      "77",
+      "80"
+    ],
+    "answer": 4,
+    "solution": "5/6 of 96 = 96 / 6 x 5 = 16 x 5 = 80."
+  },
+  {
+    "id": "SM-FRC-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 2/4 of 128.",
+    "options": [
+      "70",
+      "61",
+      "64",
+      "62",
+      "58"
+    ],
+    "answer": 2,
+    "solution": "2/4 of 128 = 128 / 4 x 2 = 32 x 2 = 64."
+  },
+  {
+    "id": "SM-FRC-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 1/4 of 144.",
+    "options": [
+      "16",
+      "31",
+      "56",
+      "38",
+      "36"
+    ],
+    "answer": 4,
+    "solution": "1/4 of 144 = 144 / 4 x 1 = 36 x 1 = 36."
+  },
+  {
+    "id": "SM-FRC-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 3/12 of 432.",
+    "options": [
+      "107",
+      "128",
+      "120",
+      "133",
+      "108"
+    ],
+    "answer": 4,
+    "solution": "3/12 of 432 = 432 / 12 x 3 = 36 x 3 = 108."
+  },
+  {
+    "id": "SM-FRC-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 1/8 of 144.",
+    "options": [
+      "29",
+      "17",
+      "16",
+      "28",
+      "18"
+    ],
+    "answer": 4,
+    "solution": "1/8 of 144 = 144 / 8 x 1 = 18 x 1 = 18."
+  },
+  {
+    "id": "SM-FRC-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 1/2 of 32.",
+    "options": [
+      "19",
+      "16",
+      "4",
+      "15",
+      "6"
+    ],
+    "answer": 1,
+    "solution": "1/2 of 32 = 32 / 2 x 1 = 16 x 1 = 16."
+  },
+  {
+    "id": "SM-FRC-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 1/2 of 42.",
+    "options": [
+      "16",
+      "22",
+      "31",
+      "9",
+      "21"
+    ],
+    "answer": 4,
+    "solution": "1/2 of 42 = 42 / 2 x 1 = 21 x 1 = 21."
+  },
+  {
+    "id": "SM-FRC-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "easy",
+    "question": "Find 2/10 of 120.",
+    "options": [
+      "26",
+      "23",
+      "24",
+      "44",
+      "4"
+    ],
+    "answer": 2,
+    "solution": "2/10 of 120 = 120 / 10 x 2 = 12 x 2 = 24."
+  },
+  {
+    "id": "SM-FRC-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 5/8 of 144.",
+    "options": [
+      "80",
+      "70",
+      "85",
+      "65",
+      "90"
+    ],
+    "answer": 4,
+    "solution": "5/8 of 144 = 144 / 8 x 5 = 18 x 5 = 90."
+  },
+  {
+    "id": "SM-FRC-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 1/6 of 144.",
+    "options": [
+      "4",
+      "24",
+      "34",
+      "22",
+      "49"
+    ],
+    "answer": 1,
+    "solution": "1/6 of 144 = 144 / 6 x 1 = 24 x 1 = 24."
+  },
+  {
+    "id": "SM-FRC-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 3/6 of 216.",
+    "options": [
+      "128",
+      "96",
+      "108",
+      "58",
+      "106"
+    ],
+    "answer": 2,
+    "solution": "3/6 of 216 = 216 / 6 x 3 = 36 x 3 = 108."
+  },
+  {
+    "id": "SM-FRC-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 1/4 of 92.",
+    "options": [
+      "3",
+      "24",
+      "73",
+      "11",
+      "23"
+    ],
+    "answer": 4,
+    "solution": "1/4 of 92 = 92 / 4 x 1 = 23 x 1 = 23."
+  },
+  {
+    "id": "SM-FRC-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 1/3 of 78.",
+    "options": [
+      "46",
+      "26",
+      "15",
+      "37",
+      "29"
+    ],
+    "answer": 1,
+    "solution": "1/3 of 78 = 78 / 3 x 1 = 26 x 1 = 26."
+  },
+  {
+    "id": "SM-FRC-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 5/6 of 192.",
+    "options": [
+      "140",
+      "160",
+      "148",
+      "159",
+      "110"
+    ],
+    "answer": 1,
+    "solution": "5/6 of 192 = 192 / 6 x 5 = 32 x 5 = 160."
+  },
+  {
+    "id": "SM-FRC-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 4/10 of 150.",
+    "options": [
+      "60",
+      "65",
+      "40",
+      "50",
+      "49"
+    ],
+    "answer": 0,
+    "solution": "4/10 of 150 = 150 / 10 x 4 = 15 x 4 = 60."
+  },
+  {
+    "id": "SM-FRC-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 2/12 of 204.",
+    "options": [
+      "35",
+      "22",
+      "45",
+      "37",
+      "34"
+    ],
+    "answer": 4,
+    "solution": "2/12 of 204 = 204 / 12 x 2 = 17 x 2 = 34."
+  },
+  {
+    "id": "SM-FRC-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 1/2 of 10.",
+    "options": [
+      "6",
+      "7",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": 3,
+    "solution": "1/2 of 10 = 10 / 2 x 1 = 5 x 1 = 5."
+  },
+  {
+    "id": "SM-FRC-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 2/5 of 135.",
+    "options": [
+      "42",
+      "104",
+      "66",
+      "54",
+      "43"
+    ],
+    "answer": 3,
+    "solution": "2/5 of 135 = 135 / 5 x 2 = 27 x 2 = 54."
+  },
+  {
+    "id": "SM-FRC-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 2/6 of 60.",
+    "options": [
+      "30",
+      "40",
+      "45",
+      "20",
+      "25"
+    ],
+    "answer": 3,
+    "solution": "2/6 of 60 = 60 / 6 x 2 = 10 x 2 = 20."
+  },
+  {
+    "id": "SM-FRC-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 1/5 of 65.",
+    "options": [
+      "13",
+      "63",
+      "15",
+      "11",
+      "2"
+    ],
+    "answer": 0,
+    "solution": "1/5 of 65 = 65 / 5 x 1 = 13 x 1 = 13."
+  },
+  {
+    "id": "SM-FRC-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 1/3 of 63.",
+    "options": [
+      "24",
+      "21",
+      "26",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "solution": "1/3 of 63 = 63 / 3 x 1 = 21 x 1 = 21."
+  },
+  {
+    "id": "SM-FRC-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "moderate",
+    "question": "Find 3/4 of 44.",
+    "options": [
+      "35",
+      "36",
+      "33",
+      "23",
+      "34"
+    ],
+    "answer": 2,
+    "solution": "3/4 of 44 = 44 / 4 x 3 = 11 x 3 = 33."
+  },
+  {
+    "id": "SM-FRC-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 1/3 of 27.",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "19",
+      "6"
+    ],
+    "answer": 2,
+    "solution": "1/3 of 27 = 27 / 3 x 1 = 9 x 1 = 9."
+  },
+  {
+    "id": "SM-FRC-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 6/10 of 220.",
+    "options": [
+      "130",
+      "135",
+      "144",
+      "132",
+      "120"
+    ],
+    "answer": 3,
+    "solution": "6/10 of 220 = 220 / 10 x 6 = 22 x 6 = 132."
+  },
+  {
+    "id": "SM-FRC-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 2/12 of 468.",
+    "options": [
+      "103",
+      "128",
+      "78",
+      "68",
+      "75"
+    ],
+    "answer": 2,
+    "solution": "2/12 of 468 = 468 / 12 x 2 = 39 x 2 = 78."
+  },
+  {
+    "id": "SM-FRC-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 2/6 of 138.",
+    "options": [
+      "26",
+      "49",
+      "57",
+      "41",
+      "46"
+    ],
+    "answer": 4,
+    "solution": "2/6 of 138 = 138 / 6 x 2 = 23 x 2 = 46."
+  },
+  {
+    "id": "SM-FRC-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 2/12 of 396.",
+    "options": [
+      "61",
+      "59",
+      "66",
+      "56",
+      "54"
+    ],
+    "answer": 2,
+    "solution": "2/12 of 396 = 396 / 12 x 2 = 33 x 2 = 66."
+  },
+  {
+    "id": "SM-FRC-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 6/9 of 189.",
+    "options": [
+      "106",
+      "146",
+      "125",
+      "76",
+      "126"
+    ],
+    "answer": 4,
+    "solution": "6/9 of 189 = 189 / 9 x 6 = 21 x 6 = 126."
+  },
+  {
+    "id": "SM-FRC-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 2/5 of 170.",
+    "options": [
+      "57",
+      "80",
+      "43",
+      "67",
+      "68"
+    ],
+    "answer": 4,
+    "solution": "2/5 of 170 = 170 / 5 x 2 = 34 x 2 = 68."
+  },
+  {
+    "id": "SM-FRC-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 3/5 of 160.",
+    "options": [
+      "97",
+      "71",
+      "101",
+      "96",
+      "84"
+    ],
+    "answer": 3,
+    "solution": "3/5 of 160 = 160 / 5 x 3 = 32 x 3 = 96."
+  },
+  {
+    "id": "SM-FRC-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 8/9 of 279.",
+    "options": [
+      "250",
+      "248",
+      "260",
+      "223",
+      "247"
+    ],
+    "answer": 1,
+    "solution": "8/9 of 279 = 279 / 9 x 8 = 31 x 8 = 248."
+  },
+  {
+    "id": "SM-FRC-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 1/2 of 28.",
+    "options": [
+      "13",
+      "26",
+      "14",
+      "11",
+      "15"
+    ],
+    "answer": 2,
+    "solution": "1/2 of 28 = 28 / 2 x 1 = 14 x 1 = 14."
+  },
+  {
+    "id": "SM-FRC-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 3/4 of 140.",
+    "options": [
+      "95",
+      "105",
+      "116",
+      "106",
+      "117"
+    ],
+    "answer": 1,
+    "solution": "3/4 of 140 = 140 / 4 x 3 = 35 x 3 = 105."
+  },
+  {
+    "id": "SM-FRC-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Fractions of a Number",
+    "difficulty": "difficult",
+    "question": "Find 4/5 of 40.",
+    "options": [
+      "82",
+      "52",
+      "7",
+      "32",
+      "57"
+    ],
+    "answer": 3,
+    "solution": "4/5 of 40 = 40 / 5 x 4 = 8 x 4 = 32."
+  },
+  {
+    "id": "SM-SI-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 9800 at 7% per annum for 1 year(s).",
+    "options": [
+      "684",
+      "698",
+      "687",
+      "736",
+      "686"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 9800 x 7 x 1 / 100 = 686."
+  },
+  {
+    "id": "SM-SI-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 2000 at 4% per annum for 5 year(s).",
+    "options": [
+      "400",
+      "420",
+      "401",
+      "450",
+      "380"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 2000 x 4 x 5 / 100 = 400."
+  },
+  {
+    "id": "SM-SI-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 2200 at 9% per annum for 1 year(s).",
+    "options": [
+      "148",
+      "248",
+      "187",
+      "198",
+      "201"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 2200 x 9 x 1 / 100 = 198."
+  },
+  {
+    "id": "SM-SI-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 6500 at 2% per annum for 1 year(s).",
+    "options": [
+      "125",
+      "117",
+      "127",
+      "130",
+      "150"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 6500 x 2 x 1 / 100 = 130."
+  },
+  {
+    "id": "SM-SI-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 1200 at 2% per annum for 5 year(s).",
+    "options": [
+      "120",
+      "117",
+      "109",
+      "108",
+      "125"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 1200 x 2 x 5 / 100 = 120."
+  },
+  {
+    "id": "SM-SI-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 8800 at 7% per annum for 1 year(s).",
+    "options": [
+      "628",
+      "616",
+      "613",
+      "621",
+      "606"
+    ],
+    "answer": 1,
+    "solution": "SI = P x R x T / 100 = 8800 x 7 x 1 / 100 = 616."
+  },
+  {
+    "id": "SM-SI-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 7400 at 5% per annum for 5 year(s).",
+    "options": [
+      "1870",
+      "1861",
+      "1838",
+      "1848",
+      "1850"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 7400 x 5 x 5 / 100 = 1850."
+  },
+  {
+    "id": "SM-SI-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 6200 at 6% per annum for 5 year(s).",
+    "options": [
+      "1860",
+      "1855",
+      "1848",
+      "1850",
+      "1872"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 6200 x 6 x 5 / 100 = 1860."
+  },
+  {
+    "id": "SM-SI-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 4000 at 3% per annum for 5 year(s).",
+    "options": [
+      "603",
+      "590",
+      "597",
+      "600",
+      "612"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 4000 x 3 x 5 / 100 = 600."
+  },
+  {
+    "id": "SM-SI-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 9500 at 5% per annum for 3 year(s).",
+    "options": [
+      "1428",
+      "1445",
+      "1420",
+      "1425",
+      "1427"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 9500 x 5 x 3 / 100 = 1425."
+  },
+  {
+    "id": "SM-SI-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 3800 at 8% per annum for 2 year(s).",
+    "options": [
+      "618",
+      "611",
+      "598",
+      "609",
+      "608"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 3800 x 8 x 2 / 100 = 608."
+  },
+  {
+    "id": "SM-SI-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 5800 at 8% per annum for 2 year(s).",
+    "options": [
+      "916",
+      "928",
+      "930",
+      "929",
+      "835"
+    ],
+    "answer": 1,
+    "solution": "SI = P x R x T / 100 = 5800 x 8 x 2 / 100 = 928."
+  },
+  {
+    "id": "SM-SI-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 9300 at 4% per annum for 4 year(s).",
+    "options": [
+      "1486",
+      "1478",
+      "1483",
+      "1339",
+      "1488"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 9300 x 4 x 4 / 100 = 1488."
+  },
+  {
+    "id": "SM-SI-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "easy",
+    "question": "Find the simple interest on Rs 3200 at 3% per annum for 3 year(s).",
+    "options": [
+      "288",
+      "313",
+      "276",
+      "299",
+      "289"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 3200 x 3 x 3 / 100 = 288."
+  },
+  {
+    "id": "SM-SI-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 7400 at 5% per annum for 1 year(s).",
+    "options": [
+      "407",
+      "375",
+      "382",
+      "370",
+      "380"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 7400 x 5 x 1 / 100 = 370."
+  },
+  {
+    "id": "SM-SI-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 2500 at 4% per annum for 1 year(s).",
+    "options": [
+      "100",
+      "112",
+      "89",
+      "75",
+      "101"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 2500 x 4 x 1 / 100 = 100."
+  },
+  {
+    "id": "SM-SI-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 600 at 8% per annum for 3 year(s).",
+    "options": [
+      "164",
+      "147",
+      "158",
+      "144",
+      "143"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 600 x 8 x 3 / 100 = 144."
+  },
+  {
+    "id": "SM-SI-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 9900 at 4% per annum for 3 year(s).",
+    "options": [
+      "1191",
+      "1163",
+      "1187",
+      "1199",
+      "1188"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 9900 x 4 x 3 / 100 = 1188."
+  },
+  {
+    "id": "SM-SI-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 4200 at 11% per annum for 2 year(s).",
+    "options": [
+      "926",
+      "899",
+      "904",
+      "925",
+      "924"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 4200 x 11 x 2 / 100 = 924."
+  },
+  {
+    "id": "SM-SI-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 6000 at 4% per annum for 1 year(s).",
+    "options": [
+      "215",
+      "239",
+      "240",
+      "265",
+      "260"
+    ],
+    "answer": 2,
+    "solution": "SI = P x R x T / 100 = 6000 x 4 x 1 / 100 = 240."
+  },
+  {
+    "id": "SM-SI-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 5200 at 3% per annum for 1 year(s).",
+    "options": [
+      "153",
+      "157",
+      "140",
+      "156",
+      "206"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 5200 x 3 x 1 / 100 = 156."
+  },
+  {
+    "id": "SM-SI-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 6600 at 8% per annum for 5 year(s).",
+    "options": [
+      "2376",
+      "2640",
+      "2620",
+      "2642",
+      "2637"
+    ],
+    "answer": 1,
+    "solution": "SI = P x R x T / 100 = 6600 x 8 x 5 / 100 = 2640."
+  },
+  {
+    "id": "SM-SI-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 7400 at 12% per annum for 1 year(s).",
+    "options": [
+      "891",
+      "893",
+      "898",
+      "878",
+      "888"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 7400 x 12 x 1 / 100 = 888."
+  },
+  {
+    "id": "SM-SI-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 5900 at 5% per annum for 5 year(s).",
+    "options": [
+      "1464",
+      "1472",
+      "1500",
+      "1475",
+      "1486"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 5900 x 5 x 5 / 100 = 1475."
+  },
+  {
+    "id": "SM-SI-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 8000 at 2% per annum for 2 year(s).",
+    "options": [
+      "320",
+      "345",
+      "322",
+      "330",
+      "309"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 8000 x 2 x 2 / 100 = 320."
+  },
+  {
+    "id": "SM-SI-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 3400 at 3% per annum for 3 year(s).",
+    "options": [
+      "356",
+      "294",
+      "317",
+      "306",
+      "337"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 3400 x 3 x 3 / 100 = 306."
+  },
+  {
+    "id": "SM-SI-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 3000 at 12% per annum for 1 year(s).",
+    "options": [
+      "348",
+      "355",
+      "361",
+      "349",
+      "360"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 3000 x 12 x 1 / 100 = 360."
+  },
+  {
+    "id": "SM-SI-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "moderate",
+    "question": "Find the simple interest on Rs 9200 at 5% per annum for 4 year(s).",
+    "options": [
+      "1852",
+      "1838",
+      "1837",
+      "1829",
+      "1840"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 9200 x 5 x 4 / 100 = 1840."
+  },
+  {
+    "id": "SM-SI-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 4900 at 6% per annum for 3 year(s).",
+    "options": [
+      "907",
+      "879",
+      "882",
+      "884",
+      "870"
+    ],
+    "answer": 2,
+    "solution": "SI = P x R x T / 100 = 4900 x 6 x 3 / 100 = 882."
+  },
+  {
+    "id": "SM-SI-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 3700 at 8% per annum for 2 year(s).",
+    "options": [
+      "592",
+      "642",
+      "580",
+      "567",
+      "603"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 3700 x 8 x 2 / 100 = 592."
+  },
+  {
+    "id": "SM-SI-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 600 at 7% per annum for 3 year(s).",
+    "options": [
+      "114",
+      "126",
+      "131",
+      "106",
+      "146"
+    ],
+    "answer": 1,
+    "solution": "SI = P x R x T / 100 = 600 x 7 x 3 / 100 = 126."
+  },
+  {
+    "id": "SM-SI-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 9900 at 8% per annum for 4 year(s).",
+    "options": [
+      "3148",
+      "3188",
+      "3165",
+      "3168",
+      "3178"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 9900 x 8 x 4 / 100 = 3168."
+  },
+  {
+    "id": "SM-SI-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 3400 at 6% per annum for 2 year(s).",
+    "options": [
+      "428",
+      "408",
+      "397",
+      "398",
+      "411"
+    ],
+    "answer": 1,
+    "solution": "SI = P x R x T / 100 = 3400 x 6 x 2 / 100 = 408."
+  },
+  {
+    "id": "SM-SI-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 2900 at 4% per annum for 3 year(s).",
+    "options": [
+      "346",
+      "348",
+      "368",
+      "351",
+      "398"
+    ],
+    "answer": 1,
+    "solution": "SI = P x R x T / 100 = 2900 x 4 x 3 / 100 = 348."
+  },
+  {
+    "id": "SM-SI-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 9000 at 6% per annum for 4 year(s).",
+    "options": [
+      "2160",
+      "2170",
+      "2163",
+      "2185",
+      "2110"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 9000 x 6 x 4 / 100 = 2160."
+  },
+  {
+    "id": "SM-SI-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 2700 at 5% per annum for 3 year(s).",
+    "options": [
+      "405",
+      "400",
+      "402",
+      "446",
+      "364"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 2700 x 5 x 3 / 100 = 405."
+  },
+  {
+    "id": "SM-SI-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 9300 at 10% per annum for 3 year(s).",
+    "options": [
+      "2790",
+      "2765",
+      "2793",
+      "2778",
+      "2770"
+    ],
+    "answer": 0,
+    "solution": "SI = P x R x T / 100 = 9300 x 10 x 3 / 100 = 2790."
+  },
+  {
+    "id": "SM-SI-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 1600 at 2% per annum for 3 year(s).",
+    "options": [
+      "85",
+      "107",
+      "108",
+      "106",
+      "96"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 1600 x 2 x 3 / 100 = 96."
+  },
+  {
+    "id": "SM-SI-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 3400 at 11% per annum for 5 year(s).",
+    "options": [
+      "1881",
+      "1865",
+      "1880",
+      "1870",
+      "1860"
+    ],
+    "answer": 3,
+    "solution": "SI = P x R x T / 100 = 3400 x 11 x 5 / 100 = 1870."
+  },
+  {
+    "id": "SM-SI-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Simple Interest",
+    "difficulty": "difficult",
+    "question": "Find the simple interest on Rs 2000 at 12% per annum for 1 year(s).",
+    "options": [
+      "229",
+      "216",
+      "235",
+      "238",
+      "240"
+    ],
+    "answer": 4,
+    "solution": "SI = P x R x T / 100 = 2000 x 12 x 1 / 100 = 240."
+  },
+  {
+    "id": "SM-AVG-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 7 numbers is 41. If a new number 9 is added, what is the new average?",
+    "options": [
+      "39",
+      "37",
+      "34",
+      "62",
+      "17"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 7 x 41 = 287. New total = 287 + 9 = 296. New average = 296 / 8 = 37."
+  },
+  {
+    "id": "SM-AVG-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 5 numbers is 56. If a new number 56 is added, what is the new average?",
+    "options": [
+      "66",
+      "57",
+      "56",
+      "31",
+      "46"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 5 x 56 = 280. New total = 280 + 56 = 336. New average = 336 / 6 = 56."
+  },
+  {
+    "id": "SM-AVG-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 4 numbers is 41. If a new number 61 is added, what is the new average?",
+    "options": [
+      "44",
+      "20",
+      "45",
+      "25",
+      "35"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 4 x 41 = 164. New total = 164 + 61 = 225. New average = 225 / 5 = 45."
+  },
+  {
+    "id": "SM-AVG-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 4 numbers is 31. If a new number 46 is added, what is the new average?",
+    "options": [
+      "34",
+      "44",
+      "32",
+      "36",
+      "14"
+    ],
+    "answer": 0,
+    "solution": "Total of old numbers = 4 x 31 = 124. New total = 124 + 46 = 170. New average = 170 / 5 = 34."
+  },
+  {
+    "id": "SM-AVG-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 8 numbers is 60. If a new number 96 is added, what is the new average?",
+    "options": [
+      "75",
+      "52",
+      "114",
+      "64",
+      "76"
+    ],
+    "answer": 3,
+    "solution": "Total of old numbers = 8 x 60 = 480. New total = 480 + 96 = 576. New average = 576 / 9 = 64."
+  },
+  {
+    "id": "SM-AVG-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 5 numbers is 36. If a new number 48 is added, what is the new average?",
+    "options": [
+      "58",
+      "38",
+      "43",
+      "35",
+      "42"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 5 x 36 = 180. New total = 180 + 48 = 228. New average = 228 / 6 = 38."
+  },
+  {
+    "id": "SM-AVG-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 7 numbers is 52. If a new number 12 is added, what is the new average?",
+    "options": [
+      "46",
+      "36",
+      "47",
+      "67",
+      "59"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 7 x 52 = 364. New total = 364 + 12 = 376. New average = 376 / 8 = 47."
+  },
+  {
+    "id": "SM-AVG-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 5 numbers is 37. If a new number 7 is added, what is the new average?",
+    "options": [
+      "21",
+      "33",
+      "22",
+      "7",
+      "32"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 5 x 37 = 185. New total = 185 + 7 = 192. New average = 192 / 6 = 32."
+  },
+  {
+    "id": "SM-AVG-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 7 numbers is 32. If a new number 8 is added, what is the new average?",
+    "options": [
+      "27",
+      "9",
+      "49",
+      "29",
+      "31"
+    ],
+    "answer": 3,
+    "solution": "Total of old numbers = 7 x 32 = 224. New total = 224 + 8 = 232. New average = 232 / 8 = 29."
+  },
+  {
+    "id": "SM-AVG-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 5 numbers is 33. If a new number 63 is added, what is the new average?",
+    "options": [
+      "13",
+      "39",
+      "38",
+      "34",
+      "48"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 5 x 33 = 165. New total = 165 + 63 = 228. New average = 228 / 6 = 38."
+  },
+  {
+    "id": "SM-AVG-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 8 numbers is 59. If a new number 68 is added, what is the new average?",
+    "options": [
+      "10",
+      "60",
+      "59",
+      "61",
+      "62"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 8 x 59 = 472. New total = 472 + 68 = 540. New average = 540 / 9 = 60."
+  },
+  {
+    "id": "SM-AVG-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 4 numbers is 30. If a new number 20 is added, what is the new average?",
+    "options": [
+      "38",
+      "17",
+      "28",
+      "40",
+      "27"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 4 x 30 = 120. New total = 120 + 20 = 140. New average = 140 / 5 = 28."
+  },
+  {
+    "id": "SM-AVG-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 6 numbers is 29. If a new number 64 is added, what is the new average?",
+    "options": [
+      "34",
+      "37",
+      "35",
+      "54",
+      "9"
+    ],
+    "answer": 0,
+    "solution": "Total of old numbers = 6 x 29 = 174. New total = 174 + 64 = 238. New average = 238 / 7 = 34."
+  },
+  {
+    "id": "SM-AVG-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "easy",
+    "question": "The average of 8 numbers is 39. If a new number 12 is added, what is the new average?",
+    "options": [
+      "36",
+      "46",
+      "35",
+      "37",
+      "61"
+    ],
+    "answer": 0,
+    "solution": "Total of old numbers = 8 x 39 = 312. New total = 312 + 12 = 324. New average = 324 / 9 = 36."
+  },
+  {
+    "id": "SM-AVG-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 4 numbers is 41. If a new number 41 is added, what is the new average?",
+    "options": [
+      "43",
+      "46",
+      "21",
+      "91",
+      "41"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 4 x 41 = 164. New total = 164 + 41 = 205. New average = 205 / 5 = 41."
+  },
+  {
+    "id": "SM-AVG-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 6 numbers is 25. If a new number 11 is added, what is the new average?",
+    "options": [
+      "18",
+      "34",
+      "28",
+      "23",
+      "20"
+    ],
+    "answer": 3,
+    "solution": "Total of old numbers = 6 x 25 = 150. New total = 150 + 11 = 161. New average = 161 / 7 = 23."
+  },
+  {
+    "id": "SM-AVG-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 6 numbers is 50. If a new number 29 is added, what is the new average?",
+    "options": [
+      "97",
+      "47",
+      "27",
+      "42",
+      "67"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 6 x 50 = 300. New total = 300 + 29 = 329. New average = 329 / 7 = 47."
+  },
+  {
+    "id": "SM-AVG-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 7 numbers is 53. If a new number 45 is added, what is the new average?",
+    "options": [
+      "57",
+      "52",
+      "32",
+      "2",
+      "72"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 7 x 53 = 371. New total = 371 + 45 = 416. New average = 416 / 8 = 52."
+  },
+  {
+    "id": "SM-AVG-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 9 numbers is 50. If a new number 20 is added, what is the new average?",
+    "options": [
+      "44",
+      "45",
+      "67",
+      "42",
+      "47"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 9 x 50 = 450. New total = 450 + 20 = 470. New average = 470 / 10 = 47."
+  },
+  {
+    "id": "SM-AVG-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 6 numbers is 48. If a new number 76 is added, what is the new average?",
+    "options": [
+      "51",
+      "52",
+      "41",
+      "42",
+      "2"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 6 x 48 = 288. New total = 288 + 76 = 364. New average = 364 / 7 = 52."
+  },
+  {
+    "id": "SM-AVG-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 4 numbers is 60. If a new number 50 is added, what is the new average?",
+    "options": [
+      "68",
+      "83",
+      "55",
+      "58",
+      "61"
+    ],
+    "answer": 3,
+    "solution": "Total of old numbers = 4 x 60 = 240. New total = 240 + 50 = 290. New average = 290 / 5 = 58."
+  },
+  {
+    "id": "SM-AVG-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 6 numbers is 40. If a new number 40 is added, what is the new average?",
+    "options": [
+      "29",
+      "37",
+      "65",
+      "15",
+      "40"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 6 x 40 = 240. New total = 240 + 40 = 280. New average = 280 / 7 = 40."
+  },
+  {
+    "id": "SM-AVG-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 4 numbers is 36. If a new number 11 is added, what is the new average?",
+    "options": [
+      "34",
+      "19",
+      "31",
+      "29",
+      "42"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 4 x 36 = 144. New total = 144 + 11 = 155. New average = 155 / 5 = 31."
+  },
+  {
+    "id": "SM-AVG-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 7 numbers is 36. If a new number 76 is added, what is the new average?",
+    "options": [
+      "46",
+      "39",
+      "41",
+      "53",
+      "37"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 7 x 36 = 252. New total = 252 + 76 = 328. New average = 328 / 8 = 41."
+  },
+  {
+    "id": "SM-AVG-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 5 numbers is 29. If a new number 23 is added, what is the new average?",
+    "options": [
+      "53",
+      "28",
+      "8",
+      "38",
+      "16"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 5 x 29 = 145. New total = 145 + 23 = 168. New average = 168 / 6 = 28."
+  },
+  {
+    "id": "SM-AVG-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 9 numbers is 32. If a new number 32 is added, what is the new average?",
+    "options": [
+      "44",
+      "22",
+      "32",
+      "29",
+      "82"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 9 x 32 = 288. New total = 288 + 32 = 320. New average = 320 / 10 = 32."
+  },
+  {
+    "id": "SM-AVG-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 5 numbers is 38. If a new number 8 is added, what is the new average?",
+    "options": [
+      "44",
+      "34",
+      "23",
+      "83",
+      "33"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 5 x 38 = 190. New total = 190 + 8 = 198. New average = 198 / 6 = 33."
+  },
+  {
+    "id": "SM-AVG-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "moderate",
+    "question": "The average of 8 numbers is 55. If a new number 91 is added, what is the new average?",
+    "options": [
+      "62",
+      "59",
+      "61",
+      "60",
+      "48"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 8 x 55 = 440. New total = 440 + 91 = 531. New average = 531 / 9 = 59."
+  },
+  {
+    "id": "SM-AVG-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 9 numbers is 53. If a new number 103 is added, what is the new average?",
+    "options": [
+      "108",
+      "58",
+      "8",
+      "52",
+      "69"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 9 x 53 = 477. New total = 477 + 103 = 580. New average = 580 / 10 = 58."
+  },
+  {
+    "id": "SM-AVG-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 7 numbers is 59. If a new number 35 is added, what is the new average?",
+    "options": [
+      "59",
+      "61",
+      "6",
+      "56",
+      "46"
+    ],
+    "answer": 3,
+    "solution": "Total of old numbers = 7 x 59 = 413. New total = 413 + 35 = 448. New average = 448 / 8 = 56."
+  },
+  {
+    "id": "SM-AVG-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 9 numbers is 46. If a new number 16 is added, what is the new average?",
+    "options": [
+      "47",
+      "33",
+      "43",
+      "48",
+      "53"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 9 x 46 = 414. New total = 414 + 16 = 430. New average = 430 / 10 = 43."
+  },
+  {
+    "id": "SM-AVG-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 6 numbers is 34. If a new number 55 is added, what is the new average?",
+    "options": [
+      "38",
+      "37",
+      "87",
+      "27",
+      "12"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 6 x 34 = 204. New total = 204 + 55 = 259. New average = 259 / 7 = 37."
+  },
+  {
+    "id": "SM-AVG-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 6 numbers is 23. If a new number 51 is added, what is the new average?",
+    "options": [
+      "24",
+      "28",
+      "77",
+      "25",
+      "27"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 6 x 23 = 138. New total = 138 + 51 = 189. New average = 189 / 7 = 27."
+  },
+  {
+    "id": "SM-AVG-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 9 numbers is 57. If a new number 87 is added, what is the new average?",
+    "options": [
+      "110",
+      "49",
+      "60",
+      "65",
+      "72"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 9 x 57 = 513. New total = 513 + 87 = 600. New average = 600 / 10 = 60."
+  },
+  {
+    "id": "SM-AVG-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 4 numbers is 30. If a new number 50 is added, what is the new average?",
+    "options": [
+      "39",
+      "14",
+      "37",
+      "34",
+      "44"
+    ],
+    "answer": 3,
+    "solution": "Total of old numbers = 4 x 30 = 120. New total = 120 + 50 = 170. New average = 170 / 5 = 34."
+  },
+  {
+    "id": "SM-AVG-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 7 numbers is 44. If a new number 52 is added, what is the new average?",
+    "options": [
+      "46",
+      "47",
+      "45",
+      "70",
+      "42"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 7 x 44 = 308. New total = 308 + 52 = 360. New average = 360 / 8 = 45."
+  },
+  {
+    "id": "SM-AVG-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 6 numbers is 21. If a new number 49 is added, what is the new average?",
+    "options": [
+      "27",
+      "14",
+      "25",
+      "75",
+      "28"
+    ],
+    "answer": 2,
+    "solution": "Total of old numbers = 6 x 21 = 126. New total = 126 + 49 = 175. New average = 175 / 7 = 25."
+  },
+  {
+    "id": "SM-AVG-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 8 numbers is 42. If a new number 78 is added, what is the new average?",
+    "options": [
+      "66",
+      "46",
+      "35",
+      "47",
+      "96"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 8 x 42 = 336. New total = 336 + 78 = 414. New average = 414 / 9 = 46."
+  },
+  {
+    "id": "SM-AVG-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 7 numbers is 59. If a new number 99 is added, what is the new average?",
+    "options": [
+      "61",
+      "84",
+      "44",
+      "114",
+      "64"
+    ],
+    "answer": 4,
+    "solution": "Total of old numbers = 7 x 59 = 413. New total = 413 + 99 = 512. New average = 512 / 8 = 64."
+  },
+  {
+    "id": "SM-AVG-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Averages",
+    "difficulty": "difficult",
+    "question": "The average of 8 numbers is 43. If a new number 34 is added, what is the new average?",
+    "options": [
+      "30",
+      "42",
+      "32",
+      "41",
+      "45"
+    ],
+    "answer": 1,
+    "solution": "Total of old numbers = 8 x 43 = 344. New total = 344 + 34 = 378. New average = 378 / 9 = 42."
+  },
+  {
+    "id": "SM-RAT-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 154 in the ratio 5:6. What is the larger share?",
+    "options": [
+      "84",
+      "104",
+      "81",
+      "86",
+      "79"
+    ],
+    "answer": 0,
+    "solution": "Parts = 5+6 = 11. One part = 154/11 = 14. Larger share = 6 x 14 = 84."
+  },
+  {
+    "id": "SM-RAT-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 36 in the ratio 1:2. What is the larger share?",
+    "options": [
+      "26",
+      "19",
+      "25",
+      "34",
+      "24"
+    ],
+    "answer": 4,
+    "solution": "Parts = 1+2 = 3. One part = 36/3 = 12. Larger share = 2 x 12 = 24."
+  },
+  {
+    "id": "SM-RAT-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 180 in the ratio 5:7. What is the larger share?",
+    "options": [
+      "103",
+      "115",
+      "105",
+      "125",
+      "104"
+    ],
+    "answer": 2,
+    "solution": "Parts = 5+7 = 12. One part = 180/12 = 15. Larger share = 7 x 15 = 105."
+  },
+  {
+    "id": "SM-RAT-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 190 in the ratio 4:6. What is the larger share?",
+    "options": [
+      "114",
+      "134",
+      "126",
+      "115",
+      "116"
+    ],
+    "answer": 0,
+    "solution": "Parts = 4+6 = 10. One part = 190/10 = 19. Larger share = 6 x 19 = 114."
+  },
+  {
+    "id": "SM-RAT-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 252 in the ratio 6:8. What is the larger share?",
+    "options": [
+      "134",
+      "164",
+      "155",
+      "158",
+      "144"
+    ],
+    "answer": 4,
+    "solution": "Parts = 6+8 = 14. One part = 252/14 = 18. Larger share = 8 x 18 = 144."
+  },
+  {
+    "id": "SM-RAT-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 45 in the ratio 1:2. What is the larger share?",
+    "options": [
+      "30",
+      "5",
+      "32",
+      "29",
+      "40"
+    ],
+    "answer": 0,
+    "solution": "Parts = 1+2 = 3. One part = 45/3 = 15. Larger share = 2 x 15 = 30."
+  },
+  {
+    "id": "SM-RAT-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 255 in the ratio 7:8. What is the larger share?",
+    "options": [
+      "136",
+      "131",
+      "141",
+      "124",
+      "138"
+    ],
+    "answer": 0,
+    "solution": "Parts = 7+8 = 15. One part = 255/15 = 17. Larger share = 8 x 17 = 136."
+  },
+  {
+    "id": "SM-RAT-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 90 in the ratio 2:3. What is the larger share?",
+    "options": [
+      "54",
+      "57",
+      "64",
+      "43",
+      "51"
+    ],
+    "answer": 0,
+    "solution": "Parts = 2+3 = 5. One part = 90/5 = 18. Larger share = 3 x 18 = 54."
+  },
+  {
+    "id": "SM-RAT-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 160 in the ratio 7:9. What is the larger share?",
+    "options": [
+      "90",
+      "78",
+      "93",
+      "85",
+      "102"
+    ],
+    "answer": 0,
+    "solution": "Parts = 7+9 = 16. One part = 160/16 = 10. Larger share = 9 x 10 = 90."
+  },
+  {
+    "id": "SM-RAT-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 260 in the ratio 6:7. What is the larger share?",
+    "options": [
+      "115",
+      "143",
+      "138",
+      "140",
+      "129"
+    ],
+    "answer": 3,
+    "solution": "Parts = 6+7 = 13. One part = 260/13 = 20. Larger share = 7 x 20 = 140."
+  },
+  {
+    "id": "SM-RAT-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 120 in the ratio 3:5. What is the larger share?",
+    "options": [
+      "75",
+      "100",
+      "86",
+      "74",
+      "65"
+    ],
+    "answer": 0,
+    "solution": "Parts = 3+5 = 8. One part = 120/8 = 15. Larger share = 5 x 15 = 75."
+  },
+  {
+    "id": "SM-RAT-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 221 in the ratio 4:9. What is the larger share?",
+    "options": [
+      "164",
+      "173",
+      "142",
+      "150",
+      "153"
+    ],
+    "answer": 4,
+    "solution": "Parts = 4+9 = 13. One part = 221/13 = 17. Larger share = 9 x 17 = 153."
+  },
+  {
+    "id": "SM-RAT-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 153 in the ratio 4:5. What is the larger share?",
+    "options": [
+      "90",
+      "85",
+      "105",
+      "65",
+      "74"
+    ],
+    "answer": 1,
+    "solution": "Parts = 4+5 = 9. One part = 153/9 = 17. Larger share = 5 x 17 = 85."
+  },
+  {
+    "id": "SM-RAT-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "easy",
+    "question": "Divide Rs 60 in the ratio 6:9. What is the larger share?",
+    "options": [
+      "86",
+      "24",
+      "61",
+      "34",
+      "36"
+    ],
+    "answer": 4,
+    "solution": "Parts = 6+9 = 15. One part = 60/15 = 4. Larger share = 9 x 4 = 36."
+  },
+  {
+    "id": "SM-RAT-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 160 in the ratio 1:9. What is the larger share?",
+    "options": [
+      "145",
+      "124",
+      "164",
+      "144",
+      "154"
+    ],
+    "answer": 3,
+    "solution": "Parts = 1+9 = 10. One part = 160/10 = 16. Larger share = 9 x 16 = 144."
+  },
+  {
+    "id": "SM-RAT-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 70 in the ratio 3:4. What is the larger share?",
+    "options": [
+      "37",
+      "52",
+      "29",
+      "65",
+      "40"
+    ],
+    "answer": 4,
+    "solution": "Parts = 3+4 = 7. One part = 70/7 = 10. Larger share = 4 x 10 = 40."
+  },
+  {
+    "id": "SM-RAT-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 143 in the ratio 4:9. What is the larger share?",
+    "options": [
+      "119",
+      "98",
+      "97",
+      "99",
+      "101"
+    ],
+    "answer": 3,
+    "solution": "Parts = 4+9 = 13. One part = 143/13 = 11. Larger share = 9 x 11 = 99."
+  },
+  {
+    "id": "SM-RAT-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 104 in the ratio 6:7. What is the larger share?",
+    "options": [
+      "45",
+      "31",
+      "46",
+      "56",
+      "66"
+    ],
+    "answer": 3,
+    "solution": "Parts = 6+7 = 13. One part = 104/13 = 8. Larger share = 7 x 8 = 56."
+  },
+  {
+    "id": "SM-RAT-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 154 in the ratio 6:8. What is the larger share?",
+    "options": [
+      "98",
+      "79",
+      "76",
+      "83",
+      "88"
+    ],
+    "answer": 4,
+    "solution": "Parts = 6+8 = 14. One part = 154/14 = 11. Larger share = 8 x 11 = 88."
+  },
+  {
+    "id": "SM-RAT-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 182 in the ratio 6:7. What is the larger share?",
+    "options": [
+      "48",
+      "93",
+      "87",
+      "98",
+      "108"
+    ],
+    "answer": 3,
+    "solution": "Parts = 6+7 = 13. One part = 182/13 = 14. Larger share = 7 x 14 = 98."
+  },
+  {
+    "id": "SM-RAT-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 192 in the ratio 5:7. What is the larger share?",
+    "options": [
+      "162",
+      "62",
+      "110",
+      "112",
+      "123"
+    ],
+    "answer": 3,
+    "solution": "Parts = 5+7 = 12. One part = 192/12 = 16. Larger share = 7 x 16 = 112."
+  },
+  {
+    "id": "SM-RAT-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 140 in the ratio 4:6. What is the larger share?",
+    "options": [
+      "95",
+      "82",
+      "134",
+      "85",
+      "84"
+    ],
+    "answer": 4,
+    "solution": "Parts = 4+6 = 10. One part = 140/10 = 14. Larger share = 6 x 14 = 84."
+  },
+  {
+    "id": "SM-RAT-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 130 in the ratio 5:8. What is the larger share?",
+    "options": [
+      "80",
+      "82",
+      "90",
+      "100",
+      "77"
+    ],
+    "answer": 0,
+    "solution": "Parts = 5+8 = 13. One part = 130/13 = 10. Larger share = 8 x 10 = 80."
+  },
+  {
+    "id": "SM-RAT-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 144 in the ratio 7:9. What is the larger share?",
+    "options": [
+      "101",
+      "81",
+      "78",
+      "70",
+      "80"
+    ],
+    "answer": 1,
+    "solution": "Parts = 7+9 = 16. One part = 144/16 = 9. Larger share = 9 x 9 = 81."
+  },
+  {
+    "id": "SM-RAT-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 144 in the ratio 4:5. What is the larger share?",
+    "options": [
+      "80",
+      "105",
+      "70",
+      "81",
+      "30"
+    ],
+    "answer": 0,
+    "solution": "Parts = 4+5 = 9. One part = 144/9 = 16. Larger share = 5 x 16 = 80."
+  },
+  {
+    "id": "SM-RAT-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 54 in the ratio 3:6. What is the larger share?",
+    "options": [
+      "25",
+      "47",
+      "36",
+      "34",
+      "56"
+    ],
+    "answer": 2,
+    "solution": "Parts = 3+6 = 9. One part = 54/9 = 6. Larger share = 6 x 6 = 36."
+  },
+  {
+    "id": "SM-RAT-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 84 in the ratio 2:4. What is the larger share?",
+    "options": [
+      "56",
+      "55",
+      "6",
+      "44",
+      "36"
+    ],
+    "answer": 0,
+    "solution": "Parts = 2+4 = 6. One part = 84/6 = 14. Larger share = 4 x 14 = 56."
+  },
+  {
+    "id": "SM-RAT-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "moderate",
+    "question": "Divide Rs 108 in the ratio 1:8. What is the larger share?",
+    "options": [
+      "91",
+      "101",
+      "96",
+      "71",
+      "85"
+    ],
+    "answer": 2,
+    "solution": "Parts = 1+8 = 9. One part = 108/9 = 12. Larger share = 8 x 12 = 96."
+  },
+  {
+    "id": "SM-RAT-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 144 in the ratio 1:8. What is the larger share?",
+    "options": [
+      "139",
+      "128",
+      "148",
+      "140",
+      "141"
+    ],
+    "answer": 1,
+    "solution": "Parts = 1+8 = 9. One part = 144/9 = 16. Larger share = 8 x 16 = 128."
+  },
+  {
+    "id": "SM-RAT-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 121 in the ratio 5:6. What is the larger share?",
+    "options": [
+      "66",
+      "63",
+      "73",
+      "55",
+      "91"
+    ],
+    "answer": 0,
+    "solution": "Parts = 5+6 = 11. One part = 121/11 = 11. Larger share = 6 x 11 = 66."
+  },
+  {
+    "id": "SM-RAT-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 210 in the ratio 7:8. What is the larger share?",
+    "options": [
+      "102",
+      "87",
+      "112",
+      "109",
+      "92"
+    ],
+    "answer": 2,
+    "solution": "Parts = 7+8 = 15. One part = 210/15 = 14. Larger share = 8 x 14 = 112."
+  },
+  {
+    "id": "SM-RAT-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 234 in the ratio 4:9. What is the larger share?",
+    "options": [
+      "152",
+      "146",
+      "162",
+      "173",
+      "160"
+    ],
+    "answer": 2,
+    "solution": "Parts = 4+9 = 13. One part = 234/13 = 18. Larger share = 9 x 18 = 162."
+  },
+  {
+    "id": "SM-RAT-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 216 in the ratio 4:8. What is the larger share?",
+    "options": [
+      "144",
+      "164",
+      "149",
+      "155",
+      "147"
+    ],
+    "answer": 0,
+    "solution": "Parts = 4+8 = 12. One part = 216/12 = 18. Larger share = 8 x 18 = 144."
+  },
+  {
+    "id": "SM-RAT-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 80 in the ratio 3:7. What is the larger share?",
+    "options": [
+      "58",
+      "76",
+      "106",
+      "56",
+      "59"
+    ],
+    "answer": 3,
+    "solution": "Parts = 3+7 = 10. One part = 80/10 = 8. Larger share = 7 x 8 = 56."
+  },
+  {
+    "id": "SM-RAT-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 320 in the ratio 7:9. What is the larger share?",
+    "options": [
+      "200",
+      "155",
+      "180",
+      "170",
+      "169"
+    ],
+    "answer": 2,
+    "solution": "Parts = 7+9 = 16. One part = 320/16 = 20. Larger share = 9 x 20 = 180."
+  },
+  {
+    "id": "SM-RAT-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 180 in the ratio 6:9. What is the larger share?",
+    "options": [
+      "113",
+      "110",
+      "109",
+      "106",
+      "108"
+    ],
+    "answer": 4,
+    "solution": "Parts = 6+9 = 15. One part = 180/15 = 12. Larger share = 9 x 12 = 108."
+  },
+  {
+    "id": "SM-RAT-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 260 in the ratio 5:8. What is the larger share?",
+    "options": [
+      "163",
+      "170",
+      "161",
+      "160",
+      "185"
+    ],
+    "answer": 3,
+    "solution": "Parts = 5+8 = 13. One part = 260/13 = 20. Larger share = 8 x 20 = 160."
+  },
+  {
+    "id": "SM-RAT-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 156 in the ratio 4:8. What is the larger share?",
+    "options": [
+      "93",
+      "104",
+      "99",
+      "101",
+      "92"
+    ],
+    "answer": 1,
+    "solution": "Parts = 4+8 = 12. One part = 156/12 = 13. Larger share = 8 x 13 = 104."
+  },
+  {
+    "id": "SM-RAT-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 78 in the ratio 4:9. What is the larger share?",
+    "options": [
+      "54",
+      "57",
+      "52",
+      "44",
+      "104"
+    ],
+    "answer": 0,
+    "solution": "Parts = 4+9 = 13. One part = 78/13 = 6. Larger share = 9 x 6 = 54."
+  },
+  {
+    "id": "SM-RAT-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Ratio and Sharing",
+    "difficulty": "difficult",
+    "question": "Divide Rs 88 in the ratio 2:9. What is the larger share?",
+    "options": [
+      "74",
+      "71",
+      "122",
+      "72",
+      "75"
+    ],
+    "answer": 3,
+    "solution": "Parts = 2+9 = 11. One part = 88/11 = 8. Larger share = 9 x 8 = 72."
+  },
+  {
+    "id": "SM-PL-01",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 4100 is sold at 20% profit. What is the selling price?",
+    "options": [
+      "4920",
+      "4909",
+      "4921",
+      "4428",
+      "4945"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 4100 x 120 / 100 = 4920."
+  },
+  {
+    "id": "SM-PL-02",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 3100 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "3497",
+      "3475",
+      "3474",
+      "3460",
+      "3472"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3100 x 112 / 100 = 3472."
+  },
+  {
+    "id": "SM-PL-03",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 2200 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "2461",
+      "2469",
+      "2452",
+      "2459",
+      "2464"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2200 x 112 / 100 = 2464."
+  },
+  {
+    "id": "SM-PL-04",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 2500 is sold at 10% profit. What is the selling price?",
+    "options": [
+      "2750",
+      "2740",
+      "2752",
+      "2730",
+      "2700"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2500 x 110 / 100 = 2750."
+  },
+  {
+    "id": "SM-PL-05",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 4700 is sold at 25% profit. What is the selling price?",
+    "options": [
+      "5875",
+      "5900",
+      "5880",
+      "5877",
+      "5855"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 4700 x 125 / 100 = 5875."
+  },
+  {
+    "id": "SM-PL-06",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 2000 is sold at 15% profit. What is the selling price?",
+    "options": [
+      "2320",
+      "2297",
+      "2311",
+      "2300",
+      "2298"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2000 x 115 / 100 = 2300."
+  },
+  {
+    "id": "SM-PL-07",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 3900 is sold at 10% profit. What is the selling price?",
+    "options": [
+      "3861",
+      "4300",
+      "4290",
+      "4302",
+      "4289"
+    ],
+    "answer": 2,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3900 x 110 / 100 = 4290."
+  },
+  {
+    "id": "SM-PL-08",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 1800 is sold at 10% profit. What is the selling price?",
+    "options": [
+      "1978",
+      "1960",
+      "1979",
+      "1980",
+      "2005"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1800 x 110 / 100 = 1980."
+  },
+  {
+    "id": "SM-PL-09",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 4600 is sold at 30% profit. What is the selling price?",
+    "options": [
+      "5991",
+      "5980",
+      "6578",
+      "5955",
+      "5960"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 4600 x 130 / 100 = 5980."
+  },
+  {
+    "id": "SM-PL-10",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 3500 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "3923",
+      "3909",
+      "3917",
+      "3528",
+      "3920"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3500 x 112 / 100 = 3920."
+  },
+  {
+    "id": "SM-PL-11",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 500 is sold at 10% profit. What is the selling price?",
+    "options": [
+      "551",
+      "550",
+      "540",
+      "500",
+      "605"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 500 x 110 / 100 = 550."
+  },
+  {
+    "id": "SM-PL-12",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 2700 is sold at 10% profit. What is the selling price?",
+    "options": [
+      "2970",
+      "2965",
+      "2975",
+      "2950",
+      "2969"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2700 x 110 / 100 = 2970."
+  },
+  {
+    "id": "SM-PL-13",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 3500 is sold at 15% profit. What is the selling price?",
+    "options": [
+      "4030",
+      "4025",
+      "4050",
+      "4045",
+      "4027"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3500 x 115 / 100 = 4025."
+  },
+  {
+    "id": "SM-PL-14",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "easy",
+    "question": "An article bought for Rs 4500 is sold at 20% profit. What is the selling price?",
+    "options": [
+      "5401",
+      "5350",
+      "5410",
+      "5400",
+      "4860"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 4500 x 120 / 100 = 5400."
+  },
+  {
+    "id": "SM-PL-15",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 3400 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "3809",
+      "3758",
+      "3810",
+      "3808",
+      "3819"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3400 x 112 / 100 = 3808."
+  },
+  {
+    "id": "SM-PL-16",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 1300 is sold at 50% profit. What is the selling price?",
+    "options": [
+      "1940",
+      "1950",
+      "2000",
+      "1939",
+      "1952"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1300 x 150 / 100 = 1950."
+  },
+  {
+    "id": "SM-PL-17",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 3600 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "4020",
+      "4435",
+      "4012",
+      "4034",
+      "4032"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3600 x 112 / 100 = 4032."
+  },
+  {
+    "id": "SM-PL-18",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 1700 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "1924",
+      "1903",
+      "1904",
+      "1854",
+      "1905"
+    ],
+    "answer": 2,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 112 / 100 = 1904."
+  },
+  {
+    "id": "SM-PL-19",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 2200 is sold at 25% profit. What is the selling price?",
+    "options": [
+      "2750",
+      "2739",
+      "3025",
+      "2753",
+      "2749"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2200 x 125 / 100 = 2750."
+  },
+  {
+    "id": "SM-PL-20",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 2700 is sold at 15% profit. What is the selling price?",
+    "options": [
+      "3105",
+      "3104",
+      "3085",
+      "3115",
+      "3055"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2700 x 115 / 100 = 3105."
+  },
+  {
+    "id": "SM-PL-21",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 3700 is sold at 25% profit. What is the selling price?",
+    "options": [
+      "5088",
+      "4615",
+      "4630",
+      "4625",
+      "4628"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3700 x 125 / 100 = 4625."
+  },
+  {
+    "id": "SM-PL-22",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 200 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "236",
+      "213",
+      "224",
+      "249",
+      "221"
+    ],
+    "answer": 2,
+    "solution": "SP = CP x (100 + profit%) / 100 = 200 x 112 / 100 = 224."
+  },
+  {
+    "id": "SM-PL-23",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 1300 is sold at 15% profit. What is the selling price?",
+    "options": [
+      "1495",
+      "1506",
+      "1496",
+      "1505",
+      "1493"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1300 x 115 / 100 = 1495."
+  },
+  {
+    "id": "SM-PL-24",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 1700 is sold at 30% profit. What is the selling price?",
+    "options": [
+      "2198",
+      "2210",
+      "2207",
+      "2260",
+      "2213"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 130 / 100 = 2210."
+  },
+  {
+    "id": "SM-PL-25",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 4900 is sold at 25% profit. What is the selling price?",
+    "options": [
+      "6075",
+      "6125",
+      "5512",
+      "6130",
+      "6120"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 4900 x 125 / 100 = 6125."
+  },
+  {
+    "id": "SM-PL-26",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 3100 is sold at 30% profit. What is the selling price?",
+    "options": [
+      "4030",
+      "4031",
+      "4033",
+      "4042",
+      "4029"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3100 x 130 / 100 = 4030."
+  },
+  {
+    "id": "SM-PL-27",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 2000 is sold at 25% profit. What is the selling price?",
+    "options": [
+      "2497",
+      "2498",
+      "2499",
+      "2495",
+      "2500"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2000 x 125 / 100 = 2500."
+  },
+  {
+    "id": "SM-PL-28",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "moderate",
+    "question": "An article bought for Rs 2400 is sold at 25% profit. What is the selling price?",
+    "options": [
+      "2998",
+      "2995",
+      "2997",
+      "3003",
+      "3000"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2400 x 125 / 100 = 3000."
+  },
+  {
+    "id": "SM-PL-29",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 1700 is sold at 50% profit. What is the selling price?",
+    "options": [
+      "2538",
+      "2550",
+      "2549",
+      "2525",
+      "2562"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1700 x 150 / 100 = 2550."
+  },
+  {
+    "id": "SM-PL-30",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 400 is sold at 30% profit. What is the selling price?",
+    "options": [
+      "522",
+      "468",
+      "508",
+      "520",
+      "523"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 400 x 130 / 100 = 520."
+  },
+  {
+    "id": "SM-PL-31",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 800 is sold at 5% profit. What is the selling price?",
+    "options": [
+      "842",
+      "851",
+      "835",
+      "890",
+      "840"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 800 x 105 / 100 = 840."
+  },
+  {
+    "id": "SM-PL-32",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 1900 is sold at 30% profit. What is the selling price?",
+    "options": [
+      "2470",
+      "2717",
+      "2223",
+      "2468",
+      "2471"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1900 x 130 / 100 = 2470."
+  },
+  {
+    "id": "SM-PL-33",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 1400 is sold at 12% profit. What is the selling price?",
+    "options": [
+      "1518",
+      "1543",
+      "1568",
+      "1563",
+      "1570"
+    ],
+    "answer": 2,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1400 x 112 / 100 = 1568."
+  },
+  {
+    "id": "SM-PL-34",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 2600 is sold at 20% profit. What is the selling price?",
+    "options": [
+      "3120",
+      "3432",
+      "3109",
+      "3122",
+      "3110"
+    ],
+    "answer": 0,
+    "solution": "SP = CP x (100 + profit%) / 100 = 2600 x 120 / 100 = 3120."
+  },
+  {
+    "id": "SM-PL-35",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 1400 is sold at 5% profit. What is the selling price?",
+    "options": [
+      "1473",
+      "1495",
+      "1470",
+      "1617",
+      "1472"
+    ],
+    "answer": 2,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1400 x 105 / 100 = 1470."
+  },
+  {
+    "id": "SM-PL-36",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 1100 is sold at 20% profit. What is the selling price?",
+    "options": [
+      "1345",
+      "1309",
+      "1315",
+      "1322",
+      "1320"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1100 x 120 / 100 = 1320."
+  },
+  {
+    "id": "SM-PL-37",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 1000 is sold at 5% profit. What is the selling price?",
+    "options": [
+      "1075",
+      "1070",
+      "1000",
+      "1039",
+      "1050"
+    ],
+    "answer": 4,
+    "solution": "SP = CP x (100 + profit%) / 100 = 1000 x 105 / 100 = 1050."
+  },
+  {
+    "id": "SM-PL-38",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 700 is sold at 40% profit. What is the selling price?",
+    "options": [
+      "979",
+      "969",
+      "980",
+      "955",
+      "992"
+    ],
+    "answer": 2,
+    "solution": "SP = CP x (100 + profit%) / 100 = 700 x 140 / 100 = 980."
+  },
+  {
+    "id": "SM-PL-39",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 400 is sold at 20% profit. What is the selling price?",
+    "options": [
+      "481",
+      "480",
+      "432",
+      "491",
+      "430"
+    ],
+    "answer": 1,
+    "solution": "SP = CP x (100 + profit%) / 100 = 400 x 120 / 100 = 480."
+  },
+  {
+    "id": "SM-PL-40",
+    "subject": "Speed Maths",
+    "origin": "Self-made",
+    "set": "Speed Maths · Self-made",
+    "topic": "Profit and Loss",
+    "difficulty": "difficult",
+    "question": "An article bought for Rs 3200 is sold at 50% profit. What is the selling price?",
+    "options": [
+      "5280",
+      "4810",
+      "4750",
+      "4800",
+      "4805"
+    ],
+    "answer": 3,
+    "solution": "SP = CP x (100 + profit%) / 100 = 3200 x 150 / 100 = 4800."
+  }
+]
