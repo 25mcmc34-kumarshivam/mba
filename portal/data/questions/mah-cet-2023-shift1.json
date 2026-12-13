@@ -2534,5 +2534,26 @@
   "answer": 1,
   "solution": "Answer: Option B. Paper solution: option B, 'Color'.",
   "source": "MAH-CET 2023 question paper, Q120"
+ },
+ {
+  "id": "MAH23-074",
+  "subject": "MAH-CET 2023 (mixed)",
+  "origin": "CET PYQ",
+  "exam": "CET",
+  "year": 2023,
+  "set": "MAH-CET 2023 Shift 1 · Mar 25",
+  "topic": "General",
+  "difficulty": "moderate",
+  "question": "Q74. Amar, Binod, Chand and me were all cited for contempt of court.",
+  "options": [
+   "Amar, Binod, Chand and me were all cited",
+   "Amar, Binod, Chand and I were all cited",
+   "Amar, Binod, Chand and I were the ones cited",
+   "Amar, Binod, Chand and I were cited",
+   "Amar, Binod, Chandan are cited"
+  ],
+  "answer": 1,
+  "solution": "Answer: Option B. Use the subject pronoun 'I' because it is part of the subject of the sentence.",
+  "source": "MAH-CET 2023 question paper, Q74"
  }
 ]
