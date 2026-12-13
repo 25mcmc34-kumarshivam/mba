@@ -129,8 +129,8 @@ function TakeTestPageInner() {
               {q.topic} {q.subtopic ? `- ${q.subtopic}` : ""} | {q.difficulty}
             </p>
             <p className="mb-3 font-medium">Q{i + 1}. {q.question}</p>
-            {q.image && <img src={q.image} alt={`Figure for Q${i + 1}`} className="mb-3 max-h-[420px] w-auto rounded border border-slate-200" />}
-            {q.imageContinued && <img src={q.imageContinued} alt="" className="mb-3 max-h-[420px] w-auto rounded border border-slate-200" />}
+            {q.image && <img src={q.image} alt={`Figure for Q${i + 1}`} className="mb-3 w-full rounded border border-slate-200" />}
+            {q.imageContinued && <img src={q.imageContinued} alt="" className="mb-3 w-full rounded border border-slate-200" />}
             <div className="space-y-2">
               {q.options.map((opt, idx) => (
                 <label key={idx} className="flex cursor-pointer items-center gap-3 rounded border border-slate-200 px-3 py-2 hover:bg-slate-50">

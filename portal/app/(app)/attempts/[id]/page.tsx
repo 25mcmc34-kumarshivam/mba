@@ -61,8 +61,8 @@ function AttemptReviewPageInner() {
                 <span className={`font-semibold ${color}`}>{status}</span>
               </div>
               <p className="mb-3 font-medium">Q{i + 1}. {q.question}</p>
-              {q.image && <img src={q.image} alt={`Figure for Q${i + 1}`} className="mb-3 max-h-[420px] w-auto rounded border border-slate-200" />}
-              {q.imageContinued && <img src={q.imageContinued} alt="" className="mb-3 max-h-[420px] w-auto rounded border border-slate-200" />}
+              {q.image && <img src={q.image} alt={`Figure for Q${i + 1}`} className="mb-3 w-full rounded border border-slate-200" />}
+              {q.imageContinued && <img src={q.imageContinued} alt="" className="mb-3 w-full rounded border border-slate-200" />}
               <div className="space-y-1 text-sm">
                 {q.options.map((opt, idx) => {
                   const isCorrect = idx === q.answer;
