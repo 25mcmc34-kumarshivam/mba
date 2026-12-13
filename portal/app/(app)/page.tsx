@@ -31,6 +31,7 @@ export default function DashboardPage() {
   function chooseExam(next: "CET" | "CMAT") {
     setExam(next);
     localStorage.setItem("exam", next);
+    window.dispatchEvent(new Event("exam-change"));
     fetch("/api/exam", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ exam: next }) })
       .then(() => {
         fetch("/api/questions/stats").then((r) => r.json()).then(setStats);
@@ -72,7 +73,7 @@ export default function DashboardPage() {
             <button
               key={e}
               onClick={() => chooseExam(e)}
-              className={`px-4 py-2 ${exam === e ? "bg-indigo-600 text-white" : "bg-white text-slate-700 hover:bg-slate-50"}`}
+              className={`px-4 py-2 ${exam === e ? (e === "CMAT" ? "bg-emerald-600 text-white" : "bg-indigo-600 text-white") : "bg-white text-slate-700 hover:bg-slate-50"}`}
             >
               {e === "CET" ? "MBA CET" : "CMAT"}
             </button>
