@@ -3,14 +3,14 @@
 import { Suspense, useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 
-type Q = { id: string; topic: string; difficulty: string; question: string; options: string[]; answer: number; solution: string; tricks?: string };
+type Q = { id: string; topic: string; difficulty: string; question: string; options: string[]; answer: number; solution: string; tricks?: string; image?: string; imageContinued?: string };
 type Result = { questionId: string; chosen: number | null; correct: number; isCorrect: boolean };
 type Review = {
   id: string; title: string; score: number; total: number; attempted: number; percent: number;
   timeTakenSec: number; submittedAt: string; results: Result[]; questions: Q[];
 };
 
-const LETTERS = ["A", "B", "C", "D"];
+const LETTERS = ["A", "B", "C", "D", "E"];
 
 function AttemptReviewPageInner() {
   const { id } = useParams<{ id: string }>();
@@ -61,6 +61,8 @@ function AttemptReviewPageInner() {
                 <span className={`font-semibold ${color}`}>{status}</span>
               </div>
               <p className="mb-3 font-medium">Q{i + 1}. {q.question}</p>
+              {q.image && <img src={q.image} alt={`Figure for Q${i + 1}`} className="mb-3 max-h-[420px] w-auto rounded border border-slate-200" />}
+              {q.imageContinued && <img src={q.imageContinued} alt="" className="mb-3 max-h-[420px] w-auto rounded border border-slate-200" />}
               <div className="space-y-1 text-sm">
                 {q.options.map((opt, idx) => {
                   const isCorrect = idx === q.answer;

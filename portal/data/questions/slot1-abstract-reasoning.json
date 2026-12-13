@@ -1,0 +1,506 @@
+[
+  {
+    "id": "S1AR-01",
+    "topic": "Odd One Out",
+    "subtopic": "Dots joined by a line",
+    "difficulty": "easy",
+    "question": "Identify the odd one out (see figure).",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 2,
+    "solution": "In A, B, D and E the two black dots are never joined directly. In C they are joined by a line, so C is the odd one out.",
+    "tricks": "Check one rule (for example, whether two dots are joined) across every figure, then find the one that breaks it.",
+    "image": "/questions/slot1-ar/p01.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning (CrossQ practice paper), Q1"
+  },
+  {
+    "id": "S1AR-02",
+    "topic": "Series Completion",
+    "subtopic": "Rotation with alternating ring",
+    "difficulty": "easy",
+    "question": "Identify the figure that completes the series correctly (see figure).",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 2,
+    "solution": "The black half-disc turns 90 degrees anticlockwise each step (up, left, down, right). The dot ring alternates between wide and tight spacing. The next figure is C.",
+    "tricks": "Follow one element that changes in a fixed way (rotation or position) and predict the next step before looking at the options.",
+    "image": "/questions/slot1-ar/p04.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q2",
+    "imageContinued": "/questions/slot1-ar/p05.png"
+  },
+  {
+    "id": "S1AR-03",
+    "topic": "Odd One Out",
+    "subtopic": "Two out of six figures",
+    "difficulty": "moderate",
+    "question": "In the set of six figures, four figures share similar features while two are different. Which are the two different figures?",
+    "options": [
+      "1 and 6",
+      "2 and 4",
+      "3 and 4",
+      "4 and 6",
+      "5 and 6"
+    ],
+    "answer": 3,
+    "solution": "Per the answer key, figures 4 and 6 break the rule that the dot sits in a fixed position relative to the L's arms. Note: in the scanned paper, figures 1 and 4 look identical, so this answer is not fully confirmed.",
+    "tricks": "Note the position of the dot relative to the L in each figure, then look for the two that do not follow the common position.",
+    "image": "/questions/slot1-ar/p05.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q3"
+  },
+  {
+    "id": "S1AR-04",
+    "topic": "Odd One Out",
+    "subtopic": "Hatching in the top-left corner",
+    "difficulty": "moderate",
+    "question": "Two among the following figures are out of place. Identify those figures.",
+    "options": [
+      "4 and 5",
+      "1 and 4",
+      "3 and 4",
+      "2 and 6",
+      "3 and 5"
+    ],
+    "answer": 2,
+    "solution": "Per the answer key, the hatch lines in the top-left corner should rise by one at each step. Figures 3 and 4 are out of order.",
+    "tricks": "Count one feature (hatch lines, dots or sides) in each figure in order and look for the two that break the step-by-step pattern.",
+    "image": "/questions/slot1-ar/p06.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q4"
+  },
+  {
+    "id": "S1AR-05",
+    "topic": "Series Completion",
+    "subtopic": "Arrow and shape alternation",
+    "difficulty": "moderate",
+    "question": "The figure at the extreme left starts the series and the figure at the extreme right is the last. Between them are five figures A to E. Only one does not fit the series. Which one?",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 3,
+    "solution": "The arrow goes up, then down, and the shapes alternate between triangle and circle. Figure D has an up arrow with circle then triangle, which breaks the alternation.",
+    "tricks": "Track the direction of the arrow and the order of the shapes separately. Find the figure where one of them breaks the pattern.",
+    "image": "/questions/slot1-ar/p07.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q5"
+  },
+  {
+    "id": "S1AR-06",
+    "topic": "Odd One Out",
+    "subtopic": "Cross with hooks",
+    "difficulty": "easy",
+    "question": "Choose the odd one out (see figure).",
+    "options": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+    ],
+    "answer": 4,
+    "solution": "Figures I to IV are rotations of one cross: three hooks curl one way and one the other. In figure V all four hooks curl the same way, so V is the odd one out.",
+    "tricks": "Look at how the parts turn (clockwise or anticlockwise) and find the figure where all parts match when the others do not.",
+    "image": "/questions/slot1-ar/p08.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q6"
+  },
+  {
+    "id": "S1AR-07",
+    "topic": "Embedded Figures",
+    "subtopic": "Find the embedded figure",
+    "difficulty": "moderate",
+    "question": "A figure is embedded in one of the answer figures. Choose the figure which has the given figure embedded in it.",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 2,
+    "solution": "The two saw-teeth (a gentle slope down and a steep rise up) are hidden in figure C: the slopes are in the top stripe and the rises are in the long diagonals.",
+    "tricks": "Look for the most distinctive line (a sharp angle or a long slope) in the given figure and find it in the options first.",
+    "image": "/questions/slot1-ar/p09.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q7"
+  },
+  {
+    "id": "S1AR-08",
+    "topic": "Counting Figures",
+    "subtopic": "Triangles in a circle",
+    "difficulty": "easy",
+    "question": "Count the exact number of triangles in the given figure.",
+    "options": [
+      "8",
+      "10",
+      "13",
+      "11",
+      "9"
+    ],
+    "answer": 1,
+    "solution": "Label the points on the circle and the chord crossings. There are 7 small or medium triangles and 3 large triangles, giving 10 in total. Arcs are never sides of a triangle.",
+    "tricks": "Label every vertex first. Count the smallest triangles, then the ones made of two or more smaller triangles, and check that no arc is counted as a side.",
+    "image": "/questions/slot1-ar/p10.png",
+    "reDerived": true,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q8"
+  },
+  {
+    "id": "S1AR-09",
+    "topic": "Counting Figures",
+    "subtopic": "Triangles in a star",
+    "difficulty": "easy",
+    "question": "Find the number of triangles in the given figure (a five-pointed star).",
+    "options": [
+      "8",
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "solution": "The five small triangles at the star's points plus the five larger triangles that include the adjoining pentagon part give 10 triangles in total.",
+    "tricks": "Count the points first, then count the larger triangles formed by two points and the centre area.",
+    "image": "/questions/slot1-ar/p11.png",
+    "reDerived": true,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q9"
+  },
+  {
+    "id": "S1AR-10",
+    "topic": "Counting Figures",
+    "subtopic": "Squares in a grid",
+    "difficulty": "moderate",
+    "question": "Count the number of squares in the given figure.",
+    "options": [
+      "26",
+      "31",
+      "19",
+      "28",
+      "27"
+    ],
+    "answer": 4,
+    "solution": "By size there are 13 smallest squares, 8 medium, 5 larger, 1 big inner square and 1 outer square, which gives 27 in total.",
+    "tricks": "Count by size, from smallest to largest, and make a list. Do not skip the big square that spans the whole figure.",
+    "image": "/questions/slot1-ar/p12.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q10"
+  },
+  {
+    "id": "S1AR-11",
+    "topic": "Odd One Out",
+    "subtopic": "Radial figures",
+    "difficulty": "easy",
+    "question": "Which figure is the odd one out?",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 4,
+    "solution": "Figures A to D are radial: four arms come out of a central dot and each ends in a dot (B and D are curved but still radial). Figure E has an L-bent arm, so it is not radial.",
+    "tricks": "Look at the number of arms and where each arm ends. Find the figure where one arm does not match the others.",
+    "image": "/questions/slot1-ar/p13.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q11"
+  },
+  {
+    "id": "S1AR-12",
+    "topic": "Analogy",
+    "subtopic": "Mirror and rotation relationship",
+    "difficulty": "moderate",
+    "question": "Pictures A and B share a relationship. Which of the numbered images 1 to 5, when placed in box D, continues the same relationship between C and D as between A and B?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "solution": "A to B: the half-shape is mirrored into a full figure, turned 90 degrees, and the top half is shaded. Applying the same change to the figure C gives an upright hourglass with its top half shaded, which is figure 3.",
+    "tricks": "Describe the change from A to B in words (mirror, rotate, shade), then apply the same change to C.",
+    "image": "/questions/slot1-ar/p15.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q12"
+  },
+  {
+    "id": "S1AR-13",
+    "topic": "Series Completion",
+    "subtopic": "Swapped shape pairs",
+    "difficulty": "moderate",
+    "question": "Select the figure from the answer figures which will continue the series established by the five problem figures.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "solution": "In each pair, the big and small symbols swap places and sizes. A big L and a small trapezoid become a big trapezoid on the left and a small upright L on the right, which is figure 5.",
+    "tricks": "Compare each problem figure with the one before it, noting what swaps between big and small, and apply the same swap to the last figure.",
+    "image": "/questions/slot1-ar/p16.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q13"
+  },
+  {
+    "id": "S1AR-14",
+    "topic": "Dice and Folding",
+    "subtopic": "Opposite faces from a net",
+    "difficulty": "moderate",
+    "question": "A sheet of paper with numbers is folded into a dice so the numbers appear on the outside. Which pair of numbers must lie on opposite faces?",
+    "options": [
+      "3 and 4",
+      "3 and 6",
+      "2 and 4",
+      "1 and 5",
+      "5 and 6"
+    ],
+    "answer": 3,
+    "solution": "In the strip 4, 3, 6, 2, the first and third faces (4 and 6) are opposite, and the second and fourth (3 and 2) are opposite. The remaining faces 1 and 5 are therefore opposite each other.",
+    "tricks": "In a strip of four faces, the 1st and 3rd are opposite, and the 2nd and 4th are opposite. The faces left out of the strip pair with each other.",
+    "image": "/questions/slot1-ar/p17.png",
+    "reDerived": true,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q14"
+  },
+  {
+    "id": "S1AR-15",
+    "topic": "Counting Figures",
+    "subtopic": "Triangles in crossed boxes",
+    "difficulty": "difficult",
+    "question": "Count the number of triangles in the figure given below.",
+    "options": [
+      "26",
+      "27",
+      "33",
+      "17",
+      "28"
+    ],
+    "answer": 4,
+    "solution": "Each of the 3 crossed boxes gives 8 triangles, which is 24. Each neighbouring pair of boxes adds 2 large triangles, which gives 4 more. The total is 28.",
+    "tricks": "Count the small units first, then add the larger triangles that span neighbouring units. A short formula: 10n minus 2 for n boxes in a row.",
+    "image": "/questions/slot1-ar/p18.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q15"
+  },
+  {
+    "id": "S1AR-16",
+    "topic": "Counting Figures",
+    "subtopic": "Rhombuses",
+    "difficulty": "moderate",
+    "question": "Count the number of rhombuses in the given figure.",
+    "options": [
+      "13",
+      "17",
+      "14",
+      "12",
+      "15"
+    ],
+    "answer": 2,
+    "solution": "Count the rhombuses by size: the smallest first, then those made of four smaller ones, then the outer one, keeping only shapes with four equal sides. The total is 14.",
+    "tricks": "Count by size, one size at a time, and write each count down so none are missed or double-counted.",
+    "image": "/questions/slot1-ar/p19.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q16"
+  },
+  {
+    "id": "S1AR-17",
+    "topic": "Counting Figures",
+    "subtopic": "Circles",
+    "difficulty": "easy",
+    "question": "Count the number of circles in the given figure.",
+    "options": [
+      "11",
+      "13",
+      "14",
+      "17",
+      "12"
+    ],
+    "answer": 1,
+    "solution": "There is 1 central circle, 6 circles in the inner ring and 6 circles in the outer ring, which is 13 in total.",
+    "tricks": "Count from the centre outwards, ring by ring, so no circle is missed.",
+    "image": "/questions/slot1-ar/p20.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q17"
+  },
+  {
+    "id": "S1AR-18",
+    "topic": "Series Completion",
+    "subtopic": "Dot grid sequence",
+    "difficulty": "difficult",
+    "question": "Identify the figure that shall come in place of the box marked '?'.",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 4,
+    "solution": "The 5 dots alternate: top row, then left column, then top row, then left column. The next figure in the series is E.",
+    "tricks": "Write down where each set of dots sits in the first three boxes. Find the pattern in the positions, not the number of dots.",
+    "image": "/questions/slot1-ar/p21.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q18",
+    "imageContinued": "/questions/slot1-ar/p22.png"
+  },
+  {
+    "id": "S1AR-19",
+    "topic": "Series Completion",
+    "subtopic": "Diagonal line rotation",
+    "difficulty": "moderate",
+    "question": "Identify the figure that shall come in place of the box marked '?'.",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 1,
+    "solution": "The line of 5 dots turns 45 degrees at each step: vertical, then forward slash, then horizontal, then backslash. Figure B shows the backslash diagonal, which is the next step.",
+    "tricks": "Track the angle of the line, changing it by the same amount each step. Match the next angle to the options.",
+    "image": "/questions/slot1-ar/p23.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q19",
+    "imageContinued": "/questions/slot1-ar/p24.png"
+  },
+  {
+    "id": "S1AR-20",
+    "topic": "Series Completion",
+    "subtopic": "Dots moving across a grid",
+    "difficulty": "difficult",
+    "question": "Identify the figure that shall come in place of the box marked '?'.",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 0,
+    "solution": "The upper dots alternate between two positions, and the three-dot block in row 3 moves one column to the right, wrapping around. The next figure is A.",
+    "tricks": "Track the top dots and the block separately. Note how far each moves per step and whether it wraps to the other side.",
+    "image": "/questions/slot1-ar/p25.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q20",
+    "imageContinued": "/questions/slot1-ar/p26.png"
+  },
+  {
+    "id": "S1AR-21",
+    "topic": "Counting Figures",
+    "subtopic": "Lines in a grid",
+    "difficulty": "difficult",
+    "question": "Determine the number of lines in the figure given below.",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "17",
+      "10"
+    ],
+    "answer": 1,
+    "solution": "Count the full lines: 3 horizontal, 5 vertical, 3 down-sloping and 3 up-sloping, which gives 14 lines.",
+    "tricks": "Count the lines by direction (horizontal, vertical, each diagonal direction) and add them up.",
+    "image": "/questions/slot1-ar/p26.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q21"
+  },
+  {
+    "id": "S1AR-22",
+    "topic": "Counting Figures",
+    "subtopic": "Minimum lines to draw a figure",
+    "difficulty": "easy",
+    "question": "How many minimum straight lines will be needed to make the figure shown?",
+    "options": [
+      "17",
+      "19",
+      "13",
+      "10",
+      "15"
+    ],
+    "answer": 2,
+    "solution": "Joining the collinear segments gives 2 horizontal, 3 vertical, 4 up-sloping and 4 down-sloping lines, which is 13 in total.",
+    "tricks": "Join segments that lie on the same straight line into one line, then count each line once.",
+    "image": "/questions/slot1-ar/p27.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q22"
+  },
+  {
+    "id": "S1AR-23",
+    "topic": "Odd One Out",
+    "subtopic": "Pieces that fit into a square",
+    "difficulty": "moderate",
+    "question": "Given below are five figures; one of them does not fit with the others to make a square. Identify the figure that does not fit.",
+    "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D",
+      "Figure E"
+    ],
+    "answer": 2,
+    "solution": "Pieces A and E interlock to form a rectangle, and B and D interlock as well. Figure C has a notch that fits no remaining edge, so C is the one left out.",
+    "tricks": "Look for pairs whose edges match exactly. The piece that has no matching edge is the odd one out.",
+    "image": "/questions/slot1-ar/p27.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q23"
+  },
+  {
+    "id": "S1AR-24",
+    "topic": "Odd One Out",
+    "subtopic": "Symmetry",
+    "difficulty": "easy",
+    "question": "Identify the odd one out.",
+    "options": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)"
+    ],
+    "answer": 0,
+    "solution": "In (b) to (e) the bottom half mirrors the top half across the middle line. In (a) the parallelogram slants the same way above and below, so (a) is the odd one out.",
+    "tricks": "Check for mirror symmetry across the middle line for each figure. The figure that does not match is the odd one out.",
+    "image": "/questions/slot1-ar/p28.png",
+    "reDerived": false,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q24"
+  },
+  {
+    "id": "S1AR-25",
+    "topic": "Dice and Folding",
+    "subtopic": "Two views of one dice",
+    "difficulty": "difficult",
+    "question": "Two images of the same dice are shown. Find the number that shall be on the top of the dice when the number 4 is at the bottom.",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "solution": "Number 1 touches 2, 3 (view 1) and 5, 6 (view 2), so 4 is opposite 1. When 4 is at the bottom, 1 is on top.",
+    "tricks": "Find the number that touches the most others across the views. Its opposite face is the one that is hidden, and the opposite of the bottom number is the top.",
+    "image": "/questions/slot1-ar/p28.png",
+    "reDerived": true,
+    "source": "MBA CET 2026 Slot 1 Abstract Reasoning, Q25"
+  }
+]

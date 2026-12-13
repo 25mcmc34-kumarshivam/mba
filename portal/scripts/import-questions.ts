@@ -28,8 +28,8 @@ function validate(q: RawQuestion, where: string) {
   if (!q.topic) problems.push("missing topic");
   if (!DIFFICULTIES.includes(q.difficulty)) problems.push(`difficulty must be ${DIFFICULTIES.join("/")}`);
   if (!q.question) problems.push("missing question");
-  if (!Array.isArray(q.options) || q.options.length !== 4) problems.push("options must have exactly 4 items");
-  if (typeof q.answer !== "number" || q.answer < 0 || q.answer > 3) problems.push("answer must be 0-3 (index of correct option)");
+  if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 5) problems.push("options must have 2 to 5 items");
+  if (typeof q.answer !== "number" || !Array.isArray(q.options) || q.answer < 0 || q.answer >= q.options.length) problems.push("answer must be the index (0-based) of the correct option");
   if (!q.solution) problems.push("missing solution");
   if (problems.length) throw new Error(`${where}: ${problems.join("; ")}`);
 }
@@ -69,6 +69,9 @@ async function main() {
         },
       })),
     );
+    const keep = questions.map((q) => q.id);
+    const removed = await col.deleteMany({ id: { $nin: keep } });
+    console.log(`Removed ${removed.deletedCount} question(s) no longer in data/questions.`);
     console.log(`Imported ${questions.length} questions from ${files.length} file(s). Upserted: ${result.upsertedCount}, modified: ${result.modifiedCount}.`);
   } finally {
     await client.close();

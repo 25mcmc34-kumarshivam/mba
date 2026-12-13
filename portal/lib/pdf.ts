@@ -1,7 +1,7 @@
 import PDFDocument from "pdfkit";
 import type { Question } from "@/lib/questions";
 
-const LETTERS = ["A", "B", "C", "D"];
+const LETTERS = ["A", "B", "C", "D", "E"];
 
 // Builds a printable PDF: questions first, then an answer key with solutions and tricks.
 export function buildQuestionPdf(title: string, questions: Question[], chosen?: Record<string, number | null>): Promise<Buffer> {
