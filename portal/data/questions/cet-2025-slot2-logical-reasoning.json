@@ -6,20 +6,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Identify the number that does not belong to the number series given below: 789, 645, 545, 481, 440, 429, 425",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "645",
+      "481",
+      "545",
+      "440",
+      "429"
     ],
     "answer": 3,
     "solution": "Answer: Option D (440). 1. Differences 12², 10², 8², 6², 4², 2²: 481 − 36 = 445, not 440.",
-    "source": "CrossQ CET 2025 Slot 2, Q1",
-    "image": "/questions/cet-lr-25-s2/p01.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q1"
   },
   {
     "id": "CLR25S2-02",
@@ -28,20 +27,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Anora sees the time on her perfectly working ordinary wrist watch at 10:20 AM on 8th of March, 2025 and the next occasion when she sees the time on her same watch is at 11:15 AM on 11th of March, 2025. Determine the number of times, the hour and minute hand of her watch would have been exactly over one another between the two times that Anora saw the time on her watch?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "67 times",
+      "66 times",
+      "72 times",
+      "6 times",
+      "73 times"
     ],
     "answer": 0,
     "solution": "Answer: Option A (67 times). 1. 22 coincidences/day × 3 days = 66; one more between 10:20 and 11:15 AM (≈10:54) ⇒ 67.",
-    "source": "CrossQ CET 2025 Slot 2, Q2",
-    "image": "/questions/cet-lr-25-s2/p04.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q2"
   },
   {
     "id": "CLR25S2-03",
@@ -50,20 +48,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "P, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct paths between Q and R and also between R and S. One can travel from P to S either via Q, or via R, or via Q followed by R, respectively, in exactly 62 possible ways. One can also travel from Q to R either directly, or via P, or via S, in exactly 27 possible ways. Then, the number of direct paths between Q and R is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0",
+      "1",
+      "6",
+      "7",
+      "11"
     ],
     "answer": 3,
     "solution": "Answer: Option D (7). 1. P→S: 12 + 4x + 3xy = 62; Q→R: y + 12 + 4x = 27. 2. x = 2 ⇒ y = 7 ✓.",
-    "source": "CrossQ CET 2025 Slot 2, Q3",
-    "image": "/questions/cet-lr-25-s2/p04.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q3"
   },
   {
     "id": "CLR25S2-04",
@@ -72,20 +69,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "345",
+      "340",
+      "225",
+      "196",
+      "448"
     ],
     "answer": 1,
     "solution": "Answer: Option B (340). 1. A = 0.75N − 240 > 0 ⇒ N > 320; N a multiple of 20. 2. N = 340: A = 15, B = 189 ✓.",
-    "source": "CrossQ CET 2025 Slot 2, Q4",
-    "image": "/questions/cet-lr-25-s2/p05.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q4"
   },
   {
     "id": "CLR25S2-05",
@@ -94,20 +90,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "When Rajesh's age was same as the present age of Garima, the ratio of their ages was 3 : 2. When Garima's age becomes the same as the present age of Rajesh, the ratio of the ages of Rajesh and Garima will become:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5 : 4",
+      "4 : 5",
+      "2 : 3",
+      "4 : 3",
+      "7 : 6"
     ],
     "answer": 0,
     "solution": "Answer: Option A (5 : 4). 1. G = 3d, Rajesh = 4d ⇒ after d years 5d : 4d.",
-    "source": "CrossQ CET 2025 Slot 2, Q5",
-    "image": "/questions/cet-lr-25-s2/p05.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q5"
   },
   {
     "id": "CLR25S2-06",
@@ -116,20 +111,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Letter series",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In the following letter series, some of the letters are missing which are given in that order as one of the alternatives below it. Choose the correct alternative:\n\nm n o n o p q o p q r s _ _ _ _ _",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "oqrst",
+      "mopqr",
+      "qrstu",
+      "mnopq",
+      "pqrst"
     ],
     "answer": 4,
     "solution": "Answer: Option E (pqrst). 1. Groups mno | nopq | opqrs | pqrst – each starts one letter later and is one longer.",
-    "source": "CrossQ CET 2025 Slot 2, Q6",
-    "image": "/questions/cet-lr-25-s2/p06.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q6"
   },
   {
     "id": "CLR25S2-07",
@@ -138,20 +132,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number analogy",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In the following question there is a certain relationship between two given numbers on one side of : : and one number is given on another side of : : while another number is to be found from the given alternatives, having the same relation with this number as the numbers of the given pair have.\n\nChoose the correct alternative:\n6 : 43 :: 4 : ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "44",
+      "45",
+      "29",
+      "88",
+      "21"
     ],
     "answer": 4,
     "solution": "Answer: Option E (21). 1. n(n + 1) + 1: 6 → 43 ⇒ 4 → 21.",
-    "source": "CrossQ CET 2025 Slot 2, Q7",
-    "image": "/questions/cet-lr-25-s2/p06.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q7"
   },
   {
     "id": "CLR25S2-08",
@@ -162,18 +155,17 @@
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
     "topic": "Coding-decoding",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If in a particular language ; DIAMOND is coded as VQYMKLV, then how is FEMALE coded in that language?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "TUMZOU",
+      "TVNYNV",
+      "UVNZOV",
+      "UVNYNV",
+      "TUMYNU"
     ],
     "answer": 4,
     "solution": "Answer: Option E (TUMYNU). 1. Letter + code = 26: F→T, E→U, M→M, A→Y, L→N, E→U.",
-    "source": "CrossQ CET 2025 Slot 2, Q8",
-    "image": "/questions/cet-lr-25-s2/p07.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q8"
   },
   {
     "id": "CLR25S2-09",
@@ -182,20 +174,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 9-11): Read the information given below carefully and answer the question that follows: A, B, C, D, E, and F are six members of family. One couple has parents and children in the family. A is the son of C and E is the daughter of A. D is the daughter of F who is the mother of E.\n\nWhich of the following pairs is the parents of the couple?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "BA",
+      "AF",
+      "CF",
+      "DE",
+      "BC"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (B and C). 1. A is C's son; F is A's wife; E and D are A and F's daughters; B and C are A's parents. 2. A's parents are B and C. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q9",
-    "image": "/questions/cet-lr-25-s2/p07.jpg"
+    "solution": "Answer: Option E (BC). 1. A is C's son; F is A's wife; E and D are A and F's daughters; B and C are A's parents. 2. A's parents are B and C.",
+    "source": "CrossQ CET 2025 Slot 2, Q9"
   },
   {
     "id": "CLR25S2-10",
@@ -204,20 +195,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 9-11): The information is the same as in Q9.\n\nHow many female members are there in the family?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Three",
+      "Two",
+      "Four",
+      "Six",
+      "Two"
     ],
     "answer": 2,
     "solution": "Answer: Option C (Four). 1. A is C's son; F is A's wife; E and D are A and F's daughters; B and C are A's parents. 2. Females: F, E, D and A's mother ⇒ 4.",
-    "source": "CrossQ CET 2025 Slot 2, Q10",
-    "image": "/questions/cet-lr-25-s2/p08.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q10"
   },
   {
     "id": "CLR25S2-11",
@@ -226,20 +216,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 9-11): The information is the same as in Q9.\n\nWhat relationship do D and E bear to each other?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Sisters",
+      "Sister and Brother",
+      "Grandmother and Grand daughter",
+      "Mother and Son",
+      "Uncle and Niece"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Sisters). 1. A is C's son; F is A's wife; E and D are A and F's daughters; B and C are A's parents. 2. D and E are sisters.",
-    "source": "CrossQ CET 2025 Slot 2, Q11",
-    "image": "/questions/cet-lr-25-s2/p08.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q11"
   },
   {
     "id": "CLR25S2-12",
@@ -248,20 +237,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 12-13): Read the information given below carefully and answer the question that follows: A team of five is to be selected from amongst five boys A, B, C, D and E and four girls P, Q, R and S. Criteria for selection are: A and S have to be together. P cannot be put with R. D and Q cannot go together. C and E have to be together. R cannot be put with B.\n\nIf two of the members have to be boys, the composition of the team will be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "C, E, S, P, Q",
+      "R, B, S, P, Q",
+      "B, D, S, R, Q",
+      "A, B, S, P, Q",
+      "A, D, S, Q, R"
     ],
     "answer": 3,
     "solution": "Answer: Option D (A, B, S, P, Q). 1. A with S, no R, D or C/E ⇒ all rules met; the others break a rule.",
-    "source": "CrossQ CET 2025 Slot 2, Q12",
-    "image": "/questions/cet-lr-25-s2/p10.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q12"
   },
   {
     "id": "CLR25S2-13",
@@ -270,20 +258,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 12-13): The information is the same as in Q12.\n\nIf R has to be one of the members, the other members of the team shall be?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Q, S, C, E",
+      "S, A, C, E",
+      "P, S, A, D",
+      "Q, S, R, D",
+      "Q, S, A, D"
     ],
     "answer": 1,
     "solution": "Answer: Option B (S, A, C, E). 1. R in ⇒ P, B out; S needs A, C needs E ⇒ S, A, C, E.",
-    "source": "CrossQ CET 2025 Slot 2, Q13",
-    "image": "/questions/cet-lr-25-s2/p11.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q13"
   },
   {
     "id": "CLR25S2-14",
@@ -292,20 +279,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "D is the mother of J and L. J is the brother of F. F is the son of K. K has only three children. Y is the son-in-law of D. M is the son of Y. M is the brother of S, how is D related to M?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Brother-in-law",
+      "Mother-in-law",
+      "Sister-in-law",
+      "Grandmother",
+      "Mother"
     ],
     "answer": 3,
     "solution": "Answer: Option D (Grandmother). 1. D and K are parents of L; Y (L's husband) is M's father ⇒ D is M's grandmother.",
-    "source": "CrossQ CET 2025 Slot 2, Q14",
-    "image": "/questions/cet-lr-25-s2/p11.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q14"
   },
   {
     "id": "CLR25S2-15",
@@ -314,20 +300,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Blood relation",
+    "topic": "Blood relations",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Pointing to man in a photograph a lady said, \"The father of his brother, is the only son of my grandfather.\" How is the lady related to the man in the photograph?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Cousin",
+      "Aunt",
+      "Daughter",
+      "Sister",
+      "Mother"
     ],
     "answer": 3,
     "solution": "Answer: Option D (Sister). 1. Both descriptions are of the same father ⇒ sister.",
-    "source": "CrossQ CET 2025 Slot 2, Q15",
-    "image": "/questions/cet-lr-25-s2/p12.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q15"
   },
   {
     "id": "CLR25S2-16",
@@ -336,20 +321,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Alphanumeric series",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In the following series, find the correct option at the place of the question mark.\n\nQ1F, S2E, U6D, W21C, ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Z88B",
+      "Y88B",
+      "Y66B",
+      "Z44A",
+      "Y44B"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Y88B). 1. Q, S, U, W, Y; F, E, D, C, B; numbers ×n + n: 21 × 4 + 4 = 88.",
-    "source": "CrossQ CET 2025 Slot 2, Q16",
-    "image": "/questions/cet-lr-25-s2/p12.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q16"
   },
   {
     "id": "CLR25S2-17",
@@ -358,20 +342,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In the following series find correct option at the place of question mark.\n\n2, 4, 12, 6, 12, 36, 18, 36, 108, ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "72",
+      "54",
+      "90",
+      "108",
+      "75"
     ],
     "answer": 1,
     "solution": "Answer: Option B (54). 1. Groups (×2, ×3); each starts with the last ÷ 2 ⇒ 108/2 = 54.",
-    "source": "CrossQ CET 2025 Slot 2, Q17",
-    "image": "/questions/cet-lr-25-s2/p13.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q17"
   },
   {
     "id": "CLR25S2-18",
@@ -382,18 +365,17 @@
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
     "topic": "Direction sense",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "R walks 20 m North. Then he turns right and walks 30 m. Then he turns right and walks 35 m. Then he turns left and walks 15 m. Then he again turns left and walks 15 m. Determine that finally in which direction and how many metres away is he from his original position?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "30 metres West",
+      "15 metres West",
+      "45 metres East",
+      "45 metres West",
+      "30 metres East"
     ],
     "answer": 2,
     "solution": "Answer: Option C (45 metres East). 1. (0,20) → (30,20) → (30,−15) → (45,−15) → (45,0) ⇒ 45 m East.",
-    "source": "CrossQ CET 2025 Slot 2, Q18",
-    "image": "/questions/cet-lr-25-s2/p13.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q18"
   },
   {
     "id": "CLR25S2-19",
@@ -402,20 +384,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Direction sense",
+    "topic": "Seating arrangement",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "P, Q, R, S, T, U, V, W are sitting around a round table in the same order, for group discussion at equal distances. Their positions are clockwise. If V sits in the North, then what will be the position of S?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "South-East",
+      "North",
+      "East",
+      "South",
+      "South-West"
     ],
     "answer": 4,
     "solution": "Answer: Option E (South-West). 1. V North; clockwise W NE, P E, Q SE, R S, S SW.",
-    "source": "CrossQ CET 2025 Slot 2, Q19",
-    "image": "/questions/cet-lr-25-s2/p14.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q19"
   },
   {
     "id": "CLR25S2-20",
@@ -424,20 +405,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Series",
+    "topic": "Alphabet series",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 20-22): Observe the series given below carefully and answer the question that follows: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\n\nIf the series is written in the reverse order, which will be the eighth letter to the right of O?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "I",
+      "G",
+      "Q",
+      "H",
+      "S"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (G). 1. Reversed series: 8 to the right of O = 15 − 8 = 7th letter = G. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q20",
-    "image": "/questions/cet-lr-25-s2/p14.jpg"
+    "solution": "Answer: Option B (G). 1. Reversed series: 8 to the right of O = 15 − 8 = 7th letter = G.",
+    "source": "CrossQ CET 2025 Slot 2, Q20"
   },
   {
     "id": "CLR25S2-21",
@@ -446,20 +426,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Alphabet series",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 20-22): The series is A B C D E F G H I J K L M N O P Q R S T U V W X Y Z.\n\nIf the above series is written in the reverse order, then determine that which will be the fifth letter to the left of the ninth letter from the right?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "M",
+      "W",
+      "O",
+      "N",
+      "L"
     ],
     "answer": 3,
     "solution": "Answer: Option D (N). 1. 9th from right = I; 5 to its left (letters rise) = N.",
-    "source": "CrossQ CET 2025 Slot 2, Q21",
-    "image": "/questions/cet-lr-25-s2/p15.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q21"
   },
   {
     "id": "CLR25S2-22",
@@ -468,20 +447,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Alphabet series",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 20-22): The series is A B C D E F G H I J K L M N O P Q R S T U V W X Y Z.\n\nIf the last ten letters of the series are written in the reverse order, which of the following will be the sixth to the right of the thirteenth letter from the left end?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "X",
+      "W",
+      "G",
+      "V",
+      "Y"
     ],
     "answer": 0,
     "solution": "Answer: Option A (X). 1. A–P then Z…Q: 13th = M; 6 to its right = 19th = X.",
-    "source": "CrossQ CET 2025 Slot 2, Q22",
-    "image": "/questions/cet-lr-25-s2/p15.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q22"
   },
   {
     "id": "CLR25S2-23",
@@ -490,20 +468,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Abhini went to the movies nine days ago. She goes to the movies only on Thursday. What day of the week is it today?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Wednesday",
+      "Tuesday",
+      "Saturday",
+      "Sunday",
+      "Thursday"
     ],
     "answer": 2,
     "solution": "Answer: Option C (Saturday). 1. 9 days = 1 week + 2 ⇒ Thursday + 2 = Saturday.",
-    "source": "CrossQ CET 2025 Slot 2, Q23",
-    "image": "/questions/cet-lr-25-s2/p16.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q23"
   },
   {
     "id": "CLR25S2-24",
@@ -512,20 +489,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Equations",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B, C, D and E play a game of cards. A says to B, \"If you give me 3 cards, you will have as many as I have at this moment, while if D takes 5 cards from you, he will have as many as E has.\" A and C together have twice as many cards as E has. B and D together also have the same number of cards as A and C taken together. If together they have 150 cards, how many cards has C got?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28",
+      "41",
+      "29",
+      "35",
+      "31"
     ],
     "answer": 0,
     "solution": "Answer: Option A (28). 1. Total = 5E = 150 ⇒ E = 30, D = 25, B = 35, A = 32, C = 28.",
-    "source": "CrossQ CET 2025 Slot 2, Q24",
-    "image": "/questions/cet-lr-25-s2/p16.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q24"
   },
   {
     "id": "CLR25S2-25",
@@ -534,20 +510,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Syllogism",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 25-26): There are three statements given below that are followed by three conclusions numbered I, II, III. You have to take the given statements to be true even if they seem to be at variance with commonly known facts. Read all the conclusions and then decide which of the given conclusion/s logically follows from the given statements, disregarding commonly known facts.\n\nStatements: Some hills are rivers. Some rivers are deserts. All deserts are roads.\nConclusions: I. Some roads are rivers. II. Some roads are hills. III. Some deserts are hills.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "None follows",
+      "Only I follows",
+      "Only I and II follow",
+      "Only II and III follow",
+      "All follow"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Only I follows). 1. Some rivers are deserts, all deserts are roads ⇒ some roads are rivers (I). 2. Hills link only by 'some' ⇒ II, III fail.",
-    "source": "CrossQ CET 2025 Slot 2, Q25",
-    "image": "/questions/cet-lr-25-s2/p17.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q25"
   },
   {
     "id": "CLR25S2-26",
@@ -556,20 +531,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Syllogism",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 25-26): The instructions are the same as in Q25.\n\nStatements: All tigers are jungles. No jungle is bird. Some birds are rains.\nConclusions: I. No rain is jungle. II. Some rains are jungles. III. No bird is tiger.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Only I and II follow",
+      "Only III follows",
+      "Only either I or II follow, and III follows",
+      "All follow",
+      "None follows"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Either I or II, and III follows). 1. No tiger is a bird (III). I/II form a complementary pair ⇒ either-or.",
-    "source": "CrossQ CET 2025 Slot 2, Q26",
-    "image": "/questions/cet-lr-25-s2/p18.jpg"
+    "solution": "Answer: Option C (Only either I or II follow, and III follows). 1. No tiger is a bird (III). I/II form a complementary pair ⇒ either-or.",
+    "source": "CrossQ CET 2025 Slot 2, Q26"
   },
   {
     "id": "CLR25S2-27",
@@ -578,20 +552,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Place value",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The difference between the local value and the face value of 7 in 32675149 is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "70000",
+      "75142",
+      "69993",
+      "5149",
+      "64851"
     ],
     "answer": 2,
     "solution": "Answer: Option C (69993). 1. Place value of 7 = 70000; 70000 − 7 = 69993.",
-    "source": "CrossQ CET 2025 Slot 2, Q27",
-    "image": "/questions/cet-lr-25-s2/p18.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q27"
   },
   {
     "id": "CLR25S2-28",
@@ -600,20 +573,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Divisibility",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If a seven-digit number 876p37q is divisible by 225, then the values of p and q respectively are:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0 and 9",
+      "5 and 0",
+      "3 and 9",
+      "0 and 5",
+      "9 and 0"
     ],
     "answer": 3,
     "solution": "Answer: Option D (0 and 5). 1. 225 = 9 × 25: ends 75 ⇒ q = 5; digit sum 36 + p ⇒ p = 0 (or 9).",
-    "source": "CrossQ CET 2025 Slot 2, Q28",
-    "image": "/questions/cet-lr-25-s2/p19.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q28"
   },
   {
     "id": "CLR25S2-29",
@@ -622,20 +594,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The average weight of 16 boys in a class is 50.25 kgs and that of the remaining 8 boys is 45.15 kgs. Find the average weight of all the boys in the class?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "48.55 kgs",
+      "48 kgs",
+      "47.55 kgs",
+      "49.25 kgs",
+      "50.25 kgs"
     ],
     "answer": 0,
     "solution": "Answer: Option A (48.55 kgs). 1. (804 + 361.2)/24 = 48.55.",
-    "source": "CrossQ CET 2025 Slot 2, Q29",
-    "image": "/questions/cet-lr-25-s2/p19.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q29"
   },
   {
     "id": "CLR25S2-30",
@@ -644,20 +615,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Algebra",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the sum and difference of two numbers is 20 and 8 respectively, then the difference between their squares shall be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "56",
+      "160",
+      "28",
+      "180",
+      "12"
     ],
     "answer": 1,
     "solution": "Answer: Option B (160). 1. a² − b² = 20 × 8 = 160.",
-    "source": "CrossQ CET 2025 Slot 2, Q30",
-    "image": "/questions/cet-lr-25-s2/p20.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q30"
   },
   {
     "id": "CLR25S2-31",
@@ -666,20 +636,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 31-33): Read the information given carefully and answer the question that follows: Automobiles are the most preferred mode of transport because they allow us to cover large distance quickly. Resultantly, vehicles have been developed that run on diesel, petrol and even on electricity, which is a remarkable innovative development. During a survey about the percentage wise distribution of cars in four different states, the information regarding ratio between the diesel engine cars, petrol engine cars and electric cars was collected. Total number of cars for which data was collected was 8000. Of these, State 1 had 15% of the total cars in the ratio of 3:4:1 (diesel, petrol and electric); State 2 had 20% of the total cars in the ratio of 5:3:2 (diesel, petrol and electric); State 3 had 30% of the total cars in the ratio of 4:5:3 (diesel, petrol and electric), and; State 4 had 35% of the total cars in the ratio of 7:5:2 (diesel, petrol and electric).\n\nWhat is the ratio of diesel cars in State 4 to electric cars in State 3?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3 : 7",
+      "5 : 7",
+      "7 : 4",
+      "7 : 3",
+      "4 : 7"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (7 : 3). 1. Car data: State 4 = 2800 cars, State 3 = 2400, State 1 = 1200. 2. Diesel S4 = 1400 : electric S3 = 600 ⇒ 7 : 3. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q31",
-    "image": "/questions/cet-lr-25-s2/p21.jpg"
+    "solution": "Answer: Option D (7 : 3). 1. Car data: State 4 = 2800 cars, State 3 = 2400, State 1 = 1200. 2. Diesel S4 = 1400 : electric S3 = 600 ⇒ 7 : 3.",
+    "source": "CrossQ CET 2025 Slot 2, Q31"
   },
   {
     "id": "CLR25S2-32",
@@ -688,20 +657,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 31-33): The information is the same as in Q31.\n\nWhat is the difference between number of petrol cars in State 3 and diesel cars in State 1?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "550",
+      "500",
+      "450",
+      "350",
+      "400"
     ],
     "answer": 0,
     "solution": "Answer: Option A (550). 1. Car data: State 4 = 2800 cars, State 3 = 2400, State 1 = 1200. 2. Petrol S3 = 1000 − diesel S1 = 450 ⇒ 550.",
-    "source": "CrossQ CET 2025 Slot 2, Q32",
-    "image": "/questions/cet-lr-25-s2/p21.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q32"
   },
   {
     "id": "CLR25S2-33",
@@ -710,20 +678,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 31-33): The information is the same as in Q31.\n\nIf 45% of the electric cars in State 4 are air conditioned (AC) and remaining are non-AC, what is the number of non-AC cars in the State?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "190",
+      "180",
+      "220",
+      "380",
+      "240"
     ],
     "answer": 2,
     "solution": "Answer: Option C (220). 1. Car data: State 4 = 2800 cars, State 3 = 2400, State 1 = 1200. 2. Electric S4 = 400 ⇒ non-AC 55% = 220.",
-    "source": "CrossQ CET 2025 Slot 2, Q33",
-    "image": "/questions/cet-lr-25-s2/p22.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q33"
   },
   {
     "id": "CLR25S2-34",
@@ -732,20 +699,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 34-37): Read the passage given below carefully and answer the question that follows: A survey was conducted about the population of a particular region having working population of Three Lakhs and information was collected about self-employed persons, casual wage workers, regular salaries employees of both urban and rural areas of the region. Self-employment is a key source of income in both rural and urban areas but it is more prevalent in rural areas (56% of the rural population) than in urban areas (40% of the urban population). The rural population was 48% of the total population. Regular salaried workers in urban areas were 48% of the urban population whereas in rural areas, regular salaried workers constituted 12% of the rural population. During the survey, the casual wage workers were found to be more common in rural areas than in urban areas. Casual wage workers in rural areas were 32% of the rural population whereas it was 12% of the urban population in urban areas.\n\nIf urban population of the region increased from 52% to 56% and percentage of self employed in urban region remains same, then number of self-employed people in urban areas are:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "62700",
+      "67440",
+      "67200",
+      "66840",
+      "68640"
     ],
     "answer": 2,
     "solution": "Answer: Option C (67200). 1. Urban 56% of 3,00,000 = 1,68,000 ⇒ 40% = 67,200.",
-    "source": "CrossQ CET 2025 Slot 2, Q34",
-    "image": "/questions/cet-lr-25-s2/p23.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q34"
   },
   {
     "id": "CLR25S2-35",
@@ -754,20 +720,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 34-37): The passage is the same as in Q34.\n\nWhat is the total number of regular salaried employees of the region?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "96210",
+      "92160",
+      "92210",
+      "91260",
+      "90216"
     ],
     "answer": 1,
     "solution": "Answer: Option B (92160). 1. Urban 52% = 1,56,000, rural 1,44,000. 2. 48% × 1,56,000 + 12% × 1,44,000 = 74,880 + 17,280 = 92,160.",
-    "source": "CrossQ CET 2025 Slot 2, Q35",
-    "image": "/questions/cet-lr-25-s2/p23.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q35"
   },
   {
     "id": "CLR25S2-36",
@@ -776,20 +741,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 34-37): The passage is the same as in Q34.\n\nWhat is the ratio of urban and rural working population?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12 : 13",
+      "11 : 10",
+      "13 : 12",
+      "3 : 8",
+      "11 : 12"
     ],
     "answer": 2,
     "solution": "Answer: Option C (13 : 12). 1. 52 : 48 = 13 : 12.",
-    "source": "CrossQ CET 2025 Slot 2, Q36",
-    "image": "/questions/cet-lr-25-s2/p24.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q36"
   },
   {
     "id": "CLR25S2-37",
@@ -798,20 +762,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 34-37): The passage is the same as in Q34.\n\nWhat is the percentage of regular salaried employees in rural areas corresponding to the number of casual wage workers in urban areas?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "72.3 %",
+      "93.2 %",
+      "89.3 %",
+      "93.3 %",
+      "92.3 %"
     ],
     "answer": 4,
     "solution": "Answer: Option E (92.3 %). 1. Urban 52% = 1,56,000, rural 1,44,000. 2. 17,280/18,720 = 92.3%.",
-    "source": "CrossQ CET 2025 Slot 2, Q37",
-    "image": "/questions/cet-lr-25-s2/p24.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q37"
   },
   {
     "id": "CLR25S2-38",
@@ -820,20 +783,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Ratio",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Rs. 8400 are divided among A, B, C and D in such a way that the shares of A and B, B and C as well as C and D are in the ratios of 2 : 3, 4 : 5 and 6 : 7 respectively. Determine the share of A?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1020",
+      "Rs. 1280",
+      "Rs. 8450",
+      "Rs. 4200",
+      "Rs. 1320"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Rs. 1280). 1. A : B : C : D = 48 : 72 : 90 : 105 (315) ⇒ A = 8400 × 48/315 = 1280.",
-    "source": "CrossQ CET 2025 Slot 2, Q38",
-    "image": "/questions/cet-lr-25-s2/p25.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q38"
   },
   {
     "id": "CLR25S2-39",
@@ -842,20 +804,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Speed and distance",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A motorist covers a distance of 39 km in 45 minutes by moving at a speed of x kmph for the first 15 minutes, then moving at a double the speed for the next 20 minutes and then again moving at his original speed for the rest of the journey. Then, x is equal to:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "31.2",
+      "32",
+      "36",
+      "39.6",
+      "52"
     ],
     "answer": 2,
     "solution": "Answer: Option C (36). 1. x/4 + 2x/3 + x/6 = 13x/12 = 39 ⇒ x = 36.",
-    "source": "CrossQ CET 2025 Slot 2, Q39",
-    "image": "/questions/cet-lr-25-s2/p25.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q39"
   },
   {
     "id": "CLR25S2-40",
@@ -864,20 +825,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Mixtures",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A can contains a mixture of two liquids, A and B in the ratio 7 : 5. When 9 litres of mixture is drawn off and the can is filled with B, the ratio of A and B becomes 7 : 9. How many litres of liquid A was contained by the can initially?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "14",
+      "21",
+      "35",
+      "28",
+      "20"
     ],
     "answer": 1,
     "solution": "Answer: Option B (21). 1. 7(T − 9)/12 : 5(T − 9)/12 + 9 = 7 : 9 ⇒ T = 36. 2. A = 7/12 × 36 = 21 L.",
-    "source": "CrossQ CET 2025 Slot 2, Q40",
-    "image": "/questions/cet-lr-25-s2/p26.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q40"
   },
   {
     "id": "CLR25S2-41",
@@ -886,20 +846,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "At what time between 9 and 10 O'Clock are the hands of an ordinary clock 23 minute spaces apart?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "At 9 : 28",
+      "At 9 : 26",
+      "At 9 : 23",
+      "At 9 : 37",
+      "At 9 : 24"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (At 9 : 24). 1. 45 − 11m/12 = 23 ⇒ m = 24 ⇒ 9:24. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q41",
-    "image": "/questions/cet-lr-25-s2/p26.jpg"
+    "solution": "Answer: Option E (At 9 : 24). 1. 45 − 11m/12 = 23 ⇒ m = 24 ⇒ 9:24.",
+    "source": "CrossQ CET 2025 Slot 2, Q41"
   },
   {
     "id": "CLR25S2-42",
@@ -908,20 +867,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Permutations",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In how many ways can the letters of the word MATHEMATICS be arranged so that all the vowels always come together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11",
+      "4989600",
+      "20660",
+      "120960",
+      "120880"
     ],
     "answer": 3,
     "solution": "Answer: Option D (120960). 1. Vowels as a block: 8!/(2!2!) = 10080; inside 4!/2! = 12 ⇒ 120960.",
-    "source": "CrossQ CET 2025 Slot 2, Q42",
-    "image": "/questions/cet-lr-25-s2/p27.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q42"
   },
   {
     "id": "CLR25S2-43",
@@ -932,18 +890,17 @@
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
     "topic": "Direction sense",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Ajoy stood facing towards East. He then starts walking towards the left direction of his original position. He walked 10m then turned left and walked 5m. Then he turned right and walked 2m. What is the shortest distance between the starting point and the point at which Ajoy is finally at. Also determine the direction that Ajoy is finally facing?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "13m, North",
+      "12m, North",
+      "11m, North",
+      "13m, West",
+      "12m, West"
     ],
     "answer": 0,
     "solution": "Answer: Option A (13m, North). 1. 12 m North, 5 m West ⇒ 13 m; last walked North.",
-    "source": "CrossQ CET 2025 Slot 2, Q43",
-    "image": "/questions/cet-lr-25-s2/p27.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q43"
   },
   {
     "id": "CLR25S2-44",
@@ -952,20 +909,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Optimisation",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are 25 rooms in a hotel. Each room can accommodate at most three people. For each room, the single occupancy charge is Rs. 2000 per day, the double occupancy charge is Rs. 3000 per day, and the triple occupancy charge is Rs. 3500 per day. If there are 55 people staying in the hotel today, what is the maximum possible revenue from room occupancy charges today?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 72500",
+      "Rs. 77500",
+      "Rs. 87500",
+      "Rs. 82500",
+      "Rs. 92500"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Rs. 77500). 1. Revenue = 80000 − 500t with t ≥ 5 ⇒ t = 5, d = 20 ⇒ 77,500.",
-    "source": "CrossQ CET 2025 Slot 2, Q44",
-    "image": "/questions/cet-lr-25-s2/p28.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q44"
   },
   {
     "id": "CLR25S2-45",
@@ -974,20 +930,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Probability and logic",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a computer game, each move requires pressing a button. When the button is pressed for the first time, as a move, the computer randomly chooses a cell from a 4x4 grid of sixteen cells and puts an \"X\" mark on that cell. When the button is pressed subsequently, the computer randomly chooses a cell from the remaining unmarked cells and puts an \"X\" mark on that cell. This goes on till the end of the game. The game ends when either all the cells in any one row, or all the cells in any one column, are marked with \"X\". What is the maximum possible number of times a player has to press the button to finish the game?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16",
+      "6",
+      "13",
+      "4",
+      "10"
     ],
     "answer": 2,
     "solution": "Answer: Option C (13). 1. 12 cells can be marked without completing a line (leave a diagonal empty); the 13th completes one.",
-    "source": "CrossQ CET 2025 Slot 2, Q45",
-    "image": "/questions/cet-lr-25-s2/p29.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q45"
   },
   {
     "id": "CLR25S2-46",
@@ -996,20 +951,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 46-47): Read the information given below carefully and answer the question that follows: In an 8-week course, Professor Bala G. administered a test at the end of each week. Each of the 8 tests taken by Bala G. were scored out of 4 marks, and a student could only receive a non-negative integer score. Two students, namely, Puneet and Urvisha, took the 8 tests. In the first test, Puneet and Urvisha scored the same marks. From the second to 8 tests, Puneet scored the exact same non-zero marks. Urvisha scored the same marks as Puneet from the 5th test onwards. Puneet's total marks in the first three tests was the same as Urvisha's total marks in the first 2 tests. Also, Urvisha's marks in the first test, total marks of the first 2 tests, and total marks of the 8 tests were found to be in a geometric progression.\n\nWhich of the following may be true?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Puneet scored 0 marks in the 5th test",
+      "Urvisha scored 4 marks in the 8th test",
+      "Urvisha scored 2 marks in the first test",
+      "Puneet scored 4 marks in the 3rd test",
+      "Urvisha scored 3 marks in the second test"
     ],
     "answer": 2,
     "solution": "Answer: Option C (Urvisha scored 2 marks in the first test). 1. Puneet scores p in tests 2–8; Urvisha a, b = 2p, c, d, then p. Solutions: (p, a) = (1, 1), (1, 2), (2, 2), (2, 4). 2. a = 2 is possible.",
-    "source": "CrossQ CET 2025 Slot 2, Q46",
-    "image": "/questions/cet-lr-25-s2/p30.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q46"
   },
   {
     "id": "CLR25S2-47",
@@ -1018,20 +972,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 46-47): The information is the same as in Q46.\n\nIf Puneet scored 4 marks in the first test, how many marks did Urvisha score in the third test?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0",
+      "1",
+      "3",
+      "2",
+      "4"
     ],
     "answer": 0,
     "solution": "Answer: Option A (0). 1. Puneet scores p in tests 2–8; Urvisha a, b = 2p, c, d, then p. Solutions: (p, a) = (1, 1), (1, 2), (2, 2), (2, 4). 2. a = 4 ⇒ p = 2, b = 4, c = d = 0 ⇒ test 3 = 0.",
-    "source": "CrossQ CET 2025 Slot 2, Q47",
-    "image": "/questions/cet-lr-25-s2/p31.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q47"
   },
   {
     "id": "CLR25S2-48",
@@ -1040,20 +993,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Seating arrangement",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Question 48): Read the information given below carefully and answer the question that follows: Eight friends: Ajit, Byomkesh, Gargi, Jayanta, Kikira, Manik, Prodosh and Tapesh are going to Delhi from Kolkata by a flight that operated by Kharaab Air. In the flight, sitting is arranged in 30 rows, numbered 1 to 30, each consisting of 6 seats, marked by letters A to F from left to right, respectively. Seats A to C are to the left of the aisle (the passage running from the front of the aircraft to the back), and seats D to F are to the right of the aisle. Seats A and F are by the windows and referred to as Window seats, C and D are by the aisle and are referred to as Aisle seats while B and E are referred to as Middle seats. Seats marked by consecutive letters are called consecutive seats (or seats next to each other). A seat number is a combination of the row number, followed by the letter indicating the position in the row; e.g., 1A is the left window seat in the first row, while 12E is the right middle seat in the 12th row. Kharaab Air charges Rs. 1000 extra for any seats in Rows 1, 12 and 13 as those have extra legroom. For Rows 2-10, it charges Rs. 300 extra for Window seats and Rs. 500 extra for Aisle seats. For Rows 11 and 14 to 20, it charges Rs. 200 extra for Window seats and Rs. 400 extra for Aisle seats. All other seats are available at no extra charge. The following facts are known additionally: 1. The eight friends were seated in six different rows. 2. They occupied 3 Window seats, 4 Aisle seats and 1 Middle seat. 3. Seven of them had to pay extra amounts, totaling to Rs. 4600, for their choices of seat. One of them did not pay any additional amount for his/her choice of seat. 4. Jayanta, Ajit and Byomkesh were sitting in seats marked by the same letter, in consecutive rows in increasing order of row numbers; but all of them paid different amounts for their choices of seat. One of these amounts may be zero. 5. Gargi was sitting next to Kikira, and Manik was sitting next to Jayanta. 6. Prodosh and Tapesh were sitting in seats marked by the same letter, in consecutive rows in increasing order of row numbers; but they paid different amounts for their choice of seat. One of these amounts may be zero.\n\nWhat amount did Gargi pay extra for her choice of seat in the airline?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1000",
+      "Rs. 500",
+      "Rs. 400",
+      "Rs. 600",
+      "Rs. 200"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Rs. 1000). 1. J, A, B in rows 10–12 aisle (500, 400, 1000); Manik row 10 aisle; P, T windows rows 20–21. 2. Totals work only with Gargi–Kikira in row 1 or 13 ⇒ Gargi pays 1000.",
-    "source": "CrossQ CET 2025 Slot 2, Q48",
-    "image": "/questions/cet-lr-25-s2/p33.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q48"
   },
   {
     "id": "CLR25S2-49",
@@ -1062,20 +1014,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Combinations",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In how many ways can 8 identical pens be distributed among Aal, Bal, and Cal so that Aal gets at least 1 pen, Bal gets at least 2 pens, and Cal gets at least 3 pens?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4",
+      "3",
+      "2",
+      "6",
+      "5"
     ],
     "answer": 3,
     "solution": "Answer: Option D (6). 1. Give 1, 2, 3 first; share the remaining 2: C(4, 2) = 6.",
-    "source": "CrossQ CET 2025 Slot 2, Q49",
-    "image": "/questions/cet-lr-25-s2/p33.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q49"
   },
   {
     "id": "CLR25S2-50",
@@ -1084,20 +1035,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Mixtures",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Bottle 1 contains a mixture of milk and water in 7 : 2 ratio and Bottle 2 contains a mixture of milk and water in 9 : 4 ratio. In what ratio of volumes should the liquids in Bottle 1 and Bottle 2 be combined to obtain a mixture of milk and water in 3 : 1 ratio?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "27 : 14",
+      "27 : 13",
+      "14 : 27",
+      "27 : 16",
+      "17 : 27"
     ],
     "answer": 1,
     "solution": "Answer: Option B (27 : 13). 1. (3/4 − 9/13) : (7/9 − 3/4) = 3/52 : 1/36 = 27 : 13.",
-    "source": "CrossQ CET 2025 Slot 2, Q50",
-    "image": "/questions/cet-lr-25-s2/p34.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q50"
   },
   {
     "id": "CLR25S2-51",
@@ -1106,20 +1056,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Speed and distance",
     "difficulty": "difficult",
-    "question": "Q51. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A motorbike leaves point A at 1 pm and moves towards point B at a uniform speed. A car leaves point B at 2 pm and moves towards point A at a uniform speed which is double that of the motorbike. They meet at 3:40 pm at a point which is 168 km away from A. What is the distance, in km, between A and B?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "400",
+      "395",
+      "365",
+      "375",
+      "378"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (378). 1. 8v/3 = 168 ⇒ v = 63; car 126 × 5/3 = 210 ⇒ AB = 378 km. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q51",
-    "image": "/questions/cet-lr-25-s2/p34.jpg"
+    "solution": "Answer: Option E (378). 1. 8v/3 = 168 ⇒ v = 63; car 126 × 5/3 = 210 ⇒ AB = 378 km.",
+    "source": "CrossQ CET 2025 Slot 2, Q51"
   },
   {
     "id": "CLR25S2-52",
@@ -1128,20 +1077,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q52. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 52-55): Read the passage given below carefully and answer the questions that follow: Five friends, namely, Daljit, Mukesh, Sandeep, Ignesh and Bimal meet every morning at Ballee Restaurant for an Idli & Vada breakfast. Each consumes a different number of Idlis and Vadas. The number of Idlis consumed are 1, 4, 5, 6, and 8, while the number of Vadas consumed are 0, 1, 2, 4, and 6. Below are some more facts about who eats what and how much: i. The number of Vadas eaten by Ignesh is three times the number of Vadas consumed by the person who eats 4 Idlis. ii. Three persons, including the one who eats four Vadas eat without Chutney. iii. Sandeep does not take any Chutney. iv. The one who eats one Idli a day does not eat any Vadas or Chutney. Further, he is not Mukesh. v. Daljit eats Idli with Chutney and also eats Vada. vi. Mukesh, who does not take Chutney, eats half as many Vadas as the person who eats twice as many Idlis as he does. vii. Bimal eats two more Idlis than Ignesh, but Ignesh eats two more Vadas than Bimal.\n\nWhich one of the following statements is most definitely true?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Daljit eats 5 Idlis",
+      "Bimal eats 6 Idlis",
+      "Bimal eats 1 Idli",
+      "Sandeep eats 2 Idlis",
+      "Ignesh eats 8 Idlis"
     ],
     "answer": 0,
     "solution": "Answer: Option A (Daljit eats 5 Idlis). 1. Solved: Ignesh 6 Idlis 6 Vadas; Bimal 8, 4; Mukesh 4, 2; Daljit 5, 1; Sandeep 1, 0.",
-    "source": "CrossQ CET 2025 Slot 2, Q52",
-    "image": "/questions/cet-lr-25-s2/p35.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q52"
   },
   {
     "id": "CLR25S2-53",
@@ -1150,20 +1098,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q53. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 52-55): The passage is the same as in Q52.\n\nWhich of the following statements is most likely true?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Sandeep eats 2 Vadas",
+      "Ignesh eats 6 Vadas",
+      "Bimal eats 2 Vadas",
+      "Mukesh eats 4 Vadas",
+      "Bimal eats Chutney"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Ignesh eats 6 Vadas). 1. Solved: Ignesh 6 Idlis 6 Vadas; Bimal 8, 4; Mukesh 4, 2; Daljit 5, 1; Sandeep 1, 0.",
-    "source": "CrossQ CET 2025 Slot 2, Q53",
-    "image": "/questions/cet-lr-25-s2/p36.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q53"
   },
   {
     "id": "CLR25S2-54",
@@ -1172,20 +1119,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q54. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 52-55): The passage is the same as in Q52.\n\nWhich of the following statements is most likely to be false?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Daljit does not eat 2 Vadas",
+      "Bimal eats more than 4 Idlis",
+      "Sandeep has 1 Vada",
+      "Daljit eats Chutney",
+      "Bimal does not eat Chutney"
     ],
     "answer": 2,
     "solution": "Answer: Option C (Sandeep has 1 Vada). 1. Solved: Ignesh 6 Idlis 6 Vadas; Bimal 8, 4; Mukesh 4, 2; Daljit 5, 1; Sandeep 1, 0. 2. Sandeep has 0 Vadas ⇒ false.",
-    "source": "CrossQ CET 2025 Slot 2, Q54",
-    "image": "/questions/cet-lr-25-s2/p36.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q54"
   },
   {
     "id": "CLR25S2-55",
@@ -1194,20 +1140,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q55. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 52-55): The passage is the same as in Q52.\n\nWhich of the following statements is most likely to be true?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "The person who eats 5 Idlis and 1 Vada does not take Chutney",
+      "Bimal eats equal numbers of Idlis and Vadas",
+      "Mukesh eats 8 Idlis and 4 Vadas but no Chutney",
+      "The person who eats equal number of Vadas and Idlis also takes Chutney",
+      "The person who eats 4 Idlis and 2 Vadas also takes Chutney"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (The equal-number eater also takes Chutney). 1. Solved: Ignesh 6 Idlis 6 Vadas; Bimal 8, 4; Mukesh 4, 2; Daljit 5, 1; Sandeep 1, 0. 2. Chutney: Daljit and Ignesh; Ignesh eats 6 and 6 ✓.",
-    "source": "CrossQ CET 2025 Slot 2, Q55",
-    "image": "/questions/cet-lr-25-s2/p36.jpg"
+    "solution": "Answer: Option D (The person who eats equal number of Vadas and Idlis also takes Chutney). 1. Solved: Ignesh 6 Idlis 6 Vadas; Bimal 8, 4; Mukesh 4, 2; Daljit 5, 1; Sandeep 1, 0. 2. Chutney: Daljit and Ignesh; Ignesh eats 6 and 6 ✓.",
+    "source": "CrossQ CET 2025 Slot 2, Q55"
   },
   {
     "id": "CLR25S2-56",
@@ -1216,20 +1161,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Permutations and combinations",
     "difficulty": "difficult",
-    "question": "Q56. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are 6 boxes numbered 1, 2, 3, 4, 5, 6. Each box is to be filled up either with a red or a green ball in such a way that at least 1 box contains a green ball and the boxes containing green balls are consecutively numbered. The total number of ways in which this can be done is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "21",
+      "33",
+      "11",
+      "60",
+      "52"
     ],
     "answer": 0,
     "solution": "Answer: Option A (21). 1. One consecutive green block of length 1–6: 6 + 5 + 4 + 3 + 2 + 1 = 21.",
-    "source": "CrossQ CET 2025 Slot 2, Q56",
-    "image": "/questions/cet-lr-25-s2/p37.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q56"
   },
   {
     "id": "CLR25S2-57",
@@ -1238,20 +1182,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "difficult",
-    "question": "Q57. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine the 288th term of the series a,b,b,c,c,c,d,d,d,d,e,e,e,e,e,f,f,f,f,f,f ... ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "u",
+      "x",
+      "v",
+      "w",
+      "y"
     ],
     "answer": 1,
     "solution": "Answer: Option B (x). 1. 276 < 288 ≤ 300 ⇒ 24th letter = x.",
-    "source": "CrossQ CET 2025 Slot 2, Q57",
-    "image": "/questions/cet-lr-25-s2/p37.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q57"
   },
   {
     "id": "CLR25S2-58",
@@ -1260,20 +1203,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Graph theory",
     "difficulty": "difficult",
-    "question": "Q58. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Statement: 13 women and 14 men attend a party together. Which one of the following can never be true considering the Statement given above?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "In the party, there is no set of 3 mutual acquaintances.",
+      "There is a person in the party who has an odd number of acquaintances.",
+      "There is a person in the party who is acquainted with all the 26 others.",
+      "There is a person in the party who knows exactly 10 other persons.",
+      "Each person in the party has a different number of acquaintances."
     ],
     "answer": 4,
-    "solution": "Answer: Option E (Each person has a different number of acquaintances). 1. Would need 0–26 all present, but 0 and 26 can't coexist ⇒ impossible.",
-    "source": "CrossQ CET 2025 Slot 2, Q58",
-    "image": "/questions/cet-lr-25-s2/p38.jpg"
+    "solution": "Answer: Option E (Each person in the party has a different number of acquaintances.). 1. Would need 0–26 all present, but 0 and 26 can't coexist ⇒ impossible.",
+    "source": "CrossQ CET 2025 Slot 2, Q58"
   },
   {
     "id": "CLR25S2-59",
@@ -1282,20 +1224,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q59. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A test has 50 questions. A student scores 1 mark for a correct answer, -1/3 mark for a wrong answer, and -1/6 mark for not attempting a question. If the net score of Ananyaa who is a student who attempted the test is 32, then the number of questions answered wrongly by Ananyaa cannot be less than how much of the following?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "4",
+      "3",
+      "12",
+      "9"
     ],
     "answer": 2,
     "solution": "Answer: Option C (3). 1. 7c − w = 242, c ≥ 35 ⇒ minimum w = 3.",
-    "source": "CrossQ CET 2025 Slot 2, Q59",
-    "image": "/questions/cet-lr-25-s2/p38.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q59"
   },
   {
     "id": "CLR25S2-60",
@@ -1304,20 +1245,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Linear programming",
     "difficulty": "difficult",
-    "question": "Q60. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A leather factory produces two kinds of bags, standard and deluxe. The profit margin is Rs. 20 on a Standard bag and Rs. 30 on a Deluxe bag. Every bag must be processed on machine A and on Machine B. The processing times per bag on the two machines are as follows: Standard bag: Machine A 4 hours, Machine B 6 hours. Deluxe bag: Machine A 5 hours, Machine B 10 hours. The total time available on machine A is 700 hours and on machine B is 1250 hours. Among the following production plans, which one meets the machine availability constraints and maximizes the profits for the factory owners?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Standard 100 bags, Deluxe 60 bags",
+      "Standard 75 bags, Deluxe 80 bags",
+      "Standard 100 bags, Deluxe 10 bags",
+      "Standard 60 bags, Deluxe 90 bags",
+      "Standard 50 bags, Deluxe 100 bags"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Standard 75, Deluxe 80). 1. (75, 80) uses both machines fully: profit 3900, the highest feasible.",
-    "source": "CrossQ CET 2025 Slot 2, Q60",
-    "image": "/questions/cet-lr-25-s2/p39.jpg"
+    "solution": "Answer: Option B (Standard 75 bags, Deluxe 80 bags). 1. (75, 80) uses both machines fully: profit 3900, the highest feasible.",
+    "source": "CrossQ CET 2025 Slot 2, Q60"
   },
   {
     "id": "CLR25S2-61",
@@ -1326,20 +1266,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Percentage and ratio",
     "difficulty": "difficult",
-    "question": "Q61. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Alifa scores an aggregate of 60% marks in the five subjects in her Class 8 Year end Examination. Her marks are in the ratio 10 : 9 : 8 : 7 : 6. If the passing marks are 50% of the maximum marks and each subject has the same maximum marks, in how many subjects did Alifa pass the Examination?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "3",
+      "2",
+      "5",
+      "4"
     ],
     "answer": 4,
     "solution": "Answer: Option E (4). 1. Marks 75, 67.5, 60, 52.5, 45% ⇒ 4 above 50%.",
-    "source": "CrossQ CET 2025 Slot 2, Q61",
-    "image": "/questions/cet-lr-25-s2/p40.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q61"
   },
   {
     "id": "CLR25S2-62",
@@ -1348,20 +1287,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number properties",
     "difficulty": "difficult",
-    "question": "Q62. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "P, Q and R are three consecutive odd numbers in ascending order. If the value of three times P is 3 less than two times R, find the value of R?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7",
+      "11",
+      "3",
+      "9",
+      "5"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (9). 1. 3P = 2(P + 4) − 3 ⇒ P = 5 ⇒ R = 9. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q62",
-    "image": "/questions/cet-lr-25-s2/p40.jpg"
+    "solution": "Answer: Option D (9). 1. 3P = 2(P + 4) − 3 ⇒ P = 5 ⇒ R = 9.",
+    "source": "CrossQ CET 2025 Slot 2, Q62"
   },
   {
     "id": "CLR25S2-63",
@@ -1370,20 +1308,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Relative speed",
     "difficulty": "difficult",
-    "question": "Q63. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A thief, after committing the burglary, started fleeing at 12 noon, at a speed of 60 km/hr. He was then chased by a policeman X. X started the chase, 15 min after the thief had started, at a speed of 65 km/hr. If another policeman had started the same chase along with X, but at a speed of 60 km/hr, then how far behind was he when X caught the thief?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32.5 km",
+      "17.5 km",
+      "21 km",
+      "20 km",
+      "15 km"
     ],
     "answer": 4,
     "solution": "Answer: Option E (15 km). 1. Head start 15 km; the second policeman runs at the thief's speed ⇒ stays 15 km behind.",
-    "source": "CrossQ CET 2025 Slot 2, Q63",
-    "image": "/questions/cet-lr-25-s2/p41.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q63"
   },
   {
     "id": "CLR25S2-64",
@@ -1392,20 +1329,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Fractions",
     "difficulty": "difficult",
-    "question": "Q64. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "One third of the buses from City A to City B stop at City C, while the rest go non-stop to City B. One third of the passengers, in the buses stopping at City C, continue to City B, while the rest alight at City C. All the buses have equal capacity and always start full from City A. What proportion of the passengers going to City B from City A travel by a bus stopping at City C?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4/9",
+      "6/7",
+      "1/7",
+      "2/7",
+      "7/9"
     ],
     "answer": 2,
     "solution": "Answer: Option C (1/7). 1. Via C: 1/9 of all; total to B: 2/3 + 1/9 = 7/9 ⇒ 1/7.",
-    "source": "CrossQ CET 2025 Slot 2, Q64",
-    "image": "/questions/cet-lr-25-s2/p41.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q64"
   },
   {
     "id": "CLR25S2-65",
@@ -1414,20 +1350,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Speed and distance",
     "difficulty": "difficult",
-    "question": "Q65. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Deep inside a jungle, a deer and a tiger are joyfully playing with one another. The deer notices that it is 40 steps away from the tiger and starts running towards it. At the same time, the tiger starts running away from the deer. Both run on the same straight line. For every five steps the deer takes, the tiger takes six. However, the deer takes only two steps to cover the distance that the tiger covers in three. In how many steps can the deer catch the tiger?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "200",
+      "180",
+      "150",
+      "320",
+      "240"
     ],
     "answer": 0,
     "solution": "Answer: Option A (200). 1. Gain 1 deer step per 5 deer steps; gap 40 ⇒ 200.",
-    "source": "CrossQ CET 2025 Slot 2, Q65",
-    "image": "/questions/cet-lr-25-s2/p42.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q65"
   },
   {
     "id": "CLR25S2-66",
@@ -1436,20 +1371,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q66. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 66-67): Read the information given below carefully and answer the question that follows: A quick survey at the end of a purchase of an online shopping mart asks the following three questions to each shopper: Q1. Are you shopping at the website for the first time? (YES or NO) Q2. Specify your gender: (MALE or FEMALE) Q3. How satisfied are you? (HAPPY, NEUTRAL or UNHAPPY). 240 shoppers answer the survey, among whom 65 are first time shoppers. Furthermore: i. The ratio of the numbers of male to female shoppers is 1 : 2 while the ratio of the numbers of unhappy, happy and neutral shoppers is 3 : 4 : 5; ii. The ratio of the numbers of happy first-time male shoppers, happy returning male shoppers, unhappy female shoppers, neutral male shoppers, neutral female shoppers and happy female shoppers is 1 : 1 : 4 : 4 : 6 : 6; iii. Among the first-time shoppers, the ratio of the numbers of happy male, neutral male, unhappy female and the remaining female shoppers is 1 : 1 : 1 : 2, while the number of happy first-time female shoppers is equal to the number of unhappy first-time male shoppers.\n\nWhat is the number of happy male shoppers?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25",
+      "64",
+      "20",
+      "40",
+      "50"
     ],
     "answer": 2,
     "solution": "Answer: Option C (20). 1. Survey: k = 10 (happy = 8 parts = 80); first-time neutral female = 5. 2. Happy male = 2k = 20.",
-    "source": "CrossQ CET 2025 Slot 2, Q66",
-    "image": "/questions/cet-lr-25-s2/p44.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q66"
   },
   {
     "id": "CLR25S2-67",
@@ -1458,20 +1392,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "Direction sense",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q67. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Directions (Questions 66-67): The information is the same as in Q66.\n\nWhich among the following is the lowest in numbers?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Number of neutral first-time female shoppers",
+      "Number of unhappy first-time male shoppers",
+      "Number of neutral first-time male shoppers",
+      "Number of unhappy first-time female shoppers",
+      "Number of happy returning male shoppers"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Neutral first-time female shoppers). 1. Survey: k = 10 (happy = 8 parts = 80); first-time neutral female = 5. 2. Lowest = 5.",
-    "source": "CrossQ CET 2025 Slot 2, Q67",
-    "image": "/questions/cet-lr-25-s2/p44.jpg"
+    "solution": "Answer: Option A (Number of neutral first-time female shoppers). 1. Survey: k = 10 (happy = 8 parts = 80); first-time neutral female = 5. 2. Lowest = 5.",
+    "source": "CrossQ CET 2025 Slot 2, Q67"
   },
   {
     "id": "CLR25S2-68",
@@ -1480,20 +1413,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Blood relations",
     "difficulty": "difficult",
-    "question": "Q68. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Six male friends A, B, C, D, E and F are married to R, S, U, V, T and W and not necessarily is same order. Following facts are additionally known about them: R and S are A's sisters. Neither R nor T are wives of C. W is wife of E. V is wife of B. D is not married to R, S or T.\n\nWho is A's wife?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "U",
+      "S",
+      "R",
+      "V",
+      "T"
     ],
     "answer": 4,
     "solution": "Answer: Option E (T). 1. W–E, V–B, D–U, C–S ⇒ A–T.",
-    "source": "CrossQ CET 2025 Slot 2, Q68",
-    "image": "/questions/cet-lr-25-s2/p45.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q68"
   },
   {
     "id": "CLR25S2-69",
@@ -1502,20 +1434,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q69. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B, C and D are four medical representatives of a Company. Each of them must visit exactly two of the eight cities - Delhi, Chennai, Kolkata, Hyderabad, Bangalore, Mumbai, Lucknow and Patna and each city is visited by only one person. C does not visit Mumbai and Delhi, while D does not visit Kolkata and Hyderabad. B does not visit Lucknow and Patna. Whereas A does not visit Bangalore and Chennai. Patna and Bangalore are visited neither by B nor by C. If Delhi and Lucknow were visited by A, then which one of the following cities could B visit?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Bangalore",
+      "Kolkata",
+      "Hyderabad",
+      "Mumbai",
+      "Delhi"
     ],
     "answer": 3,
     "solution": "Answer: Option D (Mumbai). 1. D takes Patna, Bangalore; C can't take Mumbai ⇒ B visits Mumbai.",
-    "source": "CrossQ CET 2025 Slot 2, Q69",
-    "image": "/questions/cet-lr-25-s2/p46.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q69"
   },
   {
     "id": "CLR25S2-70",
@@ -1524,20 +1455,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Operations",
     "difficulty": "difficult",
-    "question": "Q70. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which interchange of signs will make the following equation correct?\n\n10 + 10 ÷ 10 – 10 × 10 = 10",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "+ and ÷",
+      "+ and ×",
+      "÷ and -",
+      "× and -",
+      "÷ and +"
     ],
     "answer": 1,
     "solution": "Answer: Option B (+ and ×). 1. 10 × 10 ÷ 10 − 10 + 10 = 10 ✓.",
-    "source": "CrossQ CET 2025 Slot 2, Q70",
-    "image": "/questions/cet-lr-25-s2/p46.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q70"
   },
   {
     "id": "CLR25S2-71",
@@ -1546,20 +1476,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q71. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are three boxes of three different colours - Green, Blue and Red, and 6 toys of which 2 are of Green colour, 2 are of Blue colour and 2 are of Red colour. The toys are packed in the three boxes such that each box has 2 toys of different colours in it and also the colour of the box is different from the colour of the toys packed in it. Now, 10 chocolates are kept in these boxes in such a way that the Green box has the maximum possible chocolates in it whereas, the Red box has the least possible chocolates in it. Each box should have at least one chocolate and no two boxes have the same number of chocolates.\n\nDetermine which of the following is definitely true?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "The box which has the toys of Red and Blue colours has 8 chocolates in it",
+      "The Green box, the Blue box and Red box have 5, 3 and 1 chocolate/s in them respectively",
+      "Green Box has not more than one chocolate in it",
+      "The box which has the toys of Blue and Green colours has 3 chocolates in it",
+      "The box which has the toys of Green and Red colours has 2 chocolates in it"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (The Green-Red toy box has 2 chocolates). 1. Green 7, Blue 2, Red 1; the Blue box holds Green and Red toys ⇒ 2.",
-    "source": "CrossQ CET 2025 Slot 2, Q71",
-    "image": "/questions/cet-lr-25-s2/p47.jpg"
+    "solution": "Answer: Option E (The box which has the toys of Green and Red colours has 2 chocolates in it). 1. Green 7, Blue 2, Red 1; the Blue box holds Green and Red toys ⇒ 2.",
+    "source": "CrossQ CET 2025 Slot 2, Q71"
   },
   {
     "id": "CLR25S2-72",
@@ -1568,20 +1497,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Puzzle",
     "difficulty": "difficult",
-    "question": "Q72. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A, B, C are three girls who go to buy six items - namely, P, Q, R, S, T and U. Each one of them buys two different items in such a way that if A buys R, then B buys neither P nor S. If B buys Q, then C buys neither U nor T.\n\nDetermine that if A buys R and T, then B buys:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "P & S",
+      "Q & U",
+      "R & T",
+      "Q & T",
+      "P & Q"
     ],
     "answer": 1,
     "solution": "Answer: Option B (Q & U). 1. A buys R, T; B can't buy P or S ⇒ Q and U.",
-    "source": "CrossQ CET 2025 Slot 2, Q72",
-    "image": "/questions/cet-lr-25-s2/p48.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q72"
   },
   {
     "id": "CLR25S2-73",
@@ -1590,20 +1518,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "difficult",
-    "question": "Q73. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Twenty Sixth of January, 1950 was a Thursday. Determine the day of the week on the Fifteenth of August, 1980?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Thursday",
+      "Friday",
+      "Tuesday",
+      "Sunday",
+      "Wednesday"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Friday). 1. 26 Jan 1980 = Saturday (37 odd days ≡ 2 after Thursday 1950). 2. + 202 days (≡ 6) ⇒ Friday. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q73",
-    "image": "/questions/cet-lr-25-s2/p48.jpg"
+    "solution": "Answer: Option B (Friday). 1. 26 Jan 1980 = Saturday (37 odd days ≡ 2 after Thursday 1950). 2. + 202 days (≡ 6) ⇒ Friday.",
+    "source": "CrossQ CET 2025 Slot 2, Q73"
   },
   {
     "id": "CLR25S2-74",
@@ -1612,20 +1539,19 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Percentage and fractions",
     "difficulty": "difficult",
-    "question": "Q74. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If one third of one-fourth of a number is 15, then three-tenth of that number will be which of the following?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "61",
+      "54",
+      "72",
+      "63",
+      "48"
     ],
     "answer": 1,
     "solution": "Answer: Option B (54). 1. N = 180 ⇒ 3/10 × 180 = 54.",
-    "source": "CrossQ CET 2025 Slot 2, Q74",
-    "image": "/questions/cet-lr-25-s2/p49.jpg"
+    "source": "CrossQ CET 2025 Slot 2, Q74"
   },
   {
     "id": "CLR25S2-75",
@@ -1634,19 +1560,18 @@
     "year": 2025,
     "slot": 2,
     "set": "Logical Reasoning · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Sets",
     "difficulty": "difficult",
-    "question": "Q75. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A group of 200 people are chosen randomly at a conference. Later, it was found that 120 of them like blue pens and 140 like green pens while 70 like both green and blue pens. Determine the number of people thus chosen who like neither green nor blue pens?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20",
+      "12",
+      "10",
+      "25",
+      "27"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (10). 1. 120 + 140 − 70 = 190 ⇒ neither = 10. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
-    "source": "CrossQ CET 2025 Slot 2, Q75",
-    "image": "/questions/cet-lr-25-s2/p49.jpg"
+    "solution": "Answer: Option C (10). 1. 120 + 140 − 70 = 190 ⇒ neither = 10.",
+    "source": "CrossQ CET 2025 Slot 2, Q75"
   }
 ]
