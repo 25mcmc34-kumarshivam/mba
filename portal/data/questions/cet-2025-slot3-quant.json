@@ -6,20 +6,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The difference between the local value and the face value of 7 in the numeral 32675149 is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5149",
+      "64851",
+      "69993",
+      "75142",
+      "70000"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (69993). 1. Place value of 7 = 70000 ⇒ 70000 − 7 = 69993.",
+    "solution": "Answer: Option C (69993). 7 is in the ten-thousands place, so its local value is 70000 and its face value is 7. Difference = 70000 - 7 = 69993.",
     "source": "CrossQ CET 2025 Slot 3, Q1",
-    "image": "/questions/cet-qa-25-s3/p01.jpg"
+    "subtopic": "Place value"
   },
   {
     "id": "CQA25S3-02",
@@ -28,20 +28,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "8796 x 223 + 8796 x 77 = ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2736900",
+      "2738800",
+      "2658560",
+      "2716740",
+      "2637700"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2738800 – as per key). 1. 8796 × (223 + 77) = 8796 × 300 = 26,38,800. 2. Option B is printed as 2738800 – a misprint; key = B.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 3, Q2",
-    "image": "/questions/cet-qa-25-s3/p04.jpg"
+    "subtopic": "Distributive law"
   },
   {
     "id": "CQA25S3-03",
@@ -50,20 +50,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Which one of the following numbers is divisible by 11?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4823718",
+      "4832718",
+      "8423718",
+      "8432718",
+      "4833777"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4832718). 1. Divisibility by 11: (4 + 3 + 7 + 8) − (8 + 2 + 1) = 11 ✓.",
+    "solution": "Answer: Option B (4832718). For 4832718 the alternating sum of digits is 8 - 1 + 7 - 2 + 3 - 8 + 4 = 11, which is divisible by 11.",
     "source": "CrossQ CET 2025 Slot 3, Q3",
-    "image": "/questions/cet-qa-25-s3/p04.jpg"
+    "subtopic": "Divisibility by 11"
   },
   {
     "id": "CQA25S3-04",
@@ -72,20 +72,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the seven-digit number 876p37q is divisible by 225, then the values of p and q respectively are:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0 and 3",
+      "9 and 0",
+      "0 and 5",
+      "9 and 5",
+      "9 and 3"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (0 and 5). 1. 225 = 9 × 25: ends 75 ⇒ q = 5; digit sum 36 + p ⇒ p = 0 (or 9).",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 3, Q4",
-    "image": "/questions/cet-qa-25-s3/p05.jpg"
+    "subtopic": "Divisibility by 225"
   },
   {
     "id": "CQA25S3-05",
@@ -94,20 +94,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many numbers less than 1000 are multiples of both 10 and 13?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "7",
+      "8",
+      "9",
+      "13"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (7). 1. Multiples of 130 below 1000: ⌊999/130⌋ = 7.",
+    "solution": "Answer: Option B (7). LCM(10, 13) = 130. Multiples below 1000: 130, 260, 390, 520, 650, 780, 910, which is 7.",
     "source": "CrossQ CET 2025 Slot 3, Q5",
-    "image": "/questions/cet-qa-25-s3/p05.jpg"
+    "subtopic": "Common multiples"
   },
   {
     "id": "CQA25S3-06",
@@ -116,20 +116,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Time & work",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the L.C.M. of three numbers is 9570, then their H.C.F. can be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11",
+      "12",
+      "19",
+      "23",
+      "10"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11 – as per key). 1. HCF must divide the LCM 9570 = 2 × 3 × 5 × 11 × 29 ⇒ 11 works. 2. 10 also divides 9570; key = 11.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 3, Q6",
-    "image": "/questions/cet-qa-25-s3/p06.jpg"
+    "subtopic": "HCF and LCM relation"
   },
   {
     "id": "CQA25S3-07",
@@ -138,20 +138,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the least number which when divided by 16, 18, 20 and 25 leaves 4 as remainder in each case, but when divided by 7 leaves no remainder.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17004",
+      "18000",
+      "18002",
+      "18004",
+      "19000"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (18004). 1. N = 3600k + 4; 3600 ≡ 2 (mod 7) ⇒ k = 5 ⇒ 18004.",
+    "solution": "Answer: Option D (18004). LCM(16, 18, 20, 25) = 3600, so the number is 3600k + 4. The value divisible by 7 with k = 5 is 18004.",
     "source": "CrossQ CET 2025 Slot 3, Q7",
-    "image": "/questions/cet-qa-25-s3/p06.jpg"
+    "subtopic": "Remainder with LCM"
   },
   {
     "id": "CQA25S3-08",
@@ -160,20 +160,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "786 / 24 x ? = 6.55. The value of ? is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0.4",
+      "4",
+      "0.2",
+      "5",
+      "6"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (0.2). 1. 786 ÷ 24 = 32.75 ⇒ ? = 6.55/32.75 = 0.2.",
+    "solution": "Answer: Option C (0.2). ? = 6.55 x 24 / 786 = 157.2 / 786 = 0.2.",
     "source": "CrossQ CET 2025 Slot 3, Q8",
-    "image": "/questions/cet-qa-25-s3/p07.jpg"
+    "subtopic": "Division and multiplication"
   },
   {
     "id": "CQA25S3-09",
@@ -182,20 +182,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Linear equations",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a group of buffaloes and ducks, the number of legs is 24 more than twice the number of heads. What is the number of buffaloes in the group?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "8",
+      "10",
+      "12",
+      "4"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (12). 1. Extra legs over 2 × heads come from buffaloes (2 each): 24/2 = 12.",
+    "solution": "Answer: Option D (12). Legs = 4B + 2D and heads = B + D. Legs = 2 x heads + 24 gives 4B + 2D = 2B + 2D + 24, so 2B = 24 and B = 12.",
     "source": "CrossQ CET 2025 Slot 3, Q9",
-    "image": "/questions/cet-qa-25-s3/p07.jpg"
+    "subtopic": "Heads and legs"
   },
   {
     "id": "CQA25S3-10",
@@ -204,20 +204,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Square roots",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A General wishes to draw up his 36581 soldiers in the form of a solid square. After arranging them, he found that some of them are left over. How many are left?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "65",
+      "81",
+      "100",
+      "36",
+      "58"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (100). 1. 191² = 36481 ⇒ 36581 − 36481 = 100. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (100). 191^2 = 36481 is the largest square not exceeding 36581 (192^2 = 36864 is too large). Left over = 36581 - 36481 = 100.",
     "source": "CrossQ CET 2025 Slot 3, Q10",
-    "image": "/questions/cet-qa-25-s3/p08.jpg"
+    "subtopic": "Perfect square"
   },
   {
     "id": "CQA25S3-11",
@@ -226,20 +226,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The average weight of 16 boys in a class is 50.25 kg and that of the remaining 8 boys is 45.15 kg. Find the average weight of all the boys in the class.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "47.55 kgs",
+      "48 kgs",
+      "48.55 kgs",
+      "49.25 kgs",
+      "50.25 kgs"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (48.55 kgs). 1. (804 + 361.2)/24 = 48.55.",
+    "solution": "Answer: Option C (48.55 kgs). Total = 16 x 50.25 + 8 x 45.15 = 804 + 361.2 = 1165.2. Average over 24 boys = 1165.2 / 24 = 48.55 kg.",
     "source": "CrossQ CET 2025 Slot 3, Q11",
-    "image": "/questions/cet-qa-25-s3/p08.jpg"
+    "subtopic": "Weighted average"
   },
   {
     "id": "CQA25S3-12",
@@ -248,20 +248,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A team of 8 persons joins in a shooting competition. The best marksman scored 85 points. If he had scored 92 points, the average score for the team would have been 84. The number of points the team scored was:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "588",
+      "645",
+      "665",
+      "672",
+      "555"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (665). 1. 672 − (92 − 85) = 665.",
+    "solution": "Answer: Option C (665). Raising the best score by 7 raises the total by 7, so the new total is 84 x 8 = 672. The original total is 665.",
     "source": "CrossQ CET 2025 Slot 3, Q12",
-    "image": "/questions/cet-qa-25-s3/p10.jpg"
+    "subtopic": "Team average"
   },
   {
     "id": "CQA25S3-13",
@@ -270,20 +270,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Algebra",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the sum and difference of two numbers are 20 and 8 respectively, then the difference between their squares is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "28",
+      "160",
+      "180",
+      "56"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (160). 1. (a + b)(a − b) = 20 × 8 = 160.",
+    "solution": "Answer: Option C (160). The numbers are 14 and 6. Their squares differ by 196 - 36 = 160, which equals (sum)(difference) = 20 x 8.",
     "source": "CrossQ CET 2025 Slot 3, Q13",
-    "image": "/questions/cet-qa-25-s3/p10.jpg"
+    "subtopic": "Difference of squares"
   },
   {
     "id": "CQA25S3-14",
@@ -292,20 +292,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio between the present ages of A and B is 5 : 3 respectively. The ratio between A's age 4 years ago and B's age 4 years hence is 1 : 1. What is the ratio between A's age 4 years hence and B's age 4 years ago?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 : 3",
+      "3 : 1",
+      "2 : 1",
+      "4 : 1",
+      "1 : 1"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (3 : 1). 1. 5x − 4 = 3x + 4 ⇒ x = 4 ⇒ A 20, B 12. 2. 24 : 8 = 3 : 1.",
+    "solution": "Answer: Option B (3 : 1). Let A = 5k and B = 3k. A - 4 = B + 4 gives A = B + 8, so 2k = 8 and k = 4. A = 20, B = 12. A after 4 years = 24 and B 4 years ago = 8, so the ratio is 3 : 1.",
     "source": "CrossQ CET 2025 Slot 3, Q14",
-    "image": "/questions/cet-qa-25-s3/p11.jpg"
+    "subtopic": "Present and past ages"
   },
   {
     "id": "CQA25S3-15",
@@ -314,20 +314,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "One year ago, Promila was four times as old as her daughter Sakshi. Six years hence, Promila's age will exceed her daughter's age by 9 years. What is the ratio of the present ages of Promila and her daughter?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9 : 2",
+      "11 : 3",
+      "12 : 5",
+      "13 : 4",
+      "9 : 4"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (13 : 4). 1. P − S = 9; P − 1 = 4(S − 1) ⇒ S = 4, P = 13.",
+    "solution": "Answer: Option D (13 : 4). Let Promila = P and Sakshi = S. P - 1 = 4(S - 1) and P - S = 9. Then 3S = 12, so S = 4 and P = 13. Ratio = 13 : 4.",
     "source": "CrossQ CET 2025 Slot 3, Q15",
-    "image": "/questions/cet-qa-25-s3/p11.jpg"
+    "subtopic": "Present and past ages"
   },
   {
     "id": "CQA25S3-16",
@@ -336,20 +336,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Mixtures and alligations",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "5 kg of metal A and 20 kg of metal B are mixed to form an alloy. What is the percentage of metal A in the alloy?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20%",
+      "25%",
+      "40%",
+      "50%",
+      "60%"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (20%). 1. 5/25 = 20%.",
+    "solution": "Answer: Option A (20%). Total alloy = 25 kg, so metal A = 5/25 = 20%.",
     "source": "CrossQ CET 2025 Slot 3, Q16",
-    "image": "/questions/cet-qa-25-s3/p12.jpg"
+    "subtopic": "Percentage in alloy"
   },
   {
     "id": "CQA25S3-17",
@@ -360,18 +360,18 @@
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
     "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A's salary is 40% of B's salary, which is 25% of C's salary. What percentage of C's salary is A's salary?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5%",
+      "10%",
+      "15%",
+      "20%",
+      "40%"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (10%). 1. 0.40 × 0.25 = 0.10 ⇒ 10%.",
+    "solution": "Answer: Option B (10%). A = 0.4B and B = 0.25C, so A = 0.1C = 10% of C's salary.",
     "source": "CrossQ CET 2025 Slot 3, Q17",
-    "image": "/questions/cet-qa-25-s3/p12.jpg"
+    "subtopic": "Chain of percentages"
   },
   {
     "id": "CQA25S3-18",
@@ -380,20 +380,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "After successive discounts of 12% and 5%, an article was sold for Rs 209. What was the original price of the article?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "226",
+      "250",
+      "252",
+      "269",
+      "209"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (250). 1. 0.88 × 0.95P = 209 ⇒ P = 250.",
+    "solution": "Answer: Option B (250). Price after discounts = 0.88 x 0.95 x P = 0.836P = 209, so P = Rs 250.",
     "source": "CrossQ CET 2025 Slot 3, Q18",
-    "image": "/questions/cet-qa-25-s3/p13.jpg"
+    "subtopic": "Successive discounts"
   },
   {
     "id": "CQA25S3-19",
@@ -402,20 +402,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The cost price of an article is 64% of the marked price. Calculate the percent gain after allowing a discount of 12%.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "37.5%",
+      "48%",
+      "50.5%",
+      "52%",
+      "64%"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (37.5%). 1. MP 100, CP 64, SP 88 ⇒ 24/64 = 37.5%.",
+    "solution": "Answer: Option A (37.5%). Let MP = 100, so CP = 64 and SP = 88 after the discount. Gain = 24/64 = 37.5%.",
     "source": "CrossQ CET 2025 Slot 3, Q19",
-    "image": "/questions/cet-qa-25-s3/p13.jpg"
+    "subtopic": "Discount and gain"
   },
   {
     "id": "CQA25S3-20",
@@ -424,20 +424,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Komal buys an article at a discount of 25%. At what percentage above the cost price should he sell it to make a profit of 25% over the original list price?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25",
+      "30",
+      "40",
+      "66.67",
+      "50"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (66.67). 1. CP = 75, required SP = 125 ⇒ mark-up 50/75 = 66.67%.",
+    "solution": "Answer: Option D (66.67). Let the list price be 100. He buys at 75 and wants a selling price of 125. Gain over the cost price = (125 - 75)/75 = 66.67%.",
     "source": "CrossQ CET 2025 Slot 3, Q20",
-    "image": "/questions/cet-qa-25-s3/p14.jpg"
+    "subtopic": "Discount and markup"
   },
   {
     "id": "CQA25S3-21",
@@ -446,20 +446,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Rs. 8400 is divided among A, B, C and D such that the shares of A and B, B and C, and C and D are in the ratios 2 : 3, 4 : 5 and 6 : 7 respectively. What will be the share of A?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1280",
+      "Rs. 1320",
+      "Rs. 8210",
+      "Rs. 8400",
+      "Rs. 4200"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Rs. 1280). 1. A : B : C : D = 48 : 72 : 90 : 105 ⇒ A = 8400 × 48/315 = 1280. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (Rs. 1280). A : B : C : D = 16 : 24 : 30 : 35, total 105. A = 8400 x 16/105 = Rs. 1280.",
     "source": "CrossQ CET 2025 Slot 3, Q21",
-    "image": "/questions/cet-qa-25-s3/p14.jpg"
+    "subtopic": "Chain ratio sharing"
   },
   {
     "id": "CQA25S3-22",
@@ -468,20 +468,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio of incomes of two persons is 5 : 3 and that of their expenditures is 9 : 5. If they save Rs 2600 and Rs 1800 respectively, their incomes are:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs 9000, Rs 5400",
+      "Rs 10000, Rs 6000",
+      "Rs 6000, Rs 3600",
+      "Rs 8000, Rs 4800",
+      "Rs 2600, Rs 1800"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs 8000, Rs 4800). 1. 5x − 9y = 2600, 3x − 5y = 1800 ⇒ x = 1600. 2. Incomes 8000, 4800.",
+    "solution": "Answer: Option D (Rs 8000, Rs 4800). Let incomes be 5x and 3x, and expenditures 9y and 5y. 5x - 9y = 2600 and 3x - 5y = 1800 give y = 600 and x = 1600. Incomes are Rs 8000 and Rs 4800.",
     "source": "CrossQ CET 2025 Slot 3, Q22",
-    "image": "/questions/cet-qa-25-s3/p15.jpg"
+    "subtopic": "Income and savings"
   },
   {
     "id": "CQA25S3-23",
@@ -490,20 +490,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Linear equations",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The price of item X rises by Rs 40 per year and that of item Y by Rs 15 per year. If the prices of X and Y in 2002 were Rs 420 and Rs 630 respectively, in which year will the price of X be Rs 40 more than the price of Y?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (2012). 1. Gap −210 changes +25 a year; need +40 ⇒ 250/25 = 10 years ⇒ 2012.",
+    "solution": "Answer: Option C (2012). X = 420 + 40t and Y = 630 + 15t. X - Y = 40 gives 25t = 250, so t = 10 and the year is 2012.",
     "source": "CrossQ CET 2025 Slot 3, Q23",
-    "image": "/questions/cet-qa-25-s3/p15.jpg"
+    "subtopic": "Price growth"
   },
   {
     "id": "CQA25S3-24",
@@ -512,20 +512,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Time and clock",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A class starts at 10 am and lasts till 1.27 pm. Four periods are held during this interval. After every period, 5 minutes are given free to the students. What is the exact duration of each period?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "42 minutes",
+      "48 minutes",
+      "51 minutes",
+      "53 minutes",
+      "60 minutes"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (48 minutes). 1. 207 min − 3 × 5 break = 192 ⇒ 192/4 = 48.",
+    "solution": "Answer: Option B (48 minutes). Total time = 10:00 to 13:27 = 207 minutes. Three 5-minute breaks (after periods 1, 2 and 3) make 15 minutes, so 4p = 192 and p = 48 minutes.",
     "source": "CrossQ CET 2025 Slot 3, Q24",
-    "image": "/questions/cet-qa-25-s3/p16.jpg"
+    "subtopic": "Periods and breaks"
   },
   {
     "id": "CQA25S3-25",
@@ -534,20 +534,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A town is supplied with water from a big overhead tank which is fed with a constant volume of water regularly. When the tank is full, if 32000 gallons are used daily, the supply fails in 50 days. However, if 37000 gallons are used daily, the supply lasts for 40 days only. How much water can be used daily without the supply ever failing?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12000 gallons",
+      "15000 gallons",
+      "18000 gallons",
+      "20000 gallons",
+      "32000 gallons"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (12000 gallons). 1. 50(32000 − r) = 40(37000 − r) ⇒ r = 12000; using only the inflow never empties the tank.",
+    "solution": "Answer: Option A (12000 gallons). Tank capacity C = 50(32000 - r) = 40(37000 - r), so r = 12000 gallons per day. This is the daily amount that can be used without the supply failing.",
     "source": "CrossQ CET 2025 Slot 3, Q25",
-    "image": "/questions/cet-qa-25-s3/p16.jpg"
+    "subtopic": "Tank inflow and outflow"
   },
   {
     "id": "CQA25S3-26",
@@ -556,20 +556,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Sixteen men can complete a work in twelve days. Twenty-four children can complete the same work in eighteen days. Twelve men and eight children started working and after eight days three more children joined them. How many days will they now take to complete the remaining work?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2 days",
+      "4 days",
+      "6 days",
+      "8 days",
+      "10 days"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4 days). 1. 1 man = 2.25 children ⇒ 35 child-units/day; 8 days = 280 of 432 ⇒ 152 left. 2. With 3 more children: 152/38 = 4 days.",
+    "solution": "Answer: Option B (4 days). Total work = 16 x 12 = 192 man-days, and 24 x 18 = 432 child-days, so 1 child-day = 4/9 man-day. In the first 8 days 12 men and 8 children do 8 x (12 + 32/9) = 1120/9 man-days, leaving 608/9. With 12 men and 11 children (152/9 per day) the rest takes 4 days.",
     "source": "CrossQ CET 2025 Slot 3, Q26",
-    "image": "/questions/cet-qa-25-s3/p17.jpg"
+    "subtopic": "Men and children equivalence"
   },
   {
     "id": "CQA25S3-27",
@@ -578,20 +578,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A motorist covers a distance of 39 km in 45 minutes by moving at a speed of x kmph for the first 15 minutes, then at double the speed for the next 20 minutes, and then again at his original speed for the rest of the journey. Then x is equal to:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "31.2",
+      "36",
+      "40",
+      "52",
+      "39"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (36). 1. 13x/12 = 39 ⇒ x = 36.",
+    "solution": "Answer: Option B (36). Distance = x x 15/60 + 2x x 20/60 + x x 10/60 = 13x/12 = 39, so x = 36 kmph.",
     "source": "CrossQ CET 2025 Slot 3, Q27",
-    "image": "/questions/cet-qa-25-s3/p17.jpg"
+    "subtopic": "Varying speeds"
   },
   {
     "id": "CQA25S3-28",
@@ -600,20 +600,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Boats and streams",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A boat takes 8 hours to cover a distance while travelling upstream, whereas while travelling downstream it takes 6 hours. If the speed of the current is 4 kmph, what is the speed of the boat in still water?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12 kmph",
+      "16 kmph",
+      "28 kmph",
+      "14 kmph",
+      "8 kmph"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (28 kmph). 1. 8(b − 4) = 6(b + 4) ⇒ b = 28.",
+    "solution": "Answer: Option C (28 kmph). Let the boat speed be b. 8(b - 4) = 6(b + 4) gives 2b = 56, so b = 28 kmph.",
     "source": "CrossQ CET 2025 Slot 3, Q28",
-    "image": "/questions/cet-qa-25-s3/p18.jpg"
+    "subtopic": "Upstream and downstream"
   },
   {
     "id": "CQA25S3-29",
@@ -622,20 +622,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Time, speed & distance",
+    "topic": "Trains",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two trains, each 100 m long, moving in opposite directions, cross each other in 8 seconds. If one is moving twice as fast as the other, what is the speed of the faster train?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "30 km/hr",
+      "45 km/hr",
+      "60 km/hr",
+      "75 km/hr",
+      "80 km/hr"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (60 km / hr). 1. 200 m/8 s = 25 m/s = 90 km/h = 3x ⇒ x = 30 ⇒ faster 60.",
+    "solution": "Answer: Option C (60 km/hr). Relative distance = 200 m in 8 s, so relative speed = 25 m/s = 90 km/hr. If the slower train is u, then 3u = 90, u = 30 km/hr, and the faster train is 60 km/hr.",
     "source": "CrossQ CET 2025 Slot 3, Q29",
-    "image": "/questions/cet-qa-25-s3/p18.jpg"
+    "subtopic": "Opposite direction crossing"
   },
   {
     "id": "CQA25S3-30",
@@ -644,20 +644,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Alligation and mixtures",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A can contains a mixture of two liquids A and B in the ratio 7 : 5. When 9 litres of the mixture are drawn off and the can is filled with B, the ratio of A and B becomes 7 : 9. How many litres of liquid A was contained by the can initially?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "10",
+      "20",
+      "21",
+      "25",
+      "35"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (21). 1. 28(T − 9)/12 = 63 ⇒ T = 36 ⇒ A = 7/12 × 36 = 21 L.",
+    "solution": "Answer: Option C (21). Let the can hold V litres. After drawing off 9 litres and adding 9 litres of B, A = 7V/12 - 5.25 and B = 5V/12 + 5.25. Setting A : B = 7 : 9 gives V = 36. Initially A = 7 x 36/12 = 21 litres.",
     "source": "CrossQ CET 2025 Slot 3, Q30",
-    "image": "/questions/cet-qa-25-s3/p19.jpg"
+    "subtopic": "Replacement mixture"
   },
   {
     "id": "CQA25S3-31",
@@ -666,20 +666,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A group of students decided to collect as many paise from each member of the group as is the number of members. If the total collection amounts to Rs. 59.29, what is the number of members in the group?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "57",
+      "67",
+      "77",
+      "87",
+      "79"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (77). 1. n² = 5929 ⇒ n = 77.",
+    "solution": "Answer: Option C (77). With n members each giving n paise, the total is n^2 paise = Rs. 59.29 = 5929 paise. Since 77^2 = 5929, n = 77.",
     "source": "CrossQ CET 2025 Slot 3, Q31",
-    "image": "/questions/cet-qa-25-s3/p19.jpg"
+    "subtopic": "Square of members"
   },
   {
     "id": "CQA25S3-32",
@@ -688,20 +688,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Square roots",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the smallest number to be subtracted from 549162 in order to make it a perfect square?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28",
+      "36",
+      "62",
+      "81",
+      "55"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (81). 1. 741² = 549081 ⇒ subtract 81. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (81). 741^2 = 549081 is the largest perfect square below 549162, and 742^2 = 550564 is too large. The number to subtract is 549162 - 549081 = 81.",
     "source": "CrossQ CET 2025 Slot 3, Q32",
-    "image": "/questions/cet-qa-25-s3/p20.jpg"
+    "subtopic": "Nearest perfect square"
   },
   {
     "id": "CQA25S3-33",
@@ -710,20 +710,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Decimals",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "When 52416 is divided by 312, the quotient is 168. What will be the quotient when 52.416 is divided by 0.0168?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3.12",
+      "312",
+      "3120",
+      "31.2",
+      "168"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (3120). 1. 52416/16.8 = 3120.",
+    "solution": "Answer: Option C (3120). 52.416 / 0.0168 = 52416 / 16.8 = (52416 x 10) / 168 = 3120, using 52416 / 312 = 168.",
     "source": "CrossQ CET 2025 Slot 3, Q33",
-    "image": "/questions/cet-qa-25-s3/p20.jpg"
+    "subtopic": "Quotient with decimals"
   },
   {
     "id": "CQA25S3-34",
@@ -732,20 +732,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Clocks",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A watch which gains uniformly is 2 minutes low at noon on Monday and is 4 min 48 sec fast at 2 p.m. on the following Monday. When was it correct?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2 p.m. on Tuesday",
+      "2 p.m. on Wednesday",
+      "2 p.m. on Thursday",
+      "1 p.m. on Friday",
+      "2 p.m. on Monday"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2 p.m. on Wednesday). 1. Total change 6.8 min in 170 h ⇒ 0.04 min/h. 2. 2 min gained after 50 h ⇒ Wednesday 2 pm.",
+    "solution": "Answer: Option B (2 p.m. on Wednesday). From Monday noon to the next Monday 2 pm is 170 hours. The watch gains 2 + 4.8 = 6.8 minutes in 170 hours. It gains 2 minutes in 170 x 2/6.8 = 50 hours, which is Wednesday 2 pm.",
     "source": "CrossQ CET 2025 Slot 3, Q34",
-    "image": "/questions/cet-qa-25-s3/p21.jpg"
+    "subtopic": "Uniform gain"
   },
   {
     "id": "CQA25S3-35",
@@ -754,20 +754,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Heights and distances",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The angle of elevation of a ladder leaning against a wall is 60 degrees and the foot of the ladder is 4.6 m away from the wall. What is the length of the ladder?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2.3 m",
+      "9.2 m",
+      "4.6 m",
+      "7.8 m",
+      "1.1 m"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (9.2 m). 1. cos 60° = 4.6/L ⇒ L = 9.2 m.",
+    "solution": "Answer: Option B (9.2 m). Length = 4.6 / cos 60 degrees = 4.6 / 0.5 = 9.2 m.",
     "source": "CrossQ CET 2025 Slot 3, Q35",
-    "image": "/questions/cet-qa-25-s3/p21.jpg"
+    "subtopic": "Ladder against wall"
   },
   {
     "id": "CQA25S3-36",
@@ -776,20 +776,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A box contains 10 black and 10 white balls. What is the probability of drawing 2 balls of the same colour?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9/19",
+      "3/38",
+      "10/29",
+      "5/49",
+      "7/39"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (9/19). 1. 2 × C(10,2)/C(20,2) = 90/190 = 9/19.",
+    "solution": "Answer: Option A (9/19). P(both black) = (10/20)(9/19) = 9/38 and P(both white) = 9/38. Total = 18/38 = 9/19.",
     "source": "CrossQ CET 2025 Slot 3, Q36",
-    "image": "/questions/cet-qa-25-s3/p22.jpg"
+    "subtopic": "Same colour draws"
   },
   {
     "id": "CQA25S3-37",
@@ -798,20 +798,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A speaks the truth in 75% of cases and B in 80% of cases. In what percentage of cases are they likely to contradict each other in narrating the same incident?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5%",
+      "15%",
+      "35%",
+      "45%",
+      "55%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (35%). 1. 0.75 × 0.20 + 0.25 × 0.80 = 0.35.",
+    "solution": "Answer: Option C (35%). They contradict when exactly one is truthful: 0.75 x 0.2 + 0.25 x 0.8 = 0.15 + 0.20 = 0.35, so 35%.",
     "source": "CrossQ CET 2025 Slot 3, Q37",
-    "image": "/questions/cet-qa-25-s3/p22.jpg"
+    "subtopic": "Truth and contradiction"
   },
   {
     "id": "CQA25S3-38",
@@ -820,20 +820,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Odd one out",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the odd man out: 331, 482, 551, 263, 383, 242, 111.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "263",
+      "383",
+      "242",
+      "111",
+      "551"
     ],
-    "answer": 1,
-    "solution": "Answer: Option B (383). 1. Middle digit = first × last; 3 × 3 = 9 ≠ 8 ⇒ odd.",
+    "answer": 2,
+    "solution": "Answer: Option C (242). Only 242 is divisible by 11 (242 = 11 x 22). The other six numbers are not divisible by 11, so 242 is the odd one out.",
     "source": "CrossQ CET 2025 Slot 3, Q38",
-    "image": "/questions/cet-qa-25-s3/p23.jpg"
+    "subtopic": "Divisibility"
   },
   {
     "id": "CQA25S3-39",
@@ -842,20 +842,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the wrong number in the series: 789, 645, 545, 481, 440, 429, 425.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "645",
+      "545",
+      "481",
+      "440",
+      "429"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (440). 1. Differences 12², 10², 8², 6² … ⇒ 481 − 36 = 445, not 440.",
+    "solution": "Answer: Option D (440). Differences are 144, 100, 64, 36, 16, 4, which are squares of 12, 10, 8, 6, 4, 2. So 481 - 36 = 445, not 440. The wrong number is 440.",
     "source": "CrossQ CET 2025 Slot 3, Q39",
-    "image": "/questions/cet-qa-25-s3/p23.jpg"
+    "subtopic": "Differences as squares"
   },
   {
     "id": "CQA25S3-40",
@@ -864,20 +864,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The length of a rectangle is 18 cm and its breadth is 10 cm. When the length is increased to 25 cm, what will be the breadth of the rectangle if the area remains the same?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7 cm",
+      "7.1 cm",
+      "7.2 cm",
+      "7.3 cm",
+      "7.7 cm"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (7.2 cm). 1. 180/25 = 7.2 cm.",
+    "solution": "Answer: Option C (7.2 cm). Area = 18 x 10 = 180 sq cm. New breadth = 180 / 25 = 7.2 cm.",
     "source": "CrossQ CET 2025 Slot 3, Q40",
-    "image": "/questions/cet-qa-25-s3/p24.jpg"
+    "subtopic": "Rectangle area"
   },
   {
     "id": "CQA25S3-41",
@@ -886,20 +886,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many students of institutes M and S are studying at graduate level?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "7516",
+      "8463",
+      "9127",
+      "9404",
+      "9900"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (8463). 1. 31% of 27300 = 8463.",
+    "solution": "Answer: Option B (8463). Graduate level total = 27300. M = 17% = 4641 and S = 14% = 3822. Sum = 8463.",
     "source": "CrossQ CET 2025 Slot 3, Q41",
-    "image": "/questions/cet-qa-25-s3/p25.jpg"
+    "image": "/questions/cet-qa-25-s3/p24.jpg",
+    "subtopic": "Pie charts: graduate level"
   },
   {
     "id": "CQA25S3-42",
@@ -908,20 +909,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Total number of students studying at post-graduate level from institutes N and P is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5601",
+      "5944",
+      "6669",
+      "7004",
+      "9127"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (6669). 1. 27% of 24700 = 6669.",
+    "solution": "Answer: Option C (6669). Post-graduate level total = 24700. N = 15% = 3705 and P = 12% = 2964. Sum = 6669.",
     "source": "CrossQ CET 2025 Slot 3, Q42",
-    "image": "/questions/cet-qa-25-s3/p25.jpg"
+    "image": "/questions/cet-qa-25-s3/p24.jpg",
+    "subtopic": "Pie charts: post-graduate level"
   },
   {
     "id": "CQA25S3-43",
@@ -930,20 +932,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the total number of graduate and post-graduate level students in institute R?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "8320",
+      "7916",
+      "9116",
+      "8372",
+      "7004"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (8372). 1. 4914 + 3458 = 8372. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (8372). Graduate R = 18% of 27300 = 4914. Post-graduate R = 14% of 24700 = 3458. Total = 8372.",
     "source": "CrossQ CET 2025 Slot 3, Q43",
-    "image": "/questions/cet-qa-25-s3/p26.jpg"
+    "image": "/questions/cet-qa-25-s3/p24.jpg",
+    "subtopic": "Pie charts: institute R"
   },
   {
     "id": "CQA25S3-44",
@@ -952,20 +955,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the ratio between the number of students studying at post-graduate and graduate levels respectively from institute S?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "23 : 15",
+      "17 : 27",
+      "11 : 21",
+      "19 : 14",
+      "13 : 17"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (19 : 14). 1. 5187 : 3822 = 19 : 14.",
+    "solution": "Answer: Option D (19 : 14). Post-graduate S = 21% of 24700 = 5187. Graduate S = 14% of 27300 = 3822. Ratio = 5187 : 3822 = 19 : 14.",
     "source": "CrossQ CET 2025 Slot 3, Q44",
-    "image": "/questions/cet-qa-25-s3/p26.jpg"
+    "image": "/questions/cet-qa-25-s3/p24.jpg",
+    "subtopic": "Pie charts: institute S"
   },
   {
     "id": "CQA25S3-45",
@@ -974,20 +978,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Sets",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a hotel, 60% had vegetarian lunch while 30% had non-vegetarian lunch and 15% had both types of lunch. If 96 people were present, how many did not eat either type of lunch?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20",
+      "24",
+      "26",
+      "28",
+      "30"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (24). 1. 60 + 30 − 15 = 75% ⇒ neither 25% of 96 = 24.",
+    "solution": "Answer: Option B (24). Eating at least one type = 60 + 30 - 15 = 75%. Not eating = 25% of 96 = 24.",
     "source": "CrossQ CET 2025 Slot 3, Q45",
-    "image": "/questions/cet-qa-25-s3/p27.jpg"
+    "subtopic": "Venn-type percentages"
   },
   {
     "id": "CQA25S3-46",
@@ -996,20 +1000,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the expenditure of Company Y in 2007 was Rs. 220 crores, what was its income in that year?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 312 crores",
+      "Rs. 283 crores",
+      "Rs. 297 crores",
+      "Rs. 275 crores",
+      "Rs. 261 crores"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 297 crores). 1. Y's 2007 profit 35% ⇒ 220 × 1.35 = 297.",
+    "solution": "Answer: Option C (Rs. 297 crores). Company Y made a profit of 35% in 2007 (from the line graph). Income = 220 x 1.35 = Rs. 297 crores.",
     "source": "CrossQ CET 2025 Slot 3, Q46",
-    "image": "/questions/cet-qa-25-s3/p28.jpg"
+    "image": "/questions/cet-qa-25-s3/p28.jpg",
+    "subtopic": "Line graph: profit percentage"
   },
   {
     "id": "CQA25S3-47",
@@ -1018,20 +1023,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the incomes of the two companies were equal in 2009, what was the ratio of expenditure of Company X to that of Company Y in that year?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 : 5",
+      "5 : 6",
+      "11 : 6",
+      "16 : 15",
+      "15 : 16"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (16 : 15). 1. Equal income: E_X : E_Y = 1/1.5 : 1/1.6 = 16 : 15.",
+    "solution": "Answer: Option D (16 : 15). In 2009 X made 50% profit and Y made 60%. With equal incomes, expenditure X : Y = 1/1.5 : 1/1.6 = 16 : 15.",
     "source": "CrossQ CET 2025 Slot 3, Q47",
-    "image": "/questions/cet-qa-25-s3/p29.jpg"
+    "image": "/questions/cet-qa-25-s3/p28.jpg",
+    "subtopic": "Line graph: profit percentage"
   },
   {
     "id": "CQA25S3-48",
@@ -1040,20 +1046,21 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The incomes of the companies X and Y in 2010 were in the ratio 3 : 4 respectively. What was the respective ratio of their expenditures in 2010?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15 : 22",
+      "14 : 19",
+      "7 : 22",
+      "27 : 35",
+      "33 : 40"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (15 : 22). 1. (3/1.65) : (4/1.5) = 15 : 22.",
+    "solution": "Answer: Option A (15 : 22). In 2010 X made 65% profit and Y made 50%. Expenditure X : Y = (3/1.65) : (4/1.5) = 15 : 22.",
     "source": "CrossQ CET 2025 Slot 3, Q48",
-    "image": "/questions/cet-qa-25-s3/p29.jpg"
+    "image": "/questions/cet-qa-25-s3/p28.jpg",
+    "subtopic": "Line graph: profit percentage"
   },
   {
     "id": "CQA25S3-49",
@@ -1062,20 +1069,20 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "Time & work",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A bath can be filled by the cold water pipe in 10 minutes and by the hot water pipe in 15 minutes. A person leaves the bathroom after turning on both pipes. He returns just when the bath should have been full. Finding, however, the waste pipe was open, he closes it. In 4 minutes more, the bath is full. In what time will the waste water pipe empty it?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 minutes",
+      "8 minutes",
+      "9 minutes",
+      "12 minutes",
+      "10 minutes"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (9 minutes). 1. Both pipes fill 1/6 per min; first 6 min (waste open) filled only 1/3. 2. 6(1/6 − w) = 1/3 ⇒ w = 1/9 ⇒ 9 min.",
+    "solution": "Answer: Option C (9 minutes). Filling rate = 1/10 + 1/15 = 1/6 per minute. In 6 minutes with the waste open, the net fill is 1 - 6w (where w is the waste rate). Then 4 minutes at 1/6 fills 2/3. So 1 - 6w + 2/3 = 1, giving w = 1/9. The waste pipe empties the bath in 9 minutes.",
     "source": "CrossQ CET 2025 Slot 3, Q49",
-    "image": "/questions/cet-qa-25-s3/p30.jpg"
+    "subtopic": "Waste pipe"
   },
   {
     "id": "CQA25S3-50",
@@ -1084,19 +1091,19 @@
     "year": 2025,
     "slot": 3,
     "set": "DI and Quant · CET PYQ 2025 · Slot 3",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "X and Y can do a piece of work in 20 days and 12 days respectively. X started the work alone and then, after 4 days, Y joined him till the completion of the work. How long did the work last?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 days",
+      "10 days",
+      "15 days",
+      "20 days",
+      "32 days"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (10 days). 1. X 4 days = 1/5; rest 4/5 at 2/15 per day = 6 days ⇒ 10. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (10 days). X does 4/20 = 1/5 alone. The remaining 4/5 is done together at 1/20 + 1/12 = 2/15 per day, which takes 6 days. Total = 4 + 6 = 10 days.",
     "source": "CrossQ CET 2025 Slot 3, Q50",
-    "image": "/questions/cet-qa-25-s3/p30.jpg"
+    "subtopic": "Alone then together"
   }
 ]
