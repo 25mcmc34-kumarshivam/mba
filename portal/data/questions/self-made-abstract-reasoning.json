@@ -720,42 +720,6 @@
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
-  "id": "SAR-PAP-EAS-01",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "easy",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded once (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "3",
-   "1",
-   "6",
-   "2"
-  ],
-  "answer": 3,
-  "solution": "Each fold doubles the layers: 1 fold give 2 layers. Each punch makes 1 hole(s) in every layer, so 1 x 2 = 2 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
-  "id": "SAR-PAP-EAS-02",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "easy",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "4",
-   "5",
-   "3",
-   "8"
-  ],
-  "answer": 0,
-  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 1 hole(s) in every layer, so 1 x 4 = 4 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
   "id": "SAR-DICE-MOD-01",
   "subject": "Abstract Reasoning",
   "origin": "Self-made",
@@ -1473,96 +1437,6 @@
   ],
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 350. For a vertical reflection the image position is (720 - p) mod 720 = 370, which reads 6:10.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
-  "id": "SAR-PAP-MOD-01",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "moderate",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "11",
-   "16",
-   "7",
-   "12"
-  ],
-  "answer": 3,
-  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 3 hole(s) in every layer, so 3 x 4 = 12 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
-  "id": "SAR-PAP-MOD-02",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "moderate",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "23",
-   "28",
-   "11",
-   "24"
-  ],
-  "answer": 3,
-  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 3 hole(s) in every layer, so 3 x 8 = 24 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
-  "id": "SAR-PAP-MOD-03",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "moderate",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "6",
-   "8",
-   "16",
-   "4"
-  ],
-  "answer": 1,
-  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 2 hole(s) in every layer, so 2 x 4 = 8 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
-  "id": "SAR-PAP-MOD-04",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "moderate",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "7",
-   "8",
-   "9",
-   "12"
-  ],
-  "answer": 1,
-  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 1 hole(s) in every layer, so 1 x 8 = 8 holes.",
-  "source": "Self-made, text-only abstract reasoning practice"
- },
- {
-  "id": "SAR-PAP-MOD-05",
-  "subject": "Abstract Reasoning",
-  "origin": "Self-made",
-  "topic": "Paper Folding",
-  "difficulty": "moderate",
-  "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
-  "options": [
-   "20",
-   "10",
-   "15",
-   "16"
-  ],
-  "answer": 3,
-  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 2 hole(s) in every layer, so 2 x 8 = 16 holes.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2286,21 +2160,738 @@
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
+  "id": "SAR-PAP-EAS-01",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A paper sheet is folded twice (each fold halves it, so the layers stack up). How many layers thick is the folded paper?",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the number of layers, so 2 folds give 2^2 = 4 layers.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-02",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.2 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "3.2",
+   "0.8",
+   "1.8",
+   "1.6"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.2 mm = 1.6 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-03",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.2 mm thick. It is folded twice into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "1.6",
+   "0.9",
+   "0.4",
+   "0.8"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 2 folds give 2^2 = 4 layers. Thickness = 4 x 0.2 mm = 0.8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-04",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded once into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "1.1",
+   "0.5",
+   "1",
+   "1.5"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers, so 1 folds give 2^1 = 2 layers. Thickness = 2 x 0.5 mm = 1 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-05",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A paper sheet is folded three times (each fold halves it, so the layers stack up). How many layers thick is the folded paper?",
+  "options": [
+   "8",
+   "4",
+   "16",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the number of layers, so 3 folds give 2^3 = 8 layers.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-06",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.2 mm thick. It is folded once into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "0.8",
+   "0.4",
+   "0.2",
+   "0.5"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers, so 1 folds give 2^1 = 2 layers. Thickness = 2 x 0.2 mm = 0.4 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-07",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "4",
+   "1.5",
+   "4.5",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.5 mm = 4 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-08",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded twice (each fold halves the sheet) and then fully unfolded. How many fold creases are visible on the paper?",
+  "options": [
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 1,
+  "solution": "Fold 1 makes 1 crease. Each later fold creases all existing layers, so the total is 1 + 2 + 4 + ... + 2^(n-1) = 2^2 - 1 = 3.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-09",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded twice into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "4",
+   "2",
+   "2.5",
+   "2.1"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers, so 2 folds give 2^2 = 4 layers. Thickness = 4 x 0.5 mm = 2 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-10",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "1.6",
+   "0.9",
+   "0.4",
+   "0.8"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.1 mm = 0.8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-11",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded twice into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "0.4",
+   "0.2",
+   "0.5",
+   "0.8"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 2 folds give 2^2 = 4 layers. Thickness = 4 x 0.1 mm = 0.4 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-12",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "9",
+   "8",
+   "16",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 1 hole(s) in every layer, so 1 x 8 = 8 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-13",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded once (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers: 1 fold(s) give 2 layers. Each punch makes 1 hole(s) in every layer, so 1 x 2 = 2 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-14",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "18",
+   "32",
+   "8",
+   "16"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 2 hole(s) in every layer, so 2 x 8 = 16 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-15",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "16",
+   "10",
+   "8",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 2 hole(s) in every layer, so 2 x 4 = 8 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-16",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A paper sheet is folded once (each fold halves it, so the layers stack up). How many layers thick is the folded paper?",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the number of layers, so 1 folds give 2^1 = 2 layers.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-17",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded once (each fold halves the sheet) and then fully unfolded. How many fold creases are visible on the paper?",
+  "options": [
+   "1",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Fold 1 makes 1 crease. Each later fold creases all existing layers, so the total is 1 + 2 + 4 + ... + 2^(n-1) = 2^1 - 1 = 1.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-18",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded once (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "4",
+   "6",
+   "8",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers: 1 fold(s) give 2 layers. Each punch makes 2 hole(s) in every layer, so 2 x 2 = 4 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-19",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded once into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "0.2",
+   "0.3",
+   "0.1",
+   "0.4"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 1 folds give 2^1 = 2 layers. Thickness = 2 x 0.1 mm = 0.2 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-EAS-20",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "easy",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "6",
+   "8",
+   "4",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 1 hole(s) in every layer, so 1 x 4 = 4 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-01",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet) and then fully unfolded. How many fold creases are visible on the paper?",
+  "options": [
+   "6",
+   "4",
+   "7",
+   "8"
+  ],
+  "answer": 2,
+  "solution": "Fold 1 makes 1 crease. Each later fold creases all existing layers, so the total is 1 + 2 + 4 + ... + 2^(n-1) = 2^3 - 1 = 7.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-02",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.2 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "1.7",
+   "0.6",
+   "1.8",
+   "1.6"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.2 mm = 1.6 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-03",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "4",
+   "8",
+   "10",
+   "16"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 2 hole(s) in every layer, so 2 x 4 = 8 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-04",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "18",
+   "32",
+   "16",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 4 hole(s) in every layer, so 4 x 4 = 16 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-05",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A paper sheet is folded four times (each fold halves it, so the layers stack up). How many layers thick is the folded paper?",
+  "options": [
+   "8",
+   "17",
+   "32",
+   "16"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the number of layers, so 4 folds give 2^4 = 16 layers.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-06",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "8",
+   "17",
+   "32",
+   "16"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 1 hole(s) in every layer, so 1 x 16 = 16 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-07",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 1 hole(s) in every layer, so 1 x 8 = 8 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-08",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.4 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "1.2",
+   "3.2",
+   "6.4",
+   "3.6"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.4 mm = 3.2 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-09",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "0.8",
+   "1.6",
+   "0.3",
+   "0.4"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.1 mm = 0.8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-10",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet) and then fully unfolded. How many fold creases are visible on the paper?",
+  "options": [
+   "14",
+   "15",
+   "4",
+   "16"
+  ],
+  "answer": 1,
+  "solution": "Fold 1 makes 1 crease. Each later fold creases all existing layers, so the total is 1 + 2 + 4 + ... + 2^(n-1) = 2^4 - 1 = 15.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-11",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded twice into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "2.1",
+   "1",
+   "2",
+   "2.5"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers, so 2 folds give 2^2 = 4 layers. Thickness = 4 x 0.5 mm = 2 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-12",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded twice (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "24",
+   "12",
+   "14",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers: 2 fold(s) give 4 layers. Each punch makes 3 hole(s) in every layer, so 3 x 4 = 12 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-13",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded four times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "0.8",
+   "3.2",
+   "1.6",
+   "0.4"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers, so 4 folds give 2^4 = 16 layers. Thickness = 16 x 0.1 mm = 1.6 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-14",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "16",
+   "51",
+   "48",
+   "50"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 3 hole(s) in every layer, so 3 x 16 = 48 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-15",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.2 mm thick. It is folded twice into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "0.9",
+   "1.6",
+   "1",
+   "0.8"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 2 folds give 2^2 = 4 layers. Thickness = 4 x 0.2 mm = 0.8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-16",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A paper sheet is folded three times (each fold halves it, so the layers stack up). How many layers thick is the folded paper?",
+  "options": [
+   "9",
+   "4",
+   "8",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the number of layers, so 3 folds give 2^3 = 8 layers.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-17",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "34",
+   "16",
+   "64",
+   "32"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 2 hole(s) in every layer, so 2 x 16 = 32 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-18",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded four times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "8.5",
+   "4",
+   "8",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers, so 4 folds give 2^4 = 16 layers. Thickness = 16 x 0.5 mm = 8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-19",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "4",
+   "4.5",
+   "1.5",
+   "4.1"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.5 mm = 4 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-MOD-20",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "moderate",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "8",
+   "16",
+   "34",
+   "32"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 4 hole(s) in every layer, so 4 x 8 = 32 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
   "id": "SAR-PAP-DIF-01",
   "subject": "Abstract Reasoning",
   "origin": "Self-made",
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
   "options": [
    "8",
-   "31",
-   "12",
-   "32"
+   "1.5",
+   "4",
+   "4.5"
   ],
-  "answer": 3,
-  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 4 hole(s) in every layer, so 4 x 8 = 32 holes.",
+  "answer": 2,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.5 mm = 4 mm.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2310,15 +2901,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded five times (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded five times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
   "options": [
-   "128",
-   "36",
-   "127",
-   "132"
+   "3.3",
+   "1.6",
+   "6.4",
+   "3.2"
   ],
-  "answer": 0,
-  "solution": "Each fold doubles the layers: 5 fold(s) give 32 layers. Each punch makes 4 hole(s) in every layer, so 4 x 32 = 128 holes.",
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 5 folds give 2^5 = 32 layers. Thickness = 32 x 0.1 mm = 3.2 mm.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2328,15 +2919,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A single sheet of paper is 0.4 mm thick. It is folded five times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
   "options": [
-   "64",
-   "16",
-   "20",
-   "68"
+   "12.8",
+   "6.4",
+   "2",
+   "13.2"
   ],
   "answer": 0,
-  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 4 hole(s) in every layer, so 4 x 16 = 64 holes.",
+  "solution": "Each fold doubles the layers, so 5 folds give 2^5 = 32 layers. Thickness = 32 x 0.4 mm = 12.8 mm.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2346,15 +2937,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A paper sheet is folded three times (each fold halves it, so the layers stack up). How many layers thick is the folded paper?",
   "options": [
    "16",
-   "15",
-   "32",
-   "8"
+   "8",
+   "3",
+   "9"
   ],
-  "answer": 0,
-  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 1 hole(s) in every layer, so 1 x 16 = 16 holes.",
+  "answer": 1,
+  "solution": "Each fold doubles the number of layers, so 3 folds give 2^3 = 8 layers.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2364,15 +2955,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded five times (each fold halves the sheet), then 1 hole is punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A single sheet of paper is 0.1 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
   "options": [
-   "64",
-   "32",
-   "33",
-   "31"
+   "1.6",
+   "0.8",
+   "0.9",
+   "0.4"
   ],
   "answer": 1,
-  "solution": "Each fold doubles the layers: 5 fold(s) give 32 layers. Each punch makes 1 hole(s) in every layer, so 1 x 32 = 32 holes.",
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.1 mm = 0.8 mm.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2382,15 +2973,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet) and then fully unfolded. How many fold creases are visible on the paper?",
   "options": [
-   "48",
-   "16",
-   "19",
-   "47"
+   "7",
+   "3",
+   "8",
+   "6"
   ],
   "answer": 0,
-  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 3 hole(s) in every layer, so 3 x 16 = 48 holes.",
+  "solution": "Fold 1 makes 1 crease. Each later fold creases all existing layers, so the total is 1 + 2 + 4 + ... + 2^(n-1) = 2^3 - 1 = 7.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2400,15 +2991,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded five times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A square sheet of paper is folded five times (each fold halves the sheet) and then fully unfolded. How many fold creases are visible on the paper?",
   "options": [
-   "64",
-   "32",
-   "34",
-   "63"
+   "16",
+   "31",
+   "5",
+   "30"
   ],
-  "answer": 0,
-  "solution": "Each fold doubles the layers: 5 fold(s) give 32 layers. Each punch makes 2 hole(s) in every layer, so 2 x 32 = 64 holes.",
+  "answer": 1,
+  "solution": "Fold 1 makes 1 crease. Each later fold creases all existing layers, so the total is 1 + 2 + 4 + ... + 2^(n-1) = 2^5 - 1 = 31.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2418,15 +3009,15 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded five times (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
   "options": [
-   "96",
-   "35",
-   "95",
-   "192"
+   "64",
+   "16",
+   "34",
+   "32"
   ],
-  "answer": 0,
-  "solution": "Each fold doubles the layers: 5 fold(s) give 32 layers. Each punch makes 3 hole(s) in every layer, so 3 x 32 = 96 holes.",
+  "answer": 3,
+  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 2 hole(s) in every layer, so 2 x 16 = 32 holes.",
   "source": "Self-made, text-only abstract reasoning practice"
  },
  {
@@ -2436,15 +3027,213 @@
   "topic": "Paper Folding",
   "difficulty": "difficult",
   "set": "Self-made · Abstract Reasoning (text only)",
-  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "question": "A single sheet of paper is 0.4 mm thick. It is folded four times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "6.4",
+   "1.6",
+   "6.8",
+   "3.2"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 4 folds give 2^4 = 16 layers. Thickness = 16 x 0.4 mm = 6.4 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-10",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 5 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "82",
+   "16",
+   "80",
+   "40"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 5 hole(s) in every layer, so 5 x 16 = 80 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-11",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.25 mm thick. It is folded three times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "2",
+   "1",
+   "2.25",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers, so 3 folds give 2^3 = 8 layers. Thickness = 8 x 0.25 mm = 2 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-12",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.5 mm thick. It is folded four times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "8.5",
+   "16",
+   "2",
+   "8"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 4 folds give 2^4 = 16 layers. Thickness = 16 x 0.5 mm = 8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-13",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded four times (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "64",
+   "128",
+   "16",
+   "66"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 4 hole(s) in every layer, so 4 x 16 = 64 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-14",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 4 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
   "options": [
    "36",
+   "16",
    "32",
+   "34"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 4 hole(s) in every layer, so 4 x 8 = 32 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-15",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.2 mm thick. It is folded six times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "13",
+   "1.2",
+   "12.8",
+   "12.9"
+  ],
+  "answer": 2,
+  "solution": "Each fold doubles the layers, so 6 folds give 2^6 = 64 layers. Thickness = 64 x 0.2 mm = 12.8 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-16",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.25 mm thick. It is folded six times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "1.5",
+   "16.1",
+   "32",
+   "16"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers, so 6 folds give 2^6 = 64 layers. Thickness = 64 x 0.25 mm = 16 mm.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-17",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded three times (each fold halves the sheet), then 2 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "16",
+   "18",
+   "32",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Each fold doubles the layers: 3 fold(s) give 8 layers. Each punch makes 2 hole(s) in every layer, so 2 x 8 = 16 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-18",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded six times (each fold halves the sheet), then 6 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "386",
    "64",
-   "31"
+   "192",
+   "384"
+  ],
+  "answer": 3,
+  "solution": "Each fold doubles the layers: 6 fold(s) give 64 layers. Each punch makes 6 hole(s) in every layer, so 6 x 64 = 384 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-19",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A square sheet of paper is folded six times (each fold halves the sheet), then 3 holes are punched through all layers. How many holes are there when the paper is fully unfolded?",
+  "options": [
+   "195",
+   "192",
+   "194",
+   "64"
   ],
   "answer": 1,
-  "solution": "Each fold doubles the layers: 4 fold(s) give 16 layers. Each punch makes 2 hole(s) in every layer, so 2 x 16 = 32 holes.",
+  "solution": "Each fold doubles the layers: 6 fold(s) give 64 layers. Each punch makes 3 hole(s) in every layer, so 3 x 64 = 192 holes.",
+  "source": "Self-made, text-only abstract reasoning practice"
+ },
+ {
+  "id": "SAR-PAP-DIF-20",
+  "subject": "Abstract Reasoning",
+  "origin": "Self-made",
+  "topic": "Paper Folding",
+  "difficulty": "difficult",
+  "set": "Self-made · Abstract Reasoning (text only)",
+  "question": "A single sheet of paper is 0.4 mm thick. It is folded six times into one stack, each fold halving the sheet. How thick is the folded stack, in mm?",
+  "options": [
+   "25.7",
+   "25.6",
+   "51.2",
+   "12.8"
+  ],
+  "answer": 1,
+  "solution": "Each fold doubles the layers, so 6 folds give 2^6 = 64 layers. Thickness = 64 x 0.4 mm = 25.6 mm.",
   "source": "Self-made, text-only abstract reasoning practice"
  }
 ]
