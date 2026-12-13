@@ -6,20 +6,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Number system",
+    "topic": "LCM and HCF",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the HCF and LCM of 0.36, 0.72, and 1.62.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1.8 and 6.48",
+      "0.18 and 6.48",
+      "0.18 and 64.8",
+      "1.8 and 64.8",
+      "0.18 and 0.648"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (0.18 and 6.48). 1. 36, 72, 162: HCF 18, LCM 648 ⇒ 0.18 and 6.48.",
+    "solution": "Answer: Option B (0.18 and 6.48). Multiply by 100: 36, 72 and 162. HCF(36, 72, 162) = 18 and LCM = 648. Dividing by 100 gives HCF = 0.18 and LCM = 6.48.",
     "source": "CrossQ CET 2026 Slot 6, Q1",
-    "image": "/questions/cet-qa-26-s6/p01.jpg"
+    "subtopic": "HCF and LCM of decimals"
   },
   {
     "id": "CQA26S6-02",
@@ -28,20 +28,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The population of a town is 18,000. It increases by 15% in the first year, 10% in the second year, and 25% in the third year. What will be the population after 3 years?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "27,600",
+      "28,125",
+      "28,463",
+      "29,000",
+      "29,463"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (28,463). 1. 18000 × 1.15 × 1.10 × 1.25 ≈ 28,463.",
+    "solution": "Answer: Option C (28,463). 18000 x 1.15 = 20700. 20700 x 1.10 = 22770. 22770 x 1.25 = 28462.5, which is about 28,463.",
     "source": "CrossQ CET 2026 Slot 6, Q2",
-    "image": "/questions/cet-qa-26-s6/p04.jpg"
+    "subtopic": "Successive increase"
   },
   {
     "id": "CQA26S6-03",
@@ -50,20 +50,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Number system",
+    "topic": "Remainders",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A number when divided by 256 gives a remainder 73. When the same number is divided by 16, what will be the remainder?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "7",
+      "9",
+      "11",
+      "13"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (9). 1. 256 is a multiple of 16 ⇒ remainder of 73 ÷ 16 = 9.",
+    "solution": "Answer: Option C (9). The number is 256k + 73. Since 256 is divisible by 16, the remainder on dividing by 16 is 73 mod 16 = 9.",
     "source": "CrossQ CET 2026 Slot 6, Q3",
-    "image": "/questions/cet-qa-26-s6/p05.jpg"
+    "subtopic": "Remainder of a remainder"
   },
   {
     "id": "CQA26S6-04",
@@ -72,20 +72,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Surds",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If x = (sqrt(10) + sqrt(6))/(sqrt(10) - sqrt(6)) and y = (sqrt(10) - sqrt(6))/(sqrt(10) + sqrt(6)), find the value of x^2 + y^2.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "54",
+      "58",
+      "62",
+      "64",
+      "66"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (62). 1. x = 4 + √15, y = 4 − √15 ⇒ (x + y)² − 2xy = 64 − 2 = 62.",
+    "solution": "Answer: Option C (62). x + y = 8 and xy = 1. x^2 + y^2 = (x + y)^2 - 2xy = 64 - 2 = 62.",
     "source": "CrossQ CET 2026 Slot 6, Q4",
-    "image": "/questions/cet-qa-26-s6/p05.jpg"
+    "subtopic": "Rationalisation"
   },
   {
     "id": "CQA26S6-05",
@@ -96,18 +96,18 @@
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
     "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the dates of birth of four persons are prime numbers, find the maximum possible average of the sum of their dates of birth.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25.5",
+      "27.2",
+      "26.4",
+      "31",
+      "25"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (31). 1. All four born on the 31st (largest prime date) ⇒ 31.",
+    "answer": 0,
+    "solution": "Answer: Option A (25.5). Dates are from 1 to 31, so the largest primes are 31, 29, 23 and 19. Their sum = 102, and the average = 102/4 = 25.5.",
     "source": "CrossQ CET 2026 Slot 6, Q5",
-    "image": "/questions/cet-qa-26-s6/p06.jpg"
+    "subtopic": "Prime numbers with restrictions"
   },
   {
     "id": "CQA26S6-06",
@@ -116,20 +116,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Mixtures",
+    "topic": "Alligation",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Chemical A costs Rs. 1000 per kg and chemical B costs Rs. 150 per kg. A chemist mixes the two chemicals and sells the mixture at Rs. 840 per kg, thereby making a 20% profit. In what ratio are chemical A and chemical B mixed?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11 : 6",
+      "6 : 11",
+      "10 : 15",
+      "10 : 1.5",
+      "100 : 84"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11 : 6). 1. CP of mix = 700; alligation (700 − 150) : (1000 − 700) = 11 : 6.",
+    "solution": "Answer: Option A (11 : 6). CP of mixture = 840/1.2 = Rs. 700 per kg. Let the ratio be x : y. 1000x + 150y = 700(x + y), so 300x = 550y and x : y = 11 : 6.",
     "source": "CrossQ CET 2026 Slot 6, Q6",
-    "image": "/questions/cet-qa-26-s6/p06.jpg"
+    "subtopic": "Mixture at a profit"
   },
   {
     "id": "CQA26S6-07",
@@ -138,20 +138,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a manufacturing company, three distinct types of gadgets A, B and C were produced in January in the ratio 3 : 4 : 5. In February, the production of A is unchanged, B is doubled, and C is increased by fifty percent, giving a total combined output of 5402 units. Find the number of units produced in February for each type of gadget.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "A = 886, B = 2346, C = 2190",
+      "A = 876, B = 2336, C = 2187",
+      "A = 876, B = 2336, C = 2190",
+      "A = 875, B = 2350, C = 2182",
+      "A = 890, B = 2360, C = 2282"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (A = 876, B = 2336, C = 2190). 1. 18.5k = 5402 ⇒ k = 292.",
+    "solution": "Answer: Option C (A = 876, B = 2336, C = 2190). Let January output be 3k, 4k and 5k. February = 3k + 8k + 7.5k = 18.5k = 5402, so k = 292. February: A = 876, B = 2336, C = 2190.",
     "source": "CrossQ CET 2026 Slot 6, Q7",
-    "image": "/questions/cet-qa-26-s6/p07.jpg"
+    "subtopic": "Production in ratio"
   },
   {
     "id": "CQA26S6-08",
@@ -160,20 +160,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Partnership",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Amar, Akbar, and Anthony start a business, each investing Rs. 30,000. After 4 months, Amar withdraws Rs. 8,000, Akbar withdraws Rs. 5,000, and Anthony invests Rs. 10,000 more. At the end of the year, the total profit is Rs. 1,05,000. What is Anthony's share of the profit?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "29,432",
+      "31,818",
+      "43,750",
+      "31,500",
+      "43,500"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (43,750). 1. Anthony 4,40,000/10,56,000 × 1,05,000 = 43,750.",
+    "solution": "Answer: Option C (43,750). Capital-months: Amar = 30000 x 4 + 22000 x 8 = 296000. Akbar = 30000 x 4 + 25000 x 8 = 320000. Anthony = 30000 x 4 + 40000 x 8 = 440000. Anthony's share = 440/1056 x 105000 = Rs. 43,750.",
     "source": "CrossQ CET 2026 Slot 6, Q8",
-    "image": "/questions/cet-qa-26-s6/p07.jpg"
+    "subtopic": "Capital-months with withdrawals"
   },
   {
     "id": "CQA26S6-09",
@@ -182,20 +182,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the missing number in the series: 7, 22, 24, 73, 75, ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "150",
+      "226",
+      "225",
+      "95",
+      "81"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (226). 1. ×3 + 1, then +2: 75 × 3 + 1 = 226.",
+    "solution": "Answer: Option B (226). Two interleaved series: 7, 24, 75 (each term = 3 x previous + 3) and 22, 73, ? (each term = 3 x previous + 7). The next term of the second series = 3 x 73 + 7 = 226.",
     "source": "CrossQ CET 2026 Slot 6, Q9",
-    "image": "/questions/cet-qa-26-s6/p08.jpg"
+    "subtopic": "Interleaved series"
   },
   {
     "id": "CQA26S6-10",
@@ -204,20 +204,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the missing number in the following series: 16, 40, 140, 630, ?, 22522.5",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3485",
+      "3380",
+      "3930",
+      "3465",
+      "3845"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (3465). 1. Multipliers 2.5, 3.5, 4.5…: 630 × 5.5 = 3465. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (3465). The ratios between consecutive terms are 2.5, 3.5, 4.5, 5.5, 6.5. So the missing term = 630 x 5.5 = 3465, and 3465 x 6.5 = 22522.5.",
     "source": "CrossQ CET 2026 Slot 6, Q10",
-    "image": "/questions/cet-qa-26-s6/p08.jpg"
+    "subtopic": "Ratio series"
   },
   {
     "id": "CQA26S6-11",
@@ -226,20 +226,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Compound interest",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "At what annual interest rate, compounded yearly, will $80,000 amount to $88,200 in 2 years?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4%",
+      "4.5%",
+      "5%",
+      "5.5%",
+      "6%"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (5%). 1. (1 + r)² = 1.1025 ⇒ r = 5%.",
+    "solution": "Answer: Option C (5%). 88200/80000 = 1.1025 = (1 + r)^2, so 1 + r = 1.05 and r = 5%.",
     "source": "CrossQ CET 2026 Slot 6, Q11",
-    "image": "/questions/cet-qa-26-s6/p09.jpg"
+    "subtopic": "Rate from amount"
   },
   {
     "id": "CQA26S6-12",
@@ -248,20 +248,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Trains",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A jogger running at 12 km/hr along a railway track is 300 m ahead of the engine of a 150 m long train running at 48 km/hr in the same direction. In how much time will the train pass the jogger?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20 seconds",
+      "25 seconds",
+      "30 seconds",
+      "45 seconds",
+      "50 seconds"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (45 seconds). 1. Relative 10 m/s; 450 m ⇒ 45 s.",
+    "solution": "Answer: Option D (45 seconds). Relative speed = 48 - 12 = 36 km/h = 10 m/s. For the train to pass the jogger completely it must cover 300 + 150 = 450 m. Time = 45 seconds.",
     "source": "CrossQ CET 2026 Slot 6, Q12",
-    "image": "/questions/cet-qa-26-s6/p11.jpg"
+    "subtopic": "Passing a moving person"
   },
   {
     "id": "CQA26S6-13",
@@ -270,20 +270,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Boats and streams",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The speed of a boat in still water is 8 km/hr, and the speed of the stream is 2 km/hr. A man rows to a place 30 km away and then returns to the starting point. Find the total time taken.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6 hours",
+      "7.5 hours",
+      "8 hours",
+      "8.5 hours",
+      "9 hours"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (8 hours). 1. 30/10 + 30/6 = 8 h.",
+    "solution": "Answer: Option C (8 hours). Downstream speed = 10 km/h and upstream speed = 6 km/h. Time = 30/10 + 30/6 = 3 + 5 = 8 hours.",
     "source": "CrossQ CET 2026 Slot 6, Q13",
-    "image": "/questions/cet-qa-26-s6/p12.jpg"
+    "subtopic": "Round trip with stream"
   },
   {
     "id": "CQA26S6-14",
@@ -292,20 +292,43 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The length of a rectangular field is 25 m 7 dm 5 cm and its breadth is 18 m 4 dm 6 cm. If a square path of uniform width 35 cm is constructed inside the rectangle along its boundary, find the area of the path.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28.64 m^2",
+      "29.82 m^2",
+      "30.46 m^2",
+      "31.75 m^2",
+      "32.50 m^2"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (30.46 m²). 1. 475.345 − 25.05 × 17.76 (444.888) ≈ 30.46 m².",
+    "solution": "Answer: Option C (30.46 m^2). Length = 25.75 m and breadth = 18.46 m. Inner rectangle = (25.75 - 0.7)(18.46 - 0.7) = 25.05 x 17.76 = 444.888 m^2. Outer = 25.75 x 18.46 = 475.345 m^2. Path area = 30.457 = about 30.46 m^2.",
     "source": "CrossQ CET 2026 Slot 6, Q14",
-    "image": "/questions/cet-qa-26-s6/p12.jpg"
+    "subtopic": "Path inside a rectangle"
+  },
+  {
+    "id": "CQA26S6-15",
+    "subject": "DI and Quant",
+    "origin": "CET PYQ",
+    "year": 2026,
+    "slot": 6,
+    "set": "DI and Quant · CET PYQ 2026 · Slot 6",
+    "topic": "Mensuration",
+    "difficulty": "moderate",
+    "question": "Four identical coins, each of radius (x + 1) cm, are placed on a table such that each coin touches two others and their centres lie at the vertices of a square. Find the area of the unoccupied region between the coins. (pi = 3.14)",
+    "options": [
+      "(x^2 + 2x + 1) x (4 - 3.14)",
+      "(x + 1)^2 x (2 + pi/2)",
+      "(x + 1)^2 x (1 - pi/4) x 4",
+      "(2x + 2)^2 - (pi(x + 1)^2)",
+      "4 (x^2 + 2x + 1)"
+    ],
+    "answer": 2,
+    "solution": "Answer: Option C ((x + 1)^2 (1 - pi/4) x 4). The square has side 2(x + 1), so its area is 4(x + 1)^2. The four quarter-circles add up to one full circle of radius (x + 1), with area pi(x + 1)^2. Unoccupied area = (x + 1)^2 (4 - pi) = (x + 1)^2 (1 - pi/4) x 4.",
+    "source": "CrossQ CET 2026 Slot 6, Q15",
+    "subtopic": "Circles in a square",
+    "image": "/questions/cet-qa-26-s6/p13.jpg"
   },
   {
     "id": "CQA26S6-16",
@@ -314,20 +337,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the total export value of the given commodities is taken as 100%, which of the following commodities accounts for approximately 12% of the total exports?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Engineering Goods",
+      "Petroleum Products",
+      "Electronic Goods",
+      "Gems & Jewellery",
+      "Drugs & Pharmaceuticals"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Electronic Goods). 1. Exports (total 1,59,754): Engineering 67,426, Petroleum 39,068, Electronic 19,068, Gems 17,160, Chemicals 17,032. 2. 12% ≈ 19,170 ⇒ Electronic Goods.",
+    "solution": "Answer: Option C (Electronic Goods). Total of the five commodities = 159,754. 12% of this is about 19,170. Electronic Goods (19,068) is the closest, at about 11.9%.",
     "source": "CrossQ CET 2026 Slot 6, Q16",
-    "image": "/questions/cet-qa-26-s6/p14.jpg"
+    "image": "/questions/cet-qa-26-s6/p13.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA26S6-17",
@@ -336,20 +360,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the percentage share of Engineering Goods in the total exports of the selected commodities (approx.)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "38.5%",
+      "40.9%",
+      "42.2%",
+      "45.6%",
+      "52.3 %"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (42.2%). 1. Exports (total 1,59,754): Engineering 67,426, Petroleum 39,068, Electronic 19,068, Gems 17,160, Chemicals 17,032. 2. 67,426/1,59,754 ≈ 42.2%.",
+    "solution": "Answer: Option C (42.2%). Engineering Goods share = 67,426 / 159,754 = 42.2%.",
     "source": "CrossQ CET 2026 Slot 6, Q17",
-    "image": "/questions/cet-qa-26-s6/p14.jpg"
+    "image": "/questions/cet-qa-26-s6/p13.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA26S6-18",
@@ -358,20 +383,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "By how much (in US$ million) do Petroleum Products exports exceed the combined exports of Gems & Jewellery and Drugs & Pharmaceuticals?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4,876",
+      "4,904",
+      "5,012",
+      "5,146",
+      "5,346"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (4,876). 1. Exports (total 1,59,754): Engineering 67,426, Petroleum 39,068, Electronic 19,068, Gems 17,160, Chemicals 17,032. 2. 39,068 − 34,192 = 4,876.",
+    "solution": "Answer: Option A (4,876). Gems & Jewellery + Drugs & Pharmaceuticals = 17,160 + 17,032 = 34,192. Petroleum Products 39,068 - 34,192 = 4,876.",
     "source": "CrossQ CET 2026 Slot 6, Q18",
-    "image": "/questions/cet-qa-26-s6/p14.jpg"
+    "image": "/questions/cet-qa-26-s6/p13.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA26S6-19",
@@ -380,20 +406,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If exports of Petroleum Products decline by 8% and exports of Gems & Jewellery increase by 12%, what will be the net change (increase/decrease) in total exports of the five commodities (in US$ million)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Decrease of 1,058",
+      "Decrease of 1,066",
+      "Increase of 1,196",
+      "Decrease of 1,248",
+      "Increase of 1,058"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Decrease of 1,066). 1. Exports (total 1,59,754): Engineering 67,426, Petroleum 39,068, Electronic 19,068, Gems 17,160, Chemicals 17,032. 2. −3,125.4 + 2,059.2 = −1,066. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (Decrease of 1,066). Petroleum Products fall by 8% = -3,125.4. Gems & Jewellery rise by 12% = +2,059.2. Net change = -1,066.2, a decrease of about 1,066.",
     "source": "CrossQ CET 2026 Slot 6, Q19",
-    "image": "/questions/cet-qa-26-s6/p15.jpg"
+    "image": "/questions/cet-qa-26-s6/p13.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA26S6-20",
@@ -402,20 +429,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the total export value of all five commodities increases by 12%, and this entire increase is distributed only between Engineering Goods and Petroleum Products in the ratio of their original export values, what will be the increase in the export value of Petroleum Products (approximately, in US$ million)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4,500",
+      "7,020",
+      "8,500",
+      "9,702",
+      "11720"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (7,020). 1. Exports (total 1,59,754): Engineering 67,426, Petroleum 39,068, Electronic 19,068, Gems 17,160, Chemicals 17,032. 2. Petroleum's share of 19,170 ≈ 7,030 ⇒ nearest 7,020.",
+    "solution": "Answer: Option B (7,020). Increase in total = 12% of 159,754 = 19,170.5. Petroleum Products' share = 19,170.5 x 39,068 / 106,494 (Engineering + Petroleum) = about 7,034, closest to option 7,020.",
     "source": "CrossQ CET 2026 Slot 6, Q20",
-    "image": "/questions/cet-qa-26-s6/p15.jpg"
+    "image": "/questions/cet-qa-26-s6/p13.jpg",
+    "subtopic": "Bar graph"
   },
   {
     "id": "CQA26S6-21",
@@ -424,20 +452,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Speed, distance and time",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A thief starts running at a constant speed of 5 m/s. A policeman starts chasing the thief 2 seconds later at a speed of 10 m/s. After how much time (from the moment the policeman starts running) will the policeman catch the thief?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 second",
+      "2 seconds",
+      "3 seconds",
+      "4 seconds",
+      "5 seconds"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2 seconds). 1. Head start 10 m at relative 5 m/s ⇒ 2 s.",
+    "solution": "Answer: Option B (2 seconds). When the policeman starts, the thief is 10 m ahead. The policeman closes at 10 - 5 = 5 m/s, so it takes 10/5 = 2 seconds.",
     "source": "CrossQ CET 2026 Slot 6, Q21",
-    "image": "/questions/cet-qa-26-s6/p16.jpg"
+    "subtopic": "Chase"
   },
   {
     "id": "CQA26S6-22",
@@ -446,20 +474,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Calendar",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "January 1, 2010 was a Friday. What was the day of the week on January 1, 2017?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Monday",
+      "Tuesday",
+      "Saturday",
+      "Sunday",
+      "Friday"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Sunday). 1. 7 years + 2 leap days = 9 ≡ 2 ⇒ Friday + 2 = Sunday.",
+    "solution": "Answer: Option D (Sunday). From 1 Jan 2010 to 1 Jan 2017 there are 2557 days (leap years 2012 and 2016). 2557 mod 7 = 2, so Friday + 2 = Sunday.",
     "source": "CrossQ CET 2026 Slot 6, Q22",
-    "image": "/questions/cet-qa-26-s6/p16.jpg"
+    "subtopic": "Day of the week"
   },
   {
     "id": "CQA26S6-23",
@@ -468,20 +496,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Ages",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two years ago, the ratio of Neha's age to Pooja's age was 5 : 6. Four years from now, this ratio will become 7 : 8. What is Pooja's present age?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17 years",
+      "20 years",
+      "26 years",
+      "28 years",
+      "30 years"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (20 years). 1. (5k + 6)/(6k + 6) = 7/8 ⇒ k = 3 ⇒ Pooja 18 + 2 = 20.",
+    "solution": "Answer: Option B (20 years). Let two years ago Neha = 5x and Pooja = 6x. Present ages: Neha = 5x + 2, Pooja = 6x + 2. Four years from now: 8(5x + 6) = 7(6x + 6), giving x = 3. Pooja's present age = 6x + 2 = 20 years.",
     "source": "CrossQ CET 2026 Slot 6, Q23",
-    "image": "/questions/cet-qa-26-s6/p17.jpg"
+    "subtopic": "Ratio of ages"
   },
   {
     "id": "CQA26S6-24",
@@ -490,20 +518,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The difference between two numbers is 1660. If 7.5% of one number is equal to 12.5% of the other number, find the larger number.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1992",
+      "2075",
+      "2490",
+      "4150",
+      "3150"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (4150). 1. a : b = 5 : 3; 2 parts = 1660 ⇒ 5 × 830 = 4150.",
+    "solution": "Answer: Option D (4150). 7.5a = 12.5b gives a : b = 5 : 3. With a - b = 1660, 2k = 1660 gives k = 830, so the larger number a = 5 x 830 = 4150.",
     "source": "CrossQ CET 2026 Slot 6, Q24",
-    "image": "/questions/cet-qa-26-s6/p17.jpg"
+    "subtopic": "Ratio and difference"
   },
   {
     "id": "CQA26S6-25",
@@ -512,20 +540,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Number system",
+    "topic": "Number series",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the odd number in the following series: 216, 214, 211, 206, 200, 188",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "206",
+      "188",
+      "211",
+      "200",
+      "214"
     ],
-    "answer": 3,
-    "solution": "Answer: Option D (200). 1. Differences −2, −3, −5, −7, −11 (primes) ⇒ 199, not 200.",
+    "answer": 2,
+    "solution": "Answer: Option C (211). The only odd number in the series is 211.",
     "source": "CrossQ CET 2026 Slot 6, Q25",
-    "image": "/questions/cet-qa-26-s6/p18.jpg"
+    "subtopic": "Odd one out"
   },
   {
     "id": "CQA26S6-26",
@@ -534,20 +562,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Number series",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the odd one out from the following numbers: 510, 254, 126, 64, 30, 14, 6",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "254",
+      "126",
+      "64",
+      "30",
+      "6"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (64). 1. 2ⁿ − 2: should be 62.",
+    "solution": "Answer: Option C (64). The other numbers fit the pattern 2^n - 2 (510 = 512 - 2, 254 = 256 - 2, 126 = 128 - 2, 30 = 32 - 2, 14 = 16 - 2, 6 = 8 - 2). 64 does not fit, so it is the odd one out.",
     "source": "CrossQ CET 2026 Slot 6, Q26",
-    "image": "/questions/cet-qa-26-s6/p18.jpg"
+    "subtopic": "Odd one out"
   },
   {
     "id": "CQA26S6-27",
@@ -556,20 +584,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Percentage",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the value of the following: 30% of 40% of 2/5 of 2500.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "500",
+      "400",
+      "360",
+      "120",
+      "109"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (120). 1. 1000 → 400 → 120.",
+    "solution": "Answer: Option D (120). 0.3 x 0.4 x 0.4 x 2500 = 0.048 x 2500 = 120.",
     "source": "CrossQ CET 2026 Slot 6, Q27",
-    "image": "/questions/cet-qa-26-s6/p19.jpg"
+    "subtopic": "Successive fractions"
   },
   {
     "id": "CQA26S6-28",
@@ -578,20 +606,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Eight taps are fitted to a water tank. Some are inlet taps that fill the tank, while the remaining are outlet taps that empty it. Each inlet tap can fill the tank in 12 hours, and each outlet tap can empty the tank in 36 hours. When all the taps are opened together, the tank is filled in 3 hours. How many of the taps are inlet (water) taps?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (5). 1. x/12 − (8 − x)/36 = 1/3 ⇒ x = 5.",
+    "solution": "Answer: Option C (5). Let x be the number of inlet taps. x/12 - (8 - x)/36 = 1/3. Multiplying by 36 gives 3x - 8 + x = 12, so x = 5.",
     "source": "CrossQ CET 2026 Slot 6, Q28",
-    "image": "/questions/cet-qa-26-s6/p19.jpg"
+    "subtopic": "Inlet and outlet taps"
   },
   {
     "id": "CQA26S6-29",
@@ -600,20 +628,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Arithmetic progression",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the sum of all numbers divisible by 6 between 100 and 400.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11,850",
+      "12,300",
+      "12,450",
+      "12,600",
+      "12,900"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (12,450). 1. 50 terms × (102 + 396)/2 = 12,450.",
+    "solution": "Answer: Option C (12,450). The numbers are 102, 108, ..., 396, which is 50 terms. Sum = 50 x (102 + 396)/2 = 12450.",
     "source": "CrossQ CET 2026 Slot 6, Q29",
-    "image": "/questions/cet-qa-26-s6/p20.jpg"
+    "subtopic": "Sum of multiples"
   },
   {
     "id": "CQA26S6-30",
@@ -622,20 +650,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Fractions",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Arrange the following fractions in descending order: 97/101, 48/50, 89/93, 76/79",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "48/50 > 97/101 > 76/79 > 89/93",
+      "97/101 > 48/50 > 89/93 > 76/79",
+      "48/50 > 76/79 > 97/101 > 89/93",
+      "76/79 > 97/101 > 48/50 > 89/93",
+      "97/101 > 76/79 > 48/50 > 89/93"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (76/79 > 97/101 > 48/50 > 89/93). 1. 0.962 > 0.960 > 0.960 > 0.957. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (76/79 > 97/101 > 48/50 > 89/93). Decimal values: 76/79 = 0.9620, 97/101 = 0.9604, 48/50 = 0.9600, 89/93 = 0.9570. Descending order: 76/79 > 97/101 > 48/50 > 89/93.",
     "source": "CrossQ CET 2026 Slot 6, Q30",
-    "image": "/questions/cet-qa-26-s6/p20.jpg"
+    "subtopic": "Ordering fractions"
   },
   {
     "id": "CQA26S6-31",
@@ -644,20 +672,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Races",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a 1-kilometre race, A, B and C are three participants. A can give B a start of 50 metres and C a start of 69 metres. How many metres start can B give C in the same race?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15 meters",
+      "18 meters",
+      "20 meters",
+      "21 meters",
+      "23 meters"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (20 m). 1. C runs 931 × 1000/950 = 980 when B runs 1000 ⇒ 20 m.",
+    "solution": "Answer: Option C (20 meters). When A runs 1000 m, B runs 950 m and C runs 931 m. So B:C = 950:931. B gives C a start of 1000 x (1 - 931/950) = 20 m.",
     "source": "CrossQ CET 2026 Slot 6, Q31",
-    "image": "/questions/cet-qa-26-s6/p21.jpg"
+    "subtopic": "Start in a race"
   },
   {
     "id": "CQA26S6-32",
@@ -666,20 +694,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Family relations",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Lata has the same number of sisters as brothers. Her brother Shyam has twice as many sisters as brothers. How many children are there in the family?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3",
+      "5",
+      "6",
+      "7",
+      "8"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (7). 1. girls − 1 = boys, girls = 2(boys − 1) ⇒ 3 boys, 4 girls.",
+    "solution": "Answer: Option D (7). Let Lata have B brothers and S sisters (excluding herself). Lata has S - 1 sisters and B brothers, so S - 1 = B. Shyam has S sisters and B - 1 brothers, so S = 2(B - 1). This gives B = 3 and S = 4. Total children = 3 + 4 = 7.",
     "source": "CrossQ CET 2026 Slot 6, Q32",
-    "image": "/questions/cet-qa-26-s6/p21.jpg"
+    "subtopic": "Siblings"
   },
   {
     "id": "CQA26S6-33",
@@ -688,20 +716,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A card is drawn from a set of playing cards. What is the probability that the card drawn is a king or a queen?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/2",
+      "1/4",
+      "2/13",
+      "5/13",
+      "1/13"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (2/13). 1. 8/52 = 2/13.",
+    "solution": "Answer: Option C (2/13). There are 8 kings and queens in a 52-card deck, so the probability is 8/52 = 2/13.",
     "source": "CrossQ CET 2026 Slot 6, Q33",
-    "image": "/questions/cet-qa-26-s6/p22.jpg"
+    "subtopic": "Playing cards"
   },
   {
     "id": "CQA26S6-34",
@@ -710,20 +738,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A card is drawn from a set of playing cards. What is the probability that a card of red suit?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/2",
+      "1/4",
+      "1/13",
+      "2/13",
+      "13/25"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1/2). 1. 26/52.",
+    "solution": "Answer: Option A (1/2). Half the 52 cards are red (26 cards), so the probability is 1/2.",
     "source": "CrossQ CET 2026 Slot 6, Q34",
-    "image": "/questions/cet-qa-26-s6/p22.jpg"
+    "subtopic": "Playing cards"
   },
   {
     "id": "CQA26S6-35",
@@ -732,20 +760,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A card is drawn from a set of playing cards. What is the probability that a card having a number less than 9?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/2",
+      "1/4",
+      "7/13",
+      "8/13",
+      "2/13"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (7/13). 1. 28/52 = 7/13.",
+    "solution": "Answer: Option C (7/13). Ranks 2 to 8 in each of 4 suits give 28 cards, so the probability is 28/52 = 7/13.",
     "source": "CrossQ CET 2026 Slot 6, Q35",
-    "image": "/questions/cet-qa-26-s6/p23.jpg"
+    "subtopic": "Playing cards"
   },
   {
     "id": "CQA26S6-36",
@@ -754,20 +782,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Shares and dividends",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A man invested Rs. 18,000 in Rs. 50 shares of a company at a 20% premium. If the company declares a 12% dividend at the end of the year, how much dividend will he receive?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1,440",
+      "Rs. 1,500",
+      "Rs. 1,600",
+      "Rs. 1,800",
+      "Rs. 2,160"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (₹1,800). 1. 300 shares at ₹60; dividend ₹6 each = 1,800.",
+    "solution": "Answer: Option D (Rs. 1,800). Price per share = 50 x 1.2 = Rs. 60, so he buys 18000/60 = 300 shares. Dividend = 12% of Rs. 50 = Rs. 6 per share, giving 300 x 6 = Rs. 1,800.",
     "source": "CrossQ CET 2026 Slot 6, Q36",
-    "image": "/questions/cet-qa-26-s6/p23.jpg"
+    "subtopic": "Premium and dividend"
   },
   {
     "id": "CQA26S6-37",
@@ -776,20 +804,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Profit & loss",
+    "topic": "Partnership",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two partners invest Rs. 1,80,000 and Rs. 1,20,000 respectively in a business. They agree that 50% of the total profit will be divided equally between them, and the remaining profit will be treated as interest on capital. If one partner receives Rs. 600 more than the other, what is the total profit earned?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 6,000",
+      "Rs. 7,000",
+      "Rs. 7,500",
+      "Rs. 8,000",
+      "Rs. 9,000"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (₹6,000). 1. Difference = 1/5 of half the profit = 0.1P = 600 ⇒ P = 6,000.",
+    "solution": "Answer: Option A (Rs. 6,000). Let total profit = P. Equal share = P/4 each. Interest share is in ratio 3 : 2 on P/2, giving 3P/10 and 2P/10. Difference = (3P/10 - 2P/10) = P/10 = 600, so P = Rs. 6,000.",
     "source": "CrossQ CET 2026 Slot 6, Q37",
-    "image": "/questions/cet-qa-26-s6/p24.jpg"
+    "subtopic": "Profit sharing with interest"
   },
   {
     "id": "CQA26S6-38",
@@ -798,20 +826,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many times does the digit 2 appear in all the natural numbers from 1 to 200 (both inclusive)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "39",
+      "40",
+      "41",
+      "42",
+      "44"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (41). 1. Units 20 + tens 20 + 200 = 41.",
+    "solution": "Answer: Option C (41). Units digit 2: 2, 12, ..., 192 gives 20. Tens digit 2: 20-29 and 120-129 gives 20. Hundreds digit 2: 200 gives 1. Total = 41.",
     "source": "CrossQ CET 2026 Slot 6, Q38",
-    "image": "/questions/cet-qa-26-s6/p24.jpg"
+    "subtopic": "Digit counting"
   },
   {
     "id": "CQA26S6-39",
@@ -820,20 +848,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the value of 1.43 + 6 1/4 - 3 1/5 + 0.88 - (2.5 x 0.32).",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "45.6",
+      "4.56",
+      "0.456",
+      "5.46",
+      "5.13"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4.56). 1. 1.43 + 6.25 − 3.2 + 0.88 − 0.8 = 4.56.",
+    "solution": "Answer: Option B (4.56). 1.43 + 6.25 - 3.2 + 0.88 - 0.8 = 4.56.",
     "source": "CrossQ CET 2026 Slot 6, Q39",
-    "image": "/questions/cet-qa-26-s6/p25.jpg"
+    "subtopic": "Decimals and fractions"
   },
   {
     "id": "CQA26S6-40",
@@ -842,20 +870,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the value of 999 1/7 + 999 2/7 + 999 3/7 + 999 4/7 + 999 5/7 + 999 6/7.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5994",
+      "5995",
+      "5997",
+      "6000",
+      "6003"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (5997). 1. 6 × 999 + 21/7 = 5997.",
+    "solution": "Answer: Option C (5997). The sum = 6 x 999 + (1 + 2 + 3 + 4 + 5 + 6)/7 = 5994 + 3 = 5997.",
     "source": "CrossQ CET 2026 Slot 6, Q40",
-    "image": "/questions/cet-qa-26-s6/p25.jpg"
+    "subtopic": "Mixed numbers"
   },
   {
     "id": "CQA26S6-41",
@@ -864,20 +892,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Surds and roots",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the value of x if sqrt(1.44/x) = 0.1.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1.44",
+      "12",
+      "144",
+      "14.4",
+      "1.04"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (144). 1. 1.44/x = 0.01 ⇒ x = 144. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (144). Squaring: 1.44/x = 0.01, so x = 144.",
     "source": "CrossQ CET 2026 Slot 6, Q41",
-    "image": "/questions/cet-qa-26-s6/p26.jpg"
+    "subtopic": "Square root equation"
   },
   {
     "id": "CQA26S6-42",
@@ -886,20 +914,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A cylinder is surmounted by a cone at one end and a hemisphere at the other end. The common radius is 3.5 cm, the height of the cylinder is 6.5 cm, and the total height of the structure is 12.8 cm. The volume V of the structure lies between:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "370 cm^3 to 380 cm^3",
+      "3800 cm^3 to 390 cm^3",
+      "390 cm^3 to 400 cm^3",
+      "420 cm^3 to 440 cm^3",
+      "480 cm^3 to 520 cm^3"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (370 to 380 cm³). 1. Cone height 2.8 ⇒ V = π × 12.25 × 9.767 ≈ 376 cm³.",
+    "solution": "Answer: Option A (370 cm^3 to 380 cm^3). Cone height = 12.8 - 6.5 - 3.5 = 2.8 cm. Cylinder = pi x 12.25 x 6.5 = 79.625 pi. Cone = (1/3) pi x 12.25 x 2.8 = 11.433 pi. Hemisphere = (2/3) pi x 42.875 = 28.583 pi. Total = 119.64 pi, about 375.9 cm^3, which lies between 370 and 380 cm^3.",
     "source": "CrossQ CET 2026 Slot 6, Q42",
-    "image": "/questions/cet-qa-26-s6/p26.jpg"
+    "subtopic": "Combined solids"
   },
   {
     "id": "CQA26S6-43",
@@ -908,20 +936,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Geometry",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "An angle that is less than 360 degrees and more than 180 degrees is called?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Acute Angle",
+      "Obtuse Angle",
+      "Reflex Angle",
+      "Complete Angle",
+      "Complementary angle"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Reflex angle). 1. Between 180° and 360°.",
+    "solution": "Answer: Option C (Reflex Angle). An angle between 180 degrees and 360 degrees is a reflex angle.",
     "source": "CrossQ CET 2026 Slot 6, Q43",
-    "image": "/questions/cet-qa-26-s6/p27.jpg"
+    "subtopic": "Types of angles"
   },
   {
     "id": "CQA26S6-44",
@@ -930,20 +958,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A solid lead sphere of radius 8 cm is melted and recast into two types of smaller spherical balls: 40% of the molten lead is used to make balls of radius 1 cm, and the remaining 60% is used to make balls of radius 2 cm. During recasting, 10% of the total lead is wasted. How many balls of radius 1 cm can be made?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "184",
+      "192",
+      "204",
+      "216",
+      "256"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (184). 1. 512 × 0.9 = 460.8; 40% = 184.3 ⇒ 184 balls.",
+    "solution": "Answer: Option A (184). Volume of the sphere is proportional to 8^3 = 512. After 10% waste, 460.8 units remain. 40% of that is 184.32 units, and each radius-1 ball takes 1 unit, so 184 balls can be made.",
     "source": "CrossQ CET 2026 Slot 6, Q44",
-    "image": "/questions/cet-qa-26-s6/p27.jpg"
+    "subtopic": "Recasting spheres"
   },
   {
     "id": "CQA26S6-45",
@@ -952,20 +980,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "General",
+    "topic": "Averages and distribution",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "When a certain amount is distributed equally among 14 girls, each girl receives Rs. 160 more than what she would receive if the same amount were distributed equally among 18 girls. If Rs. 1,120 is kept aside before distribution and the remaining amount is then distributed among 14 girls, each girl now receives Rs. 80 less than before. Find the original total amount.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 8,640",
+      "Rs. 9,600",
+      "Rs. 10,080",
+      "Rs. 11,520",
+      "Rs. 12,520"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (₹10,080). 1. S/14 − S/18 = 160 ⇒ S = 10,080.",
+    "solution": "Answer: Option C (Rs. 10,080). A/14 - A/18 = 160 gives A = 160 x 63 = Rs. 10,080. Check: (10080 - 1120)/14 = 640 = 720 - 80.",
     "source": "CrossQ CET 2026 Slot 6, Q45",
-    "image": "/questions/cet-qa-26-s6/p28.jpg"
+    "subtopic": "Equal distribution"
   },
   {
     "id": "CQA26S6-46",
@@ -974,20 +1002,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "House rent per month is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 6000",
+      "Rs. 6152",
+      "Rs. 6057",
+      "Rs. 6048",
+      "Rs. 7740"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 6057). 1. Salary ₹33,650: PF 12%, rent 18%, food 25%, medical 13%, entertainment 9%. 2. 18% = 6,057.",
+    "solution": "Answer: Option C (Rs. 6057). Total monthly income Rs. 33,650. House rent = 18% of 33,650 = Rs. 6,057.",
     "source": "CrossQ CET 2026 Slot 6, Q46",
-    "image": "/questions/cet-qa-26-s6/p30.jpg"
+    "image": "/questions/cet-qa-26-s6/p29.jpg",
+    "subtopic": "Family budget"
   },
   {
     "id": "CQA26S6-47",
@@ -996,20 +1025,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Annual saving in the form of provident funds?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 48456",
+      "Rs. 48540",
+      "Rs. 44856",
+      "Rs. 45480",
+      "Rs. 46480"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Rs. 48456). 1. Salary ₹33,650: PF 12%, rent 18%, food 25%, medical 13%, entertainment 9%. 2. 12% = 4,038 × 12 = 48,456.",
+    "solution": "Answer: Option A (Rs. 48456). Provident fund = 12% of 33,650 = Rs. 4,038 per month. Annual = 4,038 x 12 = Rs. 48,456.",
     "source": "CrossQ CET 2026 Slot 6, Q47",
-    "image": "/questions/cet-qa-26-s6/p30.jpg"
+    "image": "/questions/cet-qa-26-s6/p29.jpg",
+    "subtopic": "Family budget"
   },
   {
     "id": "CQA26S6-48",
@@ -1018,20 +1048,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "After provident fund deduction and payment of house rent, total monthly income of family remains?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 23545",
+      "Rs. 24435",
+      "Rs. 23555",
+      "Rs. 25355",
+      "Rs. 26355"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 23555). 1. Salary ₹33,650: PF 12%, rent 18%, food 25%, medical 13%, entertainment 9%. 2. 70% = 23,555.",
+    "solution": "Answer: Option C (Rs. 23555). Income after provident fund (4,038) and house rent (6,057) = 33,650 - 10,095 = Rs. 23,555.",
     "source": "CrossQ CET 2026 Slot 6, Q48",
-    "image": "/questions/cet-qa-26-s6/p30.jpg"
+    "image": "/questions/cet-qa-26-s6/p29.jpg",
+    "subtopic": "Family budget"
   },
   {
     "id": "CQA26S6-49",
@@ -1040,20 +1071,21 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Total amount per month, the family spends on food and entertainment combined together is?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 11432",
+      "Rs. 11441",
+      "Rs. 12315",
+      "Rs. 12443",
+      "Rs. 13443"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Rs. 11441). 1. Salary ₹33,650: PF 12%, rent 18%, food 25%, medical 13%, entertainment 9%. 2. 34% = 11,441.",
+    "solution": "Answer: Option B (Rs. 11441). Food (25%) + Entertainment (9%) = 34% of 33,650 = Rs. 11,441.",
     "source": "CrossQ CET 2026 Slot 6, Q49",
-    "image": "/questions/cet-qa-26-s6/p31.jpg"
+    "image": "/questions/cet-qa-26-s6/p29.jpg",
+    "subtopic": "Family budget"
   },
   {
     "id": "CQA26S6-50",
@@ -1062,19 +1094,20 @@
     "year": 2026,
     "slot": 6,
     "set": "DI and Quant · CET PYQ 2026 · Slot 6",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the difference between medical and entertainment expenses?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1346",
+      "1386",
+      "2019",
+      "2355",
+      "3365"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1346). 1. Salary ₹33,650: PF 12%, rent 18%, food 25%, medical 13%, entertainment 9%. 2. 4% = 1,346. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (1346). Medical (13%) - Entertainment (9%) = 4% of 33,650 = Rs. 1,346.",
     "source": "CrossQ CET 2026 Slot 6, Q50",
-    "image": "/questions/cet-qa-26-s6/p31.jpg"
+    "image": "/questions/cet-qa-26-s6/p29.jpg",
+    "subtopic": "Family budget"
   }
 ]
