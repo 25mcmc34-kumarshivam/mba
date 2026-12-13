@@ -6,20 +6,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "When 3^333 is divided by 11, the remainder is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "10",
+      "3",
+      "11",
+      "5"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (5). 1. 3⁵ = 243 ≡ 1 (mod 11); 333 = 5 × 66 + 3 ⇒ 3³³³ ≡ 3³ = 27 ≡ 5.",
+    "solution": "Answer: Option E (5). 3^5 = 243 = 22 x 11 + 1, so 3^5 gives remainder 1. 333 = 5 x 66 + 3, so 3^333 leaves the same remainder as 3^3 = 27, which is 5 mod 11.",
     "source": "CrossQ CET 2025 Slot 2, Q1",
-    "image": "/questions/cet-qa-25-s2/p01.jpg"
+    "subtopic": "Remainders and powers"
   },
   {
     "id": "CQA25S2-02",
@@ -28,20 +28,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Geometry & mensuration",
+    "topic": "Geometry",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "ABCD is a trapezium in which AB is parallel to CD. The sides AD and BC, when extended, intersect at point E. If AB = 2 cm, CD = 1 cm, and the perimeter of ABCD is 6 cm, then the perimeter, in cm, of triangle AEB is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "6",
+      "8",
+      "4",
+      "9",
+      "7"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (8). 1. CD = AB/2 and CD ∥ AB ⇒ D, C are midpoints of EA, EB; AD + BC = 6 − 3 = 3. 2. Perimeter = 2(AD + BC) + AB = 6 + 2 = 8 cm.",
+    "solution": "Answer: Option B (8). Triangles EDC and EAB are similar with ratio 1:2, so AE = 2ED and EB = 2EC. Then AD = ED and BC = EC, and AD + BC = 3 from the perimeter 6 - 2 - 1. Perimeter of AEB = 2(ED + EC) + 2 = 2(3) + 2 = 8 cm.",
     "source": "CrossQ CET 2025 Slot 2, Q2",
-    "image": "/questions/cet-qa-25-s2/p04.jpg"
+    "subtopic": "Similar triangles and trapezium"
   },
   {
     "id": "CQA25S2-03",
@@ -50,20 +50,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete it in 100 days. Amal starts and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, how many days would the task have required?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "138 days",
+      "101 days",
+      "143 days",
+      "166 days",
+      "139 days"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (139 days). 1. Rates (per 300 units): A 1, V 1, S 2 per day. 2. 6-day cycle = 13 units; 23 cycles = 138 days = 299 units ⇒ day 139 (A) finishes.",
+    "solution": "Answer: Option E (139 days). A + V = 1/150, V + S = 1/100. From 75A + 135V + 45S = 1 we get V = 1/300, A = 1/300, S = 1/150. In each 6-day cycle the work done is 6A + 3V + 2S = 13/300. After 23 cycles (138 days) 299/300 is done, and day 139 (Amal) completes the rest. Answer: 139 days.",
     "source": "CrossQ CET 2025 Slot 2, Q3",
-    "image": "/questions/cet-qa-25-s2/p05.jpg"
+    "subtopic": "Alternate-day work"
   },
   {
     "id": "CQA25S2-04",
@@ -72,20 +72,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Average",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A company has 40 employees whose names are listed in a certain order. In 1925, the average bonus of the first 30 employees was Rs. 40000, of the last 30 was Rs. 60000, and of the first 10 and last 10 together was Rs. 50000. Next year, the average bonus of the first 10 increased by 100%, of the last 10 increased by 200%, and of the remaining employees was unchanged. Then the average bonus of all 40 employees in 1926 would be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "90000",
+      "88000",
+      "85000",
+      "80000",
+      "95000"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (95000). 1. F + M = 12, M + L = 18, F + L = 10 (lakh) ⇒ total 20: F = 2, M = 10, L = 8. 2. 1926 total = 2×2 + 10 + 3×8 = 38 lakh ⇒ average 95,000.",
+    "solution": "Answer: Option E (95000). Let groups be A (1-10), B (11-30), C (31-40). A + B = 1200000, B + C = 1800000, A + C = 1000000, so the 1925 total is 2000000 and A = 200000, C = 800000, B = 1000000. In 1926 the total is 2A + B + 3C = 3800000, so the average is 95000.",
     "source": "CrossQ CET 2025 Slot 2, Q4",
-    "image": "/questions/cet-qa-25-s2/p05.jpg"
+    "subtopic": "Group averages with growth"
   },
   {
     "id": "CQA25S2-05",
@@ -94,20 +94,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Algebra",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If (x + 6 sqrt2)^(1/2) - (x - 6 sqrt2)^(1/2) = 2 sqrt2, then x equals:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2",
+      "17",
+      "11",
+      "13",
+      "12"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (11). 1. u − v = 2√2, u² − v² = 12√2 ⇒ u + v = 6 ⇒ u = 3 + √2. 2. x + 6√2 = 11 + 6√2 ⇒ x = 11.",
+    "solution": "Answer: Option C (11). Squaring gives 2x - 2 sqrt(x^2 - 72) = 8, so x - 4 = sqrt(x^2 - 72). Squaring again gives 8x = 88, so x = 11.",
     "source": "CrossQ CET 2025 Slot 2, Q5",
-    "image": "/questions/cet-qa-25-s2/p06.jpg"
+    "subtopic": "Surds and radicals"
   },
   {
     "id": "CQA25S2-06",
@@ -116,20 +116,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Mixtures and alligations",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A vessel contained a certain amount of a solution of acid and water. When 2 litres of water were added, the new solution had 50% acid. When 15 litres of acid were further added to this new solution, the final solution had 80% acid. The ratio of water and acid in the original solution would have been:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5 : 3",
+      "3 : 5",
+      "7 : 8",
+      "4 : 5",
+      "2 : 3"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (3 : 5). 1. After +2 L water: a = w + 2. After +15 L acid: a + 15 = 0.8(2a + 15) ⇒ a = 5, w = 3. 2. Water : acid = 3 : 5.",
+    "solution": "Answer: Option B (3 : 5). Let acid = A and water = W. From A = (A + W + 2)/2, A = W + 2. Then A + 15 = 0.8(A + W + 17) gives A = 5 and W = 3. Water : acid = 3 : 5.",
     "source": "CrossQ CET 2025 Slot 2, Q6",
-    "image": "/questions/cet-qa-25-s2/p06.jpg"
+    "subtopic": "Acid and water"
   },
   {
     "id": "CQA25S2-07",
@@ -138,20 +138,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many times will you write even numerals if you write all the numbers from 291 to 300?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "17",
+      "15",
+      "14",
+      "13"
     ],
-    "answer": 4,
-    "solution": "Answer: Option E (13). 1. Even digits (2, 4, 6, 8) in 291–299: 1, 2, 1, 2, 1, 2, 1, 2, 1 = 13. 2. Key doesn't count 0 as even (otherwise 15).",
+    "answer": 2,
+    "solution": "Answer: Option C (15). Count the even digits: 291 (2), 292 (2,2), 293 (2), 294 (2,4), 295 (2), 296 (2,6), 297 (2), 298 (2,8), 299 (2), 300 (0,0). Total = 1+2+1+2+1+2+1+2+1+2 = 15.",
     "source": "CrossQ CET 2025 Slot 2, Q7",
-    "image": "/questions/cet-qa-25-s2/p07.jpg"
+    "subtopic": "Digit counting"
   },
   {
     "id": "CQA25S2-08",
@@ -160,20 +160,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Solve: 8796 x 223 + 8796 x 77",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2638800",
+      "2716740",
+      "2736900",
+      "2637700",
+      "2658560"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (2638800). 1. 8796 × (223 + 77) = 8796 × 300 = 26,38,800.",
+    "solution": "Answer: Option A (2638800). 8796 x (223 + 77) = 8796 x 300 = 2638800.",
     "source": "CrossQ CET 2025 Slot 2, Q8",
-    "image": "/questions/cet-qa-25-s2/p07.jpg"
+    "subtopic": "Distributive law"
   },
   {
     "id": "CQA25S2-09",
@@ -182,20 +182,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "HCF and LCM",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the lowest of all the given numbers which when divided by 16, 18, 20 and 25 leaves 4 as remainder in each case, but when divided by 7 leaves no remainder.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "19000",
+      "18004",
+      "17004",
+      "18000",
+      "18002"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (18004). 1. N = 3600k + 4; 3600 ≡ 2 (mod 7) ⇒ 2k + 4 ≡ 0 ⇒ k = 5. 2. N = 18004. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (18004). LCM(16, 18, 20, 25) = 3600, so the numbers are 3600k + 4. We need 3600k + 4 divisible by 7; 3600 = 2 mod 7, so 2k + 4 = 0 mod 7, which gives k = 5. The number is 18004.",
     "source": "CrossQ CET 2025 Slot 2, Q9",
-    "image": "/questions/cet-qa-25-s2/p08.jpg"
+    "subtopic": "Remainder with LCM"
   },
   {
     "id": "CQA25S2-10",
@@ -204,20 +204,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A team of 8 shooters joins a shooting competition. The best marksman scored 85 points. If he had scored 92 points, the average score for the team would have been 84. Determine the number of points the team scored in the competition.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "588",
+      "555",
+      "672",
+      "645",
+      "665"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (665). 1. 8 × 84 = 672 with 92 ⇒ actual = 672 − 7 = 665.",
+    "solution": "Answer: Option E (665). Raising the best score by 7 raises the total by 7, so the new total is 84 x 8 = 672. The original total is 665.",
     "source": "CrossQ CET 2025 Slot 2, Q10",
-    "image": "/questions/cet-qa-25-s2/p08.jpg"
+    "subtopic": "Team average"
   },
   {
     "id": "CQA25S2-11",
@@ -226,20 +226,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The cost price of an article is 64% of the marked price. Calculate the percent gain after allowing a discount of 12%.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "87.5 %",
+      "33.33 %",
+      "52.5 %",
+      "37.5 %",
+      "62.5 %"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (37.5 %). 1. MP 100, CP 64, SP 88 ⇒ gain 24/64 = 37.5%.",
+    "solution": "Answer: Option D (37.5 %). Let MP = 100. CP = 64 and SP = 88 after the 12% discount. Gain = 24/64 = 37.5%.",
     "source": "CrossQ CET 2025 Slot 2, Q11",
-    "image": "/questions/cet-qa-25-s2/p09.jpg"
+    "subtopic": "Discount and gain"
   },
   {
     "id": "CQA25S2-12",
@@ -248,20 +248,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Percentage",
+    "topic": "Partnership",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two friends P and Q started a business investing in the ratio 5 : 6. R joined them after six months, investing an amount equal to that of Q. At the end of the year, 20% profit was earned, which was equal to Rs. 98000. Determine the amount invested by R.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 105000",
+      "Rs. 420000",
+      "Rs. 200000",
+      "Rs. 110000",
+      "Rs. 210000"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (Rs. 210000). 1. Time-weighted capital 5x + 6x + 3x = 14x; 20% of it = 98,000 ⇒ 14x = 4,90,000 ⇒ x = 35,000. 2. R = 6x = 2,10,000.",
+    "solution": "Answer: Option E (Rs. 210000). Let P = 5x and Q = R... Q = 6x, so R = 6x. Capital-months: P 60x, Q 72x, R 36x. Profit = 20% of capital-months/12 = 0.2(5x + 6x + 3x) = 2.8x = 98000, so x = 35000. R = 6x = Rs. 210000.",
     "source": "CrossQ CET 2025 Slot 2, Q12",
-    "image": "/questions/cet-qa-25-s2/p11.jpg"
+    "subtopic": "Partnership with late joiner"
   },
   {
     "id": "CQA25S2-13",
@@ -270,20 +270,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Average",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A town is supplied with water from a big overhead tank which is fed with a constant volume of water regularly. When the tank is full, if 32000 gallons are used daily, the supply fails in 50 days. However, if 37000 gallons are used daily, the supply lasts for 40 days only. How much water can be used daily without the supply ever failing?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20000 gallons",
+      "18000 gallons",
+      "15000 gallons",
+      "12000 gallons",
+      "32000 gallons"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (12000 gallons). 1. 50(32000 − r) = 40(37000 − r) ⇒ r = 12,000. 2. Using ≤ inflow means the supply never fails.",
+    "solution": "Answer: Option D (12000 gallons). Let the tank hold C gallons and the inflow be r gallons per day. C = 50(32000 - r) = 40(37000 - r), so 120000 = 10r and r = 12000. The supply never fails if 12000 gallons are used daily.",
     "source": "CrossQ CET 2025 Slot 2, Q13",
-    "image": "/questions/cet-qa-25-s2/p12.jpg"
+    "subtopic": "Tank inflow and outflow"
   },
   {
     "id": "CQA25S2-14",
@@ -292,20 +292,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Time, speed & distance",
+    "topic": "Boats and streams",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A boat takes 8 hours to cover a distance while travelling upstream, whereas while travelling downstream it takes 6 hours. If the speed of the current is 4 kmph, what is the speed of the boat in still water?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28 kmph",
+      "8 kmph",
+      "32 kmph",
+      "30 kmph",
+      "14 kmph"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (28 kmph). 1. 8(b − 4) = 6(b + 4) ⇒ b = 28 km/h.",
+    "solution": "Answer: Option A (28 kmph). Let the boat speed be b. 8(b - 4) = 6(b + 4) gives 2b = 56, so b = 28 kmph.",
     "source": "CrossQ CET 2025 Slot 2, Q14",
-    "image": "/questions/cet-qa-25-s2/p12.jpg"
+    "subtopic": "Upstream and downstream"
   },
   {
     "id": "CQA25S2-15",
@@ -314,20 +314,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A train 400 m long overtook a man walking along the line in the same direction as the train, at the rate of 5 kmph, and passed him in 40 seconds. The train reached the station 20 minutes after passing the man. In what time did the man reach the station?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2 hr 24 min 48 sec",
+      "2 hr 24 min 24 sec",
+      "2 hr 30 min 40 sec",
+      "2 hr 36 min 48 sec",
+      "2 hr 48 min 48 sec"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (2 hr 48 min 48 sec). 1. Relative speed 400 m/40 s = 36 km/h ⇒ train 41 km/h. 2. Man's distance = 41/3 + 0.4 = 14.067 km ⇒ at 5 km/h = 2 h 48 min 48 s.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 2, Q15",
-    "image": "/questions/cet-qa-25-s2/p13.jpg"
+    "subtopic": "Train and man"
   },
   {
     "id": "CQA25S2-16",
@@ -336,20 +336,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Percentage",
+    "topic": "Simple interest",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Rashesh bought a mobile from a local store. He paid 1/6 of the price via UPI and 1/3 of the price via cash. He agreed to pay the balance amount a year later. While paying back the balance amount, Rashesh paid 10% interest on the balance amount. If the interest paid was Rs. 6000, what was the original price of the mobile?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 110000",
+      "Rs. 120000",
+      "Rs. 90000",
+      "Rs. 100000",
+      "Rs. 150000"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Rs. 120000). 1. Paid 1/6 + 1/3 = 1/2 ⇒ 10% of P/2 = 6000 ⇒ P = 1,20,000.",
+    "solution": "Answer: Option B (Rs. 120000). Paid now = 1/6 + 1/3 = 1/2 of the price, so the balance is P/2. Interest = 10% of P/2 = P/20 = 6000, so P = Rs. 120000.",
     "source": "CrossQ CET 2025 Slot 2, Q16",
-    "image": "/questions/cet-qa-25-s2/p13.jpg"
+    "subtopic": "Instalment and interest"
   },
   {
     "id": "CQA25S2-17",
@@ -358,20 +358,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the product of three consecutive positive integers is 15600, then the sum of the squares of these integers is which of the following?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1777",
+      "1778",
+      "1887",
+      "1785",
+      "1877"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (3/2). 1. 3^(2x−3)(9 + 1) = 2^(2x−2)(4 + 1) ⇒ 3^(2x−3) = 2^(2x−3) ⇒ 2x − 3 = 0.",
+    "solution": "Answer: Option E (1877). 24 x 25 x 26 = 15600. Sum of squares = 576 + 625 + 676 = 1877.",
     "source": "CrossQ CET 2025 Slot 2, Q17",
-    "image": "/questions/cet-qa-25-s2/p14.jpg"
+    "subtopic": "Consecutive integers"
   },
   {
     "id": "CQA25S2-18",
@@ -380,20 +380,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Indices and surds",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If 9^(x - 1/2) - 2^(2x - 2) = 4^x - 3^(2x - 3), then x is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3/4",
+      "2/3",
+      "4/9",
+      "3/5",
+      "3/2"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (1877). 1. 24 × 25 × 26 = 15600 ⇒ 576 + 625 + 676 = 1877.",
+    "solution": "Answer: Option E (3/2). Rewrite: 3^(2x-1) + 3^(2x-3) = 4^x + 4^(x-1). So 10 x 3^(2x-3) = 5 x 4^(x-1), which gives 8 x 9^x = 27 x 4^x, (3/2)^(2x) = (3/2)^3, so x = 3/2.",
     "source": "CrossQ CET 2025 Slot 2, Q18",
-    "image": "/questions/cet-qa-25-s2/p14.jpg"
+    "subtopic": "Exponential equation"
   },
   {
     "id": "CQA25S2-19",
@@ -402,20 +402,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Permutations and combinations",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many four digit numbers, which are divisible by 6, can be formed using the digits 0, 2, 3, 4, 6, such that no digit is used more than once and 0 does not occur in the left-most position?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "50",
+      "72",
+      "108",
+      "52",
+      "64"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (50). 1. Digit sum 15 ⇒ drop 0, 3 or 6; last digit even. 2. {2,3,4,6}: 18; {0,2,4,6}: 18; {0,2,3,4}: 14 ⇒ 50. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (50). Divisible by 6 means even last digit and digit sum divisible by 3. Omitting 0 gives 18 numbers, omitting 3 gives 18, and omitting 6 gives 14 (last digit 0, 2 or 4 with a non-zero leading digit). Total = 50.",
     "source": "CrossQ CET 2025 Slot 2, Q19",
-    "image": "/questions/cet-qa-25-s2/p15.jpg"
+    "subtopic": "Divisibility with digits"
   },
   {
     "id": "CQA25S2-20",
@@ -424,20 +424,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A tank has an inlet pipe and an outlet pipe. If the outlet pipe is closed then the inlet pipe fills the empty tank in 8 hours. If the outlet pipe is open then the inlet pipe fills the empty tank in 10 hours. If only the outlet pipe is open, then in how many hours does the full tank become half-full?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "40",
+      "35",
+      "20",
+      "30",
+      "25"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (20). 1. Outlet = 1/8 − 1/10 = 1/40 ⇒ half tank in 20 h.",
+    "solution": "Answer: Option C (20). Inlet rate = 1/8, net rate with outlet open = 1/10, so outlet rate = 1/8 - 1/10 = 1/40. Emptying half the tank at 1/40 per hour takes 20 hours.",
     "source": "CrossQ CET 2025 Slot 2, Q20",
-    "image": "/questions/cet-qa-25-s2/p15.jpg"
+    "subtopic": "Inlet and outlet"
   },
   {
     "id": "CQA25S2-21",
@@ -446,20 +446,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Aadee and Aahuu have bought two pieces of land on a beach front from Emiya. Both pieces have the same perimeters, but Aadee's piece is a square while Aahuu's piece is a circle. The ratio of the areas of Aadee's piece of land to Aahuu's piece of land is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "4 : pi",
+      "1 : 4",
+      "pi : 4",
+      "4 : pi^2",
+      "pi^2 : 4"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (π : 4). 1. 4a = 2πr ⇒ a = πr/2 ⇒ a² : πr² = π : 4.",
+    "solution": "Answer: Option C (pi : 4). Let the square side be s and the circle radius r. 4s = 2 pi r gives r = 2s/pi. Area of square : area of circle = s^2 : pi(4s^2/pi^2) = pi : 4.",
     "source": "CrossQ CET 2025 Slot 2, Q21",
-    "image": "/questions/cet-qa-25-s2/p16.jpg"
+    "subtopic": "Equal perimeter"
   },
   {
     "id": "CQA25S2-22",
@@ -468,20 +468,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If a, b, c are three positive integers such that a and b are in the ratio 3 : 4 while b and c are in the ratio 2 : 1, then which one of the following is a possible value of (a + b + c)?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "210",
+      "201",
+      "213",
+      "207",
+      "205"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (207). 1. a : b : c = 3 : 4 : 2 ⇒ sum is a multiple of 9 ⇒ 207.",
+    "solution": "Answer: Option D (207). Let b = 4t, then a = 3t, and c = b/2 = 2t. So a + b + c = 9t. Among the options, only 207 is divisible by 9 (207 = 9 x 23).",
     "source": "CrossQ CET 2025 Slot 2, Q22",
-    "image": "/questions/cet-qa-25-s2/p16.jpg"
+    "subtopic": "Chain ratio"
   },
   {
     "id": "CQA25S2-23",
@@ -490,20 +490,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Amal can complete a job in 10 days and Bimal can complete it in 8 days. Amal, Bimal and Kamal together complete the job in 4 days and are paid a total amount of Rs. 1000 as remuneration. If this amount is shared by them in proportion to their work, then Kamal's share, in Rupees, will be how much?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "400",
+      "450",
+      "100",
+      "333",
+      "300"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (100). 1. Kamal = 1/4 − 1/10 − 1/8 = 1/40 ⇒ 4 days = 1/10 ⇒ Rs. 100.",
+    "solution": "Answer: Option C (100). Together they finish in 4 days, so their combined rate is 1/4. Kamal's rate = 1/4 - 1/10 - 1/8 = 1/40. Kamal's work = 4/40 = 1/10 of the job, so his share = Rs. 100.",
     "source": "CrossQ CET 2025 Slot 2, Q23",
-    "image": "/questions/cet-qa-25-s2/p17.jpg"
+    "subtopic": "Wages sharing"
   },
   {
     "id": "CQA25S2-24",
@@ -512,20 +512,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Geometry & mensuration",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The base of a vertical pillar with uniform cross section is a trapezium whose parallel sides are of lengths 10 cm and 20 cm while the other two sides are of equal lengths. The perpendicular distance between the parallel sides of the trapezium is 12 cm. If the height of the pillar is 20 cm, then determine the total area, in sq cm, of all six surfaces of the pillar.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1340",
+      "1300",
+      "1550",
+      "1520",
+      "1480"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (1480). 1. Legs √(5² + 12²) = 13 ⇒ base perimeter 56 ⇒ lateral 56 × 20 = 1120. 2. Bases 2 × 180 = 360 ⇒ total 1480.",
+    "solution": "Answer: Option E (1480). Slant side = sqrt(5^2 + 12^2) = 13 cm. Trapezium area = (10 + 20)/2 x 12 = 180 sq cm. Lateral perimeter = 10 + 13 + 20 + 13 = 56 cm, so lateral area = 56 x 20 = 1120. Total = 1120 + 2 x 180 = 1480 sq cm.",
     "source": "CrossQ CET 2025 Slot 2, Q24",
-    "image": "/questions/cet-qa-25-s2/p17.jpg"
+    "subtopic": "Prism with trapezium base"
   },
   {
     "id": "CQA25S2-25",
@@ -534,20 +534,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Let T be the set of integers {3, 11, 19, 27, ..., 451, 459, 467} and S be a subset of T such that the sum of no two elements of S is 470. In this case, the maximum possible number of elements in S will be how much?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32",
+      "34",
+      "29",
+      "28",
+      "30"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (30). 1. T = {3 + 8k}: 59 elements; 29 pairs sum to 470, plus 235. 2. One from each pair + 235 = 30.",
+    "solution": "Answer: Option E (30). T has 59 terms. Terms pair up as x and 470 - x (29 pairs), and 235 pairs with itself. From each pair we can take at most one term, giving 29 + 1 = 30.",
     "source": "CrossQ CET 2025 Slot 2, Q25",
-    "image": "/questions/cet-qa-25-s2/p18.jpg"
+    "subtopic": "Sets and pair sums"
   },
   {
     "id": "CQA25S2-26",
@@ -556,20 +556,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are 8436 steel balls, each with a radius of 1 centimetre, stacked in a pile with 1 ball on top, 3 balls in the second layer, 6 in the third layer, 10 in the fourth, and so on. The number of horizontal layers in the pile in this case will be how many?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32",
+      "34",
+      "38",
+      "36",
+      "24"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (36). 1. n(n + 1)(n + 2)/6 = 8436 ⇒ n = 36.",
+    "solution": "Answer: Option D (36). Layer k has k(k+1)/2 balls, so n layers hold n(n+1)(n+2)/6 balls. For n = 36: 36 x 37 x 38 / 6 = 8436.",
     "source": "CrossQ CET 2025 Slot 2, Q26",
-    "image": "/questions/cet-qa-25-s2/p18.jpg"
+    "subtopic": "Stacked balls"
   },
   {
     "id": "CQA25S2-27",
@@ -578,20 +578,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Geometry & mensuration",
+    "topic": "Geometry",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In triangle ABC, AB = 6, BC = 8 and AC = 10. A perpendicular dropped from B meets the side AC at D. A circle of radius BD (centre B) is drawn. If the circle cuts AB and BC at P and Q respectively, then AP : QC will be equal to which of the following?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 : 4",
+      "4 : 1",
+      "5 : 8",
+      "1 : 3",
+      "3 : 8"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (3 : 8). 1. Right angle at B; BD = 48/10 = 4.8 = BP = BQ. 2. AP = 1.2, QC = 3.2 ⇒ 3 : 8.",
+    "solution": "Answer: Option E (3 : 8). Triangle ABC is right-angled at B (36 + 64 = 100). BD = 6 x 8 / 10 = 4.8. AP = 6 - 4.8 = 1.2 and QC = 8 - 4.8 = 3.2, so AP : QC = 3 : 8.",
     "source": "CrossQ CET 2025 Slot 2, Q27",
-    "image": "/questions/cet-qa-25-s2/p19.jpg"
+    "subtopic": "Right triangle and circle"
   },
   {
     "id": "CQA25S2-28",
@@ -600,20 +600,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a 4000 metre race around a circular stadium with a circumference of 1000 metres, the fastest runner and the slowest runner reach the same point at the end of the 5th minute, for the first time after the start of the race. All runners start from the same point and each maintains a uniform speed. If the fastest runner runs at twice the speed of the slowest runner, what is the time taken by the fastest runner to finish the race?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "15 minutes",
+      "20 minutes",
+      "10 minutes",
+      "13 minutes",
+      "5 minutes"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (10 minutes). 1. Fastest gains 1000 m in 5 min ⇒ s = 200 ⇒ fastest 400 m/min. 2. 4000/400 = 10 min.",
+    "solution": "Answer: Option C (10 minutes). Relative speed = v (2v - v). They first meet after gaining 1000 m, so 5v = 1000 and v = 200 m/min. The fastest runner's speed is 400 m/min, so 4000 m takes 10 minutes.",
     "source": "CrossQ CET 2025 Slot 2, Q28",
-    "image": "/questions/cet-qa-25-s2/p19.jpg"
+    "subtopic": "Circular track"
   },
   {
     "id": "CQA25S2-29",
@@ -622,20 +622,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many even integers n, where 100 <= n <= 200, are divisible neither by seven nor by nine?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "39",
+      "40",
+      "38",
+      "37",
+      "32"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (39). 1. Even 100–200: 51; ÷14: 7, ÷18: 6, ÷126: 1 ⇒ 51 − 12 = 39. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (39). There are 51 even numbers from 100 to 200. Multiples of 14: 7 numbers. Multiples of 18: 6 numbers. Common multiple 126: 1. Excluded = 7 + 6 - 1 = 12, so the answer is 51 - 12 = 39.",
     "source": "CrossQ CET 2025 Slot 2, Q29",
-    "image": "/questions/cet-qa-25-s2/p20.jpg"
+    "subtopic": "Divisibility counting"
   },
   {
     "id": "CQA25S2-30",
@@ -644,20 +644,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Algebra",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The number of non-negative real roots of 2^x - x - 1 = 0 equals:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "3",
+      "2",
+      "0",
+      "4"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (2). 1. 2^x = x + 1 at x = 0 and x = 1 only.",
+    "solution": "Answer: Option C (2). f(x) = 2^x - x - 1 is convex and has roots at x = 0 (2^0 - 0 - 1 = 0) and x = 1 (2 - 1 - 1 = 0). A convex function has at most two roots, so there are 2 non-negative real roots.",
     "source": "CrossQ CET 2025 Slot 2, Q30",
-    "image": "/questions/cet-qa-25-s2/p20.jpg"
+    "subtopic": "Exponential equation"
   },
   {
     "id": "CQA25S2-31",
@@ -666,20 +666,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Fractions",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Amreeshdar, instead of finding the value of 7/8 th of a number, found the value of 7/18 th of the number. If his answer differed from the actual answer by 770, determine the number that Amreeshdar wanted to find.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1520",
+      "1584",
+      "1556",
+      "1656",
+      "1728"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (1584). 1. 7/8 − 7/18 = 35/72 ⇒ 35N/72 = 770 ⇒ N = 1584.",
+    "solution": "Answer: Option B (1584). Difference = (7/8 - 7/18) N = 35N/72 = 770, so N = 1584.",
     "source": "CrossQ CET 2025 Slot 2, Q31",
-    "image": "/questions/cet-qa-25-s2/p21.jpg"
+    "subtopic": "Fraction of a number"
   },
   {
     "id": "CQA25S2-32",
@@ -688,20 +688,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Geometry",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a rectangle, the difference between the sum of the adjacent sides and the diagonal is half the length of the longer side. What is the ratio of the shorter to the longer side?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 : root3",
+      "root3 : 4",
+      "2 : 5",
+      "3 : 4",
+      "root3 : 2"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (3 : 4). 1. a + b − √(a² + b²) = b/2 ⇒ √(a² + b²) = a + b/2 ⇒ ab = 3b²/4 ⇒ a/b = 3/4.",
+    "solution": "Answer: Option D (3 : 4). Let shorter side = a, longer = b. (a + b) - d = b/2 gives a + b/2 = d. Squaring: a^2 + ab + b^2/4 = a^2 + b^2, so ab = 3b^2/4 and a = 3b/4. Ratio = 3 : 4.",
     "source": "CrossQ CET 2025 Slot 2, Q32",
-    "image": "/questions/cet-qa-25-s2/p21.jpg"
+    "subtopic": "Rectangle"
   },
   {
     "id": "CQA25S2-33",
@@ -710,20 +710,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Variation",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The value of each of a set of coins varies as the square of its diameter, if its thickness remains constant, and it varies as the thickness, if the diameter remains constant. If the diameter of two coins are in the ratio 4 : 3, what should be the ratio of their thickness if the value of the first is four times that of the second?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9 : 16",
+      "9 : 4",
+      "16 : 25",
+      "16 : 9",
+      "4 : 9"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (9 : 4). 1. Value ∝ d²t: 4 = (16/9)(t₁/t₂) ⇒ 9 : 4.",
+    "solution": "Answer: Option B (9 : 4). Value = k d^2 t. V1 / V2 = (16/9)(t1/t2) = 4, so t1 / t2 = 9/4.",
     "source": "CrossQ CET 2025 Slot 2, Q33",
-    "image": "/questions/cet-qa-25-s2/p22.jpg"
+    "subtopic": "Direct variation"
   },
   {
     "id": "CQA25S2-34",
@@ -732,20 +732,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Percentage",
+    "topic": "Compound interest",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Qoban has some money M that he divides in the ratio 1 : 2. He deposits the smaller amount in a savings scheme that offers a certain rate of interest, and the larger amount in another scheme that offers half that rate. Both interests compound yearly. At the end of two years, the total interest from the two schemes is Rs. 830. One of the interest rates is 10% and Qoban deposited more than Rs. 1000 in each scheme. Find the value of M.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12000",
+      "8000",
+      "6000",
+      "9000",
+      "5700"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (6000). 1. M/3 at 10%, 2M/3 at 5% (2 yr CI): 0.07M + 0.0683M = 0.1383M = 830 ⇒ M = 6000.",
+    "solution": "Answer: Option C (6000). If the rates are 10% and 5%: smaller = M/3 at 10% gives 0.21 x M/3 interest; larger = 2M/3 at 5% gives 0.1025 x 2M/3. Total = 0.138333 M = 830, so M = 6000. Each deposit exceeds Rs. 1000. (The 20% and 10% case does not give a clean value.)",
     "source": "CrossQ CET 2025 Slot 2, Q34",
-    "image": "/questions/cet-qa-25-s2/p22.jpg"
+    "subtopic": "Two schemes"
   },
   {
     "id": "CQA25S2-35",
@@ -754,20 +754,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Ajosey buys some avocados. After bringing them home, she finds two to be rotten and throws them away. Of the remaining avocados, she puts five-ninth in her fridge and brings the rest to her hostel. She eats two avocados and puts the rest in her hostel's mess fridge. If her hostel mess fridge cannot hold more than five avocados, what is the maximum possible number of avocados bought by Ajosey?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9",
+      "11",
+      "14",
+      "29",
+      "20"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (11). 1. n − 2 a multiple of 9 and (4/9)(n − 2) − 2 ≤ 5 ⇒ n − 2 = 9 ⇒ n = 11.",
+    "solution": "Answer: Option B (11). Let n - 2 be the avocados left after the rotten ones; it must be a multiple of 9. Mess fridge gets 4(n - 2)/9 - 2 <= 5, so n - 2 <= 15.75. The largest multiple of 9 is 9, so n = 11.",
     "source": "CrossQ CET 2025 Slot 2, Q35",
-    "image": "/questions/cet-qa-25-s2/p23.jpg"
+    "subtopic": "Distribution with fridge limit"
   },
   {
     "id": "CQA25S2-36",
@@ -776,20 +776,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A small store has five units of a new phone model in stock: two white, two black, and one red. Three customers arrive to buy a unit each. Each has a pre-determined choice of colour and will not buy a unit of any other colour. All three colours are equally likely for each customer. What is the probability that the store will be able to satisfy all three customers?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/5",
+      "2/3",
+      "2/5",
+      "7/9",
+      "1/3"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2/3). 1. 27 choices; failures: ≥ 2 want red (7), all white (1), all black (1) = 9 ⇒ 18/27 = 2/3.",
+    "solution": "Answer: Option B (2/3). Of the 27 equally likely colour sequences, the store fails if at least two customers want red (7 sequences), or all three want white (1), or all three want black (1). That gives 9 failures and 18 successes, so the probability is 18/27 = 2/3.",
     "source": "CrossQ CET 2025 Slot 2, Q36",
-    "image": "/questions/cet-qa-25-s2/p23.jpg"
+    "subtopic": "Colour choice"
   },
   {
     "id": "CQA25S2-37",
@@ -798,20 +798,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Boats and streams",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Swati can row a boat on still water at 5 km/hr. On a given river it takes her 1 hour more to row 12 km upstream than downstream. One day, Swati rows the boat from X to Y, which is N km upstream from X, and then rows back to X immediately. If she takes at least 2 hours to complete this round trip, what is the minimum possible value of N?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3.9 km",
+      "2.2 km",
+      "3.8 km",
+      "3.6 km",
+      "4.8 km"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (4.8 km). 1. 12/(5 − c) − 12/(5 + c) = 1 ⇒ c = 1. 2. N/4 + N/6 ≥ 2 ⇒ N ≥ 4.8 km.",
+    "solution": "Answer: Option E (4.8 km). 12/(5 - c) - 12/(5 + c) = 1 gives c = 1 km/hr. Round trip time = N/4 + N/6 = 5N/12 >= 2, so N >= 4.8 km.",
     "source": "CrossQ CET 2025 Slot 2, Q37",
-    "image": "/questions/cet-qa-25-s2/p24.jpg"
+    "subtopic": "Round trip against current"
   },
   {
     "id": "CQA25S2-38",
@@ -820,20 +820,21 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Algebra",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Razaaq has created a 3 x 3 magic square in which the sum of the cells along any row, column or diagonal is the same number N. The entries in the cells are given as expressions in x, y and z. Find N.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "36",
+      "21",
+      "48",
+      "24"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (36). 1. Equating lines gives y = 1.5x, z = 3.5x, then x = 2, y = 3, z = 7. 2. Magic sum = 36.",
+    "solution": "Answer: Option B (36). Row 1 gives 7x + 5y + z = N, row 3 gives 3x + y + 4z - 1 = N, the main diagonal gives 3x + 8y + z - 1 = N, and column 2 gives 5x + 4y + 2z = N. Solving gives z = 7y/3, x = 2y/3. With y = 3, x = 2, z = 7, N = 36.",
     "source": "CrossQ CET 2025 Slot 2, Q38",
-    "image": "/questions/cet-qa-25-s2/p24.jpg"
+    "image": "/questions/cet-qa-25-s2/p24.jpg",
+    "subtopic": "Magic square"
   },
   {
     "id": "CQA25S2-39",
@@ -842,20 +843,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Ratio & proportion",
+    "topic": "Coordinate geometry",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Aavesh, a courier delivery agent, starts at point A and makes a delivery at B, C and D, in that order. He travels in a straight line between any two consecutive points. AB and CD intersect at a right angle at E. BC, CE and ED are 1.3 km, 0.5 km and 2.5 km long. If AD is parallel to BC, then what is the total distance (in km) that Aavesh covers in travelling from A to D?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11.5",
+      "10.8",
+      "8.8",
+      "11.2",
+      "12.5"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11.5). 1. BE = √(1.3² − 0.5²) = 1.2; similar triangles ratio 5 ⇒ AE = 6. 2. 7.2 + 1.3 + 3 = 11.5 km.",
+    "solution": "Answer: Option A (11.5). Put E at the origin with C = (-0.5, 0) and D = (2.5, 0). Then B = (0, b) with BC = 1.3 gives b = 1.2 in magnitude. AD parallel to BC gives A = (0, -6) if B = (0, 1.2). So AB = 7.2, BC = 1.3, CD = 3, and the total is 11.5 km.",
     "source": "CrossQ CET 2025 Slot 2, Q39",
-    "image": "/questions/cet-qa-25-s2/p25.jpg"
+    "subtopic": "Right angle and parallel lines"
   },
   {
     "id": "CQA25S2-40",
@@ -864,20 +865,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Number system",
+    "topic": "LCM and time",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Four friends A, B, C and D jog for 30 minutes inside a stadium with a circular track 200 m long. A completes a lap every 60 seconds, B every 1 min 30 s, C every 40 s, and D every 1 min 20 s. They begin together at the start line at 4 p.m. What is the total of the numbers of laps the friends would have completed when they next cross the start line together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "36",
+      "52",
+      "42",
+      "48",
+      "47"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (47). 1. LCM(60, 90, 40, 80) = 720 s ⇒ laps 12 + 8 + 18 + 9 = 47. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option E (47). Lap times are 60, 90, 40 and 80 seconds. LCM = 720 seconds. In 720 seconds A completes 12 laps, B 8, C 18 and D 9, a total of 47.",
     "source": "CrossQ CET 2025 Slot 2, Q40",
-    "image": "/questions/cet-qa-25-s2/p26.jpg"
+    "subtopic": "Circular track meeting"
   },
   {
     "id": "CQA25S2-41",
@@ -886,20 +887,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "HCF and LCM",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The LCM and HCF of two numbers are 84 and 21 respectively. If the ratio of the two numbers is 1 : 4, what is the larger of the two numbers?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "30",
+      "25",
+      "60",
+      "108",
+      "84"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (84). 1. 21a, 21b with a : b = 1 : 4 ⇒ 21 and 84.",
+    "solution": "Answer: Option E (84). The numbers are 21 and 84 (ratio 1 : 4), with HCF 21 and LCM 84. The larger number is 84.",
     "source": "CrossQ CET 2025 Slot 2, Q41",
-    "image": "/questions/cet-qa-25-s2/p26.jpg"
+    "subtopic": "Ratio of numbers"
   },
   {
     "id": "CQA25S2-42",
@@ -908,20 +909,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Time & work",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "B can finish a job in 40 days if he works alone. A is twice as fast as B and thrice as fast as C. A and B work together on day 1, B and C on day 2, C and A on day 3, and this three-day roster repeats. How many days does A work in total when the job gets finished?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11",
+      "14",
+      "13",
+      "9",
+      "22"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11). 1. A 1/20, B 1/40, C 1/60; 3-day cycle = 11/60. 2. 5 cycles + day 16 (A+B) + day 17 (B+C) ⇒ A works 10 + 1 = 11 days.",
+    "solution": "Answer: Option A (11). Rates: A = 1/20, B = 1/40, C = 1/60. A work per 3-day cycle = 3/40 + 1/24 + 1/15 = 11/60. After 5 cycles (15 days) 11/12 is done. Day 16 (A and B) does 3/40, leaving 1/120, finished on day 17 (B and C). A works on days 1, 3, 4, 6, 7, 9, 10, 12, 13, 15 and 16, that is 11 days.",
     "source": "CrossQ CET 2025 Slot 2, Q42",
-    "image": "/questions/cet-qa-25-s2/p27.jpg"
+    "subtopic": "Rotating roster"
   },
   {
     "id": "CQA25S2-43",
@@ -930,20 +931,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Mixtures and alligations",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A glass contains 500 ml of milk and a cup contains 500 ml of water. From the glass, 150 ml of milk is transferred to the cup and mixed thoroughly. Next, 150 ml of this mixture is transferred from the cup to the glass. Now, the amount of water in the glass and the amount of milk in the cup will be in what ratio?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1 : 1",
+      "1 : 2",
+      "2 : 3",
+      "10 : 13",
+      "10 : 11"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (1 : 1). 1. Both end at 500 ml, so the milk that left the glass is replaced by an equal amount of water ⇒ 1 : 1.",
+    "solution": "Answer: Option A (1 : 1). The cup has 650 ml with 150 ml milk, so 3/13 is milk. Moving 150 ml back brings 1500/13 ml of water into the glass. The cup keeps 1500/13 ml of milk. The ratio is 1 : 1.",
     "source": "CrossQ CET 2025 Slot 2, Q43",
-    "image": "/questions/cet-qa-25-s2/p27.jpg"
+    "subtopic": "Transfer of liquids"
   },
   {
     "id": "CQA25S2-44",
@@ -952,20 +953,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Average",
+    "topic": "Permutations and combinations",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What shall be the arithmetic mean of all the distinct numbers that can be obtained by rearranging the digits in 1421, including itself?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3333",
+      "2448",
+      "2222",
+      "2442",
+      "2592"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (2222). 1. 12 arrangements; average digit (1 + 4 + 2 + 1)/4 = 2 ⇒ 2222.",
+    "solution": "Answer: Option C (2222). The digits are 1, 1, 2, 4, giving 12 distinct numbers. In each place the average digit is (1 + 1 + 2 + 4)/4 = 2, so the mean is 2222.",
     "source": "CrossQ CET 2025 Slot 2, Q44",
-    "image": "/questions/cet-qa-25-s2/p28.jpg"
+    "subtopic": "Mean of permutations"
   },
   {
     "id": "CQA25S2-45",
@@ -974,20 +975,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Averages",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Take 6 distinct natural numbers such that the average of the two smallest numbers is 14, and the average of the two largest numbers is 28. Then the maximum possible value of the average of these six numbers can be how much?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "22.5",
+      "24.5",
+      "21.5",
+      "20",
+      "23.5"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (22.5). 1. Smallest two = 28, largest two = 56 (27, 29) ⇒ middle at most 26, 25. 2. (28 + 51 + 56)/6 = 22.5.",
+    "solution": "Answer: Option A (22.5). The two smallest sum to 28 and the two largest sum to 56. The largest possible second-largest number is 27 (largest = 29). The middle two can then be 25 and 26, with the second smallest 24 and the smallest 4. The six numbers 4, 24, 25, 26, 27, 29 sum to 135, so the average is 22.5.",
     "source": "CrossQ CET 2025 Slot 2, Q45",
-    "image": "/questions/cet-qa-25-s2/p28.jpg"
+    "subtopic": "Maximum average"
   },
   {
     "id": "CQA25S2-46",
@@ -996,20 +997,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Linear equations",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Datta purchased two oranges, three bananas and four apples which cost him Rs. 15. Had he purchased three oranges, two bananas and one apple, it would have cost him only Rs. 10. If Datta bought 3 oranges, 3 bananas and 3 apples, how much did he have to pay?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 7 & 50 paise",
+      "Rs. 12",
+      "Rs. 12 & 50 paise",
+      "Rs. 15",
+      "Rs. 10"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs. 15). 1. Adding: 5(o + b + a) = 25 ⇒ 3 of each = 15.",
+    "solution": "Answer: Option D (Rs. 15). Adding the two equations: 5(O + B + A) = 25, so O + B + A = 5. Then 3O + 3B + 3A = Rs. 15.",
     "source": "CrossQ CET 2025 Slot 2, Q46",
-    "image": "/questions/cet-qa-25-s2/p29.jpg"
+    "subtopic": "Sum of prices"
   },
   {
     "id": "CQA25S2-47",
@@ -1018,20 +1019,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A cricket umpire has to pick up certain articles from amongst 6 caps and 4 sweaters before a match. She picks up 3 articles at random. Determine the probability that at least one sweater was picked by the umpire.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5/11",
+      "3/5",
+      "5/6",
+      "2/7",
+      "2/3"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (5/6). 1. 1 − C(6,3)/C(10,3) = 1 − 1/6 = 5/6.",
+    "solution": "Answer: Option C (5/6). P(no sweater) = C(6,3)/C(10,3) = 20/120 = 1/6, so P(at least one sweater) = 5/6.",
     "source": "CrossQ CET 2025 Slot 2, Q47",
-    "image": "/questions/cet-qa-25-s2/p29.jpg"
+    "subtopic": "Selection without replacement"
   },
   {
     "id": "CQA25S2-48",
@@ -1040,20 +1041,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If a group of N people worked on a project. They finished 35% of the project by working 7 hours a day for 10 days. Thereafter, 10 people left the group and the remaining people finished the rest of the project in 14 days by working 10 hours a day. Then determine the value of N.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35",
+      "105",
+      "70",
+      "150",
+      "140"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (140). 1. 70N/35 = 140(N − 10)/65 ⇒ N = 140.",
+    "solution": "Answer: Option E (140). Work done in phase 1 = 70N person-hours = 35% of the project, so the whole project is 200N person-hours. The remaining 65% = 130N person-hours is done by (N - 10) people working 140 hours: 140(N - 10) = 130N, so N = 140.",
     "source": "CrossQ CET 2025 Slot 2, Q48",
-    "image": "/questions/cet-qa-25-s2/p30.jpg"
+    "subtopic": "Man-hours"
   },
   {
     "id": "CQA25S2-49",
@@ -1062,20 +1063,20 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A university has less than 5000 students. If the students are divided equally into teams of 9, 10, 12 or 25, exactly 4 are always left out. However, if they are divided into teams of 11 each, no one is left out. Determine the maximum number of teams of 12 each that can be formed out of the total students in the university.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "150",
+      "250",
+      "100",
+      "10",
+      "75"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (150). 1. 900k + 4 divisible by 11 ⇒ k = 2 ⇒ 1804. 2. 1804 ÷ 12 = 150 full teams.",
+    "solution": "Answer: Option A (150). S = 900k + 4 (LCM of 9, 10, 12, 25 is 900). For S to be divisible by 11, k = 2, so S = 1804. Teams of 12 = (1804 - 4)/12 = 150.",
     "source": "CrossQ CET 2025 Slot 2, Q49",
-    "image": "/questions/cet-qa-25-s2/p30.jpg"
+    "subtopic": "Remainder and divisibility"
   },
   {
     "id": "CQA25S2-50",
@@ -1084,19 +1085,19 @@
     "year": 2025,
     "slot": 2,
     "set": "DI and Quant · CET PYQ 2025 · Slot 2",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A drain pipe can drain a tank in 12 hours, and a fill pipe can fill the same tank in 6 hours. A total of n pipes, which include a few fill pipes and the remaining drain pipes, can fill the entire tank in 2 hours. How many of the following values could n have in this case? a. 24  b. 16  c. 33  d. 13  e. 9  f. 8",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "12",
+      "13",
+      "5",
+      "3",
+      "2"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (3). 1. f/6 − d/12 = 1/2 ⇒ d = 2f − 6 ⇒ n = 3f − 6, a multiple of 3. 2. 24, 33, 9 ⇒ 3 values. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (3). With f fill pipes and d drain pipes: 2(f/6 - d/12) = 1, so d = 2f - 6 and n = 3f - 6. Among 24, 16, 33, 13, 9 and 8, the multiples of 3 that fit are 24 (f = 10), 33 (f = 13) and 9 (f = 5). That gives 3 values.",
     "source": "CrossQ CET 2025 Slot 2, Q50",
-    "image": "/questions/cet-qa-25-s2/p31.jpg"
+    "subtopic": "Fill and drain pipes"
   }
 ]
