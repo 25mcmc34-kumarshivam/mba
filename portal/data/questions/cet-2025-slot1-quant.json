@@ -6,20 +6,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q1. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The cost price of a toy is Rs. 225. The marked price is twice the cost price. What will be the discount offered to get a profit of 56% on the sale of the toy?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "30 %",
+      "20 %",
+      "33 %",
+      "22 %",
+      "28 %"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (22%). 1. SP for 56% profit = 225 × 1.56 = 351. 2. Discount = 99/450 = 22%.",
+    "solution": "Answer: Option D (22 %). Marked price = 450. Selling price for 56% profit = 225 x 1.56 = 351. Discount = 450 - 351 = 99, which is 99/450 = 22%.",
     "source": "CrossQ CET 2025 Slot 1, Q1",
-    "image": "/questions/cet-qa-25-s1/p01.jpg"
+    "subtopic": "Discount and profit"
   },
   {
     "id": "CQA25S1-02",
@@ -28,20 +28,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q2. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the product of all the prime numbers between 0 and 100?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0",
+      "1",
+      "2345421462196427591457908145948012000",
+      "2345421462196445790814594801607 0",
+      "2345421462196427591457908145948015000"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (as per key). 1. 2 × 5 is in the product ⇒ it ends in 0 (rules out A, B). 2. The exact product matches no printed option; answer follows the key.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 1, Q2",
-    "image": "/questions/cet-qa-25-s1/p04.jpg"
+    "subtopic": "Primes"
   },
   {
     "id": "CQA25S1-03",
@@ -50,20 +50,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "easy",
-    "question": "Q3. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The product 17 x 17 x 18 x 18 x 19 x 19 shall be fully divisible by which of the following numbers?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "971",
+      "173",
+      "646",
+      "23",
+      "5813"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (646). 1. 646 = 2 × 17 × 19 – the product contains 17, 19 and the even 18.",
+    "solution": "Answer: Option C (646). The product contains 17^2, 18^2 and 19^2, so it is divisible by 2 x 17 x 19 = 646.",
     "source": "CrossQ CET 2025 Slot 1, Q3",
-    "image": "/questions/cet-qa-25-s1/p05.jpg"
+    "subtopic": "Divisibility"
   },
   {
     "id": "CQA25S1-04",
@@ -72,20 +72,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Remainders",
     "difficulty": "easy",
-    "question": "Q4. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Find the remainder when (1719 x 1721 x 1723 x 1725 x 1727) is divided by 18.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9",
+      "1",
+      "19",
+      "31",
+      "7"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (9). 1. 1719 = 9 × 191 and all numbers are odd ⇒ product = 9 × odd. 2. Odd multiple of 9 ÷ 18 leaves 9.",
+    "solution": "Answer: Option A (9). Residues mod 18 are 9, 11, 13, 15 and 17. Each product with 9 stays 9 mod 18, so the remainder is 9.",
     "source": "CrossQ CET 2025 Slot 1, Q4",
-    "image": "/questions/cet-qa-25-s1/p05.jpg"
+    "subtopic": "Product mod 18"
   },
   {
     "id": "CQA25S1-05",
@@ -94,20 +94,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Profit and loss",
     "difficulty": "easy",
-    "question": "Q5. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A dealer has 1000 kg of sugar. He sells part of it at 8% profit and the rest at 18% profit. His overall profit is 14%. What quantity is sold at 18% profit?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "450 kg",
+      "900 kg",
+      "630 kg",
+      "400 kg",
+      "600 kg"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (600 kg). 1. Alligation: 18% : 8% = (14 − 8) : (18 − 14) = 6 : 4. 2. 18% part = 6/10 × 1000 = 600 kg.",
+    "solution": "Answer: Option E (600 kg). Let x kg be sold at 18%. Profit: 8(1000 - x) + 18x = 14 x 1000, so 10x = 6000 and x = 600.",
     "source": "CrossQ CET 2025 Slot 1, Q5",
-    "image": "/questions/cet-qa-25-s1/p06.jpg"
+    "subtopic": "Mixture of profits"
   },
   {
     "id": "CQA25S1-06",
@@ -116,20 +116,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q6. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The length of a room exceeds its breadth by 2 metres. If the length is increased by 4 metres and the breadth decreased by 2 metres, the area remains the same. Find the surface area of the walls if the height is 3 metres.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "248 m^2",
+      "48 m^2",
+      "84 m^2",
+      "56 m^2",
+      "260 m^2"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (84 m²). 1. (b + 6)(b − 2) = b(b + 2) ⇒ b = 6, l = 8. 2. Walls = 2(l + b)h = 2 × 14 × 3 = 84 m².",
+    "solution": "Answer: Option C (84 m^2). L = B + 2 and (L + 4)(B - 2) = LB gives L = 2B - 4. So B = 6 and L = 8. Walls = 2 x 3 x (8 + 6) = 84 m^2.",
     "source": "CrossQ CET 2025 Slot 1, Q6",
-    "image": "/questions/cet-qa-25-s1/p06.jpg"
+    "subtopic": "Room walls"
   },
   {
     "id": "CQA25S1-07",
@@ -138,20 +138,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "easy",
-    "question": "Q7. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A bus covers the first 50 km in 40 minutes, the next 50 km at 2 km per minute and the next 30 km at 1.0 km per minute. What is its average speed for the entire journey?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "81.2 kmph",
+      "64.8 kmph",
+      "80.8 kmph",
+      "84.1 kmph",
+      "82.1 kmph"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (82.1 kmph). 1. Time = 40 + 25 + 30 = 95 min for 130 km. 2. 130 ÷ 95/60 ≈ 82.1 km/h.",
+    "solution": "Answer: Option E (82.1 kmph). Times: 40 min, 25 min and 30 min, total 95 min = 19/12 h. Distance = 130 km. Average speed = 130 x 12/19 = 82.1 kmph.",
     "source": "CrossQ CET 2025 Slot 1, Q7",
-    "image": "/questions/cet-qa-25-s1/p07.jpg"
+    "subtopic": "Average speed"
   },
   {
     "id": "CQA25S1-08",
@@ -160,20 +160,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q8. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the height of a right circular cone is increased by 200% and the radius of the base is reduced by 50%, the volume of the cone shall:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "increase by 25 %",
+      "decrease by 25 %",
+      "increase by 100 %",
+      "increase by 75 %",
+      "decrease by 20 %"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (Decrease by 25%). 1. V ∝ r²h: (0.5)² × 3 = 0.75 ⇒ 25% decrease.",
+    "solution": "Answer: Option B (decrease by 25 %). New height = 3h and new radius = r/2. Volume ratio = 3 x (1/4) = 3/4, so the volume decreases by 25%.",
     "source": "CrossQ CET 2025 Slot 1, Q8",
-    "image": "/questions/cet-qa-25-s1/p07.jpg"
+    "subtopic": "Cone dimensions"
   },
   {
     "id": "CQA25S1-09",
@@ -182,20 +182,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Geometry & mensuration",
+    "topic": "Circles",
     "difficulty": "easy",
-    "question": "Q9. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the angle PQS is 35 degrees, determine the angle QRS in the circle with points P, Q, R and S.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35 degrees",
+      "135 degrees",
+      "55 degrees",
+      "60 degrees",
+      "65 degrees"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (55°). 1. ∠PSQ = 90° (semicircle) ⇒ ∠QPS = 55°. 2. ∠QRS = ∠QPS = 55° (same arc). Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (55 degrees). PQ is a diameter, so arc PS = 70 degrees. The arc from S to Q on the other side is 110 degrees, and the angle QRS subtends it, so angle QRS = 55 degrees.",
     "source": "CrossQ CET 2025 Slot 1, Q9",
-    "image": "/questions/cet-qa-25-s1/p08.jpg"
+    "image": "/questions/cet-qa-25-s1/p08.jpg",
+    "subtopic": "Angles in a circle"
   },
   {
     "id": "CQA25S1-10",
@@ -204,20 +205,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Probability",
     "difficulty": "easy",
-    "question": "Q10. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Three ordinary coins with heads and tails are tossed, and two of them land with tails facing up. On the next toss of the three coins, what is the chance that at least two coins will land with tails facing up?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "80 %",
+      "33.33 %",
+      "66.67 %",
+      "50 %",
+      "25 %"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (50%). 1. Tosses are independent: P(≥ 2 tails in 3) = 4/8 = 50%.",
+    "solution": "Answer: Option D (50 %). Each coin is fair. The chance of at least two tails in three tosses is (3 + 1)/8 = 1/2, which is 50%.",
     "source": "CrossQ CET 2025 Slot 1, Q10",
-    "image": "/questions/cet-qa-25-s1/p08.jpg"
+    "subtopic": "Coin tosses"
   },
   {
     "id": "CQA25S1-11",
@@ -226,20 +227,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q11. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The table lists the marks of seven students across six subjects. Who is the topper of the class?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Arya",
+      "Sreya",
+      "Chandesh",
+      "Maya",
+      "Roopesh"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Arya). 1. Arya's total 478 is the highest.",
+    "solution": "Answer: Option A (Arya). Totals: Maya 440, Arya 478, Riya 465, Sreya 430, Roopesh 455, Chandesh 396, Hanish 387. Arya is the topper with 478.",
     "source": "CrossQ CET 2025 Slot 1, Q11",
-    "image": "/questions/cet-qa-25-s1/p09.jpg"
+    "image": "/questions/cet-qa-25-s1/p09.jpg",
+    "subtopic": "Table of marks"
   },
   {
     "id": "CQA25S1-12",
@@ -248,20 +250,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q12. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What will be the remainder if you subtract the marks scored by Roopesh from the marks scored by Riya?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32",
+      "13",
+      "23",
+      "8",
+      "10"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (10). 1. Riya 465 − Roopesh 455 = 10.",
+    "solution": "Answer: Option E (10). Riya total = 465 and Roopesh total = 455. Difference = 10.",
     "source": "CrossQ CET 2025 Slot 1, Q12",
-    "image": "/questions/cet-qa-25-s1/p11.jpg"
+    "image": "/questions/cet-qa-25-s1/p11.jpg",
+    "subtopic": "Table of marks"
   },
   {
     "id": "CQA25S1-13",
@@ -270,20 +273,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q13. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If the maximum marks in Hindi were upscaled to 200 uniformly without affecting each student's percentage, what would be the difference in the marks scored by Chandesh and Hanish in Hindi?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "40",
+      "80",
+      "88",
+      "70",
+      "68"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (68, approx. – as per key). 1. Upscaled Hindi: 75 × 200/120 = 125; 35 × 200/120 = 58.33. 2. Difference 66.67 ⇒ nearest option 68 (key).",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 1, Q13",
-    "image": "/questions/cet-qa-25-s1/p11.jpg"
+    "image": "/questions/cet-qa-25-s1/p11.jpg",
+    "subtopic": "Table of marks"
   },
   {
     "id": "CQA25S1-14",
@@ -292,20 +296,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q14. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Sunil Makihija can check the quality of 1000 items in 5 hours and Nilesh Desai can complete 75% of the same job in 3 hours. How much time is required for both of them to check 1300 items, if Nilesh stops checking after 2 hours?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2 hours",
+      "4 hours",
+      "3 hours",
+      "6 hours 30 minutes",
+      "4 hours 15 minutes"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (4 hours). 1. Sunil 200/h, Nilesh 250/h: 2 h together = 900. 2. Sunil does the last 400 in 2 h ⇒ 4 h.",
+    "solution": "Answer: Option B (4 hours). Sunil checks 200 items per hour. Nilesh checks 750 items in 3 hours, which is 250 per hour. Together they check 450 per hour, so in 2 hours they check 900. The remaining 400 items take Sunil 2 hours. Total = 4 hours.",
     "source": "CrossQ CET 2025 Slot 1, Q14",
-    "image": "/questions/cet-qa-25-s1/p12.jpg"
+    "subtopic": "Work rates"
   },
   {
     "id": "CQA25S1-15",
@@ -314,20 +318,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q15. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The ratio of the weights of three friends, Aashiqui, Aarohi and Aamrohi, is 4 : 9 : 7, and their total weight is 100 kg. How much weight would Aamrohi have put on if the ratio after her weight gain is 4 : 7 : 9 and their collective weight becomes 140 kg?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "28 kilograms",
+      "63 kilograms",
+      "49 kilograms",
+      "21 kilograms",
+      "35 kilograms"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (28 kilograms). 1. Aamrohi: 7/20 × 100 = 35 kg → 9/20 × 140 = 63 kg ⇒ +28 kg.",
+    "solution": "Answer: Option A (28 kilograms). Original weights: 20, 45 and 35 kg. After the change, the ratio 4 : 7 : 9 of total 140 kg gives 28, 49 and 63 kg, so Aamrohi's weight becomes 63 kg, a gain of 28 kg. (The question does not say whether the other two weights change; this reading uses the stated ratio as the new weights.)",
     "source": "CrossQ CET 2025 Slot 1, Q15",
-    "image": "/questions/cet-qa-25-s1/p12.jpg"
+    "subtopic": "Weight change"
   },
   {
     "id": "CQA25S1-16",
@@ -336,20 +340,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Geometry & mensuration",
+    "topic": "Triangles",
     "difficulty": "easy",
-    "question": "Q16. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a triangle ABC, AD is the bisector of angle A. If AC = 4.2 cm, DC = 6 cm and BC = 10 cm, find AB.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "3.4 cm",
+      "2.9 cm",
+      "2.7 cm",
+      "3 cm",
+      "2.8 cm"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (2.8 cm). 1. Angle bisector: AB/AC = BD/DC ⇒ AB = 4.2 × 4/6 = 2.8 cm.",
+    "solution": "Answer: Option E (2.8 cm). BD = BC - DC = 4. By the angle bisector theorem, AB/AC = BD/DC = 4/6, so AB = (2/3) x 4.2 = 2.8 cm.",
     "source": "CrossQ CET 2025 Slot 1, Q16",
-    "image": "/questions/cet-qa-25-s1/p13.jpg"
+    "subtopic": "Angle bisector theorem"
   },
   {
     "id": "CQA25S1-17",
@@ -358,20 +362,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Probability & P&C",
+    "topic": "Permutations",
     "difficulty": "easy",
-    "question": "Q17. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are 6 tasks and 6 persons. Task 1 cannot be assigned either to person 1 or person 2. Task 2 must be assigned to either person 3 or person 4. Every person is to be assigned one task. In how many ways can the assignment be done?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "72 ways",
+      "192 ways",
+      "360 ways",
+      "144 ways",
+      "256 ways"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (144 ways). 1. Task 2: 2 ways; task 1: 3 ways; rest 4! = 24. 2. 2 × 3 × 24 = 144.",
+    "solution": "Answer: Option D (144 ways). If task 1 goes to person 3 or 4 (2 ways), task 2 has 1 choice, giving 2 x 1 x 4! = 48. If task 1 goes to person 5 or 6 (2 ways), task 2 has 2 choices, giving 2 x 2 x 4! = 96. Total = 144.",
     "source": "CrossQ CET 2025 Slot 1, Q17",
-    "image": "/questions/cet-qa-25-s1/p13.jpg"
+    "subtopic": "Restricted assignment"
   },
   {
     "id": "CQA25S1-18",
@@ -380,20 +384,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Boats and streams",
     "difficulty": "easy",
-    "question": "Q18. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The speed of a boat in still water is 5 km/hr. If it takes thrice as much time in going 20 km upstream as in going the same distance downstream, find the speed of the stream.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5.5 km/hr",
+      "2.5 km/hr",
+      "6.5 km/hr",
+      "15.5 km/hr",
+      "3.5 km/hr"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (2.5 km/hr). 1. (5 + s)/(5 − s) = 3 ⇒ s = 2.5 km/h.",
+    "solution": "Answer: Option B (2.5 km/hr). Upstream speed = 5 - x and downstream speed = 5 + x. 20/(5 - x) = 3 x 20/(5 + x), so 5 + x = 15 - 3x and x = 2.5 km/hr.",
     "source": "CrossQ CET 2025 Slot 1, Q18",
-    "image": "/questions/cet-qa-25-s1/p14.jpg"
+    "subtopic": "Upstream and downstream"
   },
   {
     "id": "CQA25S1-19",
@@ -402,20 +406,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Ratio and proportion",
     "difficulty": "easy",
-    "question": "Q19. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Four sheep farmers, Umla, Vimla, Wilma and Xema, rented a pasture. Umla grazed 24 sheep for 3 months; Vimla grazed 10 sheep for 5 months; Wilma grazed 35 sheep for 4 months; and Xema grazed 21 sheep for 3 months. If Umla's share of the rent is Rs. 720, find the total rent of the pasture.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 2880",
+      "Rs. 3200",
+      "Rs. 3150",
+      "Rs. 3250",
+      "Rs. 3350"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Rs. 3250). 1. Sheep-months: 72 + 50 + 140 + 63 = 325. 2. 72 units = 720 ⇒ 1 unit = 10 ⇒ total 3250. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option D (Rs. 3250). Sheep-months: Umla 72, Vimla 50, Wilma 140, Xema 63, total 325. Umla's share is 72/325 of the rent, so the rent = 720 x 325/72 = Rs. 3250.",
     "source": "CrossQ CET 2025 Slot 1, Q19",
-    "image": "/questions/cet-qa-25-s1/p14.jpg"
+    "subtopic": "Sheep-months"
   },
   {
     "id": "CQA25S1-20",
@@ -424,20 +428,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Mensuration",
     "difficulty": "easy",
-    "question": "Q20. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A copper wire of length 243 m and diameter 4 mm was melted to form a sphere. Find the diameter of the sphere thus formed.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16 cm",
+      "24 cm",
+      "18 cm",
+      "22 cm",
+      "20 cm"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (18 cm). 1. π × 0.2² × 24300 = 972π = (4/3)πr³ ⇒ r³ = 729 ⇒ r = 9. 2. Diameter = 18 cm.",
+    "solution": "Answer: Option C (18 cm). Wire radius = 0.2 cm and length = 24300 cm, so volume = pi x 0.04 x 24300 = 972 pi cm^3. For the sphere, (4/3) pi R^3 = 972 pi, so R^3 = 729 and R = 9 cm. Diameter = 18 cm.",
     "source": "CrossQ CET 2025 Slot 1, Q20",
-    "image": "/questions/cet-qa-25-s1/p15.jpg"
+    "subtopic": "Melting a wire"
   },
   {
     "id": "CQA25S1-21",
@@ -446,20 +450,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q21. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The pie chart gives the percentage production of seven companies A to G out of a total of 1500 units: A 16%, B 11%, C 21%, D 9%, E 26%, F 5%, G 12%. Statements: A. Companies A and G produce more than 500 units. B. Companies B and F produce less than 250 units. C. Companies C and E account for 705 units. D. Companies D and G produce less than 200 units. E. Companies E, F and G account for 545 units. Choose the correct answer.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Only A, D and E are true",
+      "Only A and E are true",
+      "Only C and E are true",
+      "Only B and C are true",
+      "Only A and D are true"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Only B and C). 1. B + F = 240 < 250 ✓; C + E = 705 ✓. 2. A = 420, D = 315, E = 645 – all false.",
+    "solution": "Answer: Option D (Only B and C are true). A: 240 + 180 = 420 (false). B: 165 + 75 = 240 (true). C: 315 + 390 = 705 (true). D: 135 + 180 = 315 (false). E: 390 + 75 + 180 = 645, not 545 (false). Only B and C are true.",
     "source": "CrossQ CET 2025 Slot 1, Q21",
-    "image": "/questions/cet-qa-25-s1/p16.jpg"
+    "image": "/questions/cet-qa-25-s1/p15.jpg",
+    "subtopic": "Pie chart"
   },
   {
     "id": "CQA25S1-22",
@@ -470,18 +475,18 @@
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
     "topic": "Percentage",
     "difficulty": "easy",
-    "question": "Q22. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "In a local election between two candidates, one candidate got 55% of the total valid votes and was declared the winner. 15% of the votes were invalid. If the total number of votes polled was 15200, what were the valid votes of the loser?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "5832",
+      "5416",
+      "6018",
+      "5800",
+      "5814"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (5814). 1. Valid = 85% of 15200 = 12920; loser 45% = 5814.",
+    "solution": "Answer: Option E (5814). Valid votes = 85% of 15200 = 12920. The loser got 45% of the valid votes: 0.45 x 12920 = 5814.",
     "source": "CrossQ CET 2025 Slot 1, Q22",
-    "image": "/questions/cet-qa-25-s1/p16.jpg"
+    "subtopic": "Election votes"
   },
   {
     "id": "CQA25S1-23",
@@ -490,20 +495,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q23. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The table gives the sector-wise distribution of the total workforce of India, which is 6000000, with the percentage share and the male-to-female ratio for each sector. The number of male workforce in the SA and MA sectors put together is approximately what percent of the total workforce in the PT sector?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "80 %",
+      "87 %",
+      "85 %",
+      "90 %",
+      "89 %"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (87%). 1. Males SA 450,000 + MA 540,000 = 990,000; PT workforce = 1,140,000. 2. 990/1140 ≈ 87%.",
+    "solution": "Answer: Option B (87 %). SA: 12% of 6000000 = 720000, male share 5/8, so 450000. MA: 21% = 1260000, male share 3/7, so 540000. Total male = 990000. PT workforce = 19% = 1140000. 990000/1140000 = 86.8%, about 87%.",
     "source": "CrossQ CET 2025 Slot 1, Q23",
-    "image": "/questions/cet-qa-25-s1/p17.jpg"
+    "image": "/questions/cet-qa-25-s1/p17.jpg",
+    "subtopic": "Sector workforce table"
   },
   {
     "id": "CQA25S1-24",
@@ -512,20 +518,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "easy",
-    "question": "Q24. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The difference in the number of female workforce in the SA and MA sectors put together and the number of female workforce in the PT sector is approximately close to how much?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "560000",
+      "510000",
+      "570000",
+      "550000",
+      "1320000"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (560000). 1. Females SA + MA = 990,000; PT females = 427,500. 2. Difference ≈ 562,500 ≈ 560,000.",
+    "solution": "Answer: Option A (560000). SA female = 12% x 6000000 x 3/8 = 270000 and MA female = 21% x 6000000 x 4/7 = 720000, total 990000. PT female = 19% x 6000000 x 3/8 = 427500. Difference = 562500, about 560000.",
     "source": "CrossQ CET 2025 Slot 1, Q24",
-    "image": "/questions/cet-qa-25-s1/p18.jpg"
+    "image": "/questions/cet-qa-25-s1/p17.jpg",
+    "subtopic": "Sector workforce table"
   },
   {
     "id": "CQA25S1-25",
@@ -534,20 +541,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Time and work",
     "difficulty": "easy",
-    "question": "Q25. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "One year's payment to a servant is Rs. 90 plus one gift coupon. The servant leaves after 9 months and receives Rs. 65 and a gift coupon. Determine the value of the gift coupon.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 7.50",
+      "Rs. 15",
+      "Rs. 10",
+      "Rs. 12",
+      "Rs. 18"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 10). 1. 3/4 (90 + G) = 65 + G ⇒ 67.5 + 0.75G = 65 + G ⇒ G = 10.",
+    "solution": "Answer: Option C (Rs. 10). Payment is proportional to time. 9/12 x (90 + G) = 65 + G gives 67.5 + 0.75G = 65 + G, so G = 10.",
     "source": "CrossQ CET 2025 Slot 1, Q25",
-    "image": "/questions/cet-qa-25-s1/p18.jpg"
+    "subtopic": "Servant's pay"
   },
   {
     "id": "CQA25S1-26",
@@ -556,20 +563,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q26. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many integer solutions exist for the equation 11x + 15y = -1 such that both x and y are less than 100?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1",
+      "15",
+      "17",
+      "16",
+      "20"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (16). 1. General solution x = 4 + 15t, y = −3 − 11t. 2. x < 100 ⇒ t ≤ 6; y < 100 ⇒ t ≥ −9 ⇒ 16 values.",
+    "solution": "Answer: Option D (16). Solutions are x = 4 + 15t and y = -3 - 11t. x < 100 gives t <= 6, and y < 100 gives t >= -9. So t runs from -9 to 6, giving 16 solutions.",
     "source": "CrossQ CET 2025 Slot 1, Q26",
-    "image": "/questions/cet-qa-25-s1/p19.jpg"
+    "subtopic": "Linear Diophantine equation"
   },
   {
     "id": "CQA25S1-27",
@@ -578,20 +585,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Mensuration",
     "difficulty": "moderate",
-    "question": "Q27. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Let A and B be two solid spheres such that the surface area of B is 300% higher than the surface area of A. The volume of A is found to be k% lower than the volume of B. Determine the value of k.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "85.5",
+      "92.5",
+      "87.5",
+      "88.5",
+      "90.5"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (87.5). 1. Area ×4 ⇒ radius ×2 ⇒ volume ×8. 2. A is 7/8 = 87.5% smaller.",
+    "solution": "Answer: Option C (87.5). Surface area of B = 4 x that of A, so the radius of B is twice that of A. Volume ratio = 8. So V(A) = V(B)/8, which is 87.5% lower than V(B).",
     "source": "CrossQ CET 2025 Slot 1, Q27",
-    "image": "/questions/cet-qa-25-s1/p19.jpg"
+    "subtopic": "Spheres"
   },
   {
     "id": "CQA25S1-28",
@@ -600,20 +607,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Speed, distance and time",
     "difficulty": "moderate",
-    "question": "Q28. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A ship 156 km from the shore develops a leak which admits 2.5 metric tons of water in 6 minutes and 30 seconds. A quantity of 68 metric tons would suffice to sink the ship, but the pumps can throw out 15 metric tons in an hour. The average rate of sailing so that it just reaches the shore as it begins to sink should be:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "25 kmph",
+      "10 kmph",
+      "18 kmph",
+      "15 kmph",
+      "60 kmph"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (18 kmph). 1. Leak 2.5 t/6.5 min ≈ 23.08 t/h; net inflow 8.08 t/h ⇒ 68 t in ≈ 8.42 h. 2. Speed = 156/8.42 ≈ 18 km/h. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option C (18 kmph). Leak rate = 2.5 x 60/6.5 = 300/13 t/h. Net rate = 300/13 - 15 = 105/13 t/h. Time to take in 68 t = 68 x 13/105 = 8.42 h. Speed = 156/8.42 = 18.5 kmph, about 18 kmph.",
     "source": "CrossQ CET 2025 Slot 1, Q28",
-    "image": "/questions/cet-qa-25-s1/p20.jpg"
+    "subtopic": "Leak and pumping"
   },
   {
     "id": "CQA25S1-29",
@@ -622,20 +629,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q29. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many even integers n, where 100 <= n <= 200, are divisible neither by 7 nor by 9?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "37",
+      "38",
+      "39",
+      "44",
+      "40"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (39). 1. Even 100–200: 51; minus ÷14 (7) and ÷18 (6), plus ÷126 (1). 2. 51 − 7 − 6 + 1 = 39 (key counts 100).",
+    "solution": "Answer: Option C (39). There are 51 even numbers from 100 to 200. Multiples of 14: 7 numbers. Multiples of 18: 6 numbers. Common multiple 126: 1. Excluded = 7 + 6 - 1 = 12. Answer = 51 - 12 = 39.",
     "source": "CrossQ CET 2025 Slot 1, Q29",
-    "image": "/questions/cet-qa-25-s1/p20.jpg"
+    "subtopic": "Divisibility counting"
   },
   {
     "id": "CQA25S1-30",
@@ -644,20 +651,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Profit and loss",
     "difficulty": "moderate",
-    "question": "Q30. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The cost of running a movie theatre is Rs. 10,000 per day plus Rs. 5000 per show. The theatre has 200 seats. A new movie has three shows: the ticket price is Rs. 250 each for the first two shows and Rs. 200 for the late-night show. For all shows together, total occupancy was 80%. What was the maximum amount of profit possible?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 1,20,000",
+      "Rs. 1,16,000",
+      "Rs. 91,000",
+      "Rs. 95,000",
+      "Rs. 87,500"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (Rs. 91,000). 1. Sell 480: fill both Rs. 250 shows (400) + 80 late-show. 2. Revenue 1,16,000 − cost 25,000 = 91,000.",
+    "solution": "Answer: Option C (Rs. 91,000). Costs = 10000 + 3 x 5000 = 25000. Total tickets = 80% of 600 = 480. Maximum revenue: 400 tickets at Rs. 250 (100000) and 80 at Rs. 200 (16000) = 116000. Maximum profit = 116000 - 25000 = 91000.",
     "source": "CrossQ CET 2025 Slot 1, Q30",
-    "image": "/questions/cet-qa-25-s1/p21.jpg"
+    "subtopic": "Theatre profit"
   },
   {
     "id": "CQA25S1-31",
@@ -666,20 +673,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Number system",
+    "topic": "HCF and LCM",
     "difficulty": "moderate",
-    "question": "Q31. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The LCM of a number and 990 is 6930. The GCD of that number and 550 is 110. What is the sum of the digits of the least possible value of that number?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16",
+      "14",
+      "3",
+      "9",
+      "18"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (14). 1. Needs 7 (LCM), and 2, 5, 11 but not 5² (GCD 110). 2. Least = 770 ⇒ digit sum 14.",
+    "solution": "Answer: Option B (14). The number must contain 2, 5, 11 and 7 once each, with no 3 needed. The least such number is 2 x 5 x 7 x 11 = 770. Digit sum = 7 + 7 + 0 = 14.",
     "source": "CrossQ CET 2025 Slot 1, Q31",
-    "image": "/questions/cet-qa-25-s1/p21.jpg"
+    "subtopic": "LCM and GCD"
   },
   {
     "id": "CQA25S1-32",
@@ -688,20 +695,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Triangles",
     "difficulty": "moderate",
-    "question": "Q32. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "How many isosceles triangles with integer sides are possible such that the sum of two of the sides is 12?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "16",
+      "17",
+      "24",
+      "2",
+      "23"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (17). 1. Equal sides 6, 6: base 1–11 ⇒ 11. 2. Sides a, a, 12 − a with 2a > 12 − a: a = 5, 7–11 ⇒ 6. Total 17.",
+    "solution": "Answer: Option B (17). Case 2x = 12 (x = 6): y = 1 to 11, 11 triangles. Case x + y = 12 with y < 2x: x = 5 to 11, 7 triangles. The equilateral (6, 6, 6) is counted in both, so total = 11 + 7 - 1 = 17.",
     "source": "CrossQ CET 2025 Slot 1, Q32",
-    "image": "/questions/cet-qa-25-s1/p22.jpg"
+    "subtopic": "Isosceles triangles"
   },
   {
     "id": "CQA25S1-33",
@@ -710,20 +717,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Time, speed & distance",
+    "topic": "Heights and distances",
     "difficulty": "moderate",
-    "question": "Q33. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "A student is standing with a banner at the top of a 100 m high college building. From a point on the ground, the angle of elevation of the top of the student is 60 degrees, and from the same point the angle of elevation of the top of the building is 45 degrees. Find the height of the student.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "35.7 m",
+      "75.2 m",
+      "50 m",
+      "73.2 m",
+      "75 m"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (73.2 m). 1. 45° ⇒ distance 100 m; 60° ⇒ height 100√3 = 173.2 m. 2. 173.2 − 100 = 73.2 m.",
+    "solution": "Answer: Option D (73.2 m). Distance from the building: tan 45 = 100/d, so d = 100. Top of student: tan 60 = h/100, so h = 100 sqrt(3) = 173.2 m. Student's height = 173.2 - 100 = 73.2 m.",
     "source": "CrossQ CET 2025 Slot 1, Q33",
-    "image": "/questions/cet-qa-25-s1/p22.jpg"
+    "subtopic": "Student on a building"
   },
   {
     "id": "CQA25S1-34",
@@ -732,20 +739,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Pipes and cisterns",
     "difficulty": "moderate",
-    "question": "Q34. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Pipes A, B and C are kept open and together fill a tank in t minutes. Pipe A is kept open throughout, pipe B is kept open for the first 10 minutes and then closed. Two minutes after pipe B is closed, pipe C is opened and kept open till the tank is full. Each pipe fills an equal share of the tank. If pipes A and B are kept open continuously, the tank would be filled completely in t minutes. How long will it take C alone to fill the tank?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "20 minutes",
+      "24 minutes",
+      "32 minutes",
+      "48 minutes",
+      "18 minutes"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (24 minutes). 1. B: 1/3 in 10 min ⇒ 1/30. 1/(3t) + 1/30 = 1/t ⇒ t = 20. 2. C fills 1/3 in 8 min ⇒ 24 min alone.",
+    "solution": "Answer: Option B (24 minutes). Each pipe fills 1/3 of the tank. A's rate is 1/(3t). B fills 10 minutes at rate 2/(3t), so 20/(3t) = 1/3 and t = 20. C fills the last 1/3 over the 8 minutes from minute 12 to minute 20, so C's rate is 1/24 per minute and C alone takes 24 minutes.",
     "source": "CrossQ CET 2025 Slot 1, Q34",
-    "image": "/questions/cet-qa-25-s1/p23.jpg"
+    "subtopic": "Pipes with timing"
   },
   {
     "id": "CQA25S1-35",
@@ -754,20 +761,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Average",
+    "topic": "Progressions",
     "difficulty": "moderate",
-    "question": "Q35. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "a, b, c, d and e are 5 distinct numbers that form the first 5 terms of an arithmetic progression, not necessarily in order. c is the arithmetic mean of a and b, and d is the arithmetic mean of b and c. Which of the following statements is / are true? i. The average of all 5 terms is c. ii. The average of d and e is not greater than the average of a and b. iii. The average of b and c is greater than the average of a and d.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "i and ii only",
+      "i and iii only",
+      "ii and iii only",
+      "ii only",
+      "i, ii and iii"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (i and ii only). 1. The terms form the AP a, e, c, d, b ⇒ average = c (i) and avg(d, e) = avg(a, b) (ii). 2. iii depends on the AP's direction.",
+    "solution": "Answer: Option A (i and ii only). The positions in the progression must be (a, b, c, d, e) = (0, 4, 2, 3, 1) or its reverse. Then the average of all five is the middle term c (statement i true), and (d + e)/2 = (a + b)/2 (statement ii true). Statement iii depends on the sign of the common difference, so it is not always true.",
     "source": "CrossQ CET 2025 Slot 1, Q35",
-    "image": "/questions/cet-qa-25-s1/p24.jpg"
+    "subtopic": "AP with shuffled terms"
   },
   {
     "id": "CQA25S1-36",
@@ -776,20 +783,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q36. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Vijay buys some eggs. He finds two rotten and throws them away. Of the remaining eggs he puts five-ninths in his fridge and brings the rest to his mother Rashmi's house. She cooks two eggs and puts the rest in her fridge. If her fridge cannot hold more than five eggs, what is the maximum possible number of eggs bought by Vijay?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "11",
+      "17",
+      "16",
+      "23",
+      "20"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (11). 1. n − 2 must be a multiple of 9, and 4/9(n − 2) − 2 ≤ 5 ⇒ n − 2 = 9. 2. n = 11.",
+    "solution": "Answer: Option A (11). Let n - 2 be the eggs left after the rotten ones. Five-ninths go to Vijay's fridge, so n - 2 must be a multiple of 9. Mother gets 4(n - 2)/9 and cooks 2, leaving 4(n - 2)/9 - 2 for her fridge, which must be at most 5. So n - 2 = 9 is the largest possible (n - 2 = 18 would leave 6), giving n = 11.",
     "source": "CrossQ CET 2025 Slot 1, Q36",
-    "image": "/questions/cet-qa-25-s1/p25.jpg"
+    "subtopic": "Eggs distribution"
   },
   {
     "id": "CQA25S1-37",
@@ -798,20 +805,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q37. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Some coins are to be put into 7 pockets so that each pocket contains at least one coin. At most 3 of the pockets are to contain the same number of coins, and no two of the remaining pockets are to contain an equal number of coins. What is the least possible number of coins needed for the pockets?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "17",
+      "7",
+      "28",
+      "13",
+      "22"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (17). 1. Coins 1, 1, 1, 2, 3, 4, 5 ⇒ 17. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option A (17). Put 3 pockets with 1 coin each (3 coins), and the other 4 pockets with 2, 3, 4 and 5 coins (14 coins). Total = 17, which is the least possible.",
     "source": "CrossQ CET 2025 Slot 1, Q37",
-    "image": "/questions/cet-qa-25-s1/p25.jpg"
+    "subtopic": "Distinct pocket counts"
   },
   {
     "id": "CQA25S1-38",
@@ -820,20 +827,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data sufficiency",
     "difficulty": "moderate",
-    "question": "Q38. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What is the monthly rent for a certain apartment? (1) The monthly rent per person for 4 people to share the rent is $375. (2) The monthly rent per person for 4 people to share the rent is $125 less than the monthly rent per person for 3 people to share the rent.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Statement (1) alone is sufficient, but statement (2) alone is not sufficient",
+      "Statement (2) alone is sufficient, but statement (1) alone is not sufficient",
+      "Both statements together are sufficient, but neither statement alone is sufficient",
+      "Each statement alone is sufficient",
+      "Statements (1) and (2) together are not sufficient"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (Each statement alone is sufficient). 1. (1): 4 × 375 = 1500. (2): R/3 − R/4 = 125 ⇒ R = 1500.",
+    "solution": "Answer: Option D (Each statement alone is sufficient). Statement 1: rent = 4 x 375 = $1500. Statement 2: 4P = 3(P + 125) gives P = 375, so rent = $1500. Each statement alone is sufficient.",
     "source": "CrossQ CET 2025 Slot 1, Q38",
-    "image": "/questions/cet-qa-25-s1/p26.jpg"
+    "subtopic": "Monthly rent"
   },
   {
     "id": "CQA25S1-39",
@@ -842,20 +849,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Speed and rates",
     "difficulty": "moderate",
-    "question": "Q39. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If a certain wheel turns at a constant rate of x revolutions per minute, how many revolutions will the wheel make in k seconds?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "kx / 60",
+      "x / (60k)",
+      "kx",
+      "x / k",
+      "60kx"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (kx ÷ 60). 1. x/60 revolutions per second × k = kx/60.",
+    "solution": "Answer: Option A (kx / 60). In k seconds the wheel makes x x k/60 revolutions, which is kx/60.",
     "source": "CrossQ CET 2025 Slot 1, Q39",
-    "image": "/questions/cet-qa-25-s1/p26.jpg"
+    "subtopic": "Revolutions"
   },
   {
     "id": "CQA25S1-40",
@@ -864,20 +871,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Simple interest",
     "difficulty": "moderate",
-    "question": "Q40. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Archit invested an amount of Rs. 13,900 divided in two different schemes A and B at simple interest rates of 14% p.a. and 11% p.a. respectively. If the total simple interest earned in 2 years is Rs. 3508, determine the amount invested in Scheme B.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "Rs. 6400",
+      "Rs. 6500",
+      "Rs. 7200",
+      "Rs. 7500",
+      "Rs. 6800"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (Rs. 6400). 1. 0.28 × 13900 = 3892 ⇒ 0.06B = 384 ⇒ B = 6400.",
+    "solution": "Answer: Option A (Rs. 6400). Let Scheme A get a. Interest = 0.28a + 0.22(13900 - a) = 3508, so 0.06a = 450 and a = 7500. Scheme B = 13900 - 7500 = Rs. 6400.",
     "source": "CrossQ CET 2025 Slot 1, Q40",
-    "image": "/questions/cet-qa-25-s1/p27.jpg"
+    "subtopic": "Two schemes"
   },
   {
     "id": "CQA25S1-41",
@@ -886,20 +893,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "moderate",
-    "question": "Q41. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Choose the correct option that should come next in the series 2, 1, 1/2, 1/4, ...",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/16",
+      "2/8",
+      "1/3",
+      "1/32",
+      "1/8"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (1/8). 1. Each term halves: 2, 1, 1/2, 1/4, 1/8.",
+    "solution": "Answer: Option E (1/8). Each term is half the previous term, so the next term is 1/8.",
     "source": "CrossQ CET 2025 Slot 1, Q41",
-    "image": "/questions/cet-qa-25-s1/p27.jpg"
+    "subtopic": "Geometric series"
   },
   {
     "id": "CQA25S1-42",
@@ -908,20 +915,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q42. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Two friends, Alka and Alkit, appear for an interview for two vacancies for the same post. The probability of Alka's selection is 1/7 and of Alkit's selection is 1/5. What is the probability that only one of them will be selected?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/35",
+      "8/15",
+      "4/5",
+      "4/35",
+      "2/7"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (2/7). 1. 1/7 × 4/5 + 6/7 × 1/5 = 10/35 = 2/7.",
+    "solution": "Answer: Option E (2/7). P(only Alka) = (1/7)(4/5) = 4/35. P(only Alkit) = (6/7)(1/5) = 6/35. Total = 10/35 = 2/7.",
     "source": "CrossQ CET 2025 Slot 1, Q42",
-    "image": "/questions/cet-qa-25-s1/p28.jpg"
+    "subtopic": "Independent events"
   },
   {
     "id": "CQA25S1-43",
@@ -930,20 +937,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Simplification",
     "difficulty": "moderate",
-    "question": "Q43. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "If X stands for addition, ÷ stands for subtraction, and - stands for division, then 20 X 8 ÷ 8 - 4 + 2 shall be equal to:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "22",
+      "15",
+      "24",
+      "25",
+      "30"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (24). 1. With the key's symbol reading: 20 + 8 − 8 ÷ 4 × 2 = 24.",
+    "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
     "source": "CrossQ CET 2025 Slot 1, Q43",
-    "image": "/questions/cet-qa-25-s1/p28.jpg"
+    "subtopic": "Symbol substitution"
   },
   {
     "id": "CQA25S1-44",
@@ -952,20 +959,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "Percentage",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q44. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "The pie charts show the percentage distribution of total cars (MUV and SUV) and of SUV cars sold by eight dealers A to H. The total of SUV and MUV cars sold in 2023 is 56000, and the total SUV cars sold is 32000. The total number of cars sold by dealer D is by what percentage more than the total number of SUV cars sold by dealers C, F and G together?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "75 %",
+      "50 %",
+      "63 %",
+      "33 %",
+      "25 %"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (25%). 1. D = 8400; SUVs C + F + G = 21% of 32000 = 6720. 2. 1680/6720 = 25%.",
+    "solution": "Answer: Option E (25 %). Total cars by D = 15% of 56000 = 8400. SUV by C, F and G = (7 + 8 + 6)% of 32000 = 6720. Excess = (8400 - 6720)/6720 = 25%.",
     "source": "CrossQ CET 2025 Slot 1, Q44",
-    "image": "/questions/cet-qa-25-s1/p29.jpg"
+    "image": "/questions/cet-qa-25-s1/p29.jpg",
+    "subtopic": "Pie charts"
   },
   {
     "id": "CQA25S1-45",
@@ -974,20 +982,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q45. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine the ratio between the total number of SUV cars distributed by dealers A and B together and the total number of SUV and MUV cars distributed by dealers C and F together.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "54 : 77",
+      "64 : 73",
+      "64 : 77",
+      "1 : 4.33",
+      "64 : 79"
     ],
     "answer": 2,
-    "solution": "Answer: Option C (64 : 77). 1. 10240 : 12320 = 64 : 77.",
+    "solution": "Answer: Option C (64 : 77). SUV of A and B = 32% of 32000 = 10240. Total of C and F = (14% + 8%) of 56000 = 12320. Ratio 10240 : 12320 = 64 : 77.",
     "source": "CrossQ CET 2025 Slot 1, Q45",
-    "image": "/questions/cet-qa-25-s1/p30.jpg"
+    "image": "/questions/cet-qa-25-s1/p29.jpg",
+    "subtopic": "Pie charts"
   },
   {
     "id": "CQA25S1-46",
@@ -996,20 +1005,21 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Data interpretation",
     "difficulty": "moderate",
-    "question": "Q46. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Determine the average number of MUV cars distributed by dealers A, D, E, F and H together.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "2892",
+      "3634",
+      "3326",
+      "3296",
+      "3354"
     ],
     "answer": 3,
-    "solution": "Answer: Option D (3296). 1. MUVs: 4960 + 4240 + 4160 + 1920 + 1200 = 16480. 2. ÷ 5 = 3296.",
+    "solution": "Answer: Option D (3296). MUV = total - SUV for each dealer. A: 10080 - 5120 = 4960. D: 8400 - 4160 = 4240. E: 11200 - 7040 = 4160. F: 4480 - 2560 = 1920. H: 5040 - 3840 = 1200. Sum = 16480, average over 5 dealers = 3296.",
     "source": "CrossQ CET 2025 Slot 1, Q46",
-    "image": "/questions/cet-qa-25-s1/p30.jpg"
+    "image": "/questions/cet-qa-25-s1/p29.jpg",
+    "subtopic": "Pie charts"
   },
   {
     "id": "CQA25S1-47",
@@ -1018,20 +1028,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Number system",
     "difficulty": "moderate",
-    "question": "Q47. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What number shall you get in the unit digit on solving the problem {(6374)^1793 x (625)^317 x (341)^491}?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (0). 1. Unit digits 4 × 5 × 1 = 20 ⇒ 0.",
+    "solution": "Answer: Option A (0). Units digits: 4^1793 ends in 4, 5^317 ends in 5, and 1^491 ends in 1. Product of units digits = 4 x 5 x 1 = 20, so the unit digit is 0.",
     "source": "CrossQ CET 2025 Slot 1, Q47",
-    "image": "/questions/cet-qa-25-s1/p31.jpg"
+    "subtopic": "Units digit"
   },
   {
     "id": "CQA25S1-48",
@@ -1040,20 +1050,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Probability",
     "difficulty": "moderate",
-    "question": "Q48. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "Gajodhar throws two ordinary dice simultaneously. What is the probability that he gets two numbers whose product is an even number?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "1/3",
+      "2/3",
+      "5/16",
+      "3/8",
+      "3/4"
     ],
     "answer": 4,
-    "solution": "Answer: Option E (3/4). 1. P(odd product) = 1/4 ⇒ even = 3/4. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option E (3/4). The product is odd only when both dice show odd numbers: (1/2)(1/2) = 1/4. So the product is even with probability 3/4.",
     "source": "CrossQ CET 2025 Slot 1, Q48",
-    "image": "/questions/cet-qa-25-s1/p31.jpg"
+    "subtopic": "Dice"
   },
   {
     "id": "CQA25S1-49",
@@ -1062,20 +1072,20 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Algebra",
     "difficulty": "moderate",
-    "question": "Q49. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "What number must be added to 16a^2 - 12a to make it a perfect square?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "9/4",
+      "13/2",
+      "11/2",
+      "16/9",
+      "13/4"
     ],
     "answer": 0,
-    "solution": "Answer: Option A (9/4). 1. 16a² − 12a + 9/4 = (4a − 3/2)².",
+    "solution": "Answer: Option A (9/4). 16a^2 - 12a + 9/4 = (4a - 3/2)^2, so the number is 9/4.",
     "source": "CrossQ CET 2025 Slot 1, Q49",
-    "image": "/questions/cet-qa-25-s1/p32.jpg"
+    "subtopic": "Perfect square"
   },
   {
     "id": "CQA25S1-50",
@@ -1084,19 +1094,19 @@
     "year": 2025,
     "slot": 1,
     "set": "DI and Quant · CET PYQ 2025 · Slot 1",
-    "topic": "General",
+    "topic": "Series",
     "difficulty": "moderate",
-    "question": "Q50. Read the question and options in the image, then choose the correct option (A-E).",
+    "question": "There are 8436 steel balls, each with a radius of 1 cm, stacked in a pile with 1 ball on top, 3 balls in the second layer, 6 in the third layer, 10 in the fourth, and so on. Determine the number of horizontal layers in the pile.",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D",
-      "Option E"
+      "32",
+      "36",
+      "96",
+      "34",
+      "24"
     ],
     "answer": 1,
-    "solution": "Answer: Option B (36). 1. Total = n(n + 1)(n + 2)/6: 36 × 37 × 38/6 = 8436 ⇒ 36 layers. Cr Q C Q C ossQ C ossQ Cross ssQ Cros ssQ Q Cros sQ Cro sQ Cro Cr ssQ Cro ssQ Cro ossQ Cros ossQ Cros rossQ Q Cross Q",
+    "solution": "Answer: Option B (36). Layer k has k(k+1)/2 balls, so n layers hold n(n+1)(n+2)/6 balls. For n = 36: 36 x 37 x 38 / 6 = 8436.",
     "source": "CrossQ CET 2025 Slot 1, Q50",
-    "image": "/questions/cet-qa-25-s1/p32.jpg"
+    "subtopic": "Stacked balls"
   }
 ]
