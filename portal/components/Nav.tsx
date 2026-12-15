@@ -9,6 +9,7 @@ const links = [
   { href: "/practice", label: "Practice" },
   { href: "/progress", label: "Progress" },
   { href: "/questions", label: "Question bank" },
+  { href: "/analytics", label: "Analytics" },
   { href: "/targets", label: "Targets" },
   { href: "/syllabus", label: "Syllabus" },
 ];
