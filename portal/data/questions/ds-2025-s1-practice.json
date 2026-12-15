@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "PRVDS-DI001",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 20. II. x - y = 4.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 1,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI002",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x = 6. II. x + y = 8.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI003",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 13. II. x - y = -1.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 1,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI004",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 19. II. x - y = -1.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI005",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x = 15. II. x + y = 27.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI006",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 15. II. 2x + 2y = 30.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 1,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI007",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 14. II. x - y = 8.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 4,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI008",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x = 3. II. x + y = 10.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI009",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 23. II. 2x + 2y = 46.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 1,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI010",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 21. II. 2x + 2y = 42.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 3,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI011",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 8. II. x + y = 11.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 1,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI012",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 1. II. x + y = 8.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI013",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 3. II. x + y = 13.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 1,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI014",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 9. II. x + y = 20.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 4,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI015",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 3. II. x + y = 17.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI016",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 2. II. x + y = 16.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI017",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 5. II. x + y = 14.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 3,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI018",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x + y = 13. II. x - y = 3.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI019",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 11. II. x + y = 19.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI020",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x + y = 8. II. 2x + 2y = 16.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 1,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI021",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 13. II. x - y = -7.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 3,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI022",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 25. II. 2x + 2y = 50.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 4,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI023",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 7. II. x - y = -1.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 4,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI024",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 4. II. 2x + 2y = 8.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI025",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 15. II. x + y = 26.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI026",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 16. II. 2x + 2y = 32.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 4,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI027",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 10. II. x + y = 15.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 3,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI028",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 8. II. x + y = 23.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 4,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI029",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 7. II. x + y = 12.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 4,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-DI030",
+  "subject": "DI and Quant",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 2. II. x + y = 7.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 3,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency",
+   "CET 2025 Slot 1 · Quant & DI · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO001",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 20. II. x - y = 4.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 1,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO002",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x = 6. II. x + y = 8.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO003",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 13. II. x - y = -1.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 1,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO004",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 19. II. x - y = -1.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO005",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x = 15. II. x + y = 27.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO006",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 15. II. 2x + 2y = 30.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 1,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO007",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 14. II. x - y = 8.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 4,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO008",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x = 3. II. x + y = 10.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO009",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 23. II. 2x + 2y = 46.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 1,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO010",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "easy",
+  "question": "What is the value of x? I. x + y = 21. II. 2x + 2y = 42.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 3,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO011",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 8. II. x + y = 11.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 1,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO012",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 1. II. x + y = 8.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO013",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 3. II. x + y = 13.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 1,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO014",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 9. II. x + y = 20.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 4,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO015",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 3. II. x + y = 17.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO016",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 2. II. x + y = 16.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO017",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 5. II. x + y = 14.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 3,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO018",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x + y = 13. II. x - y = 3.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO019",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x = 11. II. x + y = 19.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO020",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "moderate",
+  "question": "What is the value of x? I. x + y = 8. II. 2x + 2y = 16.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 1,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO021",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 13. II. x - y = -7.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 3,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO022",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 25. II. 2x + 2y = 50.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 4,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO023",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 7. II. x - y = -1.",
+  "options": [
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 4,
+  "solution": "Adding and subtracting the two equations gives x; neither equation alone does.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO024",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 4. II. 2x + 2y = 8.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "answer": 0,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO025",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 15. II. x + y = 26.",
+  "options": [
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 2,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO026",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x + y = 16. II. 2x + 2y = 32.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient"
+  ],
+  "answer": 4,
+  "solution": "The two equations are the same line, so x is not fixed.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO027",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 10. II. x + y = 15.",
+  "options": [
+   "Statement II alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement I alone is sufficient",
+   "Either statement alone is sufficient"
+  ],
+  "answer": 3,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO028",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 8. II. x + y = 23.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both together are sufficient, but neither alone is",
+   "Both statements are needed and still insufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 4,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO029",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 7. II. x + y = 12.",
+  "options": [
+   "Either statement alone is sufficient",
+   "Both statements are needed and still insufficient",
+   "Both together are sufficient, but neither alone is",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient"
+  ],
+  "answer": 4,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ },
+ {
+  "id": "PRVDS-LO030",
+  "subject": "Logical Reasoning",
+  "topic": "Data sufficiency",
+  "difficulty": "difficult",
+  "question": "What is the value of x? I. x = 2. II. x + y = 7.",
+  "options": [
+   "Both statements are needed and still insufficient",
+   "Either statement alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statement I alone is sufficient",
+   "Both together are sufficient, but neither alone is"
+  ],
+  "answer": 3,
+  "solution": "Statement I gives x directly.",
+  "source": "Generated practice set (original): data sufficiency, 2025 Slot 1",
+  "origin": "Self-made",
+  "set": "Data sufficiency practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 1 · Logical Reasoning · Data sufficiency"
+  ]
+ }
+]
