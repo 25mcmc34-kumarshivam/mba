@@ -1,0 +1,3302 @@
+[
+ {
+  "id": "PRVS4G-SURV001",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 32 people found that 12 like tea, 15 like coffee and 10 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "14",
+   "15",
+   "18",
+   "16",
+   "17"
+  ],
+  "answer": 1,
+  "solution": "Neither = 32 - (12 + 15 - 10) = 15.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV002",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 55 people found that 21 like tea, 17 like coffee and 2 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "16",
+   "17",
+   "22",
+   "19",
+   "20"
+  ],
+  "answer": 3,
+  "solution": "Neither = 55 - (21 + 17 - 2) = 19.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV003",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 51 people found that 10 like tea, 19 like coffee and 5 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "31",
+   "28",
+   "24",
+   "30",
+   "27"
+  ],
+  "answer": 4,
+  "solution": "Neither = 51 - (10 + 19 - 5) = 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV004",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 60 people found that 28 like tea, 27 like coffee and 11 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "18",
+   "12",
+   "16",
+   "17",
+   "13"
+  ],
+  "answer": 2,
+  "solution": "Neither = 60 - (28 + 27 - 11) = 16.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV005",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 49 people found that 11 like tea, 18 like coffee and 9 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "25",
+   "29",
+   "26",
+   "30",
+   "32"
+  ],
+  "answer": 1,
+  "solution": "Neither = 49 - (11 + 18 - 9) = 29.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV006",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 47 people found that 13 like tea, 20 like coffee and 5 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "19",
+   "16",
+   "15",
+   "20",
+   "17"
+  ],
+  "answer": 0,
+  "solution": "Neither = 47 - (13 + 20 - 5) = 19.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV007",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 53 people found that 23 like tea, 22 like coffee and 16 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "22",
+   "26",
+   "24",
+   "28",
+   "20"
+  ],
+  "answer": 2,
+  "solution": "Neither = 53 - (23 + 22 - 16) = 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV008",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 51 people found that 10 like tea, 12 like coffee and 8 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "38",
+   "37",
+   "39",
+   "40",
+   "36"
+  ],
+  "answer": 1,
+  "solution": "Neither = 51 - (10 + 12 - 8) = 37.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV009",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 41 people found that 15 like tea, 20 like coffee and 9 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "18",
+   "19",
+   "15",
+   "11",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "Neither = 41 - (15 + 20 - 9) = 15.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV010",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "easy",
+  "question": "A survey of 42 people found that 18 like tea, 10 like coffee and 7 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "18",
+   "23",
+   "25",
+   "19",
+   "21"
+  ],
+  "answer": 4,
+  "solution": "Neither = 42 - (18 + 10 - 7) = 21.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV011",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 98 people found that 24 like tea, 48 like coffee and 20 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "48",
+   "46",
+   "50",
+   "45",
+   "42"
+  ],
+  "answer": 1,
+  "solution": "Neither = 98 - (24 + 48 - 20) = 46.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV012",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 67 people found that 26 like tea, 25 like coffee and 15 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "28",
+   "31",
+   "35",
+   "34",
+   "32"
+  ],
+  "answer": 1,
+  "solution": "Neither = 67 - (26 + 25 - 15) = 31.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV013",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 111 people found that 44 like tea, 55 like coffee and 22 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "30",
+   "37",
+   "31",
+   "35",
+   "34"
+  ],
+  "answer": 4,
+  "solution": "Neither = 111 - (44 + 55 - 22) = 34.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV014",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 83 people found that 15 like tea, 34 like coffee and 8 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "46",
+   "44",
+   "39",
+   "42",
+   "45"
+  ],
+  "answer": 3,
+  "solution": "Neither = 83 - (15 + 34 - 8) = 42.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV015",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 95 people found that 33 like tea, 29 like coffee and 21 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "51",
+   "56",
+   "50",
+   "54",
+   "53"
+  ],
+  "answer": 3,
+  "solution": "Neither = 95 - (33 + 29 - 21) = 54.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV016",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 98 people found that 25 like tea, 17 like coffee and 8 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "62",
+   "60",
+   "67",
+   "65",
+   "64"
+  ],
+  "answer": 4,
+  "solution": "Neither = 98 - (25 + 17 - 8) = 64.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV017",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 99 people found that 20 like tea, 39 like coffee and 16 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "52",
+   "60",
+   "53",
+   "56",
+   "55"
+  ],
+  "answer": 3,
+  "solution": "Neither = 99 - (20 + 39 - 16) = 56.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV018",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 103 people found that 44 like tea, 40 like coffee and 32 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "49",
+   "51",
+   "48",
+   "54",
+   "55"
+  ],
+  "answer": 1,
+  "solution": "Neither = 103 - (44 + 40 - 32) = 51.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV019",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 69 people found that 17 like tea, 29 like coffee and 3 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "24",
+   "27",
+   "28",
+   "26",
+   "30"
+  ],
+  "answer": 3,
+  "solution": "Neither = 69 - (17 + 29 - 3) = 26.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV020",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "moderate",
+  "question": "A survey of 61 people found that 24 like tea, 12 like coffee and 8 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "35",
+   "32",
+   "33",
+   "37",
+   "30"
+  ],
+  "answer": 2,
+  "solution": "Neither = 61 - (24 + 12 - 8) = 33.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV021",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 58 people found that 19 like tea, 28 like coffee and 3 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "16",
+   "13",
+   "14",
+   "15",
+   "10"
+  ],
+  "answer": 2,
+  "solution": "Neither = 58 - (19 + 28 - 3) = 14.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV022",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 110 people found that 20 like tea, 41 like coffee and 6 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "57",
+   "56",
+   "52",
+   "55",
+   "59"
+  ],
+  "answer": 3,
+  "solution": "Neither = 110 - (20 + 41 - 6) = 55.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV023",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 75 people found that 37 like tea, 20 like coffee and 17 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "35",
+   "37",
+   "31",
+   "32",
+   "36"
+  ],
+  "answer": 0,
+  "solution": "Neither = 75 - (37 + 20 - 17) = 35.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV024",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 92 people found that 19 like tea, 18 like coffee and 4 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "58",
+   "55",
+   "57",
+   "61",
+   "59"
+  ],
+  "answer": 4,
+  "solution": "Neither = 92 - (19 + 18 - 4) = 59.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV025",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 61 people found that 11 like tea, 30 like coffee and 7 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "29",
+   "23",
+   "31",
+   "27",
+   "28"
+  ],
+  "answer": 3,
+  "solution": "Neither = 61 - (11 + 30 - 7) = 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV026",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 56 people found that 18 like tea, 26 like coffee and 10 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "20",
+   "26",
+   "18",
+   "22",
+   "24"
+  ],
+  "answer": 3,
+  "solution": "Neither = 56 - (18 + 26 - 10) = 22.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV027",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 44 people found that 15 like tea, 14 like coffee and 6 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "20",
+   "22",
+   "19",
+   "18",
+   "21"
+  ],
+  "answer": 4,
+  "solution": "Neither = 44 - (15 + 14 - 6) = 21.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV028",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 99 people found that 10 like tea, 14 like coffee and 4 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "78",
+   "77",
+   "79",
+   "76",
+   "75"
+  ],
+  "answer": 2,
+  "solution": "Neither = 99 - (10 + 14 - 4) = 79.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV029",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 55 people found that 22 like tea, 22 like coffee and 16 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "31",
+   "27",
+   "28",
+   "24",
+   "25"
+  ],
+  "answer": 1,
+  "solution": "Neither = 55 - (22 + 22 - 16) = 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-SURV030",
+  "subject": "Logical Reasoning",
+  "topic": "Survey data",
+  "difficulty": "difficult",
+  "question": "A survey of 109 people found that 23 like tea, 21 like coffee and 12 like both. How many people like neither tea nor coffee?",
+  "options": [
+   "80",
+   "77",
+   "79",
+   "75",
+   "73"
+  ],
+  "answer": 1,
+  "solution": "Neither = 109 - (23 + 21 - 12) = 77.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Survey data"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE001",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 4 is:",
+  "options": [
+   "-1",
+   "5",
+   "0",
+   "6",
+   "3"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 4 is 3.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE002",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 4 is:",
+  "options": [
+   "4",
+   "-1",
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 4 is 3.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE003",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 5 is:",
+  "options": [
+   "-2",
+   "-1",
+   "4",
+   "5",
+   "2"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 5 is 2.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE004",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 6 is:",
+  "options": [
+   "-3",
+   "2",
+   "0",
+   "3",
+   "1"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 6 is 1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE005",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 3 is:",
+  "options": [
+   "6",
+   "2",
+   "4",
+   "1",
+   "0"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 3 is 4.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE006",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 1 is:",
+  "options": [
+   "10",
+   "9",
+   "8",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 1 is 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE007",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 5 is:",
+  "options": [
+   "6",
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 5 is 2.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE008",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 1 is:",
+  "options": [
+   "6",
+   "9",
+   "10",
+   "7",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 1 is 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE009",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 6 is:",
+  "options": [
+   "1",
+   "-3",
+   "-2",
+   "0",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 6 is 1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE010",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "On a standard die, the number opposite to 3 is:",
+  "options": [
+   "7",
+   "8",
+   "1",
+   "6",
+   "4"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces of a die add up to 7, so the opposite of 3 is 4.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE011",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 5 and 1 are on adjacent faces (not opposite). What number is opposite 1?",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "10",
+   "7"
+  ],
+  "answer": 1,
+  "solution": "Opposite faces sum to 7: 1 opposite 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE012",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 5 and 3 are on adjacent faces (not opposite). What number is opposite 3?",
+  "options": [
+   "1",
+   "4",
+   "7",
+   "0",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "Opposite faces sum to 7: 3 opposite 4.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE013",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 4 and 1 are on adjacent faces (not opposite). What number is opposite 1?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "9",
+   "7"
+  ],
+  "answer": 1,
+  "solution": "Opposite faces sum to 7: 1 opposite 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE014",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 2 and 4 are on adjacent faces (not opposite). What number is opposite 4?",
+  "options": [
+   "6",
+   "2",
+   "4",
+   "7",
+   "3"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces sum to 7: 4 opposite 3.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE015",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 2 and 6 are on adjacent faces (not opposite). What number is opposite 6?",
+  "options": [
+   "1",
+   "-1",
+   "4",
+   "-3",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces sum to 7: 6 opposite 1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE016",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 3 and 1 are on adjacent faces (not opposite). What number is opposite 1?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "5",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces sum to 7: 1 opposite 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE017",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 1 and 5 are on adjacent faces (not opposite). What number is opposite 5?",
+  "options": [
+   "5",
+   "-2",
+   "-1",
+   "4",
+   "2"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces sum to 7: 5 opposite 2.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE018",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 5 and 4 are on adjacent faces (not opposite). What number is opposite 4?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces sum to 7: 4 opposite 3.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE019",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 1 and 4 are on adjacent faces (not opposite). What number is opposite 4?",
+  "options": [
+   "7",
+   "4",
+   "3",
+   "0",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces sum to 7: 4 opposite 3.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE020",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "On a standard die, 6 and 2 are on adjacent faces (not opposite). What number is opposite 2?",
+  "options": [
+   "6",
+   "5",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1,
+  "solution": "Opposite faces sum to 7: 2 opposite 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE021",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 3 and 4 are opposite, and 4 is opposite 3, what is the sum of the other two faces?",
+  "options": [
+   "8",
+   "5",
+   "10",
+   "7",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE022",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 1 and 6 are opposite, and 6 is opposite 1, what is the sum of the other two faces?",
+  "options": [
+   "11",
+   "6",
+   "7",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE023",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 3 and 4 are opposite, and 5 is opposite 2, what is the sum of the other two faces?",
+  "options": [
+   "9",
+   "7",
+   "11",
+   "8",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE024",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 6 and 1 are opposite, and 6 is opposite 1, what is the sum of the other two faces?",
+  "options": [
+   "11",
+   "7",
+   "5",
+   "3",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE025",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 4 and 3 are opposite, and 2 is opposite 5, what is the sum of the other two faces?",
+  "options": [
+   "6",
+   "11",
+   "7",
+   "9",
+   "10"
+  ],
+  "answer": 2,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE026",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 6 and 1 are opposite, and 5 is opposite 2, what is the sum of the other two faces?",
+  "options": [
+   "3",
+   "10",
+   "7",
+   "9",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE027",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 6 and 1 are opposite, and 1 is opposite 6, what is the sum of the other two faces?",
+  "options": [
+   "7",
+   "6",
+   "10",
+   "3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE028",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 1 and 6 are opposite, and 3 is opposite 4, what is the sum of the other two faces?",
+  "options": [
+   "5",
+   "7",
+   "3",
+   "10",
+   "11"
+  ],
+  "answer": 1,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE029",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 2 and 5 are opposite, and 6 is opposite 1, what is the sum of the other two faces?",
+  "options": [
+   "7",
+   "4",
+   "5",
+   "8",
+   "10"
+  ],
+  "answer": 0,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-DICE030",
+  "subject": "Logical Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The sum of the numbers on all six faces of a standard die is 21. If the faces showing 1 and 6 are opposite, and 1 is opposite 6, what is the sum of the other two faces?",
+  "options": [
+   "7",
+   "9",
+   "3",
+   "10",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "The three opposite pairs each sum to 7, total 21; two faces remain with a sum of 21 - 14 = 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL001",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All cats are bikes. All bikes are rings. Conclusion: All cats are rings. Which option is correct?",
+  "options": [
+   "Follows",
+   "Does not follow",
+   "Cannot be determined",
+   "Only partly follows",
+   "Contradicts"
+  ],
+  "answer": 0,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL002",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All trees are books. Conclusion: All books are trees. Which option is correct?",
+  "options": [
+   "Follows",
+   "Contradicts",
+   "Only partly follows",
+   "Does not follow",
+   "Cannot be determined"
+  ],
+  "answer": 3,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL003",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All cats are chairs. Conclusion: All chairs are cats. Which option is correct?",
+  "options": [
+   "Only partly follows",
+   "Does not follow",
+   "Contradicts",
+   "Cannot be determined",
+   "Follows"
+  ],
+  "answer": 1,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL004",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All pens are trees. All trees are birds. Conclusion: All pens are birds. Which option is correct?",
+  "options": [
+   "Follows",
+   "Contradicts",
+   "Cannot be determined",
+   "Does not follow",
+   "Only partly follows"
+  ],
+  "answer": 0,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL005",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All clocks are boats. All boats are cats. Conclusion: All clocks are cats. Which option is correct?",
+  "options": [
+   "Does not follow",
+   "Only partly follows",
+   "Contradicts",
+   "Cannot be determined",
+   "Follows"
+  ],
+  "answer": 4,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL006",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All dogs are shirts. Conclusion: All shirts are dogs. Which option is correct?",
+  "options": [
+   "Only partly follows",
+   "Does not follow",
+   "Cannot be determined",
+   "Follows",
+   "Contradicts"
+  ],
+  "answer": 1,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL007",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: No rings are chairs. All birds are rings. Conclusion: No birds are chairs. Which option is correct?",
+  "options": [
+   "Cannot be determined",
+   "Only partly follows",
+   "Contradicts",
+   "Does not follow",
+   "Follows"
+  ],
+  "answer": 4,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL008",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All books are shirts. Some shirts are dogs. Conclusion: Some books are dogs. Which option is correct?",
+  "options": [
+   "Does not follow",
+   "Cannot be determined",
+   "Only partly follows",
+   "Contradicts",
+   "Follows"
+  ],
+  "answer": 0,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL009",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: All rings are coins. Some coins are bottles. Conclusion: Some rings are bottles. Which option is correct?",
+  "options": [
+   "Follows",
+   "Cannot be determined",
+   "Contradicts",
+   "Only partly follows",
+   "Does not follow"
+  ],
+  "answer": 4,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL010",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "easy",
+  "question": "Statement: Some birds are shirts. All shirts are books. Conclusion: Some birds are books. Which option is correct?",
+  "options": [
+   "Follows",
+   "Cannot be determined",
+   "Does not follow",
+   "Contradicts",
+   "Only partly follows"
+  ],
+  "answer": 0,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL011",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: Some pens are bottles. All bottles are rings. Conclusion: Some pens are rings. Which option is correct?",
+  "options": [
+   "Does not follow",
+   "Contradicts",
+   "Only partly follows",
+   "Cannot be determined",
+   "Follows"
+  ],
+  "answer": 4,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL012",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: Some pens are bottles. All bottles are trees. Conclusion: Some pens are trees. Which option is correct?",
+  "options": [
+   "Does not follow",
+   "Contradicts",
+   "Follows",
+   "Cannot be determined",
+   "Only partly follows"
+  ],
+  "answer": 2,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL013",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: All clocks are boats. All boats are books. Conclusion: All clocks are books. Which option is correct?",
+  "options": [
+   "Cannot be determined",
+   "Follows",
+   "Only partly follows",
+   "Contradicts",
+   "Does not follow"
+  ],
+  "answer": 1,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL014",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: All boats are pens. All pens are bottles. Conclusion: All boats are bottles. Which option is correct?",
+  "options": [
+   "Follows",
+   "Only partly follows",
+   "Cannot be determined",
+   "Contradicts",
+   "Does not follow"
+  ],
+  "answer": 0,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL015",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: All clocks are birds. Conclusion: All birds are clocks. Which option is correct?",
+  "options": [
+   "Follows",
+   "Contradicts",
+   "Does not follow",
+   "Only partly follows",
+   "Cannot be determined"
+  ],
+  "answer": 2,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL016",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: All coins are lamps. Conclusion: All lamps are coins. Which option is correct?",
+  "options": [
+   "Cannot be determined",
+   "Follows",
+   "Only partly follows",
+   "Contradicts",
+   "Does not follow"
+  ],
+  "answer": 4,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL017",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: No boats are chairs. All coins are boats. Conclusion: No coins are chairs. Which option is correct?",
+  "options": [
+   "Only partly follows",
+   "Contradicts",
+   "Does not follow",
+   "Follows",
+   "Cannot be determined"
+  ],
+  "answer": 3,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL018",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: All boats are cats. All cats are shirts. Conclusion: All boats are shirts. Which option is correct?",
+  "options": [
+   "Contradicts",
+   "Does not follow",
+   "Cannot be determined",
+   "Only partly follows",
+   "Follows"
+  ],
+  "answer": 4,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL019",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: Some lamps are dogs. All dogs are books. Conclusion: Some lamps are books. Which option is correct?",
+  "options": [
+   "Does not follow",
+   "Only partly follows",
+   "Contradicts",
+   "Follows",
+   "Cannot be determined"
+  ],
+  "answer": 3,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL020",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "moderate",
+  "question": "Statement: All clocks are bikes. Conclusion: All bikes are clocks. Which option is correct?",
+  "options": [
+   "Does not follow",
+   "Cannot be determined",
+   "Contradicts",
+   "Only partly follows",
+   "Follows"
+  ],
+  "answer": 0,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL021",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: All bikes are tables. All tables are clocks. Conclusion: All bikes are clocks. Which option is correct?",
+  "options": [
+   "Cannot be determined",
+   "Does not follow",
+   "Only partly follows",
+   "Follows",
+   "Contradicts"
+  ],
+  "answer": 3,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL022",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: Some shirts are lamps. All lamps are bottles. Conclusion: Some shirts are bottles. Which option is correct?",
+  "options": [
+   "Follows",
+   "Cannot be determined",
+   "Only partly follows",
+   "Does not follow",
+   "Contradicts"
+  ],
+  "answer": 0,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL023",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: No dogs are pens. All bikes are dogs. Conclusion: No bikes are pens. Which option is correct?",
+  "options": [
+   "Contradicts",
+   "Follows",
+   "Does not follow",
+   "Cannot be determined",
+   "Only partly follows"
+  ],
+  "answer": 1,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL024",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: All boats are lamps. Conclusion: All lamps are boats. Which option is correct?",
+  "options": [
+   "Follows",
+   "Only partly follows",
+   "Cannot be determined",
+   "Does not follow",
+   "Contradicts"
+  ],
+  "answer": 3,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL025",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: No shirts are birds. All chairs are shirts. Conclusion: No chairs are birds. Which option is correct?",
+  "options": [
+   "Contradicts",
+   "Follows",
+   "Cannot be determined",
+   "Does not follow",
+   "Only partly follows"
+  ],
+  "answer": 1,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL026",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: All tables are dogs. Conclusion: All dogs are tables. Which option is correct?",
+  "options": [
+   "Cannot be determined",
+   "Only partly follows",
+   "Does not follow",
+   "Follows",
+   "Contradicts"
+  ],
+  "answer": 2,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL027",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: All chairs are bikes. All bikes are lamps. Conclusion: All chairs are lamps. Which option is correct?",
+  "options": [
+   "Only partly follows",
+   "Cannot be determined",
+   "Contradicts",
+   "Follows",
+   "Does not follow"
+  ],
+  "answer": 3,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL028",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: All rings are clocks. All clocks are lamps. Conclusion: All rings are lamps. Which option is correct?",
+  "options": [
+   "Contradicts",
+   "Only partly follows",
+   "Cannot be determined",
+   "Follows",
+   "Does not follow"
+  ],
+  "answer": 3,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL029",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: All shirts are chairs. Some chairs are bottles. Conclusion: Some shirts are bottles. Which option is correct?",
+  "options": [
+   "Follows",
+   "Contradicts",
+   "Cannot be determined",
+   "Only partly follows",
+   "Does not follow"
+  ],
+  "answer": 4,
+  "solution": "The conclusion does not follow from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-ANAL030",
+  "subject": "Logical Reasoning",
+  "topic": "Analytical reasoning",
+  "difficulty": "difficult",
+  "question": "Statement: Some lamps are birds. All birds are pens. Conclusion: Some lamps are pens. Which option is correct?",
+  "options": [
+   "Contradicts",
+   "Follows",
+   "Does not follow",
+   "Only partly follows",
+   "Cannot be determined"
+  ],
+  "answer": 1,
+  "solution": "The conclusion follows from the statement.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Logical Reasoning · Analytical reasoning"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR001",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (-5, 3) and (5, -1)?",
+  "options": [
+   "(0, 1)",
+   "(0, 0)",
+   "(-1, 1)",
+   "(0, 2)",
+   "(1, 1)"
+  ],
+  "answer": 0,
+  "solution": "Midpoint = ((-5+5)/2, (3+-1)/2) = (0, 1).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR002",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (-4, 4) and (2, 3)?",
+  "options": [
+   "(-1, 2.5)",
+   "(-2, 3.5)",
+   "(-1, 4.5)",
+   "(-1, 3.5)",
+   "(1, 5.5)"
+  ],
+  "answer": 3,
+  "solution": "Midpoint = ((-4+2)/2, (4+3)/2) = (-1, 3.5).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR003",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (0, 0) and (-1, -1)?",
+  "options": [
+   "(1.5, 1.5)",
+   "(-0.5, 0.5)",
+   "(-0.5, -1.5)",
+   "(0.5, -0.5)",
+   "(-0.5, -0.5)"
+  ],
+  "answer": 4,
+  "solution": "Midpoint = ((0+-1)/2, (0+-1)/2) = (-0.5, -0.5).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR004",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (-3, -5) and (1, 1)?",
+  "options": [
+   "(-1, -2)",
+   "(1, 0)",
+   "(-1, -1)",
+   "(-2, -2)",
+   "(0, -2)"
+  ],
+  "answer": 0,
+  "solution": "Midpoint = ((-3+1)/2, (-5+1)/2) = (-1, -2).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR005",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (1, -3) and (-4, 1)?",
+  "options": [
+   "(-1.5, -2)",
+   "(-2.5, -1)",
+   "(-1.5, 0)",
+   "(-1.5, -1)",
+   "(0.5, 1)"
+  ],
+  "answer": 3,
+  "solution": "Midpoint = ((1+-4)/2, (-3+1)/2) = (-1.5, -1).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR006",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (5, 4) and (-1, -6)?",
+  "options": [
+   "(2, -2)",
+   "(4, 1)",
+   "(2, -1)",
+   "(3, -1)",
+   "(2, 0)"
+  ],
+  "answer": 2,
+  "solution": "Midpoint = ((5+-1)/2, (4+-6)/2) = (2, -1).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR007",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (3, 4) and (-2, 1)?",
+  "options": [
+   "(0.5, 3.5)",
+   "(1.5, 2.5)",
+   "(-0.5, 2.5)",
+   "(0.5, 1.5)",
+   "(0.5, 2.5)"
+  ],
+  "answer": 4,
+  "solution": "Midpoint = ((3+-2)/2, (4+1)/2) = (0.5, 2.5).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR008",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (-2, -3) and (4, -6)?",
+  "options": [
+   "(2, -4.5)",
+   "(1, -4.5)",
+   "(0, -4.5)",
+   "(3, -2.5)",
+   "(1, -3.5)"
+  ],
+  "answer": 1,
+  "solution": "Midpoint = ((-2+4)/2, (-3+-6)/2) = (1, -4.5).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR009",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (-3, -6) and (5, 5)?",
+  "options": [
+   "(3, 1.5)",
+   "(1, -0.5)",
+   "(0, -0.5)",
+   "(1, 0.5)",
+   "(2, -0.5)"
+  ],
+  "answer": 1,
+  "solution": "Midpoint = ((-3+5)/2, (-6+5)/2) = (1, -0.5).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR010",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "easy",
+  "question": "What is the midpoint of the line joining the points (2, 5) and (2, -6)?",
+  "options": [
+   "(2, 0.5)",
+   "(1, -0.5)",
+   "(3, -0.5)",
+   "(4, 1.5)",
+   "(2, -0.5)"
+  ],
+  "answer": 4,
+  "solution": "Midpoint = ((2+2)/2, (5+-6)/2) = (2, -0.5).",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR011",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (0, 0) and (3, 4)?",
+  "options": [
+   "5",
+   "7",
+   "3",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR012",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (2, 3) and (5, 7)?",
+  "options": [
+   "5",
+   "9",
+   "7",
+   "4",
+   "2"
+  ],
+  "answer": 0,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR013",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (0, 0) and (3, 4)?",
+  "options": [
+   "2",
+   "6",
+   "5",
+   "4",
+   "7"
+  ],
+  "answer": 2,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR014",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (2, 3) and (5, 7)?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "8",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR015",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (1, 1) and (4, 5)?",
+  "options": [
+   "1",
+   "2",
+   "9",
+   "5",
+   "7"
+  ],
+  "answer": 3,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR016",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (1, 1) and (4, 5)?",
+  "options": [
+   "4",
+   "8",
+   "5",
+   "7",
+   "2"
+  ],
+  "answer": 2,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR017",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (1, 1) and (4, 5)?",
+  "options": [
+   "3",
+   "2",
+   "6",
+   "9",
+   "5"
+  ],
+  "answer": 4,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR018",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (2, 3) and (5, 7)?",
+  "options": [
+   "1",
+   "9",
+   "2",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR019",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (0, 0) and (6, 8)?",
+  "options": [
+   "12",
+   "10",
+   "9",
+   "11",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "Distance = sqrt((6)^2 + (8)^2) = 10.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR020",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "moderate",
+  "question": "What is the distance between the points (1, 1) and (4, 5)?",
+  "options": [
+   "1",
+   "3",
+   "7",
+   "9",
+   "5"
+  ],
+  "answer": 4,
+  "solution": "Distance = sqrt((3)^2 + (4)^2) = 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR021",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (0, -2) and (1, 0)?",
+  "options": [
+   "2.5",
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "Slope = (2)/(1) = 2.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR022",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (-1, -3) and (2, 0)?",
+  "options": [
+   "-1",
+   "1",
+   "0",
+   "1.5",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "Slope = (3)/(3) = 1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR023",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (-2, 1) and (1, 3)?",
+  "options": [
+   "-1.33333",
+   "1.16667",
+   "1.66667",
+   "0.666667",
+   "-0.333333"
+  ],
+  "answer": 3,
+  "solution": "Slope = (2)/(3) = 0.666667.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR024",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (-3, 3) and (-2, 4)?",
+  "options": [
+   "1.5",
+   "-1",
+   "3",
+   "0",
+   "1"
+  ],
+  "answer": 4,
+  "solution": "Slope = (1)/(1) = 1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR025",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (2, 3) and (3, 2)?",
+  "options": [
+   "-1",
+   "-2",
+   "-0.5",
+   "0",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Slope = (-1)/(1) = -1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR026",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (-2, -1) and (-1, -2)?",
+  "options": [
+   "-0.5",
+   "0",
+   "1",
+   "-1",
+   "-3"
+  ],
+  "answer": 3,
+  "solution": "Slope = (-1)/(1) = -1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR027",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (3, -1) and (5, -3)?",
+  "options": [
+   "-0.5",
+   "0",
+   "1",
+   "-1",
+   "-2"
+  ],
+  "answer": 3,
+  "solution": "Slope = (-2)/(2) = -1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR028",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (0, -3) and (3, -1)?",
+  "options": [
+   "1.16667",
+   "0.666667",
+   "2.66667",
+   "1.66667",
+   "-1.33333"
+  ],
+  "answer": 1,
+  "solution": "Slope = (2)/(3) = 0.666667.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR029",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (-1, -3) and (1, -2)?",
+  "options": [
+   "0.5",
+   "-0.5",
+   "1",
+   "2.5",
+   "-1.5"
+  ],
+  "answer": 0,
+  "solution": "Slope = (1)/(2) = 0.5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-COOR030",
+  "subject": "Quant & DI",
+  "topic": "Coordinate geometry",
+  "difficulty": "difficult",
+  "question": "What is the slope of the line joining (3, 1) and (4, -1)?",
+  "options": [
+   "-3",
+   "-2",
+   "0",
+   "-1",
+   "-1.5"
+  ],
+  "answer": 1,
+  "solution": "Slope = (-2)/(1) = -2.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Coordinate geometry"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ001",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 5x <= 28?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "9",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "x <= 28/5 = 5.60, so there are 5 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ002",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 3x <= 16?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5",
+   "9"
+  ],
+  "answer": 3,
+  "solution": "x <= 16/3 = 5.33, so there are 5 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ003",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 3x <= 15?",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "9",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "x <= 15/3 = 5.00, so there are 5 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ004",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 4x <= 14?",
+  "options": [
+   "0",
+   "3",
+   "6",
+   "4",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "x <= 14/4 = 3.50, so there are 3 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ005",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 2x <= 9?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "8",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "x <= 9/2 = 4.50, so there are 4 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ006",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 2x <= 4?",
+  "options": [
+   "6",
+   "3",
+   "2",
+   "5",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "x <= 4/2 = 2.00, so there are 2 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ007",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 4x <= 17?",
+  "options": [
+   "6",
+   "5",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": 4,
+  "solution": "x <= 17/4 = 4.25, so there are 4 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ008",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 4x <= 12?",
+  "options": [
+   "5",
+   "6",
+   "-1",
+   "3",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "x <= 12/4 = 3.00, so there are 3 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ009",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 2x <= 11?",
+  "options": [
+   "1",
+   "3",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "x <= 11/2 = 5.50, so there are 5 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ010",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "easy",
+  "question": "How many positive integers x satisfy 2x <= 27?",
+  "options": [
+   "16",
+   "10",
+   "13",
+   "17",
+   "11"
+  ],
+  "answer": 2,
+  "solution": "x <= 27/2 = 13.50, so there are 13 positive integers.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ011",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -2 < x <= 12?",
+  "options": [
+   "14",
+   "13",
+   "12",
+   "10",
+   "16"
+  ],
+  "answer": 0,
+  "solution": "Integers from -1 to 12 inclusive: 14.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ012",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -4 < x <= 7?",
+  "options": [
+   "13",
+   "10",
+   "7",
+   "11",
+   "14"
+  ],
+  "answer": 3,
+  "solution": "Integers from -3 to 7 inclusive: 11.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ013",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -1 < x <= 4?",
+  "options": [
+   "1",
+   "6",
+   "9",
+   "3",
+   "5"
+  ],
+  "answer": 4,
+  "solution": "Integers from 0 to 4 inclusive: 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ014",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy 1 < x <= 6?",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "answer": 3,
+  "solution": "Integers from 2 to 6 inclusive: 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ015",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy 0 < x <= 6?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "2",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "Integers from 1 to 6 inclusive: 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ016",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -5 < x <= 9?",
+  "options": [
+   "15",
+   "10",
+   "12",
+   "18",
+   "14"
+  ],
+  "answer": 4,
+  "solution": "Integers from -4 to 9 inclusive: 14.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ017",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -3 < x <= 6?",
+  "options": [
+   "6",
+   "9",
+   "13",
+   "5",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "Integers from -2 to 6 inclusive: 9.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ018",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -2 < x <= 6?",
+  "options": [
+   "12",
+   "10",
+   "8",
+   "9",
+   "7"
+  ],
+  "answer": 2,
+  "solution": "Integers from -1 to 6 inclusive: 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ019",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -1 < x <= 5?",
+  "options": [
+   "8",
+   "6",
+   "5",
+   "3",
+   "7"
+  ],
+  "answer": 1,
+  "solution": "Integers from 0 to 5 inclusive: 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ020",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "moderate",
+  "question": "How many integers x satisfy -5 < x <= 10?",
+  "options": [
+   "11",
+   "12",
+   "15",
+   "18",
+   "19"
+  ],
+  "answer": 2,
+  "solution": "Integers from -4 to 10 inclusive: 15.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ021",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 4 <= 4?",
+  "options": [
+   "5",
+   "7",
+   "9",
+   "8",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "2x <= 8, x <= 4; non-negative integers 0 to 4 give 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ022",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 4 <= 14?",
+  "options": [
+   "6",
+   "7",
+   "12",
+   "11",
+   "10"
+  ],
+  "answer": 4,
+  "solution": "2x <= 18, x <= 9; non-negative integers 0 to 9 give 10.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ023",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 5 <= 10?",
+  "options": [
+   "4",
+   "5",
+   "11",
+   "8",
+   "12"
+  ],
+  "answer": 3,
+  "solution": "2x <= 15, x <= 7; non-negative integers 0 to 7 give 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ024",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 3 <= 9?",
+  "options": [
+   "11",
+   "7",
+   "5",
+   "8",
+   "10"
+  ],
+  "answer": 1,
+  "solution": "2x <= 12, x <= 6; non-negative integers 0 to 6 give 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ025",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 2 <= 7?",
+  "options": [
+   "5",
+   "2",
+   "9",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "2x <= 9, x <= 4; non-negative integers 0 to 4 give 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ026",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 2 <= 11?",
+  "options": [
+   "3",
+   "7",
+   "9",
+   "11",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "2x <= 13, x <= 6; non-negative integers 0 to 6 give 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ027",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 4 <= 3?",
+  "options": [
+   "8",
+   "4",
+   "7",
+   "6",
+   "0"
+  ],
+  "answer": 1,
+  "solution": "2x <= 7, x <= 3; non-negative integers 0 to 3 give 4.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ028",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 4 <= 6?",
+  "options": [
+   "6",
+   "8",
+   "4",
+   "9",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "2x <= 10, x <= 5; non-negative integers 0 to 5 give 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ029",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 6 <= 12?",
+  "options": [
+   "8",
+   "11",
+   "13",
+   "10",
+   "9"
+  ],
+  "answer": 3,
+  "solution": "2x <= 18, x <= 9; non-negative integers 0 to 9 give 10.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ },
+ {
+  "id": "PRVS4G-INEQ030",
+  "subject": "Quant & DI",
+  "topic": "Inequalities",
+  "difficulty": "difficult",
+  "question": "How many non-negative integers x satisfy 2x - 3 <= 3?",
+  "options": [
+   "4",
+   "6",
+   "1",
+   "7",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "2x <= 6, x <= 3; non-negative integers 0 to 3 give 4.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 4",
+  "origin": "Self-made",
+  "set": "Slot 4 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Quant & DI · Inequalities"
+  ]
+ }
+]
