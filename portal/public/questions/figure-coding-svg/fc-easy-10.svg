@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230">
+<rect width="420" height="230" fill="#f8fafc"/>
+<text x="14" y="34" font-family="Arial" font-size="14" fill="#334155">Example 1</text>
+<rect x="130" y="10" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<polygon points="175.0,25.0 186.0,38.0 175.0,51.0 164.0,38.0" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="220.0,25.0 216.5,33.1 207.6,34.0 214.3,39.9 212.4,48.5 220.0,44.0 227.6,48.5 225.7,39.9 232.4,34.0 223.5,33.1" fill="none" stroke="#1e293b" stroke-width="2"/>
+<polygon points="265.0,25.0 276.0,38.0 265.0,51.0 254.0,38.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+<text x="330" y="46" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">AYA</text>
+<text x="14" y="104" font-family="Arial" font-size="14" fill="#334155">Example 2</text>
+<rect x="130" y="80" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="175.0" cy="108.0" r="12" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<rect x="209.0" y="97.0" width="22" height="22" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="265.0,95.0 276.0,108.0 265.0,121.0 254.0,108.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+<text x="330" y="116" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">QGA</text>
+<text x="14" y="174" font-family="Arial" font-size="14" fill="#334155">Question</text>
+<rect x="130" y="150" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<polygon points="175.0,165.0 186.0,178.0 175.0,191.0 164.0,178.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+<polygon points="220.0,165.0 231.0,178.0 220.0,191.0 209.0,178.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+<rect x="254.0" y="167.0" width="22" height="22" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<text x="330" y="186" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">?</text>
+</svg>

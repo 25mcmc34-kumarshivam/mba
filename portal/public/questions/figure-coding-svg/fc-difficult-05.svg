@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230">
+<rect width="420" height="230" fill="#f8fafc"/>
+<text x="14" y="34" font-family="Arial" font-size="14" fill="#334155">Example 1</text>
+<rect x="130" y="10" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<polygon points="166.0,25.0 179.0,48.0 153.0,48.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+<polygon points="202.0,25.0 215.0,48.0 189.0,48.0" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<circle cx="238.0" cy="38.0" r="12" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="274.0,25.0 270.5,33.1 261.6,34.0 268.3,39.9 266.4,48.5 274.0,44.0 281.6,48.5 279.7,39.9 286.4,34.0 277.5,33.1" fill="none" stroke="#1e293b" stroke-width="2"/>
+<text x="330" y="46" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">FFEL</text>
+<text x="14" y="104" font-family="Arial" font-size="14" fill="#334155">Example 2</text>
+<rect x="130" y="80" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<circle cx="166.0" cy="108.0" r="12" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="202.0,95.0 198.5,103.1 189.6,104.0 196.3,109.9 194.4,118.5 202.0,114.0 209.6,118.5 207.7,109.9 214.4,104.0 205.5,103.1" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="238.0,95.0 251.0,118.0 225.0,118.0" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="274.0,95.0 270.5,103.1 261.6,104.0 268.3,109.9 266.4,118.5 274.0,114.0 281.6,118.5 279.7,109.9 286.4,104.0 277.5,103.1" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<text x="330" y="116" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">ELFL</text>
+<text x="14" y="174" font-family="Arial" font-size="14" fill="#334155">Question</text>
+<rect x="130" y="150" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<polygon points="166.0,165.0 179.0,188.0 153.0,188.0" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<polygon points="202.0,165.0 215.0,188.0 189.0,188.0" fill="none" stroke="#1e293b" stroke-width="2"/>
+<circle cx="238.0" cy="178.0" r="12" fill="none" stroke="#1e293b" stroke-width="2"/>
+<polygon points="274.0,165.0 287.0,188.0 261.0,188.0" fill="#1e293b" stroke="#1e293b" stroke-width="2"/>
+<text x="330" y="186" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">?</text>
+</svg>

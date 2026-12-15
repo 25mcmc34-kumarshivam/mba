@@ -1,0 +1,752 @@
+[
+ {
+  "id": "PRVFC-001",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "QKC",
+   "QKM",
+   "QDM",
+   "QKJ",
+   "QWM"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code QKM.",
+  "image": "/questions/figure-coding-svg/fc-easy-01.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-002",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "AJR",
+   "HJR",
+   "RJR",
+   "RBR",
+   "NJR"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code RJR.",
+  "image": "/questions/figure-coding-svg/fc-easy-02.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-003",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "VUE",
+   "BUE",
+   "BUF",
+   "KUE",
+   "DUE"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code BUE.",
+  "image": "/questions/figure-coding-svg/fc-easy-03.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-004",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "RDW",
+   "YPW",
+   "RPE",
+   "RPW",
+   "RPG"
+  ],
+  "answer": 3,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code RPW.",
+  "image": "/questions/figure-coding-svg/fc-easy-04.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-005",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "RNY",
+   "QNR",
+   "RNR",
+   "RDR",
+   "TNR"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code RNR.",
+  "image": "/questions/figure-coding-svg/fc-easy-05.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-006",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "XUM",
+   "CUM",
+   "CUA",
+   "CUD",
+   "CEM"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code CUM.",
+  "image": "/questions/figure-coding-svg/fc-easy-06.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-007",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "BAP",
+   "PDP",
+   "PAJ",
+   "PAR",
+   "PAP"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code PAP.",
+  "image": "/questions/figure-coding-svg/fc-easy-07.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-008",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "XJJ",
+   "CXJ",
+   "CJJ",
+   "CJG",
+   "CJR"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code CJJ.",
+  "image": "/questions/figure-coding-svg/fc-easy-08.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-009",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "PGL",
+   "TGG",
+   "PGZ",
+   "PZG",
+   "PGG"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code PGG.",
+  "image": "/questions/figure-coding-svg/fc-easy-09.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-010",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "easy",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "AAG",
+   "SAG",
+   "AAV",
+   "AAB",
+   "AAN"
+  ],
+  "answer": 0,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code AAG.",
+  "image": "/questions/figure-coding-svg/fc-easy-10.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-011",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "VGE",
+   "VFV",
+   "VGV",
+   "HGV",
+   "JGV"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code VGV.",
+  "image": "/questions/figure-coding-svg/fc-moderate-01.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-012",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "ZBN",
+   "VBR",
+   "VBY",
+   "VBN",
+   "VBZ"
+  ],
+  "answer": 3,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code VBN.",
+  "image": "/questions/figure-coding-svg/fc-moderate-02.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-013",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "CNK",
+   "NNK",
+   "NLK",
+   "NWK",
+   "TNK"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code NNK.",
+  "image": "/questions/figure-coding-svg/fc-moderate-03.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-014",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "BYK",
+   "KRK",
+   "AYK",
+   "ZYK",
+   "KYK"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code KYK.",
+  "image": "/questions/figure-coding-svg/fc-moderate-04.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-015",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "KRF",
+   "KCF",
+   "KYF",
+   "CYF",
+   "GYF"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code KYF.",
+  "image": "/questions/figure-coding-svg/fc-moderate-05.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-016",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "NKW",
+   "NKN",
+   "NKU",
+   "NKD",
+   "NKV"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code NKN.",
+  "image": "/questions/figure-coding-svg/fc-moderate-06.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-017",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "LLT",
+   "FLM",
+   "LLM",
+   "NLM",
+   "LHM"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code LLM.",
+  "image": "/questions/figure-coding-svg/fc-moderate-07.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-018",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "HWM",
+   "AWM",
+   "MWU",
+   "MWM",
+   "YWM"
+  ],
+  "answer": 3,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code MWM.",
+  "image": "/questions/figure-coding-svg/fc-moderate-08.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-019",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "NXN",
+   "NNN",
+   "NPN",
+   "NNF",
+   "NYN"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code NNN.",
+  "image": "/questions/figure-coding-svg/fc-moderate-09.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-020",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "moderate",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "BVN",
+   "HVN",
+   "HRN",
+   "HVG",
+   "QVN"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code HVN.",
+  "image": "/questions/figure-coding-svg/fc-moderate-10.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-021",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "MPBA",
+   "MPXM",
+   "MFBM",
+   "MPBU",
+   "MPBM"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code MPBM.",
+  "image": "/questions/figure-coding-svg/fc-difficult-01.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-022",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "HLSS",
+   "HNSS",
+   "HSSG",
+   "HYSS",
+   "HSSS"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code HSSS.",
+  "image": "/questions/figure-coding-svg/fc-difficult-02.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-023",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "NVRF",
+   "NVRS",
+   "NVRV",
+   "FVRV",
+   "TVRV"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code NVRV.",
+  "image": "/questions/figure-coding-svg/fc-difficult-03.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-024",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "EVSQ",
+   "EVSM",
+   "YVSE",
+   "EVSE",
+   "ENSE"
+  ],
+  "answer": 3,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code EVSE.",
+  "image": "/questions/figure-coding-svg/fc-difficult-04.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-025",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "NFEF",
+   "FFEF",
+   "FFEQ",
+   "TFEF",
+   "FFNF"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code FFEF.",
+  "image": "/questions/figure-coding-svg/fc-difficult-05.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-026",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "KFWU",
+   "KWWU",
+   "DWWU",
+   "KWAU",
+   "AWWU"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code KWWU.",
+  "image": "/questions/figure-coding-svg/fc-difficult-06.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-027",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "LFDC",
+   "CFDG",
+   "CXDC",
+   "CFDV",
+   "CFDC"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code CFDC.",
+  "image": "/questions/figure-coding-svg/fc-difficult-07.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-028",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "GXJY",
+   "GXBY",
+   "GXYM",
+   "GXEY",
+   "GXYY"
+  ],
+  "answer": 4,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code GXYY.",
+  "image": "/questions/figure-coding-svg/fc-difficult-08.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-029",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "ESUS",
+   "JSUS",
+   "JSPS",
+   "JSXS",
+   "RSUS"
+  ],
+  "answer": 1,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code JSUS.",
+  "image": "/questions/figure-coding-svg/fc-difficult-09.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ },
+ {
+  "id": "PRVFC-030",
+  "subject": "Logical Reasoning",
+  "topic": "Figure-based coding",
+  "difficulty": "difficult",
+  "question": "In a code language, each figure is written as a row of symbols, and each symbol has its own letter code. The first two examples show the codes. Using the same code, which option gives the code for the question figure?",
+  "options": [
+   "XRDS",
+   "TRDF",
+   "XRDF",
+   "XMDF",
+   "LRDF"
+  ],
+  "answer": 2,
+  "solution": "Each shape always gets the same letter. Working through the examples gives the question figure the code XRDF.",
+  "image": "/questions/figure-coding-svg/fc-difficult-10.svg",
+  "source": "Generated figure practice (original), figure-based coding",
+  "origin": "Self-made",
+  "set": "Figure-based coding practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 2 · Logical Reasoning · Figure-based coding",
+   "CET 2024 Slot 3 · Logical Reasoning · Figure-based coding"
+  ]
+ }
+]
