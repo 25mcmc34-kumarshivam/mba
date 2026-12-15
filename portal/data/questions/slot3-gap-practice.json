@@ -1,0 +1,4622 @@
+[
+ {
+  "id": "PRVS3G-CUBE001",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 3 units is painted on all its outer faces and then cut into 27 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "4",
+   "9",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 4,
+  "solution": "With side 3: inner cubes 1, 1-face 6, 2-face 12, corners 8; answer 1.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE002",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "10",
+   "8",
+   "16",
+   "3",
+   "7"
+  ],
+  "answer": 1,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE003",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "55",
+   "53",
+   "57",
+   "46",
+   "54"
+  ],
+  "answer": 4,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 54.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE004",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "9",
+   "13",
+   "7",
+   "5",
+   "8"
+  ],
+  "answer": 4,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE005",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "28",
+   "35",
+   "27",
+   "30",
+   "26"
+  ],
+  "answer": 2,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE006",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "11",
+   "3",
+   "0",
+   "8",
+   "7"
+  ],
+  "answer": 3,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE007",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "24",
+   "32",
+   "25",
+   "27",
+   "19"
+  ],
+  "answer": 0,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE008",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "27",
+   "35",
+   "32",
+   "24",
+   "25"
+  ],
+  "answer": 0,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE009",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "25",
+   "26",
+   "32",
+   "22",
+   "24"
+  ],
+  "answer": 4,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE010",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "easy",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "16",
+   "27",
+   "23",
+   "24",
+   "19"
+  ],
+  "answer": 3,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE011",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "35",
+   "30",
+   "26",
+   "27",
+   "32"
+  ],
+  "answer": 3,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE012",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 6 units is painted on all its outer faces and then cut into 216 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "11",
+   "8",
+   "13",
+   "16",
+   "7"
+  ],
+  "answer": 1,
+  "solution": "With side 6: inner cubes 64, 1-face 96, 2-face 48, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE013",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "27",
+   "26",
+   "25",
+   "19",
+   "29"
+  ],
+  "answer": 0,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE014",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 6 units is painted on all its outer faces and then cut into 216 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "96",
+   "88",
+   "99",
+   "98",
+   "93"
+  ],
+  "answer": 0,
+  "solution": "With side 6: inner cubes 64, 1-face 96, 2-face 48, corners 8; answer 96.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE015",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "24",
+   "21",
+   "23",
+   "19",
+   "29"
+  ],
+  "answer": 0,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE016",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "46",
+   "54",
+   "56",
+   "51",
+   "62"
+  ],
+  "answer": 1,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 54.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE017",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "0",
+   "11",
+   "13",
+   "8",
+   "10"
+  ],
+  "answer": 3,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE018",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "16",
+   "22",
+   "32",
+   "26",
+   "24"
+  ],
+  "answer": 4,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE019",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "36",
+   "41",
+   "37",
+   "34",
+   "33"
+  ],
+  "answer": 0,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 36.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE020",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "moderate",
+  "question": "A cube of side 4 units is painted on all its outer faces and then cut into 64 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "8",
+   "6",
+   "13",
+   "16",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "With side 4: inner cubes 8, 1-face 24, 2-face 24, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE021",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "54",
+   "51",
+   "49",
+   "52",
+   "46"
+  ],
+  "answer": 0,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 54.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE022",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 6 units is painted on all its outer faces and then cut into 216 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "96",
+   "97",
+   "93",
+   "95",
+   "99"
+  ],
+  "answer": 0,
+  "solution": "With side 6: inner cubes 64, 1-face 96, 2-face 48, corners 8; answer 96.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE023",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "8",
+   "5",
+   "7",
+   "0",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE024",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 6 units is painted on all its outer faces and then cut into 216 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "11",
+   "10",
+   "5",
+   "8",
+   "6"
+  ],
+  "answer": 3,
+  "solution": "With side 6: inner cubes 64, 1-face 96, 2-face 48, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE025",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "27",
+   "24",
+   "25",
+   "26",
+   "22"
+  ],
+  "answer": 0,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE026",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 9 units is painted on all its outer faces and then cut into 729 unit cubes. How many small cubes have exactly one face painted?",
+  "options": [
+   "294",
+   "297",
+   "286",
+   "293",
+   "292"
+  ],
+  "answer": 0,
+  "solution": "With side 9: inner cubes 343, 1-face 294, 2-face 84, corners 8; answer 294.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE027",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 8 units is painted on all its outer faces and then cut into 512 unit cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "75",
+   "80",
+   "67",
+   "64",
+   "72"
+  ],
+  "answer": 4,
+  "solution": "With side 8: inner cubes 216, 1-face 216, 2-face 72, corners 8; answer 72.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE028",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 8 units is painted on all its outer faces and then cut into 512 unit cubes. How many small cubes have exactly two faces painted?",
+  "options": [
+   "70",
+   "77",
+   "67",
+   "64",
+   "72"
+  ],
+  "answer": 4,
+  "solution": "With side 8: inner cubes 216, 1-face 216, 2-face 72, corners 8; answer 72.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE029",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 6 units is painted on all its outer faces and then cut into 216 unit cubes. How many small cubes have no face painted?",
+  "options": [
+   "66",
+   "65",
+   "56",
+   "62",
+   "64"
+  ],
+  "answer": 4,
+  "solution": "With side 6: inner cubes 64, 1-face 96, 2-face 48, corners 8; answer 64.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-CUBE030",
+  "subject": "Logical Reasoning",
+  "topic": "Cube",
+  "difficulty": "difficult",
+  "question": "A cube of side 5 units is painted on all its outer faces and then cut into 125 unit cubes. How many small cubes have three faces painted?",
+  "options": [
+   "0",
+   "10",
+   "13",
+   "7",
+   "8"
+  ],
+  "answer": 4,
+  "solution": "With side 5: inner cubes 27, 1-face 54, 2-face 36, corners 8; answer 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Cube"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH001",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 5. What is the output for the input 2?",
+  "options": [
+   "7",
+   "4",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 2 gives 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH002",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 6. What is the output for the input 10?",
+  "options": [
+   "14",
+   "8",
+   "11",
+   "16",
+   "21"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 10 gives 16.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH003",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 5. What is the output for the input 2?",
+  "options": [
+   "8",
+   "6",
+   "7",
+   "10",
+   "15"
+  ],
+  "answer": 2,
+  "solution": "Applying the steps in order to 2 gives 7.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH004",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 3. What is the output for the input 3?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "Applying the steps in order to 3 gives 6.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH005",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 6. What is the output for the input 7?",
+  "options": [
+   "21",
+   "13",
+   "5",
+   "10",
+   "18"
+  ],
+  "answer": 1,
+  "solution": "Applying the steps in order to 7 gives 13.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH006",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 5. What is the output for the input 5?",
+  "options": [
+   "10",
+   "12",
+   "13",
+   "15",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 5 gives 10.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH007",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 5. What is the output for the input 8?",
+  "options": [
+   "12",
+   "21",
+   "11",
+   "13",
+   "8"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 8 gives 13.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH008",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 2. What is the output for the input 3?",
+  "options": [
+   "7",
+   "0",
+   "10",
+   "5",
+   "13"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 3 gives 5.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH009",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 4. What is the output for the input 4?",
+  "options": [
+   "5",
+   "6",
+   "10",
+   "11",
+   "8"
+  ],
+  "answer": 4,
+  "solution": "Applying the steps in order to 4 gives 8.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH010",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "easy",
+  "question": "A machine takes a number and performs these steps in order: add 6. What is the output for the input 3?",
+  "options": [
+   "9",
+   "14",
+   "11",
+   "17",
+   "12"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 3 gives 9.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH011",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 3, then multiply by 2. What is the output for the input 6?",
+  "options": [
+   "13",
+   "10",
+   "17",
+   "18",
+   "16"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 6 gives 18.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH012",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 3, then multiply by 4. What is the output for the input 8?",
+  "options": [
+   "43",
+   "36",
+   "44",
+   "46",
+   "49"
+  ],
+  "answer": 2,
+  "solution": "Applying the steps in order to 8 gives 44.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH013",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 6, then multiply by 3. What is the output for the input 5?",
+  "options": [
+   "33",
+   "25",
+   "30",
+   "32",
+   "38"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 5 gives 33.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH014",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 5, then multiply by 4. What is the output for the input 12?",
+  "options": [
+   "65",
+   "68",
+   "76",
+   "66",
+   "63"
+  ],
+  "answer": 1,
+  "solution": "Applying the steps in order to 12 gives 68.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH015",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 4, then multiply by 2. What is the output for the input 2?",
+  "options": [
+   "20",
+   "7",
+   "9",
+   "12",
+   "10"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 2 gives 12.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH016",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 5, then multiply by 3. What is the output for the input 4?",
+  "options": [
+   "22",
+   "29",
+   "19",
+   "24",
+   "27"
+  ],
+  "answer": 4,
+  "solution": "Applying the steps in order to 4 gives 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH017",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 2, then multiply by 3. What is the output for the input 6?",
+  "options": [
+   "19",
+   "29",
+   "22",
+   "16",
+   "24"
+  ],
+  "answer": 4,
+  "solution": "Applying the steps in order to 6 gives 24.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH018",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 3, then multiply by 2. What is the output for the input 10?",
+  "options": [
+   "18",
+   "29",
+   "25",
+   "26",
+   "27"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 10 gives 26.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH019",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 3, then multiply by 4. What is the output for the input 10?",
+  "options": [
+   "44",
+   "60",
+   "52",
+   "57",
+   "53"
+  ],
+  "answer": 2,
+  "solution": "Applying the steps in order to 10 gives 52.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH020",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "moderate",
+  "question": "A machine takes a number and performs these steps in order: add 5, then multiply by 2. What is the output for the input 9?",
+  "options": [
+   "27",
+   "33",
+   "20",
+   "28",
+   "30"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 9 gives 28.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH021",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 2, then multiply by 4, then subtract 3. What is the output for the input 8?",
+  "options": [
+   "29",
+   "37",
+   "32",
+   "35",
+   "39"
+  ],
+  "answer": 1,
+  "solution": "Applying the steps in order to 8 gives 37.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH022",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 6, then multiply by 3, then subtract 8. What is the output for the input 5?",
+  "options": [
+   "28",
+   "17",
+   "25",
+   "23",
+   "26"
+  ],
+  "answer": 2,
+  "solution": "Applying the steps in order to 5 gives 25.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH023",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 6, then multiply by 3, then subtract 6. What is the output for the input 3?",
+  "options": [
+   "21",
+   "22",
+   "26",
+   "13",
+   "23"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 3 gives 21.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH024",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 3, then multiply by 4, then subtract 7. What is the output for the input 4?",
+  "options": [
+   "21",
+   "26",
+   "24",
+   "13",
+   "19"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 4 gives 21.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH025",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 2, then multiply by 3, then subtract 9. What is the output for the input 10?",
+  "options": [
+   "28",
+   "22",
+   "35",
+   "27",
+   "30"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 10 gives 27.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH026",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 6, then multiply by 4, then subtract 5. What is the output for the input 5?",
+  "options": [
+   "41",
+   "42",
+   "31",
+   "39",
+   "38"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 5 gives 39.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH027",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 2, then multiply by 2, then subtract 5. What is the output for the input 5?",
+  "options": [
+   "9",
+   "11",
+   "14",
+   "12",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 5 gives 9.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH028",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 4, then multiply by 2, then subtract 9. What is the output for the input 6?",
+  "options": [
+   "14",
+   "16",
+   "11",
+   "19",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "Applying the steps in order to 6 gives 11.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH029",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 5, then multiply by 4, then subtract 1. What is the output for the input 12?",
+  "options": [
+   "65",
+   "62",
+   "69",
+   "67",
+   "70"
+  ],
+  "answer": 3,
+  "solution": "Applying the steps in order to 12 gives 67.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-MACH030",
+  "subject": "Logical Reasoning",
+  "topic": "Machine input-output",
+  "difficulty": "difficult",
+  "question": "A machine takes a number and performs these steps in order: add 3, then multiply by 4, then subtract 2. What is the output for the input 7?",
+  "options": [
+   "38",
+   "41",
+   "36",
+   "30",
+   "40"
+  ],
+  "answer": 0,
+  "solution": "Applying the steps in order to 7 gives 38.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Machine input-output"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD001",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 4th letter of the word CALCULATOR counted from the left?",
+  "options": [
+   "C",
+   "U",
+   "G",
+   "F",
+   "D"
+  ],
+  "answer": 0,
+  "solution": "The letter is C.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD002",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 2nd letter of the word ENGINEER counted from the left?",
+  "options": [
+   "N",
+   "L",
+   "M",
+   "K",
+   "D"
+  ],
+  "answer": 0,
+  "solution": "The letter is N.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD003",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 4th letter of the word EDUCATION counted from the left?",
+  "options": [
+   "I",
+   "C",
+   "R",
+   "E",
+   "B"
+  ],
+  "answer": 1,
+  "solution": "The letter is C.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD004",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 3rd letter of the word DIAGRAM counted from the left?",
+  "options": [
+   "B",
+   "N",
+   "I",
+   "A",
+   "J"
+  ],
+  "answer": 3,
+  "solution": "The letter is A.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD005",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 8th letter of the word PRESIDENT counted from the left?",
+  "options": [
+   "S",
+   "D",
+   "B",
+   "N",
+   "K"
+  ],
+  "answer": 3,
+  "solution": "The letter is N.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD006",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 4th letter of the word TREASURE counted from the left?",
+  "options": [
+   "A",
+   "F",
+   "U",
+   "D",
+   "B"
+  ],
+  "answer": 0,
+  "solution": "The letter is A.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD007",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 1st letter of the word PRESIDENT counted from the left?",
+  "options": [
+   "P",
+   "T",
+   "R",
+   "D",
+   "G"
+  ],
+  "answer": 0,
+  "solution": "The letter is P.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD008",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 5th letter of the word DIAGRAM counted from the left?",
+  "options": [
+   "R",
+   "O",
+   "E",
+   "I",
+   "G"
+  ],
+  "answer": 0,
+  "solution": "The letter is R.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD009",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 9th letter of the word EDUCATION counted from the left?",
+  "options": [
+   "N",
+   "D",
+   "A",
+   "G",
+   "R"
+  ],
+  "answer": 0,
+  "solution": "The letter is N.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD010",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "easy",
+  "question": "What is the 9th letter of the word PRESIDENT counted from the left?",
+  "options": [
+   "S",
+   "C",
+   "T",
+   "K",
+   "N"
+  ],
+  "answer": 2,
+  "solution": "The letter is T.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD011",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 3rd letter of the word TREASURE counted from the right?",
+  "options": [
+   "U",
+   "A",
+   "B",
+   "T",
+   "L"
+  ],
+  "answer": 0,
+  "solution": "The letter is U.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD012",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 6th letter of the word CALCULATOR counted from the right?",
+  "options": [
+   "F",
+   "R",
+   "E",
+   "U",
+   "T"
+  ],
+  "answer": 3,
+  "solution": "The letter is U.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD013",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 5th letter of the word PLANETARY counted from the right?",
+  "options": [
+   "L",
+   "B",
+   "K",
+   "E",
+   "A"
+  ],
+  "answer": 3,
+  "solution": "The letter is E.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD014",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 5th letter of the word TREASURE counted from the right?",
+  "options": [
+   "C",
+   "A",
+   "U",
+   "G",
+   "J"
+  ],
+  "answer": 1,
+  "solution": "The letter is A.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD015",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 1st letter of the word ENGINEER counted from the right?",
+  "options": [
+   "H",
+   "R",
+   "L",
+   "M",
+   "K"
+  ],
+  "answer": 1,
+  "solution": "The letter is R.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD016",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 10th letter of the word CALCULATOR counted from the right?",
+  "options": [
+   "L",
+   "E",
+   "I",
+   "C",
+   "A"
+  ],
+  "answer": 3,
+  "solution": "The letter is C.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD017",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 4th letter of the word ENGINEER counted from the right?",
+  "options": [
+   "I",
+   "A",
+   "B",
+   "R",
+   "N"
+  ],
+  "answer": 4,
+  "solution": "The letter is N.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD018",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 5th letter of the word DIAGRAM counted from the right?",
+  "options": [
+   "J",
+   "M",
+   "A",
+   "R",
+   "F"
+  ],
+  "answer": 2,
+  "solution": "The letter is A.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD019",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 9th letter of the word PRESIDENT counted from the right?",
+  "options": [
+   "B",
+   "J",
+   "P",
+   "C",
+   "N"
+  ],
+  "answer": 2,
+  "solution": "The letter is P.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD020",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "moderate",
+  "question": "What is the 6th letter of the word EDUCATION counted from the right?",
+  "options": [
+   "L",
+   "C",
+   "I",
+   "R",
+   "M"
+  ],
+  "answer": 1,
+  "solution": "The letter is C.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD021",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of ENGINEER are written in reverse order, what is the letter at position 2?",
+  "options": [
+   "K",
+   "R",
+   "G",
+   "E",
+   "I"
+  ],
+  "answer": 3,
+  "solution": "The letter is E.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD022",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of ENGINEER are written in reverse order, what is the letter at position 3?",
+  "options": [
+   "I",
+   "E",
+   "B",
+   "F",
+   "C"
+  ],
+  "answer": 1,
+  "solution": "The letter is E.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD023",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of TREASURE are written in reverse order, what is the letter at position 4?",
+  "options": [
+   "G",
+   "T",
+   "C",
+   "S",
+   "F"
+  ],
+  "answer": 3,
+  "solution": "The letter is S.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD024",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of PRESIDENT are written in reverse order, what is the letter at position 2?",
+  "options": [
+   "D",
+   "J",
+   "N",
+   "M",
+   "P"
+  ],
+  "answer": 2,
+  "solution": "The letter is N.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD025",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of TREASURE are written in reverse order, what is the letter at position 3?",
+  "options": [
+   "F",
+   "D",
+   "C",
+   "U",
+   "E"
+  ],
+  "answer": 3,
+  "solution": "The letter is U.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD026",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of PRESIDENT are written in reverse order, what is the letter at position 2?",
+  "options": [
+   "I",
+   "D",
+   "N",
+   "G",
+   "T"
+  ],
+  "answer": 2,
+  "solution": "The letter is N.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD027",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of TREASURE are written in reverse order, what is the letter at position 3?",
+  "options": [
+   "C",
+   "U",
+   "R",
+   "F",
+   "E"
+  ],
+  "answer": 1,
+  "solution": "The letter is U.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD028",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of MARKETING are written in reverse order, what is the letter at position 3?",
+  "options": [
+   "J",
+   "F",
+   "I",
+   "B",
+   "G"
+  ],
+  "answer": 2,
+  "solution": "The letter is I.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD029",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of EDUCATION are written in reverse order, what is the letter at position 3?",
+  "options": [
+   "C",
+   "P",
+   "I",
+   "U",
+   "F"
+  ],
+  "answer": 2,
+  "solution": "The letter is I.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-WORD030",
+  "subject": "Logical Reasoning",
+  "topic": "Word formation",
+  "difficulty": "difficult",
+  "question": "If the letters of DIAGRAM are written in reverse order, what is the letter at position 4?",
+  "options": [
+   "I",
+   "O",
+   "G",
+   "D",
+   "J"
+  ],
+  "answer": 2,
+  "solution": "The letter is G.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Logical Reasoning · Word formation"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG001",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 5 m long leans against a wall. Its foot is 4 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "0",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 3, 4, 5: the missing side is 3 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG002",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 13 m long leans against a wall. Its foot is 12 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "10",
+   "5",
+   "7",
+   "6",
+   "13"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 5, 12, 13: the missing side is 5 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG003",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 13 m long leans against a wall. Its foot is 12 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "0",
+   "5",
+   "2",
+   "8",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 5, 12, 13: the missing side is 5 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG004",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 5 m long leans against a wall. Its foot is 4 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "3",
+   "2",
+   "8",
+   "4",
+   "11"
+  ],
+  "answer": 0,
+  "solution": "Right triangle with sides 3, 4, 5: the missing side is 3 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG005",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 10 m long leans against a wall. Its foot is 8 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "4",
+   "11",
+   "3",
+   "6",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 6, 8, 10: the missing side is 6 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG006",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 10 m long leans against a wall. Its foot is 8 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "5",
+   "6",
+   "1",
+   "9",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 6, 8, 10: the missing side is 6 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG007",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 13 m long leans against a wall. Its foot is 12 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "5",
+   "8",
+   "6",
+   "2",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "Right triangle with sides 5, 12, 13: the missing side is 5 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG008",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 5 m long leans against a wall. Its foot is 4 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "11",
+   "2",
+   "6",
+   "3",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 3, 4, 5: the missing side is 3 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG009",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 13 m long leans against a wall. Its foot is 12 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "7",
+   "2",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 5, 12, 13: the missing side is 5 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG010",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "easy",
+  "question": "A ladder 10 m long leans against a wall. Its foot is 8 m from the wall. How high up the wall does the ladder reach, in metres?",
+  "options": [
+   "11",
+   "6",
+   "5",
+   "14",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 6, 8, 10: the missing side is 6 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG011",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 25 m long reaches 15 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "28",
+   "17",
+   "12",
+   "20",
+   "18"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 15, 20, 25: the missing side is 20 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG012",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 20 m long reaches 12 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "24",
+   "14",
+   "13",
+   "19",
+   "16"
+  ],
+  "answer": 4,
+  "solution": "Right triangle with sides 12, 16, 20: the missing side is 16 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG013",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 25 m long reaches 15 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "19",
+   "22",
+   "28",
+   "25",
+   "20"
+  ],
+  "answer": 4,
+  "solution": "Right triangle with sides 15, 20, 25: the missing side is 20 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG014",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 17 m long reaches 8 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "17",
+   "15",
+   "14",
+   "7",
+   "16"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 8, 15, 17: the missing side is 15 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG015",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 25 m long reaches 7 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "21",
+   "24",
+   "22",
+   "23",
+   "32"
+  ],
+  "answer": 1,
+  "solution": "Right triangle with sides 7, 24, 25: the missing side is 24 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG016",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 15 m long reaches 9 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "15",
+   "13",
+   "10",
+   "12",
+   "17"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 9, 12, 15: the missing side is 12 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG017",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 34 m long reaches 16 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "32",
+   "29",
+   "28",
+   "30",
+   "38"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 16, 30, 34: the missing side is 30 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG018",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 10 m long reaches 6 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "6",
+   "5",
+   "0",
+   "8",
+   "13"
+  ],
+  "answer": 3,
+  "solution": "Right triangle with sides 6, 8, 10: the missing side is 8 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG019",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 34 m long reaches 16 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "22",
+   "29",
+   "27",
+   "32",
+   "30"
+  ],
+  "answer": 4,
+  "solution": "Right triangle with sides 16, 30, 34: the missing side is 30 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG020",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "moderate",
+  "question": "A ladder 5 m long reaches 3 m up a wall. How far is its foot from the wall, in metres?",
+  "options": [
+   "2",
+   "7",
+   "4",
+   "3",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "Right triangle with sides 3, 4, 5: the missing side is 4 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG021",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 20 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "11",
+   "10"
+  ],
+  "answer": 2,
+  "solution": "Heights: 15 m and 7 m; the top moves down 8 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG022",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 7 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "14",
+   "18",
+   "19",
+   "17",
+   "15"
+  ],
+  "answer": 3,
+  "solution": "Heights: 24 m and 7 m; the top moves down 17 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG023",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 7 m from a wall, so its top reaches the wall at some height. The foot is then moved to 20 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "6",
+   "1",
+   "12",
+   "11",
+   "9"
+  ],
+  "answer": 4,
+  "solution": "Heights: 24 m and 15 m; the top moves down 9 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG024",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 20 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "0",
+   "9",
+   "8",
+   "6",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "Heights: 15 m and 7 m; the top moves down 8 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG025",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 20 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "6",
+   "8",
+   "3",
+   "11",
+   "16"
+  ],
+  "answer": 1,
+  "solution": "Heights: 15 m and 7 m; the top moves down 8 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG026",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 15 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "10",
+   "13",
+   "11",
+   "16",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "Heights: 20 m and 7 m; the top moves down 13 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG027",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 7 m from a wall, so its top reaches the wall at some height. The foot is then moved to 15 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "7",
+   "4"
+  ],
+  "answer": 4,
+  "solution": "Heights: 24 m and 20 m; the top moves down 4 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG028",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 20 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "8",
+   "7",
+   "3",
+   "16",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "Heights: 15 m and 7 m; the top moves down 8 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG029",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 7 m from a wall, so its top reaches the wall at some height. The foot is then moved to 20 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "6",
+   "12",
+   "9",
+   "17",
+   "7"
+  ],
+  "answer": 2,
+  "solution": "Heights: 24 m and 15 m; the top moves down 9 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-HEIG030",
+  "subject": "Quant & DI",
+  "topic": "Heights and distances",
+  "difficulty": "difficult",
+  "question": "A 25 m ladder has its foot 20 m from a wall, so its top reaches the wall at some height. The foot is then moved to 24 m from the wall. By how many metres does the top of the ladder move down?",
+  "options": [
+   "11",
+   "8",
+   "6",
+   "7",
+   "3"
+  ],
+  "answer": 1,
+  "solution": "Heights: 15 m and 7 m; the top moves down 8 m.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · Quant & DI · Heights and distances"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO001",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: iron, silver, crow, zinc, nickel",
+  "options": [
+   "zinc",
+   "silver",
+   "iron",
+   "nickel",
+   "crow"
+  ],
+  "answer": 4,
+  "solution": "Four are metals; crow is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO002",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: mercury, mango, saturn, earth, jupiter",
+  "options": [
+   "mango",
+   "earth",
+   "mercury",
+   "saturn",
+   "jupiter"
+  ],
+  "answer": 0,
+  "solution": "Four are planets; mango is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO003",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: tin, zinc, nickel, copper, crow",
+  "options": [
+   "tin",
+   "zinc",
+   "nickel",
+   "crow",
+   "copper"
+  ],
+  "answer": 3,
+  "solution": "Four are metals; crow is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO004",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: earth, parrot, mercury, saturn, mars",
+  "options": [
+   "earth",
+   "mercury",
+   "mars",
+   "parrot",
+   "saturn"
+  ],
+  "answer": 3,
+  "solution": "Four are planets; parrot is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO005",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: neptune, silver, venus, mars, mercury",
+  "options": [
+   "venus",
+   "mercury",
+   "silver",
+   "mars",
+   "neptune"
+  ],
+  "answer": 2,
+  "solution": "Four are planets; silver is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO006",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: jupiter, sparrow, parrot, peacock, eagle",
+  "options": [
+   "parrot",
+   "sparrow",
+   "jupiter",
+   "eagle",
+   "peacock"
+  ],
+  "answer": 2,
+  "solution": "Four are birds; jupiter is a planet.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO007",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: orange, apple, mango, gold, papaya",
+  "options": [
+   "mango",
+   "gold",
+   "orange",
+   "apple",
+   "papaya"
+  ],
+  "answer": 1,
+  "solution": "Four are fruits; gold is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO008",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: apple, banana, papaya, guava, nickel",
+  "options": [
+   "nickel",
+   "guava",
+   "papaya",
+   "apple",
+   "banana"
+  ],
+  "answer": 0,
+  "solution": "Four are fruits; nickel is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO009",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: guava, banana, mango, peacock, papaya",
+  "options": [
+   "papaya",
+   "peacock",
+   "banana",
+   "mango",
+   "guava"
+  ],
+  "answer": 1,
+  "solution": "Four are fruits; peacock is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO010",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "easy",
+  "question": "Choose the odd one out: silver, iron, owl, gold, zinc",
+  "options": [
+   "silver",
+   "zinc",
+   "iron",
+   "owl",
+   "gold"
+  ],
+  "answer": 3,
+  "solution": "Four are metals; owl is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO011",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: earth, neptune, jupiter, guava, venus",
+  "options": [
+   "neptune",
+   "guava",
+   "earth",
+   "jupiter",
+   "venus"
+  ],
+  "answer": 1,
+  "solution": "Four are planets; guava is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO012",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: papaya, saturn, guava, apple, banana",
+  "options": [
+   "saturn",
+   "guava",
+   "papaya",
+   "apple",
+   "banana"
+  ],
+  "answer": 0,
+  "solution": "Four are fruits; saturn is a planet.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO013",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: apple, papaya, guava, saturn, mango",
+  "options": [
+   "apple",
+   "papaya",
+   "guava",
+   "mango",
+   "saturn"
+  ],
+  "answer": 4,
+  "solution": "Four are fruits; saturn is a planet.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO014",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: banana, mango, papaya, parrot, apple",
+  "options": [
+   "apple",
+   "banana",
+   "parrot",
+   "papaya",
+   "mango"
+  ],
+  "answer": 2,
+  "solution": "Four are fruits; parrot is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO015",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: guava, nickel, orange, mango, papaya",
+  "options": [
+   "orange",
+   "papaya",
+   "guava",
+   "nickel",
+   "mango"
+  ],
+  "answer": 3,
+  "solution": "Four are fruits; nickel is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO016",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: zinc, neptune, earth, mars, jupiter",
+  "options": [
+   "neptune",
+   "jupiter",
+   "zinc",
+   "mars",
+   "earth"
+  ],
+  "answer": 2,
+  "solution": "Four are planets; zinc is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO017",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: orange, mars, papaya, cherry, mango",
+  "options": [
+   "cherry",
+   "papaya",
+   "mango",
+   "mars",
+   "orange"
+  ],
+  "answer": 3,
+  "solution": "Four are fruits; mars is a planet.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO018",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: earth, guava, saturn, mercury, neptune",
+  "options": [
+   "mercury",
+   "neptune",
+   "guava",
+   "earth",
+   "saturn"
+  ],
+  "answer": 2,
+  "solution": "Four are planets; guava is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO019",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: venus, saturn, sparrow, mars, mercury",
+  "options": [
+   "sparrow",
+   "saturn",
+   "mercury",
+   "venus",
+   "mars"
+  ],
+  "answer": 0,
+  "solution": "Four are planets; sparrow is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO020",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "moderate",
+  "question": "Choose the odd one out: guava, mango, banana, apple, pigeon",
+  "options": [
+   "mango",
+   "guava",
+   "apple",
+   "banana",
+   "pigeon"
+  ],
+  "answer": 4,
+  "solution": "Four are fruits; pigeon is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO021",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: iron, banana, nickel, zinc, tin",
+  "options": [
+   "banana",
+   "tin",
+   "iron",
+   "zinc",
+   "nickel"
+  ],
+  "answer": 0,
+  "solution": "Four are metals; banana is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO022",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: jupiter, earth, mars, mango, neptune",
+  "options": [
+   "mango",
+   "jupiter",
+   "mars",
+   "earth",
+   "neptune"
+  ],
+  "answer": 0,
+  "solution": "Four are planets; mango is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO023",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: apple, mango, tin, guava, papaya",
+  "options": [
+   "papaya",
+   "mango",
+   "tin",
+   "guava",
+   "apple"
+  ],
+  "answer": 2,
+  "solution": "Four are fruits; tin is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO024",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: orange, banana, guava, nickel, papaya",
+  "options": [
+   "nickel",
+   "papaya",
+   "guava",
+   "orange",
+   "banana"
+  ],
+  "answer": 0,
+  "solution": "Four are fruits; nickel is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO025",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: eagle, sparrow, papaya, crow, parrot",
+  "options": [
+   "papaya",
+   "crow",
+   "parrot",
+   "eagle",
+   "sparrow"
+  ],
+  "answer": 0,
+  "solution": "Four are birds; papaya is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO026",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: venus, parrot, jupiter, saturn, mars",
+  "options": [
+   "saturn",
+   "venus",
+   "mars",
+   "parrot",
+   "jupiter"
+  ],
+  "answer": 3,
+  "solution": "Four are planets; parrot is a bird.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO027",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: orange, apple, cherry, mars, papaya",
+  "options": [
+   "orange",
+   "papaya",
+   "cherry",
+   "apple",
+   "mars"
+  ],
+  "answer": 4,
+  "solution": "Four are fruits; mars is a planet.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO028",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: earth, neptune, venus, orange, jupiter",
+  "options": [
+   "venus",
+   "earth",
+   "neptune",
+   "orange",
+   "jupiter"
+  ],
+  "answer": 3,
+  "solution": "Four are planets; orange is a fruit.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO029",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: gold, orange, papaya, cherry, guava",
+  "options": [
+   "gold",
+   "guava",
+   "cherry",
+   "orange",
+   "papaya"
+  ],
+  "answer": 0,
+  "solution": "Four are fruits; gold is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDO030",
+  "subject": "VARC",
+  "topic": "Odd One Out",
+  "difficulty": "difficult",
+  "question": "Choose the odd one out: pigeon, peacock, owl, zinc, parrot",
+  "options": [
+   "zinc",
+   "pigeon",
+   "owl",
+   "parrot",
+   "peacock"
+  ],
+  "answer": 0,
+  "solution": "Four are birds; zinc is a metal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd One Out"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL001",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "cat : kitten :: dog : ?",
+  "options": [
+   "hot",
+   "puppy",
+   "saw",
+   "open",
+   "room"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'young' relation: cat to kitten is like dog to puppy.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL002",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "goat : kid :: cow : ?",
+  "options": [
+   "mason",
+   "razor",
+   "closed",
+   "calf",
+   "knife"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'young' relation: goat to kid is like cow to calf.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL003",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "hot : cold :: true : ?",
+  "options": [
+   "foal",
+   "cat",
+   "pen",
+   "false",
+   "knife"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'opposite' relation: hot to cold is like true to false.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL004",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "cow : calf :: horse : ?",
+  "options": [
+   "painter",
+   "dark",
+   "knife",
+   "foal",
+   "cold"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'young' relation: cow to calf is like horse to foal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL005",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "open : closed :: early : ?",
+  "options": [
+   "late",
+   "goat",
+   "brush",
+   "car",
+   "lamb"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'opposite' relation: open to closed is like early to late.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL006",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "cow : calf :: horse : ?",
+  "options": [
+   "foal",
+   "brush",
+   "carpenter",
+   "false",
+   "chef"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'young' relation: cow to calf is like horse to foal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL007",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "horse : foal :: cat : ?",
+  "options": [
+   "book",
+   "painter",
+   "kitten",
+   "saw",
+   "tree"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'young' relation: horse to foal is like cat to kitten.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL008",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "true : false :: open : ?",
+  "options": [
+   "car",
+   "closed",
+   "goat",
+   "lamb",
+   "trowel"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'opposite' relation: true to false is like open to closed.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL009",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "goat : kid :: cat : ?",
+  "options": [
+   "chef",
+   "flower",
+   "kitten",
+   "open",
+   "hand"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'young' relation: goat to kid is like cat to kitten.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL010",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "open : closed :: true : ?",
+  "options": [
+   "false",
+   "petal",
+   "cat",
+   "carpenter",
+   "lamb"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'opposite' relation: open to closed is like true to false.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL011",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "painter : brush :: mason : ?",
+  "options": [
+   "trowel",
+   "puppy",
+   "open",
+   "kid",
+   "page"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'worker-tool' relation: painter to brush is like mason to trowel.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL012",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "painter : brush :: carpenter : ?",
+  "options": [
+   "page",
+   "late",
+   "leaf",
+   "saw",
+   "dark"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'worker-tool' relation: painter to brush is like carpenter to saw.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL013",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "petal : flower :: page : ?",
+  "options": [
+   "horse",
+   "book",
+   "lamb",
+   "puppy",
+   "saw"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'part-whole' relation: petal to flower is like page to book.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL014",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "mason : trowel :: chef : ?",
+  "options": [
+   "false",
+   "flower",
+   "leaf",
+   "tree",
+   "knife"
+  ],
+  "answer": 4,
+  "solution": "Both pairs show the 'worker-tool' relation: mason to trowel is like chef to knife.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL015",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "mason : trowel :: barber : ?",
+  "options": [
+   "up",
+   "razor",
+   "calf",
+   "cold",
+   "book"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'worker-tool' relation: mason to trowel is like barber to razor.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL016",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "painter : brush :: barber : ?",
+  "options": [
+   "wheel",
+   "cold",
+   "dog",
+   "razor",
+   "early"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'worker-tool' relation: painter to brush is like barber to razor.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL017",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "writer : pen :: chef : ?",
+  "options": [
+   "leaf",
+   "knife",
+   "finger",
+   "book",
+   "goat"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'worker-tool' relation: writer to pen is like chef to knife.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL018",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "chef : knife :: carpenter : ?",
+  "options": [
+   "puppy",
+   "dark",
+   "saw",
+   "up",
+   "tree"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation: chef to knife is like carpenter to saw.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL019",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "petal : flower :: leaf : ?",
+  "options": [
+   "dark",
+   "saw",
+   "tree",
+   "mason",
+   "calf"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'part-whole' relation: petal to flower is like leaf to tree.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL020",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "writer : pen :: painter : ?",
+  "options": [
+   "up",
+   "brush",
+   "early",
+   "goat",
+   "leaf"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'worker-tool' relation: writer to pen is like painter to brush.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL021",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "finger : hand :: petal : ?",
+  "options": [
+   "flower",
+   "hot",
+   "trowel",
+   "puppy",
+   "pen"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'part-whole' relation: finger to hand is like petal to flower.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL022",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "open : closed :: hot : ?",
+  "options": [
+   "lamb",
+   "painter",
+   "dog",
+   "calf",
+   "cold"
+  ],
+  "answer": 4,
+  "solution": "Both pairs show the 'opposite' relation: open to closed is like hot to cold.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL023",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "room : house :: finger : ?",
+  "options": [
+   "hand",
+   "carpenter",
+   "dark",
+   "sheep",
+   "trowel"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'part-whole' relation: room to house is like finger to hand.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL024",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "dog : puppy :: cat : ?",
+  "options": [
+   "kitten",
+   "closed",
+   "cold",
+   "late",
+   "painter"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'young' relation: dog to puppy is like cat to kitten.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL025",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "carpenter : saw :: barber : ?",
+  "options": [
+   "flower",
+   "book",
+   "razor",
+   "finger",
+   "calf"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation: carpenter to saw is like barber to razor.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL026",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "cow : calf :: sheep : ?",
+  "options": [
+   "lamb",
+   "dark",
+   "brush",
+   "finger",
+   "light"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'young' relation: cow to calf is like sheep to lamb.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL027",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "mason : trowel :: barber : ?",
+  "options": [
+   "dark",
+   "cat",
+   "razor",
+   "petal",
+   "lamb"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation: mason to trowel is like barber to razor.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL028",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "early : late :: light : ?",
+  "options": [
+   "dark",
+   "hand",
+   "saw",
+   "razor",
+   "lamb"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'opposite' relation: early to late is like light to dark.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL029",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "dog : puppy :: horse : ?",
+  "options": [
+   "petal",
+   "tree",
+   "writer",
+   "foal",
+   "carpenter"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'young' relation: dog to puppy is like horse to foal.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ANAL030",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "chef : knife :: barber : ?",
+  "options": [
+   "tree",
+   "up",
+   "razor",
+   "leaf",
+   "early"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation: chef to knife is like barber to razor.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Analogy"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS001",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Scientists analysed the rock samples from the moon.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Astronauts trained for months before the launch.",
+   "The orbit of the satellite was adjusted by engineers.",
+   "The principal announced the sports day."
+  ],
+  "answer": 4,
+  "solution": "The four others are about space; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS002",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Scientists analysed the rock samples from the moon.",
+   "The orbit of the satellite was adjusted by engineers.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Astronauts trained for months before the launch.",
+   "The principal announced the sports day."
+  ],
+  "answer": 4,
+  "solution": "The four others are about space; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS003",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Pupils submitted their projects on Friday.",
+   "The teacher explained the lesson with diagrams.",
+   "The students took the exam in the main hall.",
+   "The temperature dropped sharply after sunset.",
+   "The library opens early for research."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about weather.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS004",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The principal announced the sports day.",
+   "Pupils submitted their projects on Friday.",
+   "The library opens early for research.",
+   "Serve the dish while it is warm.",
+   "The teacher explained the lesson with diagrams."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS005",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Pupils submitted their projects on Friday.",
+   "The teacher explained the lesson with diagrams.",
+   "The principal announced the sports day.",
+   "Strong winds damaged several trees in the town.",
+   "The library opens early for research."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about weather.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS006",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Scientists analysed the rock samples from the moon.",
+   "The forecast predicts clear skies tomorrow.",
+   "Astronauts trained for months before the launch.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "The orbit of the satellite was adjusted by engineers."
+  ],
+  "answer": 1,
+  "solution": "The four others are about space; the odd sentence is about weather.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS007",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The orbit of the satellite was adjusted by engineers.",
+   "Scientists analysed the rock samples from the moon.",
+   "Serve the dish while it is warm.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Astronauts trained for months before the launch."
+  ],
+  "answer": 2,
+  "solution": "The four others are about space; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS008",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The orbit of the satellite was adjusted by engineers.",
+   "Astronauts trained for months before the launch.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Scientists analysed the rock samples from the moon.",
+   "Stir the sauce until it thickens."
+  ],
+  "answer": 4,
+  "solution": "The four others are about space; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS009",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The students took the exam in the main hall.",
+   "The principal announced the sports day.",
+   "The teacher explained the lesson with diagrams.",
+   "The library opens early for research.",
+   "Scientists analysed the rock samples from the moon."
+  ],
+  "answer": 4,
+  "solution": "The four others are about school; the odd sentence is about space.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS010",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "easy",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Astronauts trained for months before the launch.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Scientists analysed the rock samples from the moon.",
+   "Add the chopped onions to the hot oil.",
+   "The orbit of the satellite was adjusted by engineers."
+  ],
+  "answer": 3,
+  "solution": "The four others are about space; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS011",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The principal announced the sports day.",
+   "The library opens early for research.",
+   "The students took the exam in the main hall.",
+   "Season the vegetables with salt and pepper.",
+   "Pupils submitted their projects on Friday."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS012",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Let the dough rest for an hour.",
+   "Season the vegetables with salt and pepper.",
+   "Add the chopped onions to the hot oil.",
+   "Stir the sauce until it thickens.",
+   "The orbit of the satellite was adjusted by engineers."
+  ],
+  "answer": 4,
+  "solution": "The four others are about cooking; the odd sentence is about space.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS013",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Astronauts trained for months before the launch.",
+   "Scientists analysed the rock samples from the moon.",
+   "The orbit of the satellite was adjusted by engineers.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Season the vegetables with salt and pepper."
+  ],
+  "answer": 4,
+  "solution": "The four others are about space; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS014",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Strong winds damaged several trees in the town.",
+   "The forecast predicts clear skies tomorrow.",
+   "Scientists analysed the rock samples from the moon.",
+   "Clouds gathered over the hills in the afternoon.",
+   "A cold front brought heavy rain overnight."
+  ],
+  "answer": 2,
+  "solution": "The four others are about weather; the odd sentence is about space.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS015",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Add the chopped onions to the hot oil.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "The orbit of the satellite was adjusted by engineers.",
+   "Astronauts trained for months before the launch.",
+   "Scientists analysed the rock samples from the moon."
+  ],
+  "answer": 0,
+  "solution": "The four others are about space; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS016",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "A cold front brought heavy rain overnight.",
+   "The temperature dropped sharply after sunset.",
+   "The forecast predicts clear skies tomorrow.",
+   "Clouds gathered over the hills in the afternoon.",
+   "Scientists analysed the rock samples from the moon."
+  ],
+  "answer": 4,
+  "solution": "The four others are about weather; the odd sentence is about space.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS017",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Clouds gathered over the hills in the afternoon.",
+   "The temperature dropped sharply after sunset.",
+   "A cold front brought heavy rain overnight.",
+   "The teacher explained the lesson with diagrams.",
+   "The forecast predicts clear skies tomorrow."
+  ],
+  "answer": 3,
+  "solution": "The four others are about weather; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS018",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Season the vegetables with salt and pepper.",
+   "A cold front brought heavy rain overnight.",
+   "The temperature dropped sharply after sunset.",
+   "Clouds gathered over the hills in the afternoon.",
+   "Strong winds damaged several trees in the town."
+  ],
+  "answer": 0,
+  "solution": "The four others are about weather; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS019",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Pupils submitted their projects on Friday.",
+   "The principal announced the sports day.",
+   "The library opens early for research.",
+   "Clouds gathered over the hills in the afternoon.",
+   "The students took the exam in the main hall."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about weather.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS020",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "moderate",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "A cold front brought heavy rain overnight.",
+   "The forecast predicts clear skies tomorrow.",
+   "The temperature dropped sharply after sunset.",
+   "Strong winds damaged several trees in the town.",
+   "The students took the exam in the main hall."
+  ],
+  "answer": 4,
+  "solution": "The four others are about weather; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS021",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Astronauts trained for months before the launch.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "The orbit of the satellite was adjusted by engineers.",
+   "The library opens early for research.",
+   "Scientists analysed the rock samples from the moon."
+  ],
+  "answer": 3,
+  "solution": "The four others are about space; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS022",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Season the vegetables with salt and pepper.",
+   "Scientists analysed the rock samples from the moon.",
+   "Astronauts trained for months before the launch.",
+   "The orbit of the satellite was adjusted by engineers."
+  ],
+  "answer": 1,
+  "solution": "The four others are about space; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS023",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The library opens early for research.",
+   "The principal announced the sports day.",
+   "Pupils submitted their projects on Friday.",
+   "Season the vegetables with salt and pepper.",
+   "The teacher explained the lesson with diagrams."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS024",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Stir the sauce until it thickens.",
+   "A cold front brought heavy rain overnight.",
+   "The temperature dropped sharply after sunset.",
+   "Strong winds damaged several trees in the town.",
+   "The forecast predicts clear skies tomorrow."
+  ],
+  "answer": 0,
+  "solution": "The four others are about weather; the odd sentence is about cooking.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS025",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Serve the dish while it is warm.",
+   "Add the chopped onions to the hot oil.",
+   "Stir the sauce until it thickens.",
+   "Season the vegetables with salt and pepper.",
+   "A cold front brought heavy rain overnight."
+  ],
+  "answer": 4,
+  "solution": "The four others are about cooking; the odd sentence is about weather.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS026",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Add the chopped onions to the hot oil.",
+   "Season the vegetables with salt and pepper.",
+   "Let the dough rest for an hour.",
+   "Astronauts trained for months before the launch.",
+   "Serve the dish while it is warm."
+  ],
+  "answer": 3,
+  "solution": "The four others are about cooking; the odd sentence is about space.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS027",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "The students took the exam in the main hall.",
+   "The principal announced the sports day.",
+   "The teacher explained the lesson with diagrams.",
+   "The temperature dropped sharply after sunset.",
+   "The library opens early for research."
+  ],
+  "answer": 3,
+  "solution": "The four others are about school; the odd sentence is about weather.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS028",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "A cold front brought heavy rain overnight.",
+   "Strong winds damaged several trees in the town.",
+   "Clouds gathered over the hills in the afternoon.",
+   "The temperature dropped sharply after sunset.",
+   "The orbit of the satellite was adjusted by engineers."
+  ],
+  "answer": 4,
+  "solution": "The four others are about weather; the odd sentence is about space.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS029",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Clouds gathered over the hills in the afternoon.",
+   "Pupils submitted their projects on Friday.",
+   "The forecast predicts clear skies tomorrow.",
+   "A cold front brought heavy rain overnight.",
+   "The temperature dropped sharply after sunset."
+  ],
+  "answer": 1,
+  "solution": "The four others are about weather; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ },
+ {
+  "id": "PRVS3G-ODDS030",
+  "subject": "VARC",
+  "topic": "Odd Sentence / Reasoning",
+  "difficulty": "difficult",
+  "question": "Four of these sentences belong to one topic. Which sentence does not belong?",
+  "options": [
+   "Astronauts trained for months before the launch.",
+   "The telescope recorded the faint light of a distant galaxy.",
+   "Scientists analysed the rock samples from the moon.",
+   "Pupils submitted their projects on Friday.",
+   "The orbit of the satellite was adjusted by engineers."
+  ],
+  "answer": 3,
+  "solution": "The four others are about space; the odd sentence is about school.",
+  "source": "Generated practice set (original): gap topics for CET 2024 Slot 3",
+  "origin": "Self-made",
+  "set": "Slot 3 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 3 · VARC · Odd Sentence / Reasoning"
+  ]
+ }
+]
