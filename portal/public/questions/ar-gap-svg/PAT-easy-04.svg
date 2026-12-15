@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="266" viewBox="0 0 576 266">
+<rect width="576" height="266" fill="#f8fafc"/>
+<rect x="72" y="16" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(0 120.0 64.0)"><polygon points="90.0,56.0 130.0,56.0 130.0,46.0 150.0,64.0 130.0,82.0 130.0,72.0 90.0,72.0" fill="#1e293b"/></g>
+<rect x="184" y="16" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(45 232.0 64.0)"><polygon points="202.0,56.0 242.0,56.0 242.0,46.0 262.0,64.0 242.0,82.0 242.0,72.0 202.0,72.0" fill="#1e293b"/></g>
+<rect x="296" y="16" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(90 344.0 64.0)"><polygon points="314.0,56.0 354.0,56.0 354.0,46.0 374.0,64.0 354.0,82.0 354.0,72.0 314.0,72.0" fill="#1e293b"/></g>
+<rect x="408" y="16" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(135 456.0 64.0)"><polygon points="426.0,56.0 466.0,56.0 466.0,46.0 486.0,64.0 466.0,82.0 466.0,72.0 426.0,72.0" fill="#1e293b"/></g>
+<text x="64.0" y="146" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#334155">A</text>
+<rect x="16" y="154" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(225 64.0 202.0)"><polygon points="34.0,194.0 74.0,194.0 74.0,184.0 94.0,202.0 74.0,220.0 74.0,210.0 34.0,210.0" fill="#1e293b"/></g>
+<text x="176.0" y="146" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#334155">B</text>
+<rect x="128" y="154" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(135 176.0 202.0)"><polygon points="146.0,194.0 186.0,194.0 186.0,184.0 206.0,202.0 186.0,220.0 186.0,210.0 146.0,210.0" fill="#1e293b"/></g>
+<text x="288.0" y="146" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#334155">C</text>
+<rect x="240" y="154" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(315 288.0 202.0)"><polygon points="258.0,194.0 298.0,194.0 298.0,184.0 318.0,202.0 298.0,220.0 298.0,210.0 258.0,210.0" fill="#1e293b"/></g>
+<text x="400.0" y="146" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#334155">D</text>
+<rect x="352" y="154" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(180 400.0 202.0)"><polygon points="370.0,194.0 410.0,194.0 410.0,184.0 430.0,202.0 410.0,220.0 410.0,210.0 370.0,210.0" fill="#1e293b"/></g>
+<text x="512.0" y="146" text-anchor="middle" font-family="Arial" font-size="16" font-weight="bold" fill="#334155">E</text>
+<rect x="464" y="154" width="96" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="rotate(90 512.0 202.0)"><polygon points="482.0,194.0 522.0,194.0 522.0,184.0 542.0,202.0 522.0,220.0 522.0,210.0 482.0,210.0" fill="#1e293b"/></g>
+</svg>

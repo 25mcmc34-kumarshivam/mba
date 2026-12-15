@@ -396,10 +396,7 @@
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 90. For a vertical reflection the image position is (720 - p) mod 720 = 630, which reads 10:30.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-01.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-01.png"
  },
  {
   "id": "SAR-MIR-EAS-02",
@@ -418,10 +415,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 75. For a vertical reflection the image position is (720 - p) mod 720 = 645, which reads 10:45.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-02.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-02.png"
  },
  {
   "id": "SAR-MIR-EAS-03",
@@ -440,10 +434,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 390. For a vertical reflection the image position is (720 - p) mod 720 = 330, which reads 5:30.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-03.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-03.png"
  },
  {
   "id": "SAR-MIR-EAS-04",
@@ -462,10 +453,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 645. For a vertical reflection the image position is (720 - p) mod 720 = 75, which reads 1:15.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-04.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-04.png"
  },
  {
   "id": "SAR-MIR-EAS-05",
@@ -484,10 +472,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 540. For a vertical reflection the image position is (720 - p) mod 720 = 180, which reads 3:00.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-05.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-05.png"
  },
  {
   "id": "SAR-MIR-EAS-06",
@@ -506,10 +491,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 480. For a vertical reflection the image position is (720 - p) mod 720 = 240, which reads 4:00.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-06.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-06.png"
  },
  {
   "id": "SAR-MIR-EAS-07",
@@ -528,10 +510,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 405. For a vertical reflection the image position is (720 - p) mod 720 = 315, which reads 5:15.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-07.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-07.png"
  },
  {
   "id": "SAR-MIR-EAS-08",
@@ -550,10 +529,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 570. For a vertical reflection the image position is (720 - p) mod 720 = 150, which reads 2:30.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-08.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-08.png"
  },
  {
   "id": "SAR-MIR-EAS-09",
@@ -572,10 +548,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 255. For a vertical reflection the image position is (720 - p) mod 720 = 465, which reads 7:45.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-09.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-09.png"
  },
  {
   "id": "SAR-MIR-EAS-10",
@@ -594,10 +567,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 270. For a vertical reflection the image position is (720 - p) mod 720 = 450, which reads 7:30.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-EAS-10.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-EAS-10.png"
  },
  {
   "id": "SAR-MIR-EAS-11",
@@ -1186,10 +1156,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 653. For a vertical reflection the image position is (720 - p) mod 720 = 67, which reads 1:07.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-01.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-01.png"
  },
  {
   "id": "SAR-MIR-MOD-02",
@@ -1208,10 +1175,7 @@
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 565. For a vertical reflection the image position is (720 - p) mod 720 = 155, which reads 2:35.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-02.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-02.png"
  },
  {
   "id": "SAR-MIR-MOD-03",
@@ -1230,10 +1194,7 @@
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 233. For a vertical reflection the image position is (720 - p) mod 720 = 487, which reads 8:07.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-03.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-03.png"
  },
  {
   "id": "SAR-MIR-MOD-04",
@@ -1252,10 +1213,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 285. For a vertical reflection the image position is (720 - p) mod 720 = 435, which reads 7:15.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-04.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-04.png"
  },
  {
   "id": "SAR-MIR-MOD-05",
@@ -1274,10 +1232,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 181. For a vertical reflection the image position is (720 - p) mod 720 = 539, which reads 8:59.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-05.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-05.png"
  },
  {
   "id": "SAR-MIR-MOD-06",
@@ -1296,10 +1251,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 330. For a vertical reflection the image position is (720 - p) mod 720 = 390, which reads 6:30.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-06.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-06.png"
  },
  {
   "id": "SAR-MIR-MOD-07",
@@ -1318,10 +1270,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 650. For a vertical reflection the image position is (720 - p) mod 720 = 70, which reads 1:10.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-07.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-07.png"
  },
  {
   "id": "SAR-MIR-MOD-08",
@@ -1340,10 +1289,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 354. For a vertical reflection the image position is (720 - p) mod 720 = 366, which reads 6:06.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-08.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-08.png"
  },
  {
   "id": "SAR-MIR-MOD-09",
@@ -1362,10 +1308,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 173. For a vertical reflection the image position is (720 - p) mod 720 = 547, which reads 9:07.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-09.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-09.png"
  },
  {
   "id": "SAR-MIR-MOD-10",
@@ -1384,10 +1327,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 478. For a vertical reflection the image position is (720 - p) mod 720 = 242, which reads 4:02.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-MOD-10.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-MOD-10.png"
  },
  {
   "id": "SAR-MIR-MOD-11",
@@ -1976,10 +1916,7 @@
   "answer": 2,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 646. For a horizontal reflection the image position is (360 - p) mod 720 = 434, which reads 7:14.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-01.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-01.png"
  },
  {
   "id": "SAR-MIR-DIF-02",
@@ -1998,10 +1935,7 @@
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 137. For a vertical reflection the image position is (720 - p) mod 720 = 583, which reads 9:43.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-02.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-02.png"
  },
  {
   "id": "SAR-MIR-DIF-03",
@@ -2020,10 +1954,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 224. For a horizontal reflection the image position is (360 - p) mod 720 = 136, which reads 2:16.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-03.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-03.png"
  },
  {
   "id": "SAR-MIR-DIF-04",
@@ -2042,10 +1973,7 @@
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 133. For a vertical reflection the image position is (720 - p) mod 720 = 587, which reads 9:47.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-04.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-04.png"
  },
  {
   "id": "SAR-MIR-DIF-05",
@@ -2064,10 +1992,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 544. For a horizontal reflection the image position is (360 - p) mod 720 = 536, which reads 8:56.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-05.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-05.png"
  },
  {
   "id": "SAR-MIR-DIF-06",
@@ -2086,10 +2011,7 @@
   "answer": 1,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 349. For a horizontal reflection the image position is (360 - p) mod 720 = 11, which reads 12:11.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-06.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-06.png"
  },
  {
   "id": "SAR-MIR-DIF-07",
@@ -2108,10 +2030,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 281. For a vertical reflection the image position is (720 - p) mod 720 = 439, which reads 7:19.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-07.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-07.png"
  },
  {
   "id": "SAR-MIR-DIF-08",
@@ -2130,10 +2049,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 449. For a horizontal reflection the image position is (360 - p) mod 720 = 631, which reads 10:31.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-08.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-08.png"
  },
  {
   "id": "SAR-MIR-DIF-09",
@@ -2152,10 +2068,7 @@
   "answer": 3,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 408. For a vertical reflection the image position is (720 - p) mod 720 = 312, which reads 5:12.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-09.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-09.png"
  },
  {
   "id": "SAR-MIR-DIF-10",
@@ -2174,10 +2087,7 @@
   "answer": 0,
   "solution": "Angle of hour/minute hand measured in minutes from 12 = 500. For a horizontal reflection the image position is (360 - p) mod 720 = 580, which reads 9:40.",
   "source": "Self-made, text-only abstract reasoning practice",
-  "image": "/questions/self-made-ar/SAR-MIR-DIF-10.png",
-  "slotTypes": [
-   "CET 2024 Slot 1 · Abstract Reasoning · Mirror Image"
-  ]
+  "image": "/questions/self-made-ar/SAR-MIR-DIF-10.png"
  },
  {
   "id": "SAR-MIR-DIF-11",
