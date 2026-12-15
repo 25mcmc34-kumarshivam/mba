@@ -3,7 +3,7 @@ import { getSession } from "@/lib/auth";
 import { DIFFICULTIES, findQuestionPage, type Difficulty } from "@/lib/questions";
 import { currentExam } from "@/lib/exam";
 
-// Browse questions: ?subjects=&origins=&years=&slots=&sets=&topics=&difficulties= (comma-separated).
+// Browse questions: ?subjects=&origins=&years=&slots=&sets=&topics=&slotTypes=&difficulties= (comma-separated).
 // Answers and solutions are NOT returned here; they appear in tests and the PDF.
 export async function GET(req: Request) {
   const session = await getSession();
@@ -22,6 +22,7 @@ export async function GET(req: Request) {
     slots: list("slots"),
     sets: list("sets"),
     topics: list("topics"),
+    slotTypes: list("slotTypes"),
     difficulties,
     exam: await currentExam(),
   }, page, size);
@@ -41,6 +42,7 @@ export async function GET(req: Request) {
       difficulty: q.difficulty,
       question: q.question,
       options: q.options,
+      slotTypes: q.slotTypes ?? [],
     })),
   });
 }

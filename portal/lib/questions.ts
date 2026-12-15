@@ -23,6 +23,7 @@ export type Question = {
   source?: string;
   image?: string;
   imageContinued?: string;
+  slotTypes?: string[]; // e.g. "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
 };
 
 export type Filters = {
@@ -32,6 +33,7 @@ export type Filters = {
   slots?: string[];
   sets?: string[];
   topics?: string[];
+  slotTypes?: string[];
   difficulties?: Difficulty[];
   exam?: Exam | null;
 };
@@ -44,6 +46,7 @@ export function buildQuestionFilter(f: Filters): Filter<Document> {
   if (f.slots?.length) q.slot = { $in: f.slots.map(Number) };
   if (f.sets?.length) q.set = { $in: f.sets };
   if (f.topics?.length) q.topic = { $in: f.topics };
+  if (f.slotTypes?.length) q.slotTypes = { $in: f.slotTypes };
   if (f.difficulties?.length) q.difficulty = { $in: f.difficulties };
   // CET questions have no exam field (or exam "CET"); "BOTH" rows (Speed Maths) appear in both exams.
   if (f.exam === "CMAT") q.exam = { $in: ["CMAT", "BOTH"] };

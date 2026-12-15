@@ -17,6 +17,7 @@ type Stats = {
   byTopic: Record<string, { easy: number; moderate: number; difficult: number; total: number }>;
   rows: Row[];
   sets: string[];
+  slotTypes?: string[];
 };
 type Listed = {
   id: string;
@@ -30,6 +31,7 @@ type Listed = {
   difficulty: string;
   question: string;
   options: string[];
+  slotTypes?: string[];
   image?: string;
   imageContinued?: string;
 };
@@ -43,6 +45,7 @@ export default function QuestionBankPage() {
   const [year, setYear] = useState("");
   const [slot, setSlot] = useState("");
   const [topic, setTopic] = useState("");
+  const [slotType, setSlotType] = useState("");
   const [difficulty, setDifficulty] = useState("");
   const [list, setList] = useState<Listed[] | null>(null);
   const [listCount, setListCount] = useState(0);
@@ -54,15 +57,15 @@ export default function QuestionBankPage() {
   }, []);
 
   // Changing a filter goes back to page 1.
-  useEffect(() => { setPage(1); }, [subject, origin, year, slot, topic, difficulty]);
+  useEffect(() => { setPage(1); }, [subject, origin, year, slot, topic, slotType, difficulty]);
 
   useEffect(() => {
-    const qs = new URLSearchParams({ subjects: subject, origins: origin, years: year, slots: slot, topics: topic, difficulties: difficulty, page: String(page), size: String(PAGE_SIZE) }).toString();
+    const qs = new URLSearchParams({ subjects: subject, origins: origin, years: year, slots: slot, topics: topic, slotTypes: slotType, difficulties: difficulty, page: String(page), size: String(PAGE_SIZE) }).toString();
     fetch(`/api/questions/list?${qs}`).then((r) => r.json()).then((d) => {
       setList(d.questions ?? []);
       setListCount(d.count ?? 0);
     });
-  }, [subject, origin, year, slot, topic, difficulty, page]);
+  }, [subject, origin, year, slot, topic, slotType, difficulty, page]);
 
   const pageCount = Math.max(1, Math.ceil(listCount / PAGE_SIZE));
 
@@ -200,6 +203,12 @@ export default function QuestionBankPage() {
             <option value="">All topics</option>
             {topics.map((t) => <option key={t} value={t}>{t}</option>)}
           </select>
+          {(stats?.slotTypes?.length ?? 0) > 0 && (
+            <select value={slotType} onChange={(e) => setSlotType(e.target.value)} className="rounded border border-slate-300 px-3 py-2">
+              <option value="">All slot types</option>
+              {stats!.slotTypes!.map((t) => <option key={t} value={t}>{t}</option>)}
+            </select>
+          )}
           <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)} className="rounded border border-slate-300 px-3 py-2">
             <option value="">All levels</option>
             {DIFFS.map((d) => <option key={d} value={d} className="capitalize">{d}</option>)}
@@ -213,6 +222,7 @@ export default function QuestionBankPage() {
               <div className="mb-1 flex flex-wrap gap-2 text-xs text-slate-500">
                 <span className="rounded bg-[var(--accent-soft)] px-2 py-0.5 text-[var(--accent-text)]">{q.subject}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5">{q.origin}{q.year ? ` ${q.year}` : ""}{q.slot ? ` · Slot ${q.slot}` : ""}</span>
+                {q.slotTypes?.map((t) => <span key={t} className="rounded bg-amber-50 px-2 py-0.5 text-amber-800">{t}</span>)}
                 <span className="rounded bg-slate-100 px-2 py-0.5">{q.topic}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5 capitalize">{q.difficulty}</span>
                 <span className="px-2 py-0.5">{q.id}</span>

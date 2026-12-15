@@ -13,7 +13,8 @@ export async function GET() {
 
   const exam = await currentExam();
   const groups = await cachedGroups(exam);
-  return buildStats(groups);
+  const slotTypes = await cachedSlotTypes(exam);
+  return buildStats(groups, slotTypes);
 }
 
 // Question counts change only on import, so cache the aggregation per exam for five minutes.
@@ -45,7 +46,14 @@ async function loadGroups(exam: Exam | null) {
   return groups;
 }
 
-function buildStats(groups: Awaited<ReturnType<typeof loadGroups>>) {
+// Every slot-type tag in use (e.g. "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams").
+const cachedSlotTypes = (exam: Exam | null) => unstable_cache(async () => {
+  const db = await getDb();
+  const values = await db.collection("questions").distinct("slotTypes", buildQuestionFilter({ exam }));
+  return (values as string[]).sort();
+}, ["question-slot-types", String(exam)], { revalidate: 300 })();
+
+function buildStats(groups: Awaited<ReturnType<typeof loadGroups>>, slotTypes: string[]) {
   type Key = { subject: string; origin: string; year: number | null; slot: number | null; set: string; topic: string; difficulty: string };
   const rows = groups.map((g) => ({
     subject: g._id.subject,
@@ -67,5 +75,5 @@ function buildStats(groups: Awaited<ReturnType<typeof loadGroups>>) {
   }
   const total = rows.reduce((sum, r) => sum + r.count, 0);
   const sets = [...new Set(rows.map((r) => r.set))].sort();
-  return NextResponse.json({ total, byTopic, rows, sets });
+  return NextResponse.json({ total, byTopic, rows, sets, slotTypes });
 }
