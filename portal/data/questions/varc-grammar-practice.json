@@ -16,7 +16,10 @@
   "solution": "Plural subject 'children' takes 'are'.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL002",
@@ -35,7 +38,10 @@
   "solution": "Present perfect needs the past participle.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL003",
@@ -54,7 +60,10 @@
   "solution": "Comparison of two people uses the comparative form.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL004",
@@ -396,7 +405,10 @@
   "solution": "Third conditional uses 'would have' + past participle.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL022",
@@ -415,7 +427,10 @@
   "solution": "The verb agrees with 'committee' (singular).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL023",
@@ -434,7 +449,10 @@
   "solution": "After 'not only' at the start, invert the auxiliary.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL024",
@@ -453,7 +471,10 @@
   "solution": "A noun is needed after 'the'.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL025",
@@ -776,7 +797,10 @@
   "solution": "The subject of the sentence needs a noun.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL042",
@@ -795,7 +819,10 @@
   "solution": "The subject needs a noun.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL043",
@@ -814,7 +841,10 @@
   "solution": "An adjective describes 'behaviour'.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Sentence completion"
+  ]
  },
  {
   "id": "PRVGR-FILL044",
@@ -1156,7 +1186,11 @@
   "solution": "The correct sentence is: She has finished her homework.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT002",
@@ -1175,7 +1209,11 @@
   "solution": "The correct sentence is: He went to the market yesterday.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT003",
@@ -1194,7 +1232,11 @@
   "solution": "The correct sentence is: I have no idea where he is.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT004",
@@ -1536,7 +1578,11 @@
   "solution": "The correct sentence is: Neither the manager nor his assistants were informed of the change.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT022",
@@ -1555,7 +1601,11 @@
   "solution": "The correct sentence is: I wish I had taken the earlier train.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT023",
@@ -1574,7 +1624,11 @@
   "solution": "The correct sentence is: The number of applicants has increased this year.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT024",
@@ -1593,7 +1647,11 @@
   "solution": "The correct sentence is: He suggested that we leave early.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT025",
@@ -1916,7 +1974,11 @@
   "solution": "The correct sentence is: Had the committee been informed earlier, the error would have been caught.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT042",
@@ -1935,7 +1997,11 @@
   "solution": "The correct sentence is: No one, not even the director, was aware of the decision.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT043",
@@ -1954,7 +2020,11 @@
   "solution": "The correct sentence is: The report, along with the appendices, has been submitted.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · grammar"
+  "set": "VARC practice · Self-made · grammar",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Error spotting",
+   "CET 2024 Slot 1 · VARC · Sentence improvement"
+  ]
  },
  {
   "id": "PRVGR-SENT044",

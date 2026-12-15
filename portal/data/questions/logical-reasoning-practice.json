@@ -16,7 +16,11 @@
   "solution": "Kavya is the grandson of Esha (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO002",
@@ -35,7 +39,11 @@
   "solution": "Kavya is the sister of Vani (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO003",
@@ -54,7 +62,11 @@
   "solution": "Meera is the brother of Rahul (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO004",
@@ -396,7 +408,11 @@
   "solution": "Farhan is the granddaughter of Yash (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO022",
@@ -415,7 +431,11 @@
   "solution": "Pooja is the grandfather of Rahul (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO023",
@@ -434,7 +454,11 @@
   "solution": "Bina is the sister of Uday (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO024",
@@ -453,7 +477,11 @@
   "solution": "Lalit is the grandson of Bina (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO025",
@@ -776,7 +804,11 @@
   "solution": "Nikhil is the niece of Farhan (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO042",
@@ -795,7 +827,11 @@
   "solution": "Pooja is the cousin of Nikhil (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO043",
@@ -814,7 +850,11 @@
   "solution": "Yash is the daughter of Lalit (traced through the parent links in the statements).",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Blood relations",
+   "CET 2024 Slot 1 · Logical Reasoning · Family tree"
+  ]
  },
  {
   "id": "PRVLR-BLOO044",
@@ -1156,7 +1196,10 @@
   "solution": "Each letter is moved forward by 2: JHH becomes LJJ.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI002",
@@ -1175,7 +1218,10 @@
   "solution": "Each letter is moved forward by 2: AGF becomes CIH.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI003",
@@ -1194,7 +1240,10 @@
   "solution": "Each letter is moved forward by 3: ZDC becomes CGF.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI004",
@@ -1536,7 +1585,10 @@
   "solution": "Apply the rule to XPH letter by letter: YNI.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI022",
@@ -1555,7 +1607,10 @@
   "solution": "Apply the rule to THC letter by letter: UFD.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI023",
@@ -1574,7 +1629,10 @@
   "solution": "Apply the rule to USN letter by letter: VQO.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI024",
@@ -1593,7 +1651,10 @@
   "solution": "Apply the rule to XVR letter by letter: YTS.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI025",
@@ -1916,7 +1977,10 @@
   "solution": "Reverse SXZ to get ZXS, then shift each letter forward by 1: AYT.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI042",
@@ -1935,7 +1999,10 @@
   "solution": "Reverse WVF to get FVW, then shift each letter forward by 1: GWX.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI043",
@@ -1954,7 +2021,10 @@
   "solution": "Reverse VBE to get EBV, then shift each letter forward by 1: FCW.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Coding-decoding"
+  ]
  },
  {
   "id": "PRVLR-CODI044",
@@ -2296,7 +2366,10 @@
   "solution": "The difference is +8 each time, so the next term is 62.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB002",
@@ -2315,7 +2388,10 @@
   "solution": "The difference is +10 each time, so the next term is 79.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB003",
@@ -2334,7 +2410,10 @@
   "solution": "The difference is +5 each time, so the next term is 34.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB004",
@@ -2676,7 +2755,10 @@
   "solution": "The rule alternates: add 2, then multiply by 2. The last shown step was x2, so the next step is +2: 40 + 2 = 42.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB022",
@@ -2695,7 +2777,10 @@
   "solution": "The rule alternates: add 2, then multiply by 2. The last shown step was x2, so the next step is +2: 44 + 2 = 46.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB023",
@@ -2714,7 +2799,10 @@
   "solution": "The rule alternates: add 7, then multiply by 2. The last shown step was x2, so the next step is +7: 50 + 7 = 57.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB024",
@@ -2733,7 +2821,10 @@
   "solution": "The rule alternates: add 6, then multiply by 2. The last shown step was x2, so the next step is +6: 44 + 6 = 50.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB025",
@@ -3056,7 +3147,10 @@
   "solution": "Each term is a square of consecutive integers plus 5; the next is 11^2 + 5 = 126.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB042",
@@ -3075,7 +3169,10 @@
   "solution": "Each term is a square of consecutive integers plus 4; the next is 11^2 + 4 = 125.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB043",
@@ -3094,7 +3191,10 @@
   "solution": "Each term is a square of consecutive integers plus 1; the next is 11^2 + 1 = 122.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Number series"
+  ]
  },
  {
   "id": "PRVLR-NUMB044",
@@ -3436,7 +3536,11 @@
   "solution": "Letters move forward by 2 each time. The next letter is R.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT002",
@@ -3455,7 +3559,11 @@
   "solution": "Letters move forward by 2 each time. The next letter is S.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT003",
@@ -3474,7 +3582,11 @@
   "solution": "Letters move forward by 2 each time. The next letter is U.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT004",
@@ -3816,7 +3928,11 @@
   "solution": "Steps alternate +3 and +1; the next step is +3. The next letter is N.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT022",
@@ -3835,7 +3951,11 @@
   "solution": "Steps alternate +1 and +2; the next step is +1. The next letter is M.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT023",
@@ -3854,7 +3974,11 @@
   "solution": "Steps alternate +3 and +1; the next step is +3. The next letter is P.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT024",
@@ -3873,7 +3997,11 @@
   "solution": "Steps alternate +1 and +2; the next step is +1. The next letter is N.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT025",
@@ -4196,7 +4324,11 @@
   "solution": "Steps change by 1, 2, 3, 4; the next step is +5. The next letter is X.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT042",
@@ -4215,7 +4347,11 @@
   "solution": "Steps change by -1, -2, -3, -4; the next step is -5. The next letter is K.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT043",
@@ -4234,7 +4370,11 @@
   "solution": "Steps change by -2, -3, -4, -5; the next step is -6. The next letter is C.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Alphabet series",
+   "CET 2024 Slot 1 · Logical Reasoning · Letter series"
+  ]
  },
  {
   "id": "PRVLR-LETT044",
@@ -4576,7 +4716,11 @@
   "solution": "Net displacement: x = 5, y = -12; distance = sqrt(5^2 + -12^2) = 13 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE002",
@@ -4595,7 +4739,11 @@
   "solution": "Net displacement: x = -12, y = 16; distance = sqrt(-12^2 + 16^2) = 20 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE003",
@@ -4614,7 +4762,11 @@
   "solution": "Net displacement: x = -8, y = -15; distance = sqrt(-8^2 + -15^2) = 17 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE004",
@@ -4956,7 +5108,11 @@
   "solution": "Net displacement: x = -6, y = -8; distance = sqrt(-6^2 + -8^2) = 10 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE022",
@@ -4975,7 +5131,11 @@
   "solution": "Net displacement: x = -3, y = -4; distance = sqrt(-3^2 + -4^2) = 5 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE023",
@@ -4994,7 +5154,11 @@
   "solution": "Net displacement: x = 5, y = -12; distance = sqrt(5^2 + -12^2) = 13 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE024",
@@ -5013,7 +5177,11 @@
   "solution": "Net displacement: x = -8, y = 15; distance = sqrt(-8^2 + 15^2) = 17 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE025",
@@ -5336,7 +5504,11 @@
   "solution": "Net displacement: x = 3, y = -4; distance = sqrt(3^2 + -4^2) = 5 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE042",
@@ -5355,7 +5527,11 @@
   "solution": "Net displacement: x = 8, y = -15; distance = sqrt(8^2 + -15^2) = 17 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE043",
@@ -5374,7 +5550,11 @@
   "solution": "Net displacement: x = 8, y = 15; distance = sqrt(8^2 + 15^2) = 17 m.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Direction sense",
+   "CET 2024 Slot 1 · Logical Reasoning · Distance and direction"
+  ]
  },
  {
   "id": "PRVLR-DIRE044",
@@ -5716,7 +5896,10 @@
   "solution": "The rule is 'double': 2 -> 4, so 5 -> 10.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL002",
@@ -5735,7 +5918,10 @@
   "solution": "The rule is 'half': 7 -> 3, so 3 -> 1.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL003",
@@ -5754,7 +5940,10 @@
   "solution": "The rule is 'double': 3 -> 6, so 2 -> 4.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL004",
@@ -6096,7 +6285,10 @@
   "solution": "The rule is 'square': 3 -> 9, so 7 -> 49.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL022",
@@ -6115,7 +6307,10 @@
   "solution": "The rule is 'square': 4 -> 16, so 8 -> 64.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL023",
@@ -6134,7 +6329,10 @@
   "solution": "The rule is 'square': 6 -> 36, so 8 -> 64.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL024",
@@ -6153,7 +6351,10 @@
   "solution": "The rule is 'square': 4 -> 16, so 5 -> 25.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL025",
@@ -6476,7 +6677,10 @@
   "solution": "The rule is 'add 7': 2 -> 9, so 7 -> 14.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL042",
@@ -6495,7 +6699,10 @@
   "solution": "The rule is 'add 7': 7 -> 14, so 2 -> 9.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL043",
@@ -6514,7 +6721,10 @@
   "solution": "The rule is 'square': 3 -> 9, so 5 -> 25.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Analogy"
+  ]
  },
  {
   "id": "PRVLR-ANAL044",
@@ -6856,7 +7066,10 @@
   "solution": "Four of these are perfect squares; 185 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO002",
@@ -6875,7 +7088,10 @@
   "solution": "Four of these are perfect squares; 93 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO003",
@@ -6894,7 +7110,10 @@
   "solution": "Four of these are perfect cubes; 61 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO004",
@@ -7236,7 +7455,10 @@
   "solution": "Four of these are multiples of 4; 59 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO022",
@@ -7255,7 +7477,10 @@
   "solution": "Four of these are multiples of 4; 77 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO023",
@@ -7274,7 +7499,10 @@
   "solution": "Four of these are multiples of 4; 69 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO024",
@@ -7293,7 +7521,10 @@
   "solution": "Four of these are multiples of 4; 98 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO025",
@@ -7616,7 +7847,10 @@
   "solution": "Four of these are perfect squares; 61 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO042",
@@ -7635,7 +7869,10 @@
   "solution": "Four of these are prime numbers; 120 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO043",
@@ -7654,7 +7891,10 @@
   "solution": "Four of these are perfect squares; 172 is not.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Odd one out"
+  ]
  },
  {
   "id": "PRVLR-ODDO044",
@@ -7996,7 +8236,10 @@
   "solution": "Neither = N - (cricket + football - both) = 41 - (20 + 23 - 8) = 6.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN002",
@@ -8015,7 +8258,10 @@
   "solution": "Neither = N - (cricket + football - both) = 39 - (17 + 15 - 3) = 10.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN003",
@@ -8034,7 +8280,10 @@
   "solution": "Neither = N - (cricket + football - both) = 35 - (10 + 25 - 6) = 6.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN004",
@@ -8376,7 +8625,10 @@
   "solution": "Exactly one = A+B+C - 2(pairs) + 3(all three) = 18+10+19 - 2(2+5+5) + 3(2) = 29.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN022",
@@ -8395,7 +8647,10 @@
   "solution": "Exactly one = A+B+C - 2(pairs) + 3(all three) = 14+19+7 - 2(4+6+6) + 3(1) = 11.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN023",
@@ -8414,7 +8669,10 @@
   "solution": "Exactly one = A+B+C - 2(pairs) + 3(all three) = 25+19+20 - 2(4+5+6) + 3(0) = 34.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN024",
@@ -8433,7 +8691,10 @@
   "solution": "Exactly one = A+B+C - 2(pairs) + 3(all three) = 10+14+14 - 2(5+4+2) + 3(2) = 22.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN025",
@@ -8756,7 +9017,10 @@
   "solution": "Exactly one = sum of the 'only' regions = 12.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN042",
@@ -8775,7 +9039,10 @@
   "solution": "Exactly one = sum of the 'only' regions = 19.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN043",
@@ -8794,7 +9061,10 @@
   "solution": "Exactly one = sum of the 'only' regions = 17.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
+  ]
  },
  {
   "id": "PRVLR-VENN044",
@@ -10276,7 +10546,10 @@
   "solution": "Solving the clues gives a single arrangement: Vani=3, Nikhil=5, Jai=2, Rahul=4, Yash=1. So Vani is in seat 3.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT002",
@@ -10295,7 +10568,10 @@
   "solution": "Solving the clues gives a single arrangement: Harsh=5, Tanvi=3, Nikhil=1, Esha=2, Bina=4. So Harsh is in seat 5.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT003",
@@ -10314,7 +10590,10 @@
   "solution": "Solving the clues gives a single arrangement: Pooja=2, Isha=4, Gita=5, Vani=3, Lalit=1. So Lalit is in seat 1.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT004",
@@ -10656,7 +10935,10 @@
   "solution": "Solving the clues gives a single arrangement: Harsh=2, Chirag=5, Meera=3, Arjun=4, Esha=1. So Chirag is in seat 5.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT022",
@@ -10675,7 +10957,10 @@
   "solution": "Solving the clues gives a single arrangement: Gita=4, Rahul=2, Sara=1, Vani=5, Esha=3. So Vani is in seat 5.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT023",
@@ -10694,7 +10979,10 @@
   "solution": "Solving the clues gives a single arrangement: Bina=2, Chirag=3, Farhan=1, Esha=4, Nikhil=5. So Nikhil is in seat 5.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT024",
@@ -10713,7 +11001,10 @@
   "solution": "Solving the clues gives a single arrangement: Nikhil=1, Vani=5, Meera=3, Esha=2, Jai=4. So Jai is in seat 4.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT025",
@@ -11036,7 +11327,10 @@
   "solution": "Solving the clues gives a single arrangement: Esha=4, Pooja=2, Arjun=3, Meera=1, Yash=5. So Arjun is in seat 3.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT042",
@@ -11055,7 +11349,10 @@
   "solution": "Solving the clues gives a single arrangement: Esha=5, Rahul=3, Chirag=4, Gita=2, Uday=1. So Rahul is in seat 3.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT043",
@@ -11074,7 +11371,10 @@
   "solution": "Solving the clues gives a single arrangement: Harsh=4, Kavya=5, Gita=2, Isha=1, Sara=3. So Sara is in seat 3.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Seating arrangement"
+  ]
  },
  {
   "id": "PRVLR-SEAT044",
@@ -11416,7 +11716,10 @@
   "solution": "Solving the clues gives a single arrangement: Sara=1, Bina=5, Esha=3, Arjun=4, Tanvi=2. So Arjun is in Thu.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE002",
@@ -11435,7 +11738,10 @@
   "solution": "Solving the clues gives a single arrangement: Omkar=3, Esha=1, Divya=4, Jai=5, Rahul=2. So Omkar is in Wed.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE003",
@@ -11454,7 +11760,10 @@
   "solution": "Solving the clues gives a single arrangement: Tanvi=4, Omkar=3, Meera=1, Yash=2, Harsh=5. So Tanvi is in Thu.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE004",
@@ -11796,7 +12105,10 @@
   "solution": "Solving the clues gives a single arrangement: Esha=1, Gita=3, Sara=4, Vani=5, Arjun=2. So Sara is in Thu.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE022",
@@ -11815,7 +12127,10 @@
   "solution": "Solving the clues gives a single arrangement: Lalit=1, Yash=3, Harsh=5, Meera=2, Esha=4. So Yash is in Wed.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE023",
@@ -11834,7 +12149,10 @@
   "solution": "Solving the clues gives a single arrangement: Rahul=4, Esha=1, Tanvi=2, Isha=5, Chirag=3. So Esha is in Mon.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE024",
@@ -11853,7 +12171,10 @@
   "solution": "Solving the clues gives a single arrangement: Arjun=4, Divya=5, Rahul=1, Yash=3, Lalit=2. So Lalit is in Tue.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE025",
@@ -12176,7 +12497,10 @@
   "solution": "Solving the clues gives a single arrangement: Esha=5, Arjun=2, Tanvi=4, Nikhil=1, Farhan=3. So Tanvi is in Thu.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE042",
@@ -12195,7 +12519,10 @@
   "solution": "Solving the clues gives a single arrangement: Arjun=1, Kavya=2, Isha=3, Gita=4, Nikhil=5. So Gita is in Thu.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE043",
@@ -12214,7 +12541,10 @@
   "solution": "Solving the clues gives a single arrangement: Meera=3, Esha=4, Omkar=1, Isha=5, Kavya=2. So Isha is in Fri.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Scheduling"
+  ]
  },
  {
   "id": "PRVLR-SCHE044",
@@ -12556,7 +12886,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL002",
@@ -12575,7 +12908,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL003",
@@ -12594,7 +12930,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL004",
@@ -12936,7 +13275,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL022",
@@ -12955,7 +13297,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL023",
@@ -12974,7 +13319,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL024",
@@ -12993,7 +13341,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL025",
@@ -13316,7 +13667,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL042",
@@ -13335,7 +13689,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL043",
@@ -13354,7 +13711,10 @@
   "solution": "Checked over all possible sets (every model that satisfies both statements): a conclusion follows only if it holds in every such model.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Logical Reasoning practice · Self-made"
+  "set": "Logical Reasoning practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Logical Reasoning · Syllogism"
+  ]
  },
  {
   "id": "PRVLR-SYLL044",

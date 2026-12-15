@@ -60,6 +60,9 @@ async function main() {
     await col.createIndex({ id: 1 }, { unique: true });
     await col.createIndex({ topic: 1, difficulty: 1 });
 
+    // slotTypes is derived from the data files, so clear it first: a row that is no longer tagged must not keep its old tag.
+    await col.updateMany({ slotTypes: { $exists: true } }, { $unset: { slotTypes: "" } });
+
     const result = await col.bulkWrite(
       questions.map((q) => ({
         updateOne: {

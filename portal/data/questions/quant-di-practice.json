@@ -16,7 +16,10 @@
   "solution": "Reduce 8^10 modulo 13 by repeated multiplication of remainders: 12.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB002",
@@ -35,7 +38,10 @@
   "solution": "Reduce 3^3 modulo 11 by repeated multiplication of remainders: 5.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB003",
@@ -54,7 +60,10 @@
   "solution": "Reduce 4^4 modulo 7 by repeated multiplication of remainders: 4.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB004",
@@ -396,7 +405,10 @@
   "solution": "Prime-factorise each number, take the highest power of each prime: LCM = 3315.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB022",
@@ -415,7 +427,10 @@
   "solution": "Prime-factorise each number, take the highest power of each prime: LCM = 4368.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB023",
@@ -434,7 +449,10 @@
   "solution": "Prime-factorise each number, take the highest power of each prime: LCM = 180.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB024",
@@ -453,7 +471,10 @@
   "solution": "Prime-factorise each number, take the highest power of each prime: LCM = 30.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB025",
@@ -776,7 +797,10 @@
   "solution": "360 = 2^3 x 3^2 x 5^1, so divisors = (3+1)(2+1)(1+1) = 24.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB042",
@@ -795,7 +819,10 @@
   "solution": "1350 = 2^1 x 3^3 x 5^2, so divisors = (1+1)(3+1)(2+1) = 24.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB043",
@@ -814,7 +841,10 @@
   "solution": "1800 = 2^3 x 3^2 x 5^2, so divisors = (3+1)(2+1)(2+1) = 36.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Number system"
+  ]
  },
  {
   "id": "PRVQD-NUMB044",
@@ -2296,7 +2326,10 @@
   "solution": "12% of 208 = 12 x 208 / 100 = 24.96.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC002",
@@ -2315,7 +2348,10 @@
   "solution": "8% of 424 = 8 x 424 / 100 = 33.92.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC003",
@@ -2334,7 +2370,10 @@
   "solution": "20% of 696 = 20 x 696 / 100 = 139.2.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC004",
@@ -2676,7 +2715,10 @@
   "solution": "890 x 1.25 x 1.10 = 1223.75.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC022",
@@ -2695,7 +2737,10 @@
   "solution": "270 x 1.40 x 1.50 = 567.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC023",
@@ -2714,7 +2759,10 @@
   "solution": "200 x 1.25 x 1.10 = 275.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC024",
@@ -2733,7 +2781,10 @@
   "solution": "310 x 1.10 x 1.50 = 511.50.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC025",
@@ -3056,7 +3107,10 @@
   "solution": "Original = 288 / ((1+20/100)(1-20/100)) = 300.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC042",
@@ -3075,7 +3129,10 @@
   "solution": "Original = 288 / ((1+40/100)(1-25/100)) = 274.29.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC043",
@@ -3094,7 +3151,10 @@
   "solution": "Original = 288 / ((1+40/100)(1-20/100)) = 257.14.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "PRVQD-PERC044",
@@ -3436,7 +3496,10 @@
   "solution": "Profit = 60; profit% = 60/250 x 100 = 24.00%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF002",
@@ -3455,7 +3518,10 @@
   "solution": "Profit = 100; profit% = 100/500 x 100 = 20.00%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF003",
@@ -3474,7 +3540,10 @@
   "solution": "Profit = 75; profit% = 75/250 x 100 = 30.00%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF004",
@@ -3816,7 +3885,10 @@
   "solution": "SP = 800 x 1.50 = 1200.00; MP = SP / 0.75 = 1600.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF022",
@@ -3835,7 +3907,10 @@
   "solution": "SP = 800 x 1.50 = 1200.00; MP = SP / 0.90 = 1333.33.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF023",
@@ -3854,7 +3929,10 @@
   "solution": "SP = 800 x 1.25 = 1000.00; MP = SP / 0.80 = 1250.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF024",
@@ -3873,7 +3951,10 @@
   "solution": "SP = 600 x 1.20 = 720.00; MP = SP / 0.75 = 960.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF025",
@@ -4196,7 +4277,10 @@
   "solution": "Final = 1000 x 0.90 x 0.90 = 810.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF042",
@@ -4215,7 +4299,10 @@
   "solution": "Final = 1200 x 0.80 x 0.90 = 864.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF043",
@@ -4234,7 +4321,10 @@
   "solution": "Final = 2500 x 0.75 x 0.95 = 1781.25.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Profit and loss"
+  ]
  },
  {
   "id": "PRVQD-PROF044",
@@ -4576,7 +4666,10 @@
   "solution": "Larger share = 900 x 4/7 = 514.29.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI002",
@@ -4595,7 +4688,10 @@
   "solution": "Larger share = 900 x 6/10 = 540.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI003",
@@ -4614,7 +4710,10 @@
   "solution": "Larger share = 600 x 3/5 = 360.00.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI004",
@@ -4956,7 +5055,10 @@
   "solution": "(a k + x)/(b k + x) = c/d gives k = 25, so A = 3 x 25 = 75.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI022",
@@ -4975,7 +5077,10 @@
   "solution": "(a k + x)/(b k + x) = c/d gives k = 1, so A = 3 x 1 = 3.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI023",
@@ -4994,7 +5099,10 @@
   "solution": "(a k + x)/(b k + x) = c/d gives k = 5, so A = 9 x 5 = 45.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI024",
@@ -5013,7 +5121,10 @@
   "solution": "(a k + x)/(b k + x) = c/d gives k = 7, so A = 2 x 7 = 14.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI025",
@@ -5336,7 +5447,10 @@
   "solution": "Milk = 4k, water = 9k, with a k : (b k + 30) = 2:5, so k = 30 and milk = 120 litres.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI042",
@@ -5355,7 +5469,10 @@
   "solution": "Milk = 6k, water = 5k, with a k : (b k + 8) = 4:4, so k = 8 and milk = 48 litres.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI043",
@@ -5374,7 +5491,10 @@
   "solution": "Milk = 3k, water = 3k, with a k : (b k + 15) = 6:7, so k = 30 and milk = 90 litres.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "PRVQD-RATI044",
@@ -5716,7 +5836,10 @@
   "solution": "Sum = 4 x 24 = 96.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER002",
@@ -5735,7 +5858,10 @@
   "solution": "Sum = 5 x 38 = 190.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER003",
@@ -5754,7 +5880,10 @@
   "solution": "Sum = 7 x 36 = 252.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER004",
@@ -6096,7 +6225,10 @@
   "solution": "Removed = 9 x 41 - 8 x 24 = 177.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER022",
@@ -6115,7 +6247,10 @@
   "solution": "Removed = 12 x 42 - 11 x 18 = 306.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER023",
@@ -6134,7 +6269,10 @@
   "solution": "Removed = 6 x 32 - 5 x 37 = 7.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER024",
@@ -6153,7 +6291,10 @@
   "solution": "Removed = 12 x 50 - 11 x 27 = 303.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER025",
@@ -6476,7 +6617,10 @@
   "solution": "(14 x 70 + 22 x 53) / 36 = 59.61.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER042",
@@ -6495,7 +6639,10 @@
   "solution": "(15 x 47 + 20 x 44) / 35 = 45.29.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER043",
@@ -6514,7 +6661,10 @@
   "solution": "(27 x 42 + 22 x 55) / 49 = 47.84.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Average"
+  ]
  },
  {
   "id": "PRVQD-AVER044",
@@ -6856,7 +7006,10 @@
   "solution": "Distance = speed x time = 42 x 7 = 294 km.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE002",
@@ -6875,7 +7028,10 @@
   "solution": "Distance = speed x time = 48 x 6 = 288 km.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE003",
@@ -6894,7 +7050,10 @@
   "solution": "Distance = speed x time = 49 x 7 = 343 km.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE004",
@@ -7236,7 +7395,10 @@
   "solution": "Average speed = 2 x 48 x 75 / (48+75) = 58.54 km/h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE022",
@@ -7255,7 +7417,10 @@
   "solution": "Average speed = 2 x 60 x 82 / (60+82) = 69.30 km/h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE023",
@@ -7274,7 +7439,10 @@
   "solution": "Average speed = 2 x 21 x 41 / (21+41) = 27.77 km/h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE024",
@@ -7293,7 +7461,10 @@
   "solution": "Average speed = 2 x 49 x 50 / (49+50) = 49.49 km/h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE025",
@@ -7616,7 +7787,10 @@
   "solution": "Relative speed = 65 km/h; time = 180 / 65 = 2.77 h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE042",
@@ -7635,7 +7809,10 @@
   "solution": "Relative speed = 65 km/h; time = 300 / 65 = 4.62 h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE043",
@@ -7654,7 +7831,10 @@
   "solution": "Relative speed = 50 km/h; time = 360 / 50 = 7.20 h.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Speed, distance and time"
+  ]
  },
  {
   "id": "PRVQD-SPEE044",
@@ -7996,7 +8176,10 @@
   "solution": "Speed = 72 x 5/18 = 20.0 m/s; time = 240/20.0 = 12.00 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI002",
@@ -8015,7 +8198,10 @@
   "solution": "Speed = 36 x 5/18 = 10.0 m/s; time = 240/10.0 = 24.00 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI003",
@@ -8034,7 +8220,10 @@
   "solution": "Speed = 90 x 5/18 = 25.0 m/s; time = 200/25.0 = 8.00 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI004",
@@ -8376,7 +8565,10 @@
   "solution": "Distance = 600 m; speed = 20.0 m/s; time = 30.00 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI022",
@@ -8395,7 +8587,10 @@
   "solution": "Distance = 500 m; speed = 15.0 m/s; time = 33.33 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI023",
@@ -8414,7 +8609,10 @@
   "solution": "Distance = 550 m; speed = 20.0 m/s; time = 27.50 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI024",
@@ -8433,7 +8631,10 @@
   "solution": "Distance = 400 m; speed = 15.0 m/s; time = 26.67 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI025",
@@ -8756,7 +8957,10 @@
   "solution": "Relative speed = 18 km/h = 5.0 m/s; time = 440/5.0 = 88.00 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI042",
@@ -8775,7 +8979,10 @@
   "solution": "Relative speed = 54 km/h = 15.0 m/s; time = 220/15.0 = 14.67 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI043",
@@ -8794,7 +9001,10 @@
   "solution": "Relative speed = 54 km/h = 15.0 m/s; time = 270/15.0 = 18.00 s.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Trains"
+  ]
  },
  {
   "id": "PRVQD-TRAI044",
@@ -9136,7 +9346,10 @@
   "solution": "Together = ab/(a+b) = 9x13/(9+13) = 117/22 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME002",
@@ -9155,7 +9368,10 @@
   "solution": "Together = ab/(a+b) = 10x11/(10+11) = 110/21 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME003",
@@ -9174,7 +9390,10 @@
   "solution": "Together = ab/(a+b) = 3x6/(3+6) = 2 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME004",
@@ -9516,7 +9735,10 @@
   "solution": "Work done = 2(1/16+1/18) = 17/72; remaining = 55/72; B needs 55/72 / (1/18) = 55/4 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME022",
@@ -9535,7 +9757,10 @@
   "solution": "Work done = 5(1/18+1/12) = 25/36; remaining = 11/36; B needs 11/36 / (1/12) = 11/3 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME023",
@@ -9554,7 +9779,10 @@
   "solution": "Work done = 2(1/29+1/23) = 104/667; remaining = 563/667; B needs 563/667 / (1/23) = 563/29 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME024",
@@ -9573,7 +9801,10 @@
   "solution": "Work done = 2(1/20+1/18) = 19/90; remaining = 71/90; B needs 71/90 / (1/18) = 71/5 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME025",
@@ -9896,7 +10127,10 @@
   "solution": "Combined rate = 1/24+1/16+1/19; time = 912/143 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME042",
@@ -9915,7 +10149,10 @@
   "solution": "Combined rate = 1/13+1/13+1/23; time = 299/59 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME043",
@@ -9934,7 +10171,10 @@
   "solution": "Combined rate = 1/6+1/17+1/10; time = 255/83 days.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Time and work"
+  ]
  },
  {
   "id": "PRVQD-TIME044",
@@ -10276,7 +10516,10 @@
   "solution": "Together rate = 1/10 + 1/30; time = 15/2 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE002",
@@ -10295,7 +10538,10 @@
   "solution": "Together rate = 1/18 + 1/19; time = 342/37 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE003",
@@ -10314,7 +10560,10 @@
   "solution": "Together rate = 1/11 + 1/10; time = 110/21 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE004",
@@ -10656,7 +10905,10 @@
   "solution": "Net rate = 1/20 - 1/27 = 7/540; time = 540/7 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE022",
@@ -10675,7 +10927,10 @@
   "solution": "Net rate = 1/16 - 1/36 = 5/144; time = 144/5 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE023",
@@ -10694,7 +10949,10 @@
   "solution": "Net rate = 1/8 - 1/19 = 11/152; time = 152/11 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE024",
@@ -10713,7 +10971,10 @@
   "solution": "Net rate = 1/25 - 1/39 = 14/975; time = 975/14 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE025",
@@ -11036,7 +11297,10 @@
   "solution": "Net rate = 1/12 + 1/15 - 1/27 = 61/540; time = 540/61 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE042",
@@ -11055,7 +11319,10 @@
   "solution": "Net rate = 1/3 + 1/24 - 1/28 = 19/56; time = 56/19 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE043",
@@ -11074,7 +11341,10 @@
   "solution": "Net rate = 1/12 + 1/15 - 1/30 = 7/60; time = 60/7 hours.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Pipes and cisterns"
+  ]
  },
  {
   "id": "PRVQD-PIPE044",
@@ -11416,7 +11686,10 @@
   "solution": "P(red) = 6/12 = 1/2.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB002",
@@ -11435,7 +11708,10 @@
   "solution": "P(red) = 4/13 = 4/13.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB003",
@@ -11454,7 +11730,10 @@
   "solution": "P(red) = 8/14 = 4/7.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB004",
@@ -11796,7 +12075,10 @@
   "solution": "P = (6/10) x (5/9) = 1/3.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB022",
@@ -11815,7 +12097,10 @@
   "solution": "P = (5/9) x (4/8) = 5/18.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB023",
@@ -11834,7 +12119,10 @@
   "solution": "P = (6/12) x (5/11) = 5/22.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB024",
@@ -11853,7 +12141,10 @@
   "solution": "P = (5/11) x (4/10) = 2/11.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB025",
@@ -12176,7 +12467,10 @@
   "solution": "Favourable outcomes for sum 10 = 3; probability = 3/36 = 1/12.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB042",
@@ -12195,7 +12489,10 @@
   "solution": "P(at least one head) = 1 - (1/2)^5 = 31/32.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB043",
@@ -12214,7 +12511,10 @@
   "solution": "Favourable outcomes for sum 9 = 4; probability = 4/36 = 1/9.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Probability"
+  ]
  },
  {
   "id": "PRVQD-PROB044",
@@ -12556,7 +12856,10 @@
   "solution": "Sum of R's values = 157.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA002",
@@ -12575,7 +12878,10 @@
   "solution": "Sum of R's values = 121.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA003",
@@ -12594,7 +12900,10 @@
   "solution": "Sum of Q's values = 200.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA004",
@@ -12936,7 +13245,10 @@
   "solution": "Change = (88-24)/24 x 100 = 266.67%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA022",
@@ -12955,7 +13267,10 @@
   "solution": "Change = (89-38)/38 x 100 = 134.21%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA023",
@@ -12974,7 +13289,10 @@
   "solution": "Change = (55-38)/38 x 100 = 44.74%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA024",
@@ -12993,7 +13311,10 @@
   "solution": "Change = (75-41)/41 x 100 = 82.93%.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA025",
@@ -13316,7 +13637,10 @@
   "solution": "Q total 244; R total 233; ratio = 244/233 = 1.05.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA042",
@@ -13335,7 +13659,10 @@
   "solution": "R total 263; Q total 255; ratio = 263/255 = 1.03.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA043",
@@ -13354,7 +13681,10 @@
   "solution": "Q total 289; P total 218; ratio = 289/218 = 1.33.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "Quant and DI practice · Self-made"
+  "set": "Quant and DI practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 1 · Quant & DI · Data interpretation"
+  ]
  },
  {
   "id": "PRVQD-DATA044",
