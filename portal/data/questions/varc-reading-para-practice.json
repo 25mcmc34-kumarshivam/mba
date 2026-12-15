@@ -1222,7 +1222,10 @@
   "solution": "In context, 'edges' refers to the borders of the lake.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ005",
@@ -1241,7 +1244,10 @@
   "solution": "The passage describes how schemes work, their benefits and complaints.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ006",
@@ -1260,7 +1266,10 @@
   "solution": "The passage says users unlock bicycles using their phones.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ007",
@@ -1279,7 +1288,10 @@
   "solution": "The passage says bicycles are sometimes left on footpaths.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ008",
@@ -1298,7 +1310,10 @@
   "solution": "A designated stand is one set aside for the purpose.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ009",
@@ -1317,7 +1332,10 @@
   "solution": "The passage says the way people use screens is the main cause.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ010",
@@ -1336,7 +1354,10 @@
   "solution": "Staring without blinking reduces blinking, which dries the eyes.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ011",
@@ -1633,7 +1654,10 @@
   "solution": "The passage says they absorb rainwater and reduce flood risk.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ026",
@@ -1652,7 +1676,10 @@
   "solution": "The passage notes that older buildings may lack the necessary support.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ027",
@@ -1671,7 +1698,10 @@
   "solution": "The passage says their benefits are greatest when designed into new buildings.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ028",
@@ -1690,7 +1720,10 @@
   "solution": "An afterthought is something considered only after the main plan.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ029",
@@ -1709,7 +1742,10 @@
   "solution": "The passage defines opportunity cost as the value of the best alternative forgone.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ030",
@@ -1728,7 +1764,10 @@
   "solution": "The passage says the student gives up the chance to earn money at a part-time job.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ031",
@@ -2003,7 +2042,10 @@
   "solution": "In context, 'linear' describes a simple, step-by-step development.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ045",
@@ -2022,7 +2064,10 @@
   "solution": "The passage supports a weaker, limited version of linguistic influence.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ046",
@@ -2041,7 +2086,10 @@
   "solution": "The passage says the strong form has few defenders today.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ047",
@@ -2060,7 +2108,10 @@
   "solution": "The passage notes that habits can be overridden when the need arises.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ048",
@@ -2079,7 +2130,10 @@
   "solution": "In context, 'habitual' describes distinctions that become routine.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ049",
@@ -2098,7 +2152,10 @@
   "solution": "The passage reviews three explanations and their combination.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ050",
@@ -2117,7 +2174,10 @@
   "solution": "The passage says cheap labour may have discouraged labour-saving machines.",
   "source": "Generated practice set (original), 60 per topic: 20 easy, 20 moderate, 20 difficult",
   "origin": "Self-made",
-  "set": "VARC practice · Self-made · reading and paragraphs"
+  "set": "VARC practice · Self-made · reading and paragraphs",
+  "slotTypes": [
+   "CET 2024 Slot 1 · VARC · Reading comprehension"
+  ]
  },
  {
   "id": "PRVRC-READ051",
