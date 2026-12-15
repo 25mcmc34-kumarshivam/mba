@@ -1,0 +1,662 @@
+[
+ {
+  "id": "PRVS5G-DEC001",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If it rains heavily, then the match is cancelled. Fact: It rains heavily. What decision follows?",
+  "options": [
+   "The match is cancelled is unnecessary.",
+   "It rains heavily is not a reason to act.",
+   "The match is cancelled.",
+   "The results are delayed.",
+   "Nothing needs to be done."
+  ],
+  "answer": 2,
+  "solution": "The rule says that when 'it rains heavily' holds, 'the match is cancelled'; the fact says 'it rains heavily', so 'the match is cancelled' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC002",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the lab results are positive, then the trial is extended. Fact: The lab results are positive. What decision follows?",
+  "options": [
+   "Nothing needs to be done.",
+   "The lab results are positive is not a reason to act.",
+   "The school declares a holiday.",
+   "The trial is extended.",
+   "The trial is extended is unnecessary."
+  ],
+  "answer": 3,
+  "solution": "The rule says that when 'the lab results are positive' holds, 'the trial is extended'; the fact says 'the lab results are positive', so 'the trial is extended' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC003",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If it rains heavily, then the match is cancelled. Fact: It rains heavily. What decision follows?",
+  "options": [
+   "It rains heavily is not a reason to act.",
+   "The match is cancelled.",
+   "Nothing needs to be done.",
+   "The students take a taxi.",
+   "The match is cancelled is unnecessary."
+  ],
+  "answer": 1,
+  "solution": "The rule says that when 'it rains heavily' holds, 'the match is cancelled'; the fact says 'it rains heavily', so 'the match is cancelled' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC004",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the flight is delayed, then the passengers are given meals. Fact: The flight is delayed. What decision follows?",
+  "options": [
+   "The passengers are given meals.",
+   "The results are delayed.",
+   "The passengers are given meals is unnecessary.",
+   "The flight is delayed is not a reason to act.",
+   "Nothing needs to be done."
+  ],
+  "answer": 0,
+  "solution": "The rule says that when 'the flight is delayed' holds, 'the passengers are given meals'; the fact says 'the flight is delayed', so 'the passengers are given meals' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC005",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the sales target is met, then the team receives a bonus. Fact: The sales target is met. What decision follows?",
+  "options": [
+   "The trial is extended.",
+   "The sales target is met is not a reason to act.",
+   "The team receives a bonus is unnecessary.",
+   "The team receives a bonus.",
+   "Nothing needs to be done."
+  ],
+  "answer": 3,
+  "solution": "The rule says that when 'the sales target is met' holds, 'the team receives a bonus'; the fact says 'the sales target is met', so 'the team receives a bonus' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC006",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the water level rises, then the village is evacuated. Fact: The water level rises. What decision follows?",
+  "options": [
+   "The village is evacuated is unnecessary.",
+   "The village is evacuated.",
+   "The water level rises is not a reason to act.",
+   "Nothing needs to be done.",
+   "The school declares a holiday."
+  ],
+  "answer": 1,
+  "solution": "The rule says that when 'the water level rises' holds, 'the village is evacuated'; the fact says 'the water level rises', so 'the village is evacuated' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC007",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If it rains heavily, then the match is cancelled. Fact: It rains heavily. What decision follows?",
+  "options": [
+   "The exam is moved online.",
+   "The match is cancelled.",
+   "Nothing needs to be done.",
+   "It rains heavily is not a reason to act.",
+   "The match is cancelled is unnecessary."
+  ],
+  "answer": 1,
+  "solution": "The rule says that when 'it rains heavily' holds, 'the match is cancelled'; the fact says 'it rains heavily', so 'the match is cancelled' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC008",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the flight is delayed, then the passengers are given meals. Fact: The flight is delayed. What decision follows?",
+  "options": [
+   "Nothing needs to be done.",
+   "The passengers are given meals.",
+   "The passengers are given meals is unnecessary.",
+   "The students take a taxi.",
+   "The flight is delayed is not a reason to act."
+  ],
+  "answer": 1,
+  "solution": "The rule says that when 'the flight is delayed' holds, 'the passengers are given meals'; the fact says 'the flight is delayed', so 'the passengers are given meals' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC009",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the lab results are positive, then the trial is extended. Fact: The lab results are positive. What decision follows?",
+  "options": [
+   "Nothing needs to be done.",
+   "The trial is extended.",
+   "The match is cancelled.",
+   "The lab results are positive is not a reason to act.",
+   "The trial is extended is unnecessary."
+  ],
+  "answer": 1,
+  "solution": "The rule says that when 'the lab results are positive' holds, 'the trial is extended'; the fact says 'the lab results are positive', so 'the trial is extended' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC010",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "easy",
+  "question": "Rule: If the exam is postponed, then the results are delayed. Fact: The exam is postponed. What decision follows?",
+  "options": [
+   "The results are delayed.",
+   "The results are delayed is unnecessary.",
+   "Nothing needs to be done.",
+   "The exam is postponed is not a reason to act.",
+   "The students take a taxi."
+  ],
+  "answer": 0,
+  "solution": "The rule says that when 'the exam is postponed' holds, 'the results are delayed'; the fact says 'the exam is postponed', so 'the results are delayed' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC011",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the road is flooded, then the school declares a holiday. Fact: The school declares a holiday did not happen. What can be concluded?",
+  "options": [
+   "The road is flooded did not happen.",
+   "The road is flooded happened.",
+   "No conclusion can be drawn.",
+   "The passengers are given meals did not happen.",
+   "The school declares a holiday."
+  ],
+  "answer": 0,
+  "solution": "If 'the road is flooded' then 'the school declares a holiday'; since 'the school declares a holiday' did not happen, 'the road is flooded' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC012",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the road is flooded, then the school declares a holiday. Fact: The school declares a holiday did not happen. What can be concluded?",
+  "options": [
+   "No conclusion can be drawn.",
+   "The road is flooded did not happen.",
+   "The road is flooded happened.",
+   "The team receives a bonus did not happen.",
+   "The school declares a holiday."
+  ],
+  "answer": 1,
+  "solution": "If 'the road is flooded' then 'the school declares a holiday'; since 'the school declares a holiday' did not happen, 'the road is flooded' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC013",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the lab results are positive, then the trial is extended. Fact: The trial is extended did not happen. What can be concluded?",
+  "options": [
+   "The company sells its shares did not happen.",
+   "The trial is extended.",
+   "The lab results are positive happened.",
+   "No conclusion can be drawn.",
+   "The lab results are positive did not happen."
+  ],
+  "answer": 4,
+  "solution": "If 'the lab results are positive' then 'the trial is extended'; since 'the trial is extended' did not happen, 'the lab results are positive' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC014",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the flight is delayed, then the passengers are given meals. Fact: The passengers are given meals did not happen. What can be concluded?",
+  "options": [
+   "No conclusion can be drawn.",
+   "The flight is delayed did not happen.",
+   "The match is cancelled did not happen.",
+   "The passengers are given meals.",
+   "The flight is delayed happened."
+  ],
+  "answer": 1,
+  "solution": "If 'the flight is delayed' then 'the passengers are given meals'; since 'the passengers are given meals' did not happen, 'the flight is delayed' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC015",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the flight is delayed, then the passengers are given meals. Fact: The passengers are given meals did not happen. What can be concluded?",
+  "options": [
+   "The flight is delayed did not happen.",
+   "The flight is delayed happened.",
+   "The passengers are given meals.",
+   "The village is evacuated did not happen.",
+   "No conclusion can be drawn."
+  ],
+  "answer": 0,
+  "solution": "If 'the flight is delayed' then 'the passengers are given meals'; since 'the passengers are given meals' did not happen, 'the flight is delayed' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC016",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the road is flooded, then the school declares a holiday. Fact: The school declares a holiday did not happen. What can be concluded?",
+  "options": [
+   "The road is flooded did not happen.",
+   "The school declares a holiday.",
+   "No conclusion can be drawn.",
+   "The exam is moved online did not happen.",
+   "The road is flooded happened."
+  ],
+  "answer": 0,
+  "solution": "If 'the road is flooded' then 'the school declares a holiday'; since 'the school declares a holiday' did not happen, 'the road is flooded' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC017",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the library is closed, then the exam is moved online. Fact: The exam is moved online did not happen. What can be concluded?",
+  "options": [
+   "No conclusion can be drawn.",
+   "The library is closed did not happen.",
+   "The library is closed happened.",
+   "The passengers are given meals did not happen.",
+   "The exam is moved online."
+  ],
+  "answer": 1,
+  "solution": "If 'the library is closed' then 'the exam is moved online'; since 'the exam is moved online' did not happen, 'the library is closed' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC018",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the flight is delayed, then the passengers are given meals. Fact: The passengers are given meals did not happen. What can be concluded?",
+  "options": [
+   "The flight is delayed happened.",
+   "No conclusion can be drawn.",
+   "The exam is moved online did not happen.",
+   "The passengers are given meals.",
+   "The flight is delayed did not happen."
+  ],
+  "answer": 4,
+  "solution": "If 'the flight is delayed' then 'the passengers are given meals'; since 'the passengers are given meals' did not happen, 'the flight is delayed' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC019",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the library is closed, then the exam is moved online. Fact: The exam is moved online did not happen. What can be concluded?",
+  "options": [
+   "The trial is extended did not happen.",
+   "The exam is moved online.",
+   "The library is closed happened.",
+   "The library is closed did not happen.",
+   "No conclusion can be drawn."
+  ],
+  "answer": 3,
+  "solution": "If 'the library is closed' then 'the exam is moved online'; since 'the exam is moved online' did not happen, 'the library is closed' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC020",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "moderate",
+  "question": "Rule: If the road is flooded, then the school declares a holiday. Fact: The school declares a holiday did not happen. What can be concluded?",
+  "options": [
+   "No conclusion can be drawn.",
+   "The match is cancelled did not happen.",
+   "The road is flooded happened.",
+   "The road is flooded did not happen.",
+   "The school declares a holiday."
+  ],
+  "answer": 3,
+  "solution": "If 'the road is flooded' then 'the school declares a holiday'; since 'the school declares a holiday' did not happen, 'the road is flooded' did not happen (the contrapositive).",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC021",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the bus is late, then the students take a taxi. If the students take a taxi, then the team receives no bonus. Fact: The bus is late. What decision follows?",
+  "options": [
+   "The road is flooded.",
+   "Nothing follows from these rules.",
+   "The team receives no bonus.",
+   "The school declares a holiday.",
+   "The exam is held in the hall."
+  ],
+  "answer": 2,
+  "solution": "'the bus is late' gives 'the students take a taxi' (rule 1), and 'the students take a taxi' gives 'the team receives no bonus' (rule 2), so 'the team receives no bonus' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC022",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the flight is delayed, then the passengers are given meals. If the passengers are given meals, then the passengers wait at the airport. Fact: The flight is delayed. What decision follows?",
+  "options": [
+   "Nothing follows from these rules.",
+   "The library is closed.",
+   "The passengers wait at the airport.",
+   "The trial ends.",
+   "The exam is moved online."
+  ],
+  "answer": 2,
+  "solution": "'the flight is delayed' gives 'the passengers are given meals' (rule 1), and 'the passengers are given meals' gives 'the passengers wait at the airport' (rule 2), so 'the passengers wait at the airport' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC023",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the library is closed, then the exam is moved online. If the exam is moved online, then the company buys back shares. Fact: The library is closed. What decision follows?",
+  "options": [
+   "The team receives a bonus.",
+   "The passengers wait at the airport.",
+   "The sales target is met.",
+   "Nothing follows from these rules.",
+   "The company buys back shares."
+  ],
+  "answer": 4,
+  "solution": "'the library is closed' gives 'the exam is moved online' (rule 1), and 'the exam is moved online' gives 'the company buys back shares' (rule 2), so 'the company buys back shares' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC024",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the flight is delayed, then the passengers are given meals. If the passengers are given meals, then the company buys back shares. Fact: The flight is delayed. What decision follows?",
+  "options": [
+   "Nothing follows from these rules.",
+   "The company buys back shares.",
+   "The results come on time.",
+   "The exam is moved online.",
+   "The library is closed."
+  ],
+  "answer": 1,
+  "solution": "'the flight is delayed' gives 'the passengers are given meals' (rule 1), and 'the passengers are given meals' gives 'the company buys back shares' (rule 2), so 'the company buys back shares' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC025",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the library is closed, then the exam is moved online. If the exam is moved online, then the company buys back shares. Fact: The library is closed. What decision follows?",
+  "options": [
+   "The company sells its shares.",
+   "Nothing follows from these rules.",
+   "The stock falls below Rs 100.",
+   "The company buys back shares.",
+   "The students walk to school."
+  ],
+  "answer": 3,
+  "solution": "'the library is closed' gives 'the exam is moved online' (rule 1), and 'the exam is moved online' gives 'the company buys back shares' (rule 2), so 'the company buys back shares' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC026",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the water level rises, then the village is evacuated. If the village is evacuated, then the company buys back shares. Fact: The water level rises. What decision follows?",
+  "options": [
+   "Nothing follows from these rules.",
+   "The company buys back shares.",
+   "The results are delayed.",
+   "The students walk to school.",
+   "The exam is postponed."
+  ],
+  "answer": 1,
+  "solution": "'the water level rises' gives 'the village is evacuated' (rule 1), and 'the village is evacuated' gives 'the company buys back shares' (rule 2), so 'the company buys back shares' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC027",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the water level rises, then the village is evacuated. If the village is evacuated, then the school stays open. Fact: The water level rises. What decision follows?",
+  "options": [
+   "The road is flooded.",
+   "The team receives no bonus.",
+   "The school stays open.",
+   "The school declares a holiday.",
+   "Nothing follows from these rules."
+  ],
+  "answer": 2,
+  "solution": "'the water level rises' gives 'the village is evacuated' (rule 1), and 'the village is evacuated' gives 'the school stays open' (rule 2), so 'the school stays open' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC028",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the exam is postponed, then the results are delayed. If the results are delayed, then the school stays open. Fact: The exam is postponed. What decision follows?",
+  "options": [
+   "The school stays open.",
+   "The lab results are positive.",
+   "Nothing follows from these rules.",
+   "The match is played.",
+   "The trial is extended."
+  ],
+  "answer": 0,
+  "solution": "'the exam is postponed' gives 'the results are delayed' (rule 1), and 'the results are delayed' gives 'the school stays open' (rule 2), so 'the school stays open' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC029",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the lab results are positive, then the trial is extended. If the trial is extended, then the company buys back shares. Fact: The lab results are positive. What decision follows?",
+  "options": [
+   "The company sells its shares.",
+   "The company buys back shares.",
+   "Nothing follows from these rules.",
+   "The stock falls below Rs 100.",
+   "The trial ends."
+  ],
+  "answer": 1,
+  "solution": "'the lab results are positive' gives 'the trial is extended' (rule 1), and 'the trial is extended' gives 'the company buys back shares' (rule 2), so 'the company buys back shares' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ },
+ {
+  "id": "PRVS5G-DEC030",
+  "subject": "Logical Reasoning",
+  "topic": "Decision making",
+  "difficulty": "difficult",
+  "question": "Rules: If the stock falls below Rs 100, then the company sells its shares. If the company sells its shares, then the results come on time. Fact: The stock falls below Rs 100. What decision follows?",
+  "options": [
+   "The water level rises.",
+   "The results come on time.",
+   "The village is evacuated.",
+   "Nothing follows from these rules.",
+   "The passengers wait at the airport."
+  ],
+  "answer": 1,
+  "solution": "'the stock falls below Rs 100' gives 'the company sells its shares' (rule 1), and 'the company sells its shares' gives 'the results come on time' (rule 2), so 'the results come on time' follows.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 5",
+  "origin": "Self-made",
+  "set": "Slot 5 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 5 · Logical Reasoning · Decision making"
+  ]
+ }
+]
