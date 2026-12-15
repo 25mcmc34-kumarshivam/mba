@@ -1,0 +1,1982 @@
+[
+ {
+  "id": "PRVS2G-INDI001-0",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 2^4 / 2^3?",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "2^(4-3) = 2.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI002-1",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 3^6 / 3^2?",
+  "options": [
+   "85",
+   "81",
+   "83",
+   "78",
+   "79"
+  ],
+  "answer": 1,
+  "solution": "3^(6-2) = 81.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI003-2",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 3^3 / 3^1?",
+  "options": [
+   "12",
+   "5",
+   "9",
+   "8",
+   "13"
+  ],
+  "answer": 2,
+  "solution": "3^(3-1) = 9.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI004-3",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 3^5 / 3^4?",
+  "options": [
+   "3",
+   "0",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "3^(5-4) = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI005-4",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 3^5 / 3^3?",
+  "options": [
+   "7",
+   "5",
+   "9",
+   "8",
+   "10"
+  ],
+  "answer": 2,
+  "solution": "3^(5-3) = 9.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI006-5",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 5^3 / 5^3?",
+  "options": [
+   "-3",
+   "1",
+   "-2",
+   "2",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "5^(3-3) = 1.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI007-6",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 5^3 / 5^2?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "answer": 4,
+  "solution": "5^(3-2) = 5.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI008-7",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 5^4 / 5^4?",
+  "options": [
+   "1",
+   "-2",
+   "0",
+   "-3",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "5^(4-4) = 1.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI009-8",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 3^3 / 3^2?",
+  "options": [
+   "5",
+   "0",
+   "-1",
+   "3",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "3^(3-2) = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI010-9",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "easy",
+  "question": "What is 3^5 / 3^4?",
+  "options": [
+   "6",
+   "3",
+   "7",
+   "-1",
+   "0"
+  ],
+  "answer": 1,
+  "solution": "3^(5-4) = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI011-10",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 9?",
+  "options": [
+   "0",
+   "1",
+   "6",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "sqrt(9) = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI012-11",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 100?",
+  "options": [
+   "8",
+   "10",
+   "9",
+   "14",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "sqrt(100) = 10.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI013-12",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 4?",
+  "options": [
+   "3",
+   "-2",
+   "5",
+   "2",
+   "1"
+  ],
+  "answer": 3,
+  "solution": "sqrt(4) = 2.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI014-13",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 16?",
+  "options": [
+   "8",
+   "3",
+   "4",
+   "6",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "sqrt(16) = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI015-14",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 81?",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "9",
+   "7"
+  ],
+  "answer": 3,
+  "solution": "sqrt(81) = 9.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI016-15",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 49?",
+  "options": [
+   "6",
+   "7",
+   "3",
+   "5",
+   "9"
+  ],
+  "answer": 1,
+  "solution": "sqrt(49) = 7.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI017-16",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 81?",
+  "options": [
+   "12",
+   "8",
+   "11",
+   "9",
+   "13"
+  ],
+  "answer": 3,
+  "solution": "sqrt(81) = 9.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI018-17",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 49?",
+  "options": [
+   "10",
+   "3",
+   "5",
+   "7",
+   "4"
+  ],
+  "answer": 3,
+  "solution": "sqrt(49) = 7.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI019-18",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 100?",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "11",
+   "12"
+  ],
+  "answer": 1,
+  "solution": "sqrt(100) = 10.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI020-19",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "moderate",
+  "question": "What is the square root of 25?",
+  "options": [
+   "6",
+   "5",
+   "9",
+   "3",
+   "4"
+  ],
+  "answer": 1,
+  "solution": "sqrt(25) = 5.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI021-20",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (2)^4 x (2)^-3?",
+  "options": [
+   "-1",
+   "0",
+   "1",
+   "2",
+   "-2"
+  ],
+  "answer": 3,
+  "solution": "(2)^4 x (2)^-3 = 2.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI022-21",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (4)^2 x (4)^-1?",
+  "options": [
+   "7",
+   "2",
+   "5",
+   "0",
+   "4"
+  ],
+  "answer": 4,
+  "solution": "(4)^2 x (4)^-1 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI023-22",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (6)^4 x (6)^-3?",
+  "options": [
+   "9",
+   "2",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": 4,
+  "solution": "(6)^4 x (6)^-3 = 6.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI024-23",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (4)^4 x (4)^-3?",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 3,
+  "solution": "(4)^4 x (4)^-3 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI025-24",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (3)^2 x (3)^-1?",
+  "options": [
+   "7",
+   "6",
+   "-1",
+   "3",
+   "0"
+  ],
+  "answer": 3,
+  "solution": "(3)^2 x (3)^-1 = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI026-25",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (6)^2 x (6)^-1?",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "8",
+   "5"
+  ],
+  "answer": 2,
+  "solution": "(6)^2 x (6)^-1 = 6.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI027-26",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (3)^3 x (3)^-2?",
+  "options": [
+   "2",
+   "6",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 3,
+  "solution": "(3)^3 x (3)^-2 = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI028-27",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (4)^3 x (4)^-2?",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "2",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "(4)^3 x (4)^-2 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI029-28",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (6)^2 x (6)^-1?",
+  "options": [
+   "6",
+   "7",
+   "9",
+   "3",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "(6)^2 x (6)^-1 = 6.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-INDI030-29",
+  "subject": "DI and Quant",
+  "topic": "Indices and surds",
+  "difficulty": "difficult",
+  "question": "What is the value of (4)^4 x (4)^-3?",
+  "options": [
+   "3",
+   "7",
+   "4",
+   "0",
+   "1"
+  ],
+  "answer": 2,
+  "solution": "(4)^4 x (4)^-3 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Indices and surds"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI001-30",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 4 when x = 1, what is y when x = 6?",
+  "options": [
+   "23",
+   "26",
+   "21",
+   "25",
+   "24"
+  ],
+  "answer": 4,
+  "solution": "y = 4x, so y = 24.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI002-31",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 5 when x = 1, what is y when x = 3?",
+  "options": [
+   "14",
+   "16",
+   "15",
+   "13",
+   "12"
+  ],
+  "answer": 2,
+  "solution": "y = 5x, so y = 15.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI003-32",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 4 when x = 1, what is y when x = 7?",
+  "options": [
+   "32",
+   "27",
+   "30",
+   "28",
+   "29"
+  ],
+  "answer": 3,
+  "solution": "y = 4x, so y = 28.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI004-33",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 2 when x = 1, what is y when x = 5?",
+  "options": [
+   "7",
+   "6",
+   "14",
+   "11",
+   "10"
+  ],
+  "answer": 4,
+  "solution": "y = 2x, so y = 10.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI005-34",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 4 when x = 1, what is y when x = 6?",
+  "options": [
+   "20",
+   "25",
+   "22",
+   "26",
+   "24"
+  ],
+  "answer": 4,
+  "solution": "y = 4x, so y = 24.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI006-35",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 3 when x = 1, what is y when x = 8?",
+  "options": [
+   "24",
+   "25",
+   "21",
+   "22",
+   "23"
+  ],
+  "answer": 0,
+  "solution": "y = 3x, so y = 24.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI007-36",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 6 when x = 1, what is y when x = 3?",
+  "options": [
+   "14",
+   "17",
+   "19",
+   "18",
+   "16"
+  ],
+  "answer": 3,
+  "solution": "y = 6x, so y = 18.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI008-37",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 3 when x = 1, what is y when x = 4?",
+  "options": [
+   "8",
+   "12",
+   "9",
+   "11",
+   "15"
+  ],
+  "answer": 1,
+  "solution": "y = 3x, so y = 12.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI009-38",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 5 when x = 1, what is y when x = 8?",
+  "options": [
+   "40",
+   "44",
+   "36",
+   "41",
+   "38"
+  ],
+  "answer": 0,
+  "solution": "y = 5x, so y = 40.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI010-39",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "easy",
+  "question": "If y varies directly as x and y = 2 when x = 1, what is y when x = 5?",
+  "options": [
+   "6",
+   "7",
+   "11",
+   "9",
+   "10"
+  ],
+  "answer": 4,
+  "solution": "y = 2x, so y = 10.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI011-40",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 6, y = 6. What is y when x = 11?",
+  "options": [
+   "11",
+   "13",
+   "15",
+   "7",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "y = 6/6 x 11 = 11.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI012-41",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 2, y = 10. What is y when x = 9?",
+  "options": [
+   "46",
+   "41",
+   "43",
+   "42",
+   "45"
+  ],
+  "answer": 4,
+  "solution": "y = 10/2 x 9 = 45.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI013-42",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 5, y = 10. What is y when x = 7?",
+  "options": [
+   "12",
+   "17",
+   "15",
+   "18",
+   "14"
+  ],
+  "answer": 4,
+  "solution": "y = 10/5 x 7 = 14.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI014-43",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 2, y = 6. What is y when x = 11?",
+  "options": [
+   "33",
+   "37",
+   "30",
+   "31",
+   "36"
+  ],
+  "answer": 0,
+  "solution": "y = 6/2 x 11 = 33.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI015-44",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 5, y = 12. What is y when x = 10?",
+  "options": [
+   "22",
+   "21",
+   "27",
+   "24",
+   "28"
+  ],
+  "answer": 3,
+  "solution": "y = 12/5 x 10 = 24.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI016-45",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 6, y = 12. What is y when x = 8?",
+  "options": [
+   "20",
+   "17",
+   "18",
+   "16",
+   "13"
+  ],
+  "answer": 3,
+  "solution": "y = 12/6 x 8 = 16.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI017-46",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 2, y = 12. What is y when x = 9?",
+  "options": [
+   "55",
+   "54",
+   "51",
+   "56",
+   "52"
+  ],
+  "answer": 1,
+  "solution": "y = 12/2 x 9 = 54.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI018-47",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 4, y = 8. What is y when x = 7?",
+  "options": [
+   "11",
+   "10",
+   "17",
+   "12",
+   "14"
+  ],
+  "answer": 4,
+  "solution": "y = 8/4 x 7 = 14.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI019-48",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 3, y = 6. What is y when x = 8?",
+  "options": [
+   "20",
+   "16",
+   "12",
+   "13",
+   "17"
+  ],
+  "answer": 1,
+  "solution": "y = 6/3 x 8 = 16.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI020-49",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "moderate",
+  "question": "y varies directly as x. When x = 2, y = 6. What is y when x = 8?",
+  "options": [
+   "24",
+   "23",
+   "27",
+   "21",
+   "28"
+  ],
+  "answer": 0,
+  "solution": "y = 6/2 x 8 = 24.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI021-50",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 4, y = 9. What is y when x = 6?",
+  "options": [
+   "2",
+   "9",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 3,
+  "solution": "y x x = 36 is constant, so y = 36/6 = 6.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI022-51",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 3, y = 7. What is y when x = 7?",
+  "options": [
+   "1",
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": 2,
+  "solution": "y x x = 21 is constant, so y = 21/7 = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI023-52",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 4, y = 8. What is y when x = 8?",
+  "options": [
+   "0",
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 4,
+  "solution": "y x x = 32 is constant, so y = 32/8 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI024-53",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 4, y = 10. What is y when x = 10?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "7",
+   "5"
+  ],
+  "answer": 1,
+  "solution": "y x x = 40 is constant, so y = 40/10 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI025-54",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 2, y = 4. What is y when x = 8?",
+  "options": [
+   "4",
+   "5",
+   "-2",
+   "1",
+   "-3"
+  ],
+  "answer": 3,
+  "solution": "y x x = 8 is constant, so y = 8/8 = 1.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI026-55",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 6, y = 5. What is y when x = 10?",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 0,
+  "solution": "y x x = 30 is constant, so y = 30/10 = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI027-56",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 3, y = 8. What is y when x = 12?",
+  "options": [
+   "2",
+   "-1",
+   "6",
+   "0",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "y x x = 24 is constant, so y = 24/12 = 2.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI028-57",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 5, y = 12. What is y when x = 12?",
+  "options": [
+   "4",
+   "1",
+   "5",
+   "8",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "y x x = 60 is constant, so y = 60/12 = 5.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI029-58",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 2, y = 12. What is y when x = 6?",
+  "options": [
+   "2",
+   "7",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": 4,
+  "solution": "y x x = 24 is constant, so y = 24/6 = 4.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-VARI030-59",
+  "subject": "DI and Quant",
+  "topic": "Variation",
+  "difficulty": "difficult",
+  "question": "y varies inversely as x. When x = 5, y = 8. What is y when x = 8?",
+  "options": [
+   "7",
+   "8",
+   "5",
+   "9",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "y x x = 40 is constant, so y = 40/8 = 5.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Quant & DI · Variation"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC001-60",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 335, what is the place value of the digit 3?",
+  "options": [
+   "304",
+   "298",
+   "297",
+   "303",
+   "300"
+  ],
+  "answer": 4,
+  "solution": "Place value = 3 x 10^2 = 300.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC002-61",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 236, what is the place value of the digit 2?",
+  "options": [
+   "204",
+   "200",
+   "199",
+   "196",
+   "202"
+  ],
+  "answer": 1,
+  "solution": "Place value = 2 x 10^2 = 200.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC003-62",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 669, what is the place value of the digit 6?",
+  "options": [
+   "596",
+   "602",
+   "600",
+   "597",
+   "598"
+  ],
+  "answer": 2,
+  "solution": "Place value = 6 x 10^2 = 600.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC004-63",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 525, what is the place value of the digit 5?",
+  "options": [
+   "504",
+   "502",
+   "501",
+   "500",
+   "499"
+  ],
+  "answer": 3,
+  "solution": "Place value = 5 x 10^2 = 500.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC005-64",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 407, what is the place value of the digit 0?",
+  "options": [
+   "0",
+   "4",
+   "2",
+   "-2",
+   "3"
+  ],
+  "answer": 0,
+  "solution": "Place value = 0 x 10^1 = 0.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC006-65",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 503, what is the place value of the digit 3?",
+  "options": [
+   "5",
+   "2",
+   "4",
+   "3",
+   "-1"
+  ],
+  "answer": 3,
+  "solution": "Place value = 3 x 10^0 = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC007-66",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 221, what is the place value of the digit 2?",
+  "options": [
+   "200",
+   "204",
+   "197",
+   "203",
+   "201"
+  ],
+  "answer": 0,
+  "solution": "Place value = 2 x 10^2 = 200.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC008-67",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 613, what is the place value of the digit 3?",
+  "options": [
+   "-1",
+   "3",
+   "6",
+   "0",
+   "7"
+  ],
+  "answer": 1,
+  "solution": "Place value = 3 x 10^0 = 3.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC009-68",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 378, what is the place value of the digit 8?",
+  "options": [
+   "10",
+   "5",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": 3,
+  "solution": "Place value = 8 x 10^0 = 8.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC010-69",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "easy",
+  "question": "In the number 425, what is the place value of the digit 2?",
+  "options": [
+   "20",
+   "23",
+   "21",
+   "22",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "Place value = 2 x 10^1 = 20.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC011-70",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 37093, what is the place value of the digit 0?",
+  "options": [
+   "-2",
+   "0",
+   "-1",
+   "-4",
+   "-3"
+  ],
+  "answer": 1,
+  "solution": "Place value = 0 x 10^2 = 0.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC012-71",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 30645, what is the place value of the digit 3?",
+  "options": [
+   "29999",
+   "30000",
+   "29996",
+   "29997",
+   "30003"
+  ],
+  "answer": 1,
+  "solution": "Place value = 3 x 10^4 = 30000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC013-72",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 78936, what is the place value of the digit 7?",
+  "options": [
+   "69997",
+   "70002",
+   "69998",
+   "70004",
+   "70000"
+  ],
+  "answer": 4,
+  "solution": "Place value = 7 x 10^4 = 70000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC014-73",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 47594, what is the place value of the digit 5?",
+  "options": [
+   "504",
+   "500",
+   "497",
+   "496",
+   "498"
+  ],
+  "answer": 1,
+  "solution": "Place value = 5 x 10^2 = 500.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC015-74",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 57964, what is the place value of the digit 6?",
+  "options": [
+   "60",
+   "56",
+   "62",
+   "64",
+   "58"
+  ],
+  "answer": 0,
+  "solution": "Place value = 6 x 10^1 = 60.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC016-75",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 33785, what is the place value of the digit 8?",
+  "options": [
+   "79",
+   "78",
+   "76",
+   "80",
+   "82"
+  ],
+  "answer": 3,
+  "solution": "Place value = 8 x 10^1 = 80.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC017-76",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 9291, what is the place value of the digit 9?",
+  "options": [
+   "8999",
+   "8996",
+   "8997",
+   "9002",
+   "9000"
+  ],
+  "answer": 4,
+  "solution": "Place value = 9 x 10^3 = 9000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC018-77",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 58467, what is the place value of the digit 6?",
+  "options": [
+   "56",
+   "61",
+   "59",
+   "60",
+   "57"
+  ],
+  "answer": 3,
+  "solution": "Place value = 6 x 10^1 = 60.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC019-78",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 15809, what is the place value of the digit 8?",
+  "options": [
+   "798",
+   "801",
+   "802",
+   "804",
+   "800"
+  ],
+  "answer": 4,
+  "solution": "Place value = 8 x 10^2 = 800.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC020-79",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "moderate",
+  "question": "In the number 15203, what is the place value of the digit 1?",
+  "options": [
+   "9997",
+   "10000",
+   "10003",
+   "10002",
+   "9999"
+  ],
+  "answer": 1,
+  "solution": "Place value = 1 x 10^4 = 10000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC021-80",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 16829, what is the place value of the digit 2?",
+  "options": [
+   "20",
+   "24",
+   "19",
+   "23",
+   "22"
+  ],
+  "answer": 0,
+  "solution": "Place value = 2 x 10^1 = 20.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC022-81",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 87404, what is the place value of the digit 4?",
+  "options": [
+   "402",
+   "401",
+   "404",
+   "400",
+   "403"
+  ],
+  "answer": 3,
+  "solution": "Place value = 4 x 10^2 = 400.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC023-82",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 80893, what is the place value of the digit 9?",
+  "options": [
+   "92",
+   "94",
+   "90",
+   "88",
+   "86"
+  ],
+  "answer": 2,
+  "solution": "Place value = 9 x 10^1 = 90.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC024-83",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 86876, what is the place value of the digit 6?",
+  "options": [
+   "5999",
+   "6002",
+   "5996",
+   "6000",
+   "6001"
+  ],
+  "answer": 3,
+  "solution": "Place value = 6 x 10^3 = 6000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC025-84",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 42294, what is the place value of the digit 9?",
+  "options": [
+   "92",
+   "89",
+   "86",
+   "91",
+   "90"
+  ],
+  "answer": 4,
+  "solution": "Place value = 9 x 10^1 = 90.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC026-85",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 74002, what is the place value of the digit 0?",
+  "options": [
+   "0",
+   "-4",
+   "-3",
+   "-1",
+   "1"
+  ],
+  "answer": 0,
+  "solution": "Place value = 0 x 10^2 = 0.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC027-86",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 91217, what is the place value of the digit 1?",
+  "options": [
+   "998",
+   "1000",
+   "996",
+   "1003",
+   "999"
+  ],
+  "answer": 1,
+  "solution": "Place value = 1 x 10^3 = 1000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC028-87",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 87996, what is the place value of the digit 9?",
+  "options": [
+   "897",
+   "900",
+   "899",
+   "904",
+   "902"
+  ],
+  "answer": 1,
+  "solution": "Place value = 9 x 10^2 = 900.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC029-88",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 74013, what is the place value of the digit 1?",
+  "options": [
+   "10",
+   "7",
+   "12",
+   "11",
+   "8"
+  ],
+  "answer": 0,
+  "solution": "Place value = 1 x 10^1 = 10.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ },
+ {
+  "id": "PRVS2G-PLAC030-89",
+  "subject": "Logical Reasoning",
+  "topic": "Place value",
+  "difficulty": "difficult",
+  "question": "In the number 82438, what is the place value of the digit 2?",
+  "options": [
+   "2002",
+   "2004",
+   "1998",
+   "2000",
+   "1996"
+  ],
+  "answer": 3,
+  "solution": "Place value = 2 x 10^3 = 2000.",
+  "source": "Generated practice set (original): gap topics for 2025 Slot 2",
+  "origin": "Self-made",
+  "set": "2025 Slot 2 gap practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Place value"
+  ]
+ }
+]
