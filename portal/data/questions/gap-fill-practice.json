@@ -1,0 +1,3362 @@
+[
+ {
+  "id": "PRVGF-OPTI001",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 3 hours, earns Rs 8) and product B (takes 5 hours, earns Rs 4). It has 21 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "57",
+   "58",
+   "56",
+   "55",
+   "54"
+  ],
+  "answer": 2,
+  "solution": "Check the integer pairs (x, y) with 3x + 5y <= 21; the best is Rs 56.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI002",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 8) and product B (takes 6 hours, earns Rs 7). It has 35 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "66",
+   "65",
+   "67",
+   "60",
+   "64"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 4x + 6y <= 35; the best is Rs 64.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI003",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 8) and product B (takes 4 hours, earns Rs 8). It has 15 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "27",
+   "26",
+   "24",
+   "23",
+   "25"
+  ],
+  "answer": 2,
+  "solution": "Check the integer pairs (x, y) with 5x + 4y <= 15; the best is Rs 24.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI004",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 3 hours, earns Rs 3) and product B (takes 2 hours, earns Rs 6). It has 32 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "100",
+   "99",
+   "93",
+   "95",
+   "96"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 3x + 2y <= 32; the best is Rs 96.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI005",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 2 hours, earns Rs 4) and product B (takes 4 hours, earns Rs 5). It has 39 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "76",
+   "80",
+   "79",
+   "77",
+   "75"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 2x + 4y <= 39; the best is Rs 76.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI006",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 9) and product B (takes 7 hours, earns Rs 6). It has 24 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "35",
+   "36",
+   "40",
+   "32",
+   "39"
+  ],
+  "answer": 1,
+  "solution": "Check the integer pairs (x, y) with 5x + 7y <= 24; the best is Rs 36.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI007",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 8) and product B (takes 2 hours, earns Rs 7). It has 12 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "42",
+   "44",
+   "40",
+   "46",
+   "38"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 5x + 2y <= 12; the best is Rs 42.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI008",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 3) and product B (takes 5 hours, earns Rs 7). It has 22 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "28",
+   "30",
+   "32",
+   "31",
+   "27"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 5x + 5y <= 22; the best is Rs 28.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI009",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 3) and product B (takes 3 hours, earns Rs 7). It has 36 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "83",
+   "84",
+   "86",
+   "88",
+   "80"
+  ],
+  "answer": 1,
+  "solution": "Check the integer pairs (x, y) with 4x + 3y <= 36; the best is Rs 84.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI010",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "easy",
+  "question": "A workshop makes product A (takes 2 hours, earns Rs 7) and product B (takes 5 hours, earns Rs 8). It has 27 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "90",
+   "91",
+   "94",
+   "89",
+   "87"
+  ],
+  "answer": 1,
+  "solution": "Check the integer pairs (x, y) with 2x + 5y <= 27; the best is Rs 91.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI011",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 2 hours, earns Rs 8) and product B (takes 4 hours, earns Rs 9). It has 18 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "76",
+   "71",
+   "73",
+   "70",
+   "72"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 2x + 4y <= 18; the best is Rs 72.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI012",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 6) and product B (takes 2 hours, earns Rs 4). It has 20 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "39",
+   "36",
+   "38",
+   "40",
+   "43"
+  ],
+  "answer": 3,
+  "solution": "Check the integer pairs (x, y) with 4x + 2y <= 20; the best is Rs 40.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI013",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 7) and product B (takes 4 hours, earns Rs 8). It has 20 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "44",
+   "42",
+   "38",
+   "39",
+   "40"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 4x + 4y <= 20; the best is Rs 40.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI014",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 3 hours, earns Rs 5) and product B (takes 6 hours, earns Rs 6). It has 35 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "52",
+   "57",
+   "53",
+   "55",
+   "54"
+  ],
+  "answer": 3,
+  "solution": "Check the integer pairs (x, y) with 3x + 6y <= 35; the best is Rs 55.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI015",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 6) and product B (takes 3 hours, earns Rs 6). It has 21 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "42",
+   "41",
+   "39",
+   "40",
+   "46"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 5x + 3y <= 21; the best is Rs 42.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI016",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 4) and product B (takes 5 hours, earns Rs 3). It has 33 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "30",
+   "35",
+   "31",
+   "29",
+   "32"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 4x + 5y <= 33; the best is Rs 32.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI017",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 8) and product B (takes 2 hours, earns Rs 3). It has 13 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "20",
+   "18",
+   "24",
+   "22",
+   "19"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 5x + 2y <= 13; the best is Rs 20.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI018",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 8) and product B (takes 6 hours, earns Rs 4). It has 30 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "47",
+   "51",
+   "44",
+   "48",
+   "50"
+  ],
+  "answer": 3,
+  "solution": "Check the integer pairs (x, y) with 5x + 6y <= 30; the best is Rs 48.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI019",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 4) and product B (takes 6 hours, earns Rs 3). It has 18 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "13",
+   "20",
+   "17",
+   "16",
+   "12"
+  ],
+  "answer": 3,
+  "solution": "Check the integer pairs (x, y) with 4x + 6y <= 18; the best is Rs 16.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI020",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "moderate",
+  "question": "A workshop makes product A (takes 2 hours, earns Rs 4) and product B (takes 4 hours, earns Rs 9). It has 19 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "37",
+   "44",
+   "40",
+   "38",
+   "36"
+  ],
+  "answer": 2,
+  "solution": "Check the integer pairs (x, y) with 2x + 4y <= 19; the best is Rs 40.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI021",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 3 hours, earns Rs 5) and product B (takes 5 hours, earns Rs 4). It has 57 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "95",
+   "97",
+   "98",
+   "94",
+   "92"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 3x + 5y <= 57; the best is Rs 95.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI022",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 7) and product B (takes 2 hours, earns Rs 9). It has 58 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "262",
+   "257",
+   "259",
+   "258",
+   "261"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 4x + 2y <= 58; the best is Rs 261.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI023",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 5) and product B (takes 3 hours, earns Rs 6). It has 53 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "102",
+   "106",
+   "104",
+   "103",
+   "99"
+  ],
+  "answer": 0,
+  "solution": "Check the integer pairs (x, y) with 5x + 3y <= 53; the best is Rs 102.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI024",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 7) and product B (takes 3 hours, earns Rs 8). It has 35 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "89",
+   "86",
+   "91",
+   "88",
+   "87"
+  ],
+  "answer": 3,
+  "solution": "Check the integer pairs (x, y) with 4x + 3y <= 35; the best is Rs 88.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI025",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 4 hours, earns Rs 9) and product B (takes 5 hours, earns Rs 8). It has 43 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "91",
+   "87",
+   "90",
+   "92",
+   "89"
+  ],
+  "answer": 2,
+  "solution": "Check the integer pairs (x, y) with 4x + 5y <= 43; the best is Rs 90.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI026",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 2 hours, earns Rs 3) and product B (takes 5 hours, earns Rs 4). It has 40 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "64",
+   "61",
+   "60",
+   "63",
+   "58"
+  ],
+  "answer": 2,
+  "solution": "Check the integer pairs (x, y) with 2x + 5y <= 40; the best is Rs 60.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI027",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 6) and product B (takes 6 hours, earns Rs 4). It has 38 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "41",
+   "45",
+   "46",
+   "44",
+   "42"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 5x + 6y <= 38; the best is Rs 42.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI028",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 3 hours, earns Rs 6) and product B (takes 5 hours, earns Rs 9). It has 42 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "80",
+   "88",
+   "86",
+   "87",
+   "84"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 3x + 5y <= 42; the best is Rs 84.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI029",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 5 hours, earns Rs 6) and product B (takes 4 hours, earns Rs 5). It has 55 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "65",
+   "64",
+   "72",
+   "66",
+   "68"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 5x + 4y <= 55; the best is Rs 68.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-OPTI030",
+  "subject": "Logical Reasoning",
+  "topic": "Optimisation",
+  "difficulty": "difficult",
+  "question": "A workshop makes product A (takes 2 hours, earns Rs 6) and product B (takes 4 hours, earns Rs 9). It has 41 hours and makes whole numbers of each product. What is the maximum profit possible, in rupees?",
+  "options": [
+   "123",
+   "119",
+   "116",
+   "124",
+   "120"
+  ],
+  "answer": 4,
+  "solution": "Check the integer pairs (x, y) with 2x + 4y <= 41; the best is Rs 120.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Optimisation"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE001",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 5x + 2y, where x and y are whole numbers, x + y <= 12 and x <= 10. What is the maximum value of Z?",
+  "options": [
+   "52",
+   "57",
+   "54",
+   "51",
+   "55"
+  ],
+  "answer": 2,
+  "solution": "Feasible points give at most 54.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE002",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 3x + 2y, where x and y are whole numbers, x + y <= 10 and x <= 8. What is the maximum value of Z?",
+  "options": [
+   "29",
+   "28",
+   "24",
+   "25",
+   "31"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 28.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE003",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 4x + 5y, where x and y are whole numbers, x + y <= 12 and x <= 4. What is the maximum value of Z?",
+  "options": [
+   "58",
+   "62",
+   "60",
+   "61",
+   "57"
+  ],
+  "answer": 2,
+  "solution": "Feasible points give at most 60.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE004",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 3x + 3y, where x and y are whole numbers, x + y <= 9 and x <= 7. What is the maximum value of Z?",
+  "options": [
+   "31",
+   "28",
+   "23",
+   "27",
+   "24"
+  ],
+  "answer": 3,
+  "solution": "Feasible points give at most 27.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE005",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 3x + 4y, where x and y are whole numbers, x + y <= 11 and x <= 9. What is the maximum value of Z?",
+  "options": [
+   "43",
+   "44",
+   "47",
+   "42",
+   "48"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 44.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE006",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 2x + 2y, where x and y are whole numbers, x + y <= 6 and x <= 2. What is the maximum value of Z?",
+  "options": [
+   "8",
+   "12",
+   "15",
+   "13",
+   "9"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 12.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE007",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 2x + 4y, where x and y are whole numbers, x + y <= 9 and x <= 5. What is the maximum value of Z?",
+  "options": [
+   "34",
+   "39",
+   "36",
+   "37",
+   "33"
+  ],
+  "answer": 2,
+  "solution": "Feasible points give at most 36.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE008",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 3x + 3y, where x and y are whole numbers, x + y <= 11 and x <= 5. What is the maximum value of Z?",
+  "options": [
+   "35",
+   "30",
+   "29",
+   "37",
+   "33"
+  ],
+  "answer": 4,
+  "solution": "Feasible points give at most 33.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE009",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 4x + 5y, where x and y are whole numbers, x + y <= 11 and x <= 2. What is the maximum value of Z?",
+  "options": [
+   "53",
+   "57",
+   "52",
+   "55",
+   "54"
+  ],
+  "answer": 3,
+  "solution": "Feasible points give at most 55.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE010",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "easy",
+  "question": "Maximise Z = 2x + 3y, where x and y are whole numbers, x + y <= 9 and x <= 6. What is the maximum value of Z?",
+  "options": [
+   "26",
+   "27",
+   "28",
+   "25",
+   "31"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 27.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE011",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 3x + 4y, where x and y are whole numbers, x + y <= 11 and x <= 9. What is the maximum value of Z?",
+  "options": [
+   "48",
+   "44",
+   "40",
+   "41",
+   "42"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 44.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE012",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 3x + 5y, where x and y are whole numbers, x + y <= 9 and x <= 7. What is the maximum value of Z?",
+  "options": [
+   "41",
+   "48",
+   "47",
+   "45",
+   "49"
+  ],
+  "answer": 3,
+  "solution": "Feasible points give at most 45.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE013",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 5x + 2y, where x and y are whole numbers, x + y <= 10 and x <= 4. What is the maximum value of Z?",
+  "options": [
+   "29",
+   "32",
+   "30",
+   "35",
+   "33"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 32.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE014",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 4x + 4y, where x and y are whole numbers, x + y <= 10 and x <= 8. What is the maximum value of Z?",
+  "options": [
+   "36",
+   "40",
+   "42",
+   "39",
+   "43"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 40.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE015",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 3x + 2y, where x and y are whole numbers, x + y <= 6 and x <= 4. What is the maximum value of Z?",
+  "options": [
+   "17",
+   "19",
+   "13",
+   "20",
+   "16"
+  ],
+  "answer": 4,
+  "solution": "Feasible points give at most 16.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE016",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 6x + 6y, where x and y are whole numbers, x + y <= 7 and x <= 3. What is the maximum value of Z?",
+  "options": [
+   "43",
+   "42",
+   "39",
+   "40",
+   "44"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 42.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE017",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 3x + 4y, where x and y are whole numbers, x + y <= 9 and x <= 2. What is the maximum value of Z?",
+  "options": [
+   "37",
+   "36",
+   "40",
+   "34",
+   "33"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 36.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE018",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 2x + 4y, where x and y are whole numbers, x + y <= 8 and x <= 6. What is the maximum value of Z?",
+  "options": [
+   "33",
+   "36",
+   "32",
+   "34",
+   "29"
+  ],
+  "answer": 2,
+  "solution": "Feasible points give at most 32.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE019",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 2x + 3y, where x and y are whole numbers, x + y <= 8 and x <= 5. What is the maximum value of Z?",
+  "options": [
+   "27",
+   "22",
+   "28",
+   "24",
+   "21"
+  ],
+  "answer": 3,
+  "solution": "Feasible points give at most 24.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE020",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "moderate",
+  "question": "Maximise Z = 5x + 3y, where x and y are whole numbers, x + y <= 8 and x <= 2. What is the maximum value of Z?",
+  "options": [
+   "30",
+   "27",
+   "24",
+   "28",
+   "29"
+  ],
+  "answer": 3,
+  "solution": "Feasible points give at most 28.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE021",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 4x + 6y, where x and y are whole numbers, x + y <= 17 and x <= 5. What is the maximum value of Z?",
+  "options": [
+   "100",
+   "102",
+   "106",
+   "98",
+   "104"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 102.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE022",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 5x + 2y, where x and y are whole numbers, x + y <= 11 and x <= 4. What is the maximum value of Z?",
+  "options": [
+   "34",
+   "32",
+   "36",
+   "37",
+   "30"
+  ],
+  "answer": 0,
+  "solution": "Feasible points give at most 34.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE023",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 4x + 2y, where x and y are whole numbers, x + y <= 16 and x <= 7. What is the maximum value of Z?",
+  "options": [
+   "44",
+   "46",
+   "47",
+   "48",
+   "43"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 46.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE024",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 3x + 3y, where x and y are whole numbers, x + y <= 18 and x <= 2. What is the maximum value of Z?",
+  "options": [
+   "57",
+   "54",
+   "50",
+   "51",
+   "53"
+  ],
+  "answer": 1,
+  "solution": "Feasible points give at most 54.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE025",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 2x + 2y, where x and y are whole numbers, x + y <= 11 and x <= 4. What is the maximum value of Z?",
+  "options": [
+   "26",
+   "20",
+   "18",
+   "21",
+   "22"
+  ],
+  "answer": 4,
+  "solution": "Feasible points give at most 22.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE026",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 2x + 5y, where x and y are whole numbers, x + y <= 15 and x <= 13. What is the maximum value of Z?",
+  "options": [
+   "75",
+   "71",
+   "79",
+   "76",
+   "77"
+  ],
+  "answer": 0,
+  "solution": "Feasible points give at most 75.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE027",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 6x + 6y, where x and y are whole numbers, x + y <= 14 and x <= 12. What is the maximum value of Z?",
+  "options": [
+   "82",
+   "88",
+   "81",
+   "87",
+   "84"
+  ],
+  "answer": 4,
+  "solution": "Feasible points give at most 84.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE028",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 3x + 2y, where x and y are whole numbers, x + y <= 11 and x <= 5. What is the maximum value of Z?",
+  "options": [
+   "27",
+   "23",
+   "31",
+   "30",
+   "26"
+  ],
+  "answer": 0,
+  "solution": "Feasible points give at most 27.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE029",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 3x + 4y, where x and y are whole numbers, x + y <= 13 and x <= 5. What is the maximum value of Z?",
+  "options": [
+   "52",
+   "53",
+   "54",
+   "56",
+   "50"
+  ],
+  "answer": 0,
+  "solution": "Feasible points give at most 52.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-LINE030",
+  "subject": "Logical Reasoning",
+  "topic": "Linear programming",
+  "difficulty": "difficult",
+  "question": "Maximise Z = 5x + 2y, where x and y are whole numbers, x + y <= 20 and x <= 7. What is the maximum value of Z?",
+  "options": [
+   "61",
+   "57",
+   "60",
+   "64",
+   "65"
+  ],
+  "answer": 0,
+  "solution": "Feasible points give at most 61.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Linear programming"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP001",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "15 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "105",
+   "101",
+   "108",
+   "102",
+   "104"
+  ],
+  "answer": 0,
+  "solution": "Handshakes = 15C2 = 105.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP002",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "4 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "2",
+   "7",
+   "4",
+   "6",
+   "3"
+  ],
+  "answer": 3,
+  "solution": "Handshakes = 4C2 = 6.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP003",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "19 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "167",
+   "168",
+   "170",
+   "171",
+   "173"
+  ],
+  "answer": 3,
+  "solution": "Handshakes = 19C2 = 171.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP004",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "7 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "18",
+   "21",
+   "20",
+   "24",
+   "23"
+  ],
+  "answer": 1,
+  "solution": "Handshakes = 7C2 = 21.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP005",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "10 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "49",
+   "46",
+   "44",
+   "45",
+   "41"
+  ],
+  "answer": 3,
+  "solution": "Handshakes = 10C2 = 45.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP006",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "24 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "276",
+   "279",
+   "278",
+   "274",
+   "275"
+  ],
+  "answer": 0,
+  "solution": "Handshakes = 24C2 = 276.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP007",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "20 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "187",
+   "190",
+   "193",
+   "189",
+   "186"
+  ],
+  "answer": 1,
+  "solution": "Handshakes = 20C2 = 190.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP008",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "18 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "149",
+   "156",
+   "152",
+   "153",
+   "150"
+  ],
+  "answer": 3,
+  "solution": "Handshakes = 18C2 = 153.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP009",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "6 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "15",
+   "18",
+   "19",
+   "13",
+   "17"
+  ],
+  "answer": 0,
+  "solution": "Handshakes = 6C2 = 15.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP010",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "easy",
+  "question": "21 people each shake hands once with every other person. How many handshakes take place?",
+  "options": [
+   "206",
+   "208",
+   "209",
+   "211",
+   "210"
+  ],
+  "answer": 4,
+  "solution": "Handshakes = 21C2 = 210.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP011",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 21 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "21",
+   "17",
+   "22",
+   "25",
+   "24"
+  ],
+  "answer": 0,
+  "solution": "Sum of degrees = 21 x 2 = 42; edges = 21.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP012",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 19 vertices and every vertex has degree 4. How many edges does it have?",
+  "options": [
+   "38",
+   "40",
+   "42",
+   "35",
+   "37"
+  ],
+  "answer": 0,
+  "solution": "Sum of degrees = 19 x 4 = 76; edges = 38.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP013",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 8 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "7",
+   "10",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": 2,
+  "solution": "Sum of degrees = 8 x 2 = 16; edges = 8.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP014",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 20 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "17",
+   "24",
+   "16",
+   "20",
+   "23"
+  ],
+  "answer": 3,
+  "solution": "Sum of degrees = 20 x 2 = 40; edges = 20.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP015",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 16 vertices and every vertex has degree 5. How many edges does it have?",
+  "options": [
+   "44",
+   "40",
+   "41",
+   "39",
+   "42"
+  ],
+  "answer": 1,
+  "solution": "Sum of degrees = 16 x 5 = 80; edges = 40.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP016",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 25 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "25",
+   "26",
+   "28",
+   "27",
+   "29"
+  ],
+  "answer": 0,
+  "solution": "Sum of degrees = 25 x 2 = 50; edges = 25.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP017",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 17 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "21",
+   "20",
+   "17",
+   "18",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "Sum of degrees = 17 x 2 = 34; edges = 17.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP018",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 12 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "15",
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "answer": 3,
+  "solution": "Sum of degrees = 12 x 2 = 24; edges = 12.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP019",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 13 vertices and every vertex has degree 2. How many edges does it have?",
+  "options": [
+   "15",
+   "12",
+   "13",
+   "9",
+   "10"
+  ],
+  "answer": 2,
+  "solution": "Sum of degrees = 13 x 2 = 26; edges = 13.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP020",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "moderate",
+  "question": "A graph has 20 vertices and every vertex has degree 5. How many edges does it have?",
+  "options": [
+   "50",
+   "52",
+   "48",
+   "53",
+   "51"
+  ],
+  "answer": 0,
+  "solution": "Sum of degrees = 20 x 5 = 100; edges = 50.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP021",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 11 sides have?",
+  "options": [
+   "44",
+   "47",
+   "48",
+   "42",
+   "40"
+  ],
+  "answer": 0,
+  "solution": "Diagonals = n(n-3)/2 = 44.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP022",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 21 sides have?",
+  "options": [
+   "188",
+   "192",
+   "187",
+   "189",
+   "191"
+  ],
+  "answer": 3,
+  "solution": "Diagonals = n(n-3)/2 = 189.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP023",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 19 sides have?",
+  "options": [
+   "153",
+   "156",
+   "152",
+   "149",
+   "154"
+  ],
+  "answer": 2,
+  "solution": "Diagonals = n(n-3)/2 = 152.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP024",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 10 sides have?",
+  "options": [
+   "36",
+   "31",
+   "33",
+   "35",
+   "32"
+  ],
+  "answer": 3,
+  "solution": "Diagonals = n(n-3)/2 = 35.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP025",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 23 sides have?",
+  "options": [
+   "234",
+   "230",
+   "231",
+   "226",
+   "227"
+  ],
+  "answer": 1,
+  "solution": "Diagonals = n(n-3)/2 = 230.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP026",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 13 sides have?",
+  "options": [
+   "66",
+   "67",
+   "63",
+   "65",
+   "68"
+  ],
+  "answer": 3,
+  "solution": "Diagonals = n(n-3)/2 = 65.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP027",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 18 sides have?",
+  "options": [
+   "132",
+   "135",
+   "131",
+   "138",
+   "134"
+  ],
+  "answer": 1,
+  "solution": "Diagonals = n(n-3)/2 = 135.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP028",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 5 sides have?",
+  "options": [
+   "5",
+   "8",
+   "4",
+   "7",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "Diagonals = n(n-3)/2 = 5.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP029",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 9 sides have?",
+  "options": [
+   "23",
+   "29",
+   "31",
+   "28",
+   "27"
+  ],
+  "answer": 4,
+  "solution": "Diagonals = n(n-3)/2 = 27.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-GRAP030",
+  "subject": "Logical Reasoning",
+  "topic": "Graph theory",
+  "difficulty": "difficult",
+  "question": "How many diagonals does a polygon with 29 sides have?",
+  "options": [
+   "377",
+   "373",
+   "374",
+   "376",
+   "375"
+  ],
+  "answer": 0,
+  "solution": "Diagonals = n(n-3)/2 = 377.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2025 Slot 2 · Logical Reasoning · Graph theory"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL001",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "goat : kid :: dog : ?",
+  "options": [
+   "room",
+   "early",
+   "up",
+   "saw",
+   "puppy"
+  ],
+  "answer": 4,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL002",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "hot : cold :: light : ?",
+  "options": [
+   "mason",
+   "brush",
+   "dark",
+   "sheep",
+   "chef"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL003",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "goat : kid :: cow : ?",
+  "options": [
+   "calf",
+   "light",
+   "false",
+   "hot",
+   "barber"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL004",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "hot : cold :: early : ?",
+  "options": [
+   "finger",
+   "writer",
+   "cow",
+   "late",
+   "kid"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL005",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "horse : foal :: dog : ?",
+  "options": [
+   "puppy",
+   "razor",
+   "house",
+   "closed",
+   "painter"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL006",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "up : down :: light : ?",
+  "options": [
+   "painter",
+   "dark",
+   "brush",
+   "razor",
+   "cat"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL007",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "true : false :: early : ?",
+  "options": [
+   "brush",
+   "cat",
+   "page",
+   "late",
+   "room"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL008",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "horse : foal :: sheep : ?",
+  "options": [
+   "room",
+   "lamb",
+   "closed",
+   "mason",
+   "brush"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL009",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "goat : kid :: sheep : ?",
+  "options": [
+   "lamb",
+   "hot",
+   "open",
+   "page",
+   "trowel"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL010",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "easy",
+  "question": "open : closed :: up : ?",
+  "options": [
+   "puppy",
+   "hand",
+   "barber",
+   "down",
+   "leaf"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL011",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "page : book :: finger : ?",
+  "options": [
+   "sheep",
+   "hand",
+   "open",
+   "calf",
+   "carpenter"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'part-whole' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL012",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "mason : trowel :: painter : ?",
+  "options": [
+   "book",
+   "brush",
+   "puppy",
+   "petal",
+   "down"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL013",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "writer : pen :: carpenter : ?",
+  "options": [
+   "light",
+   "down",
+   "leaf",
+   "saw",
+   "flower"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL014",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "chef : knife :: painter : ?",
+  "options": [
+   "light",
+   "brush",
+   "late",
+   "car",
+   "dark"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL015",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "painter : brush :: barber : ?",
+  "options": [
+   "horse",
+   "calf",
+   "razor",
+   "down",
+   "kid"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL016",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "mason : trowel :: writer : ?",
+  "options": [
+   "pen",
+   "down",
+   "true",
+   "leaf",
+   "tree"
+  ],
+  "answer": 0,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL017",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "painter : brush :: carpenter : ?",
+  "options": [
+   "kitten",
+   "light",
+   "down",
+   "saw",
+   "petal"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL018",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "painter : brush :: chef : ?",
+  "options": [
+   "flower",
+   "up",
+   "knife",
+   "calf",
+   "cold"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL019",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "barber : razor :: painter : ?",
+  "options": [
+   "horse",
+   "goat",
+   "lamb",
+   "brush",
+   "cat"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL020",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "moderate",
+  "question": "wheel : car :: petal : ?",
+  "options": [
+   "cat",
+   "trowel",
+   "true",
+   "early",
+   "flower"
+  ],
+  "answer": 4,
+  "solution": "Both pairs show the 'part-whole' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL021",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "dog : puppy :: cat : ?",
+  "options": [
+   "car",
+   "chef",
+   "house",
+   "kitten",
+   "razor"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL022",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "barber : razor :: painter : ?",
+  "options": [
+   "kid",
+   "puppy",
+   "brush",
+   "false",
+   "book"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL023",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "goat : kid :: sheep : ?",
+  "options": [
+   "razor",
+   "open",
+   "lamb",
+   "room",
+   "leaf"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL024",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "up : down :: light : ?",
+  "options": [
+   "foal",
+   "cow",
+   "car",
+   "dark",
+   "razor"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL025",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "cat : kitten :: goat : ?",
+  "options": [
+   "pen",
+   "room",
+   "kid",
+   "up",
+   "barber"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL026",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "chef : knife :: writer : ?",
+  "options": [
+   "book",
+   "pen",
+   "petal",
+   "dog",
+   "wheel"
+  ],
+  "answer": 1,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL027",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "leaf : tree :: petal : ?",
+  "options": [
+   "horse",
+   "carpenter",
+   "flower",
+   "trowel",
+   "pen"
+  ],
+  "answer": 2,
+  "solution": "Both pairs show the 'part-whole' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL028",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "sheep : lamb :: dog : ?",
+  "options": [
+   "hot",
+   "up",
+   "closed",
+   "puppy",
+   "chef"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'young' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL029",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "true : false :: early : ?",
+  "options": [
+   "leaf",
+   "sheep",
+   "painter",
+   "writer",
+   "late"
+  ],
+  "answer": 4,
+  "solution": "Both pairs show the 'opposite' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-ANAL030",
+  "subject": "VARC",
+  "topic": "Analogy",
+  "difficulty": "difficult",
+  "question": "barber : razor :: writer : ?",
+  "options": [
+   "open",
+   "late",
+   "puppy",
+   "pen",
+   "foal"
+  ],
+  "answer": 3,
+  "solution": "Both pairs show the 'worker-tool' relation.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · VARC · Analogy",
+   "CET 2024 Slot 6 · VARC · Analogy",
+   "CET 2025 Slot 2 · VARC · Analogies"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU001",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"The lion wept softly through the night.\"",
+  "options": [
+   "alliteration",
+   "simile",
+   "personification",
+   "metaphor",
+   "hyperbole"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses personification.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU002",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"She is as quiet as a ocean.\"",
+  "options": [
+   "simile",
+   "metaphor",
+   "alliteration",
+   "personification",
+   "hyperbole"
+  ],
+  "answer": 0,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU003",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"She is as strong as a ocean.\"",
+  "options": [
+   "metaphor",
+   "simile",
+   "alliteration",
+   "hyperbole",
+   "personification"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU004",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"Bold birds beside the brook bathed blue bays.\"",
+  "options": [
+   "hyperbole",
+   "alliteration",
+   "metaphor",
+   "simile",
+   "personification"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses alliteration.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU005",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"I have waited a thousand years for this lion.\"",
+  "options": [
+   "personification",
+   "hyperbole",
+   "simile",
+   "metaphor",
+   "alliteration"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses hyperbole.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU006",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"She is as bright as a sunrise.\"",
+  "options": [
+   "hyperbole",
+   "alliteration",
+   "simile",
+   "personification",
+   "metaphor"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU007",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a mountain of memories.\"",
+  "options": [
+   "metaphor",
+   "personification",
+   "alliteration",
+   "simile",
+   "hyperbole"
+  ],
+  "answer": 0,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU008",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"I have waited a thousand years for this mountain.\"",
+  "options": [
+   "alliteration",
+   "hyperbole",
+   "personification",
+   "metaphor",
+   "simile"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses hyperbole.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU009",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a lion of memories.\"",
+  "options": [
+   "personification",
+   "hyperbole",
+   "simile",
+   "metaphor",
+   "alliteration"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU010",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "easy",
+  "question": "Which figure of speech is used in this sentence? \"She is as steady as a ocean.\"",
+  "options": [
+   "personification",
+   "metaphor",
+   "simile",
+   "hyperbole",
+   "alliteration"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU011",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a river of memories.\"",
+  "options": [
+   "alliteration",
+   "hyperbole",
+   "personification",
+   "simile",
+   "metaphor"
+  ],
+  "answer": 4,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU012",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"Bold birds beside the brook bathed bright bays.\"",
+  "options": [
+   "simile",
+   "hyperbole",
+   "alliteration",
+   "metaphor",
+   "personification"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses alliteration.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU013",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"She is as bright as a ocean.\"",
+  "options": [
+   "hyperbole",
+   "alliteration",
+   "metaphor",
+   "simile",
+   "personification"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU014",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a storm of memories.\"",
+  "options": [
+   "alliteration",
+   "metaphor",
+   "hyperbole",
+   "personification",
+   "simile"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU015",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"I have waited a thousand years for this lion.\"",
+  "options": [
+   "metaphor",
+   "personification",
+   "alliteration",
+   "hyperbole",
+   "simile"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses hyperbole.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU016",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"She is as strong as a feather.\"",
+  "options": [
+   "alliteration",
+   "simile",
+   "hyperbole",
+   "metaphor",
+   "personification"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU017",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"Bold birds beside the brook bathed blue bays.\"",
+  "options": [
+   "simile",
+   "hyperbole",
+   "alliteration",
+   "metaphor",
+   "personification"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses alliteration.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU018",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"She is as quiet as a ocean.\"",
+  "options": [
+   "alliteration",
+   "hyperbole",
+   "simile",
+   "metaphor",
+   "personification"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU019",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"I have waited a thousand years for this mountain.\"",
+  "options": [
+   "metaphor",
+   "hyperbole",
+   "simile",
+   "alliteration",
+   "personification"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses hyperbole.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU020",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "moderate",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a mountain of memories.\"",
+  "options": [
+   "alliteration",
+   "simile",
+   "personification",
+   "metaphor",
+   "hyperbole"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU021",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"The engine whispered softly through the night.\"",
+  "options": [
+   "simile",
+   "personification",
+   "metaphor",
+   "alliteration",
+   "hyperbole"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses personification.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU022",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"The sunrise laughed softly through the night.\"",
+  "options": [
+   "simile",
+   "hyperbole",
+   "alliteration",
+   "personification",
+   "metaphor"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses personification.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU023",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"The mountain danced softly through the night.\"",
+  "options": [
+   "hyperbole",
+   "simile",
+   "metaphor",
+   "personification",
+   "alliteration"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses personification.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU024",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"She is as brave as a feather.\"",
+  "options": [
+   "simile",
+   "alliteration",
+   "personification",
+   "hyperbole",
+   "metaphor"
+  ],
+  "answer": 0,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU025",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"Bold birds beside the brook bathed bright bays.\"",
+  "options": [
+   "simile",
+   "personification",
+   "metaphor",
+   "hyperbole",
+   "alliteration"
+  ],
+  "answer": 4,
+  "solution": "The sentence uses alliteration.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU026",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"Bold birds beside the brook bathed blue bays.\"",
+  "options": [
+   "simile",
+   "hyperbole",
+   "metaphor",
+   "alliteration",
+   "personification"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses alliteration.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU027",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"She is as strong as a feather.\"",
+  "options": [
+   "metaphor",
+   "alliteration",
+   "simile",
+   "hyperbole",
+   "personification"
+  ],
+  "answer": 2,
+  "solution": "The sentence uses simile.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU028",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a lion of memories.\"",
+  "options": [
+   "personification",
+   "metaphor",
+   "hyperbole",
+   "simile",
+   "alliteration"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU029",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"The old house was a storm of memories.\"",
+  "options": [
+   "personification",
+   "simile",
+   "alliteration",
+   "metaphor",
+   "hyperbole"
+  ],
+  "answer": 3,
+  "solution": "The sentence uses metaphor.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ },
+ {
+  "id": "PRVGF-FIGU030",
+  "subject": "VARC",
+  "topic": "Figures of Speech",
+  "difficulty": "difficult",
+  "question": "Which figure of speech is used in this sentence? \"The feather wept softly through the night.\"",
+  "options": [
+   "alliteration",
+   "personification",
+   "simile",
+   "metaphor",
+   "hyperbole"
+  ],
+  "answer": 1,
+  "solution": "The sentence uses personification.",
+  "source": "Generated practice set (original): gap topics",
+  "origin": "Self-made",
+  "set": "Gap topics practice · Self-made",
+  "slotTypes": [
+   "CET 2026 Slot 2 · VARC · Figures of Speech"
+  ]
+ }
+]
