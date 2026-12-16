@@ -1,0 +1,722 @@
+[
+ {
+  "id": "PRVDIE-001",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 1?",
+  "options": [
+   "5",
+   "3",
+   "1",
+   "2",
+   "6"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces add up to 7, so the face opposite 1 is 6.",
+  "image": "/questions/ar-dice-svg/dice-easy-01.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-002",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 4?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3",
+   "6"
+  ],
+  "answer": 3,
+  "solution": "Opposite faces add up to 7, so the face opposite 4 is 3.",
+  "image": "/questions/ar-dice-svg/dice-easy-02.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-003",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 3?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "Opposite faces add up to 7, so the face opposite 3 is 4.",
+  "image": "/questions/ar-dice-svg/dice-easy-03.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-004",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 3?",
+  "options": [
+   "6",
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces add up to 7, so the face opposite 3 is 4.",
+  "image": "/questions/ar-dice-svg/dice-easy-04.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-005",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 2?",
+  "options": [
+   "2",
+   "6",
+   "5",
+   "1",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces add up to 7, so the face opposite 2 is 5.",
+  "image": "/questions/ar-dice-svg/dice-easy-05.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-006",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 2?",
+  "options": [
+   "3",
+   "6",
+   "4",
+   "2",
+   "5"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces add up to 7, so the face opposite 2 is 5.",
+  "image": "/questions/ar-dice-svg/dice-easy-06.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-007",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 1?",
+  "options": [
+   "5",
+   "2",
+   "6",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces add up to 7, so the face opposite 1 is 6.",
+  "image": "/questions/ar-dice-svg/dice-easy-07.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-008",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 6?",
+  "options": [
+   "1",
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the face opposite 6 is 1.",
+  "image": "/questions/ar-dice-svg/dice-easy-08.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-009",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 4?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces add up to 7, so the face opposite 4 is 3.",
+  "image": "/questions/ar-dice-svg/dice-easy-09.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-010",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "easy",
+  "question": "The figure shows a die. What number is on the face opposite to the face showing 2?",
+  "options": [
+   "5",
+   "1",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the face opposite 2 is 5.",
+  "image": "/questions/ar-dice-svg/dice-easy-10.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-011",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "2",
+   "6",
+   "5",
+   "9",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (4+5+6) = 6.",
+  "image": "/questions/ar-dice-svg/dice-mod-01.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-012",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (5+6+3) = 7.",
+  "image": "/questions/ar-dice-svg/dice-mod-02.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-013",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "12",
+   "18",
+   "19",
+   "15",
+   "14"
+  ],
+  "answer": 3,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (2+3+1) = 15.",
+  "image": "/questions/ar-dice-svg/dice-mod-03.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-014",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "13",
+   "15",
+   "18",
+   "10",
+   "14"
+  ],
+  "answer": 4,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (4+1+2) = 14.",
+  "image": "/questions/ar-dice-svg/dice-mod-04.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-015",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "8",
+   "11",
+   "10",
+   "6",
+   "9"
+  ],
+  "answer": 4,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (4+6+2) = 9.",
+  "image": "/questions/ar-dice-svg/dice-mod-05.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-016",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "5",
+   "7",
+   "11",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (5+3+6) = 7.",
+  "image": "/questions/ar-dice-svg/dice-mod-06.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-017",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "10",
+   "12",
+   "16",
+   "15",
+   "8"
+  ],
+  "answer": 1,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (3+1+5) = 12.",
+  "image": "/questions/ar-dice-svg/dice-mod-07.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-018",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "12",
+   "5",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": 3,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (6+2+4) = 9.",
+  "image": "/questions/ar-dice-svg/dice-mod-08.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-019",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "18",
+   "12",
+   "15",
+   "17",
+   "19"
+  ],
+  "answer": 2,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (1+2+3) = 15.",
+  "image": "/questions/ar-dice-svg/dice-mod-09.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-020",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "moderate",
+  "question": "The figure shows two dice. What is the sum of the three faces of die 1 that are NOT visible?",
+  "options": [
+   "15",
+   "14",
+   "12",
+   "17",
+   "18"
+  ],
+  "answer": 0,
+  "solution": "Each hidden face is 7 minus the visible face opposite it, so the sum is 21 - (3+2+1) = 15.",
+  "image": "/questions/ar-dice-svg/dice-mod-10.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-021",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 1 that are NOT visible?",
+  "options": [
+   "14",
+   "15",
+   "11",
+   "10",
+   "16"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 7 = 14.",
+  "image": "/questions/ar-dice-svg/dice-diff-01.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-022",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 2 that are NOT visible?",
+  "options": [
+   "13",
+   "12",
+   "10",
+   "16",
+   "14"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 7 = 14.",
+  "image": "/questions/ar-dice-svg/dice-diff-02.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-023",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 2 that are NOT visible?",
+  "options": [
+   "9",
+   "8",
+   "14",
+   "13",
+   "12"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 9 = 12.",
+  "image": "/questions/ar-dice-svg/dice-diff-03.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-024",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 1 that are NOT visible?",
+  "options": [
+   "14",
+   "10",
+   "12",
+   "16",
+   "17"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 7 = 14.",
+  "image": "/questions/ar-dice-svg/dice-diff-04.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-025",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 1 that are NOT visible?",
+  "options": [
+   "9",
+   "12",
+   "7",
+   "13",
+   "5"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 12 = 9.",
+  "image": "/questions/ar-dice-svg/dice-diff-05.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-026",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 2 that are NOT visible?",
+  "options": [
+   "8",
+   "15",
+   "11",
+   "10",
+   "12"
+  ],
+  "answer": 4,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 9 = 12.",
+  "image": "/questions/ar-dice-svg/dice-diff-06.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-027",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 2 that are NOT visible?",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "11",
+   "16"
+  ],
+  "answer": 2,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 9 = 12.",
+  "image": "/questions/ar-dice-svg/dice-diff-07.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-028",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 1 that are NOT visible?",
+  "options": [
+   "4",
+   "10",
+   "5",
+   "7",
+   "11"
+  ],
+  "answer": 3,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 14 = 7.",
+  "image": "/questions/ar-dice-svg/dice-diff-08.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-029",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 1 that are NOT visible?",
+  "options": [
+   "11",
+   "13",
+   "15",
+   "12",
+   "9"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 10 = 11.",
+  "image": "/questions/ar-dice-svg/dice-diff-09.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ },
+ {
+  "id": "PRVDIE-030",
+  "subject": "Abstract Reasoning",
+  "topic": "Dice",
+  "difficulty": "difficult",
+  "question": "The figure shows two dice. What is the total of the faces of die 1 that are NOT visible?",
+  "options": [
+   "11",
+   "9",
+   "12",
+   "15",
+   "13"
+  ],
+  "answer": 0,
+  "solution": "Opposite faces add up to 7, so the hidden total is 21 - 10 = 11.",
+  "image": "/questions/ar-dice-svg/dice-diff-10.svg",
+  "source": "Generated figure practice (original): dice",
+  "origin": "Self-made",
+  "set": "Dice practice · Self-made",
+  "slotTypes": [
+   "CET 2024 Slot 4 · Abstract Reasoning · Cube / Dice",
+   "CET 2026 Slot 4 · Abstract Reasoning · Dice"
+  ]
+ }
+]

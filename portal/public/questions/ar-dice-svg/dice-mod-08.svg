@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="251" height="152" viewBox="0 0 251 152">
+<rect width="251" height="152" fill="#f8fafc"/>
+<polygon points="20.0,43.0 59.8,20.0 99.7,43.0 59.8,66.0" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="39.9" cy="43.0" r="3.2" fill="#0f172a"/>
+<circle cx="59.8" cy="31.5" r="3.2" fill="#0f172a"/>
+<circle cx="49.9" cy="48.8" r="3.2" fill="#0f172a"/>
+<circle cx="69.8" cy="37.2" r="3.2" fill="#0f172a"/>
+<circle cx="59.8" cy="54.5" r="3.2" fill="#0f172a"/>
+<circle cx="79.8" cy="43.0" r="3.2" fill="#0f172a"/>
+<polygon points="20.0,43.0 59.8,66.0 59.8,112.0 20.0,89.0" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+<circle cx="30.0" cy="60.2" r="3.2" fill="#0f172a"/>
+<circle cx="49.9" cy="94.8" r="3.2" fill="#0f172a"/>
+<polygon points="59.8,66.0 99.7,43.0 99.7,89.0 59.8,112.0" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+<circle cx="69.8" cy="71.8" r="3.2" fill="#0f172a"/>
+<circle cx="89.7" cy="60.2" r="3.2" fill="#0f172a"/>
+<circle cx="69.8" cy="94.8" r="3.2" fill="#0f172a"/>
+<circle cx="89.7" cy="83.2" r="3.2" fill="#0f172a"/>
+<text x="59.837168574084174" y="132" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Die 1</text>
+<polygon points="135.7,43.0 175.5,20.0 215.3,43.0 175.5,66.0" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<circle cx="155.6" cy="43.0" r="3.2" fill="#0f172a"/>
+<circle cx="175.5" cy="31.5" r="3.2" fill="#0f172a"/>
+<circle cx="175.5" cy="43.0" r="3.2" fill="#0f172a"/>
+<circle cx="175.5" cy="54.5" r="3.2" fill="#0f172a"/>
+<circle cx="195.4" cy="43.0" r="3.2" fill="#0f172a"/>
+<polygon points="135.7,43.0 175.5,66.0 175.5,112.0 135.7,89.0" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+<circle cx="145.6" cy="60.2" r="3.2" fill="#0f172a"/>
+<circle cx="165.6" cy="71.8" r="3.2" fill="#0f172a"/>
+<circle cx="145.6" cy="71.8" r="3.2" fill="#0f172a"/>
+<circle cx="165.6" cy="83.2" r="3.2" fill="#0f172a"/>
+<circle cx="145.6" cy="83.2" r="3.2" fill="#0f172a"/>
+<circle cx="165.6" cy="94.8" r="3.2" fill="#0f172a"/>
+<polygon points="175.5,66.0 215.3,43.0 215.3,89.0 175.5,112.0" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+<circle cx="185.5" cy="71.8" r="3.2" fill="#0f172a"/>
+<circle cx="195.4" cy="77.5" r="3.2" fill="#0f172a"/>
+<circle cx="205.4" cy="83.2" r="3.2" fill="#0f172a"/>
+<text x="175.51150572225254" y="132" text-anchor="middle" font-family="Arial" font-size="14" fill="#334155">Die 2</text>
+</svg>
