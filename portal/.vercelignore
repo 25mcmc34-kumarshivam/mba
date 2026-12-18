@@ -1,0 +1,7 @@
+# Not needed by the running site (it reads questions from the database).
+# The question files are only used by the import script on your own machine.
+data/
+scripts/
+docs/
+*.pdf
+*.md
