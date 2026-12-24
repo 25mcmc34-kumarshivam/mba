@@ -9,16 +9,19 @@ type Ans = { id: string; answer: number; solution: string; whyNot?: unknown; con
 const LETTERS = ["A", "B", "C", "D", "E"];
 const DIFFS = ["easy", "moderate", "difficult"] as const;
 const PAGE = 25;
-const CONFETTI = Array.from({ length: 14 }, (_, i) => i);
+const CONFETTI = Array.from({ length: 28 }, (_, i) => i);
+const CHEERS = ["Superb!", "Brilliant!", "You nailed it!", "Excellent!", "Outstanding!", "Spot on!"];
 
 // Movement and burst animations for the answer feedback.
 const STYLE = `
-@keyframes pop { 0% { transform: scale(.4); opacity: 0 } 60% { transform: scale(1.15); opacity: 1 } 100% { transform: scale(1); opacity: 1 } }
+@keyframes pop { 0% { transform: scale(.2) rotate(-8deg); opacity: 0 } 55% { transform: scale(1.35) rotate(3deg); opacity: 1 } 80% { transform: scale(.95) rotate(-1deg) } 100% { transform: scale(1) rotate(0); opacity: 1 } }
+@keyframes cheer { 0%,100% { transform: translateY(0) scale(1) } 50% { transform: translateY(-6px) scale(1.08) } }
+.anim-cheer { display: inline-block; animation: pop .55s cubic-bezier(.2,1.6,.4,1) both, cheer 1s ease-in-out .55s infinite }
 @keyframes shake { 0%,100% { transform: translateX(0) } 20%,60% { transform: translateX(-6px) } 40%,80% { transform: translateX(6px) } }
-@keyframes burst { 0% { transform: translate(0,0) scale(1); opacity: 1 } 100% { transform: translate(var(--dx), var(--dy)) scale(.4); opacity: 0 } }
+@keyframes burst { 0% { transform: translate(0,0) scale(1) rotate(0); opacity: 1 } 100% { transform: translate(var(--dx), var(--dy)) scale(.3) rotate(360deg); opacity: 0 } }
 .anim-pop { animation: pop .45s ease-out both }
 .anim-shake { animation: shake .5s ease-in-out both }
-.confetti { position: absolute; width: 8px; height: 8px; border-radius: 2px; left: 50%; top: 50%; animation: burst .9s ease-out forwards }
+.confetti { position: absolute; width: 11px; height: 11px; border-radius: 3px; left: 50%; top: 50%; animation: burst 1.2s ease-out forwards }
 `;
 
 function whyText(whyNot: unknown, i: number): string | null {
@@ -113,8 +116,8 @@ export default function SlotPracticePage() {
               {r?.correct && CONFETTI.map((c) => (
                 <span key={c} className="confetti" style={{
                   background: ["#10b981", "#f59e0b", "#3b82f6", "#ec4899"][c % 4],
-                  ["--dx" as string]: `${Math.cos(c) * 120}px`,
-                  ["--dy" as string]: `${Math.sin(c) * 120}px`,
+                  ["--dx" as string]: `${Math.cos(c * 0.9) * (90 + (c % 5) * 30)}px`,
+                  ["--dy" as string]: `${Math.sin(c * 0.9) * (90 + (c % 5) * 30) - 40}px`,
                 }} />
               ))}
               <div className="mb-2 flex flex-wrap gap-2 text-xs text-slate-500">
@@ -150,7 +153,7 @@ export default function SlotPracticePage() {
                         className={`w-full rounded border px-3 py-2 text-left transition ${cls}`}
                       >
                         <span className="mr-2 font-semibold">{LETTERS[i]}.</span>{o}
-                        {isRight && <span className="anim-pop ml-2 inline-block font-semibold text-emerald-700">{r?.correct ? "Correct!" : "Correct answer"}</span>}
+                        {isRight && <span className={`ml-2 inline-block font-bold ${r?.correct ? "anim-cheer text-emerald-700 text-lg" : "anim-pop text-emerald-700"}`}>{r?.correct ? CHEERS[n % CHEERS.length] : "Correct answer"}</span>}
                         {isWrongPick && <span className="ml-2 font-semibold text-red-700">Not this one</span>}
                       </button>
                       {r && why && !isRight && <p className="ml-2 mt-1 text-xs text-slate-600">{why}</p>}
@@ -167,7 +170,7 @@ export default function SlotPracticePage() {
                   </button>
                 )}
                 {r && (
-                  <span className={`anim-pop rounded px-3 py-1 font-semibold ${r.correct ? "bg-emerald-100 text-emerald-800" : "bg-red-100 text-red-800"}`}>
+                  <span className={`rounded px-3 py-1 font-semibold ${r.correct ? "anim-cheer bg-emerald-100 text-emerald-800 text-lg" : "anim-pop bg-red-100 text-red-800"}`}>
                     {r.correct ? "Correct" : "Wrong"}
                   </span>
                 )}
