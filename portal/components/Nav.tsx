@@ -10,6 +10,7 @@ const links = [
   { href: "/progress", label: "Progress" },
   { href: "/questions", label: "Question bank" },
   { href: "/analytics", label: "Analytics" },
+  { href: "/slot-practice", label: "Slot practice" },
   { href: "/targets", label: "Targets" },
   { href: "/syllabus", label: "Syllabus" },
 ];
