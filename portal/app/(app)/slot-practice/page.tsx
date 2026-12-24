@@ -4,11 +4,22 @@ import { useEffect, useMemo, useState } from "react";
 
 type Meta = { papers: string[]; rows: { paper: string; subject: string; topic: string; count: number }[] };
 type Q = { id: string; paper: string; subject: string; topic: string; difficulty: string; question: string; options: string[]; image?: string; imageContinued?: string };
-type Ans = { id: string; answer: number; solution: string; whyNot?: unknown; concept?: string; pyqRef?: { paper?: string; question?: number | string; id?: string; match?: string } | null; tricks?: string };
+type Ans = { id: string; answer: number; solution: string; whyNot?: unknown; concept?: string; tricks?: string; pyqRef?: { paper?: string; question?: number | string; match?: string } | null };
 
 const LETTERS = ["A", "B", "C", "D", "E"];
 const DIFFS = ["easy", "moderate", "difficult"] as const;
 const PAGE = 25;
+const CONFETTI = Array.from({ length: 14 }, (_, i) => i);
+
+// Movement and burst animations for the answer feedback.
+const STYLE = `
+@keyframes pop { 0% { transform: scale(.4); opacity: 0 } 60% { transform: scale(1.15); opacity: 1 } 100% { transform: scale(1); opacity: 1 } }
+@keyframes shake { 0%,100% { transform: translateX(0) } 20%,60% { transform: translateX(-6px) } 40%,80% { transform: translateX(6px) } }
+@keyframes burst { 0% { transform: translate(0,0) scale(1); opacity: 1 } 100% { transform: translate(var(--dx), var(--dy)) scale(.4); opacity: 0 } }
+.anim-pop { animation: pop .45s ease-out both }
+.anim-shake { animation: shake .5s ease-in-out both }
+.confetti { position: absolute; width: 8px; height: 8px; border-radius: 2px; left: 50%; top: 50%; animation: burst .9s ease-out forwards }
+`;
 
 function whyText(whyNot: unknown, i: number): string | null {
   if (Array.isArray(whyNot)) return whyNot[i] ? String(whyNot[i]) : null;
@@ -29,7 +40,7 @@ export default function SlotPracticePage() {
   const [list, setList] = useState<Q[] | null>(null);
   const [count, setCount] = useState(0);
   const [picked, setPicked] = useState<Record<string, number>>({});
-  const [answers, setAnswers] = useState<Record<string, Ans>>({});
+  const [result, setResult] = useState<Record<string, { ans: Ans; correct: boolean }>>({});
 
   useEffect(() => {
     fetch("/api/practice?meta=1").then((r) => r.json()).then(setMeta);
@@ -54,21 +65,21 @@ export default function SlotPracticePage() {
     [meta, paper, subject],
   );
 
-  async function showAnswer(id: string) {
-    if (answers[id]) return;
-    const d = await fetch(`/api/practice/answer?id=${encodeURIComponent(id)}`).then((r) => r.json());
-    setAnswers((a) => ({ ...a, [id]: d }));
+  async function submit(q: Q) {
+    const i = picked[q.id];
+    if (i === undefined || result[q.id]) return;
+    const ans: Ans = await fetch(`/api/practice/answer?id=${encodeURIComponent(q.id)}`).then((r) => r.json());
+    setResult((r) => ({ ...r, [q.id]: { ans, correct: ans.answer === i } }));
   }
 
   const pages = Math.max(1, Math.ceil(count / PAGE));
 
   return (
     <div className="space-y-6">
+      <style>{STYLE}</style>
       <header className="space-y-1">
         <h1 className="text-2xl font-semibold">Slot practice</h1>
-        <p className="text-slate-600">
-          Practise by paper, subject and topic. Choose an option, then press Show answer to see the correct answer, the solution and why each wrong option is wrong.
-        </p>
+        <p className="text-slate-600">Pick an option, press Submit, and see if you are right. The correct answer and the solution appear after you submit.</p>
       </header>
 
       <div className="flex flex-wrap gap-3">
@@ -95,10 +106,17 @@ export default function SlotPracticePage() {
 
       <div className="space-y-4">
         {(list ?? []).map((q, n) => {
-          const a = answers[q.id];
+          const r = result[q.id];
           const chosen = picked[q.id];
           return (
-            <div key={q.id} className="rounded-xl bg-white p-4 text-sm text-slate-900 shadow-sm">
+            <div key={q.id} className="relative overflow-hidden rounded-xl bg-white p-4 text-sm text-slate-900 shadow-sm">
+              {r?.correct && CONFETTI.map((c) => (
+                <span key={c} className="confetti" style={{
+                  background: ["#10b981", "#f59e0b", "#3b82f6", "#ec4899"][c % 4],
+                  ["--dx" as string]: `${Math.cos(c) * 120}px`,
+                  ["--dy" as string]: `${Math.sin(c) * 120}px`,
+                }} />
+              ))}
               <div className="mb-2 flex flex-wrap gap-2 text-xs text-slate-500">
                 <span className="rounded bg-[var(--accent-soft)] px-2 py-0.5 text-[var(--accent-text)]">{q.subject}</span>
                 <span className="rounded bg-slate-100 px-2 py-0.5">{q.paper}</span>
@@ -109,38 +127,59 @@ export default function SlotPracticePage() {
               <p className="whitespace-pre-line text-base">{q.question}</p>
               {q.image && <img src={q.image} alt="" className="my-3 max-w-full rounded border border-slate-200" />}
               {q.imageContinued && <img src={q.imageContinued} alt="" className="my-3 max-w-full rounded border border-slate-200" />}
+
               <div className="mt-3 space-y-2">
                 {q.options.map((o, i) => {
-                  const isRight = a && a.answer === i;
-                  const isChosen = chosen === i;
-                  const why = a ? whyText(a.whyNot, i) : null;
+                  const isRight = r && r.ans.answer === i;
+                  const isWrongPick = r && !r.correct && chosen === i;
+                  const isChosen = !r && chosen === i;
+                  const why = r ? whyText(r.ans.whyNot, i) : null;
+                  const cls = isRight
+                    ? "border-emerald-500 bg-emerald-50 text-emerald-900"
+                    : isWrongPick
+                      ? "border-red-500 bg-red-50 text-red-900 anim-shake"
+                      : isChosen
+                        ? "border-slate-600 bg-slate-100"
+                        : "border-slate-200 hover:bg-slate-50";
                   return (
                     <div key={i}>
                       <button
                         type="button"
+                        disabled={!!r}
                         onClick={() => setPicked((p) => ({ ...p, [q.id]: i }))}
-                        className={`w-full rounded border px-3 py-2 text-left ${isRight ? "border-emerald-500 bg-emerald-50" : isChosen ? "border-slate-500 bg-slate-100" : "border-slate-200 hover:bg-slate-50"}`}
+                        className={`w-full rounded border px-3 py-2 text-left transition ${cls}`}
                       >
                         <span className="mr-2 font-semibold">{LETTERS[i]}.</span>{o}
-                        {isRight && <span className="ml-2 text-emerald-700">correct</span>}
+                        {isRight && <span className="anim-pop ml-2 inline-block font-semibold text-emerald-700">{r?.correct ? "Correct!" : "Correct answer"}</span>}
+                        {isWrongPick && <span className="ml-2 font-semibold text-red-700">Not this one</span>}
                       </button>
-                      {a && why && !isRight && <p className="ml-2 mt-1 text-xs text-slate-600">{why}</p>}
+                      {r && why && !isRight && <p className="ml-2 mt-1 text-xs text-slate-600">{why}</p>}
                     </div>
                   );
                 })}
               </div>
-              <div className="mt-3">
-                <button type="button" onClick={() => showAnswer(q.id)} className="rounded bg-slate-800 px-3 py-1.5 text-white">
-                  {a ? "Answer shown" : "Show answer"}
-                </button>
+
+              <div className="mt-3 flex flex-wrap items-center gap-3">
+                {!r && (
+                  <button type="button" disabled={chosen === undefined} onClick={() => submit(q)}
+                    className="rounded bg-slate-800 px-4 py-1.5 text-white disabled:opacity-40">
+                    Submit
+                  </button>
+                )}
+                {r && (
+                  <span className={`anim-pop rounded px-3 py-1 font-semibold ${r.correct ? "bg-emerald-100 text-emerald-800" : "bg-red-100 text-red-800"}`}>
+                    {r.correct ? "Correct" : "Wrong"}
+                  </span>
+                )}
               </div>
-              {a && (
+
+              {r && (
                 <div className="mt-3 space-y-2 rounded bg-slate-50 p-3">
-                  <p><span className="font-semibold">Solution: </span>{a.solution}</p>
-                  {a.concept && <p><span className="font-semibold">Concept: </span>{a.concept}</p>}
-                  {a.tricks && <p><span className="font-semibold">Tip: </span>{a.tricks}</p>}
-                  {a.pyqRef && a.pyqRef.paper && (
-                    <p className="text-slate-600">Closest past question: {a.pyqRef.paper}, Q{String(a.pyqRef.question ?? "")}{a.pyqRef.match ? ` (${a.pyqRef.match})` : ""}</p>
+                  <p><span className="font-semibold">Solution: </span>{r.ans.solution}</p>
+                  {r.ans.concept && <p><span className="font-semibold">Concept: </span>{r.ans.concept}</p>}
+                  {r.ans.tricks && <p><span className="font-semibold">Tip: </span>{r.ans.tricks}</p>}
+                  {r.ans.pyqRef && r.ans.pyqRef.paper && (
+                    <p className="text-slate-600">Closest past question: {r.ans.pyqRef.paper}, Q{String(r.ans.pyqRef.question ?? "")}{r.ans.pyqRef.match ? ` (${r.ans.pyqRef.match})` : ""}</p>
                   )}
                 </div>
               )}
