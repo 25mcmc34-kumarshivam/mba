@@ -26,7 +26,11 @@ export type Question = {
   slotTypes?: string[]; // e.g. "CET 2024 Slot 1 · Logical Reasoning · Venn diagrams"
 };
 
+// Rows that are not official papers and are kept out of the test portal.
+export const NOT_FOR_TESTS = ["Self-made", "Slot practice", "CrossQ practice"];
+
 export type Filters = {
+  forTest?: boolean;
   subjects?: string[];
   origins?: string[];
   years?: string[];
@@ -42,6 +46,7 @@ export function buildQuestionFilter(f: Filters): Filter<Document> {
   const q: Filter<Document> = {};
   if (f.subjects?.length) q.subject = { $in: f.subjects };
   if (f.origins?.length) q.origin = { $in: f.origins };
+  else if (f.forTest) q.origin = { $nin: NOT_FOR_TESTS };
   if (f.years?.length) q.year = { $in: f.years.map(Number) };
   if (f.slots?.length) q.slot = { $in: f.slots.map(Number) };
   if (f.sets?.length) q.set = { $in: f.sets };

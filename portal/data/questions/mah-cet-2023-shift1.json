@@ -1,12 +1,12 @@
 [
  {
   "id": "MAH23-001",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Profit and loss",
   "difficulty": "easy",
   "question": "Q1. A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A's share is Rs. 855, the total profit is :",
   "options": [
@@ -18,16 +18,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Let the total profit be Rs. 100. After paying to charity, A's share = (95*3/5) = Rs. 57. If A's share is Rs. 57, total profit = Rs. 100. If A's share is Rs. 855, total profit = (100/57*855) = 1500. CORRECT OPTION : C",
-  "source": "MAH-CET 2023 question paper, Q1"
+  "source": "MAH-CET 2023 question paper, Q1",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-003",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ratio and proportion",
   "difficulty": "easy",
   "question": "Q3. A bag contains 50 P, 25 P and 10 P coins in the ratio 5: 9: 4, amounting to Rs. 206. Find the number of coins of each type respectively.",
   "options": [
@@ -39,16 +41,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Answer: C) 200, 360,160 Explanation: let ratio be x. Hence no. of coins be 5x ,9x , 4x respectively Now given total amount = Rs.206 => (.50)(5x) + (.25)(9x) + (.10)(4x) = 206 we get x = 40 => No. of 50p coins = 200 => No. of 25p coins = 360 => No. of 10p coins = 160",
-  "source": "MAH-CET 2023 question paper, Q3"
+  "source": "MAH-CET 2023 question paper, Q3",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-004",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ratio and proportion",
   "difficulty": "easy",
   "question": "Q4. Two numbers are respectively 20% and 50% more than a third number. The ratio of the two numbers is:",
   "options": [
@@ -60,16 +64,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Answer: C) 4:5 Explanation: Let the third number be x. Then, first number = 120% of x =120x/100 = 6x/5 Second number =150% of x = 150x/100 = 3x/2 Ratio of first two numbers = 6x/5 : 3x/2 = 12x : 15x = 4 : 5",
-  "source": "MAH-CET 2023 question paper, Q4"
+  "source": "MAH-CET 2023 question paper, Q4",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-005",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Percentage",
   "difficulty": "easy",
   "question": "Q5. A student multiplied a number by 3/5 instead of 5/3, What is the percentage error in the calculation ?",
   "options": [
@@ -81,16 +87,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Answer: B) 64 % Explanation: Let the number be x. Then, ideally he should have multiplied by x by 5/3. Hence Correct result was x * (5/3)= 5x/3. By mistake he multiplied x by 3/5 . Hence the result with error = 3x/5 Then, error = (5x/3 - 3x/5) = 16x/15 Error % = (error/True vaue) * 100 = [(16/15) * x/(5/3) * x] * 100 = 64 %",
-  "source": "MAH-CET 2023 question paper, Q5"
+  "source": "MAH-CET 2023 question paper, Q5",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-006",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Q6. Find the odd man out. MAH-CET-2023 Slot-2 2, 5, 10, 17, 26, 37, 50, 64",
   "options": [
@@ -102,16 +110,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. Answer: D) 64 Explanation: (1*1)+1 , (2*2)+1 , (3*3)+1 , (4*4)+1 , (5*5)+1 , (6*6)+1 , (7*7)+1 , (8*8)+1 But, 64 is out of pattern.",
-  "source": "MAH-CET 2023 question paper, Q6"
+  "source": "MAH-CET 2023 question paper, Q6",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-007",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Probability",
   "difficulty": "easy",
   "question": "Q7. Tickets numbered 1 to 20 are mixed up and then a ticket is drawn at random. What is the probability that the ticket drawn has a number which is a multiple of 3 or 5?",
   "options": [
@@ -123,16 +133,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Answer: C) 9/20 Explanation: Here, S = {1, 2, 3, 4, ...., 19, 20}. Let E = event of getting a multiple of 3 or 5 = {3, 6 , 9, 12, 15, 18, 5, 10, 20}. P(E) = n(E)/n(S) = 9/20.",
-  "source": "MAH-CET 2023 question paper, Q7"
+  "source": "MAH-CET 2023 question paper, Q7",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-008",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Averages",
   "difficulty": "easy",
   "question": "Q8. A grocer has a sale of Rs 6435, Rs. 6927, Rs. 6855, Rs. 7230 and Rs. 6562 for 5 consecutive months. How much sale must he have in the sixth month so that he gets an average sale of Rs, 6500 ?",
   "options": [
@@ -144,16 +156,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 4991 Explanation: Total sale for 5 months = Rs. (6435 + 6927 + 6855 + 7230 + 6562) = Rs. 34009. Required sale = Rs.[(6500 x 6) - 34009] = Rs. (39000 - 34009) = Rs. 4991.",
-  "source": "MAH-CET 2023 question paper, Q8"
+  "source": "MAH-CET 2023 question paper, Q8",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-009",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Profit and loss",
   "difficulty": "easy",
   "question": "Q9. If selling price is doubled, the profit triples. Find the profit percent ?",
   "options": [
@@ -165,16 +179,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 100% Explanation: Let the C.P be Rs.100 and S.P be Rs.x, Then The profit is (x-100) Now the S.P is doubled, then the new S.P is 2x New profit is (2x-100) Now as per the given condition; => 3(x-100) = 2x-100 By solving, we get x = 200 Then the Profit percent = (200-100)/100 = 100 Hence the profit percentage is 100%",
-  "source": "MAH-CET 2023 question paper, Q9"
+  "source": "MAH-CET 2023 question paper, Q9",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-010",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q10. If 20% of a = b, then b% of 20 is the same as :",
   "options": [
@@ -186,16 +202,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 4% of a Explanation: 20% of a = b => (20/100) * a = b b% of 20 =(b/100) x 20 = [(20a/100) / 100] x 20= 4a/100 = 4% of a.",
-  "source": "MAH-CET 2023 question paper, Q10"
+  "source": "MAH-CET 2023 question paper, Q10",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-011",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q11. Insert the missing number. 7, 26, 63, 124, 215, 342, (....)",
   "options": [
@@ -207,16 +225,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. Answer: D) 511 Explanation: Numbers are (23 - 1), (33 - 1), (43 - 1), (53 - 1), (63 - 1), (73 - 1) etc. So, the next number is (83 - 1) = (512 - 1) = 511.",
-  "source": "MAH-CET 2023 question paper, Q11"
+  "source": "MAH-CET 2023 question paper, Q11",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-012",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Q12. Find the odd man out. 41, 43, 47, 53, 61, 71, 73, 81",
   "options": [
@@ -228,16 +248,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. Answer: D) 81 Explanation: Each of the numbers except 81 is a prime number.",
-  "source": "MAH-CET 2023 question paper, Q12"
+  "source": "MAH-CET 2023 question paper, Q12",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-013",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "easy",
   "question": "Q13. A clock is set right at 8 a.m. The clock gains 10 minutes in 24 hours will be the true time when the clock indicates 1 p.m. on the following day?",
   "options": [
@@ -249,16 +271,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 48 min. past 12. Explanation: Time from 8 a.m. on a day to 1 p.m. on the following day = 29 hours. 24 hours 10 min. of this clock = 24 hours of the correct clock. 14561456 hrs of this clock = 24 hours of the correct clock. 29 hours of this clock = 24*6145*2924*6145*29 hrs of the correct clock = 28 hrs 48 min of the correct clock. Therefore, the correct time is 28 hrs 48 min. after 8 a.m. This is 48 min. past 12.",
-  "source": "MAH-CET 2023 question paper, Q13"
+  "source": "MAH-CET 2023 question paper, Q13",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-014",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q14. Out of 7 consonants and 4 vowels, how many words of 3 consonants and 2 vowels can be formed?",
   "options": [
@@ -270,16 +294,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 25200 Explanation: Number of ways of selecting (3 consonants out of 7) and (2 vowels out of 4) = (7C37೦3*4C24೦2) = 210. Number of groups, each having 3 consonants and 2 vowels = 210. Each group contains 5 letters. Number of ways of arranging 5 letters among themselves = 5! = 120 Required number of ways = (210 x 120) = 25200.",
-  "source": "MAH-CET 2023 question paper, Q14"
+  "source": "MAH-CET 2023 question paper, Q14",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-015",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Time and work",
   "difficulty": "easy",
   "question": "Q15. A, B and C can do a piece of work in 24 days, 30 days and 40 days respectively. They began the work together but C left 4 days before the completion of the work. In how many days was the work completed?",
   "options": [
@@ -291,16 +317,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 11 days Explanation: One day's work of A, B and C = (1/24 + 1/30 + 1/40) = 1/10. C leaves 4 days before completion of the work, which means only A and B work during the last 4 days. Work done by A and B together in the last 4 days = 4 (1/24 + 1/30) = 3/10. Remaining Work = 7/10, which was done by A,B and C in the initial number of days. Number of days required for this initial work = 7 days. Thus, the total numbers of days required = 4 + 7 = 11 days.",
-  "source": "MAH-CET 2023 question paper, Q15"
+  "source": "MAH-CET 2023 question paper, Q15",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-016",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Mixtures and alligation",
   "difficulty": "easy",
   "question": "Q16. A trader mixes 26 kg of rice at Rs. 20 per kg with 30 kg of rice of other variety at Rs. 36 per kg and sells the mixture at Rs. 30 per kg. His profit percent is:",
   "options": [
@@ -312,16 +340,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Answer: B) 5% Explanation: C.P. of 56 kg rice = Rs. (26 x 20 + 30 x 36) = Rs. (520 + 1080) = Rs. 1600. S.P. of 56 kg rice = Rs. (56 x 30) = Rs. 1680. Gain =(80/1600*100) % = 5%",
-  "source": "MAH-CET 2023 question paper, Q16"
+  "source": "MAH-CET 2023 question paper, Q16",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-017",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ratio and proportion",
   "difficulty": "easy",
   "question": "Q17. Three number are in the ratio of 3 : 4 : 5 and their L.C.M. is 2400. Their H.C.F. is:",
   "options": [
@@ -333,16 +363,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 40 Explanation: Let the numbers be 3x, 4x and 5x. Then, their L.C.M. = 60x. So, 60x = 2400 or x = 40. The numbers are (3 x 40), (4 x 40) and (5 x 40). Hence, required H.C.F. = 40.",
-  "source": "MAH-CET 2023 question paper, Q17"
+  "source": "MAH-CET 2023 question paper, Q17",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-018",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ages",
   "difficulty": "easy",
   "question": "Q18. A father said his son , \" I was as old as you are at present at the time of your birth. \" If the father age is 38 now, the son age 5 years back was :",
   "options": [
@@ -354,16 +386,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 14 Explanation: Let the son's present age be x years .Then, (38 - x) = x => x= 19. Son's age 5 years back = (19 - 5) = 14 years",
-  "source": "MAH-CET 2023 question paper, Q18"
+  "source": "MAH-CET 2023 question paper, Q18",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-019",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q19. If the length of the diagonal of a square is 20cm,then its perimeter must be a. 402–√402cm b. 302–√302cm c. 10cm d. 152–√2cm",
   "options": [
@@ -375,16 +409,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) a Explanation: We know that d=√2s Given diagonal = 20 cm => s = 20/2–√2 cm Therefore, perimeter of the square is 4s = 4 x 20/2–√2 = 402–√2 cm. Q. 20 Answer: C) 427 Explanation: Here the given series is 396, 462, 572, 427, 671, 264. In all the terms, the middle digit is the sum of first and third digit except 427. So the Odd number in the given series is 427.",
-  "source": "MAH-CET 2023 question paper, Q19"
+  "source": "MAH-CET 2023 question paper, Q19",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-021",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Partnership",
   "difficulty": "easy",
   "question": "Q21. A, B and C enter into a partnership and their shares are in the ratio 1/2 : 1/3 : 1/4. After 2 months, A withdraws half of his capital and after 10 months, a profit of Rs. 378 is divided among them. What is B's share ?",
   "options": [
@@ -396,16 +432,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 144 Explanation: Ratio of initial investments = 1/2 : 1/3 : 1/4 = 6 : 4 : 3. Let their initial investments be 6x, 2x and 3x respectively. A : B : C = (6x * 2 + 3x * 10) : (4x * 12) : (3x * 12) = 42 : 48 : 36 = 7 : 8 : 6. B's share = Rs. (378 * 8/21) = Rs. 144.",
-  "source": "MAH-CET 2023 question paper, Q21"
+  "source": "MAH-CET 2023 question paper, Q21",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-022",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Compound interest",
   "difficulty": "easy",
   "question": "Q22. The compound interest on rs.30000 at 7% per annum is Rs.4347. The period is",
   "options": [
@@ -417,16 +455,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Answer: A) 2 years Explanation: Amount = Rs.(30000+4347) = Rs.34347 let the time be n years Then,30000(1+7/100)^n = 34347 (107/100)^n = 34347/30000 = 11449/10000 = (107/100)^2 n = 2years",
-  "source": "MAH-CET 2023 question paper, Q22"
+  "source": "MAH-CET 2023 question paper, Q22",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-023",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "easy",
   "question": "Q23. At what time between 2 and 3 o'clock will the hands of a clock be together?",
   "options": [
@@ -438,16 +478,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Answer: B) (10 + 10/11) min past 2 Explanation: At 2 o'clock, the hour hand is at 2 and the minute hand is at 12, i.e. they are 10 min spaces apart. To be together, the minute hand must gain 10 minutes over the hour hand. Now, 55 minutes are gained by it in 60 min. 10 minutes will be gained in 6055×106055×10 min. = 101011101011 min. The hands will coincide at 101011101011 min. past 2.",
-  "source": "MAH-CET 2023 question paper, Q23"
+  "source": "MAH-CET 2023 question paper, Q23",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-121",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q121. Statements: No toffee is coffee. No sweet is toffee. Conclusions: I. No coffee is sweet. II. All sweets are coffee. OPTIONS",
   "options": [
@@ -459,16 +501,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. E + E = No conclusion Thus, neither conclusion I nor conclusion II follows. Hence, option D is correct.",
-  "source": "MAH-CET 2023 question paper, Q121"
+  "source": "MAH-CET 2023 question paper, Q121",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-122",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q122. Statements: All medals are awards. All rewards are medals. Conclusions: I. All rewards are awards. II. All awards are medals. OPTIONS",
   "options": [
@@ -480,16 +524,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. All rewards are medals (A) + All medals are awards (A) = A + A = A = All rewards are awards. Hence, conclusion I follows. But, conclusion II does not follow. Hence, option A is correct.",
-  "source": "MAH-CET 2023 question paper, Q122"
+  "source": "MAH-CET 2023 question paper, Q122",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-123",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q123. Statements: Some trees are plants. All bushes are plants. Conclusions: I. At least some trees are bushes. II. Some trees are definitely not bushes. OPTIONS",
   "options": [
@@ -501,16 +547,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. All bushes are plants + Some plants are trees = A + I = No conclusion. Hence, neither conclusion I nor conclusion II follows. However, since they make a complementary pair I-O, therefore, either conclusion I or conclusion II follows. Hence, option C is correct.",
-  "source": "MAH-CET 2023 question paper, Q123"
+  "source": "MAH-CET 2023 question paper, Q123",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-124",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q124. Statements: All bottles are glasses. No cup is a glass. Conclusions: I. No bottle is a cup. II. At least some glasses are bottles. OPTIONS",
   "options": [
@@ -522,16 +570,18 @@
   ],
   "answer": 4,
   "solution": "Answer: Option E. All bottles are glasses (A) + [No cup is a glass (E)] = No glass is a cup (E) = A + E = E = No bottle is a cup. Hence, conclusion I follows. Again , All bottles are glasses (A) = Some glasses are bottles (I). It means, At least some glasses are bottles. Hence conclusion II follows. Thus, both conclusion I and II follow. Hence, option E is correct.",
-  "source": "MAH-CET 2023 question paper, Q124"
+  "source": "MAH-CET 2023 question paper, Q124",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-125",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q125. Statements: All windows are doors. All entrances are windows. No gate is a door. Conclusions: I. At least some windows are gates. II. No gate is an entrance. OPTIONS",
   "options": [
@@ -543,16 +593,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. All entrances are windows (A) + All windows are doors (A) + [No gate is a door (E)] = No door is a gate (E) = A + E = E = No entrance is a gate. Hence, conclusion II follows . Again, All window are doors (A) + [No gate is a door (E)] = No door is a gate (E) = A + E = E = No window is a gate. Thus, conclusion I does not follow. Hence, option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q125"
+  "source": "MAH-CET 2023 question paper, Q125",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-126",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q126. All planets are stars. All meteors are planets. No orbit is a star. Conclusions: I. All meteors are stars. II. No planet is an orbit. OPTIONS",
   "options": [
@@ -564,16 +616,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. All planets are stars (A) + All meteors are planets (A) = A + A = A = All meteors are stars. This is conclusion I follows. All planets are stars (A) + No orbit is a star (E) = A + E = E = No planet is an orbit. This is conclusion II follows. Hence, both conclusion I and conclusion II follows. Hence, option D is correct.",
-  "source": "MAH-CET 2023 question paper, Q126"
+  "source": "MAH-CET 2023 question paper, Q126",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-142",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "difficult",
   "question": "Q142. Who has birthday on 28th September?",
   "options": [
@@ -585,16 +639,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. Correct Option: D The following common explanation, we get \"Yadav-28th September\".Hence, option D is correct. Case: 1 Days Month Date Person 31 May 17 Ximon 28 Rahim 30 June 17 Pratheep 28 Uday 31 July 17 Wafiq 28 Tushar 30 Sep 17 Zaheer 28 Yadav",
-  "source": "MAH-CET 2023 question paper, Q142"
+  "source": "MAH-CET 2023 question paper, Q142",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-143",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "difficult",
   "question": "Q143. Who among the following have birthdays between 28th June and 17th September?",
   "options": [
@@ -606,16 +662,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Correct Option: C The following common explanation, we get \"Both Wafiq and Tushar\". Wafiq-17th July & Tushar-28th July Hence, option C is correct. Case: 1 Days Month Date Person 31 May 17 Ximon 28 Rahim 30 June 17 Pratheep 28 Uday 31 July 17 Wafiq 28 Tushar 30 Sep 17 Zaheer 28 Yadav",
-  "source": "MAH-CET 2023 question paper, Q143"
+  "source": "MAH-CET 2023 question paper, Q143",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-144",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "difficult",
   "question": "Q144. How many persons have their birthdays between Pratheep and Zaheer?",
   "options": [
@@ -627,16 +685,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Correct Option: C The following common explanation, we get \"Three\". Hence, option C is correct. Case: 1 Days Month Date Person 31 May 17 Ximon 28 Rahim 30 June 17 Pratheep 28 Uday 31 July 17 Wafiq 28 Tushar 30 Sep 17 Zaheer 28 Yadav",
-  "source": "MAH-CET 2023 question paper, Q144"
+  "source": "MAH-CET 2023 question paper, Q144",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-145",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "difficult",
   "question": "Q145. On which of the following dates Uday has his birthday?",
   "options": [
@@ -648,16 +708,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B From the following explanation we get “Uday – 28th June”. Hence option B is correct. Case: 1 Days Month Date Person 31 May 17 Ximon 28 Rahim 30 June 17 Pratheep 28 Uday 31 July 17 Wafiq 28 Tushar 30 Sep 17 Zaheer 28 Yadav",
-  "source": "MAH-CET 2023 question paper, Q145"
+  "source": "MAH-CET 2023 question paper, Q145",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-146",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q146. Which of the following statements is correct? I. Two persons have their birthdays between the birthday of Rahim and Uday. II. Wafiq’s birthday is after Tushar’s birthday. III. Ximon and Yadav have their birthdays in the beginning and end respectively.",
   "options": [
@@ -669,16 +731,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Correct Option: C From the following explanation, we get “Ximon and Yadav have their birthdays in the beginning and end respectively” is the true statement. Hence option C is correct. Case: 1 Days Month Date Person 31 May 17 Ximon 28 Rahim 30 June 17 Pratheep 28 Uday 31 July 17 Wafiq 28 Tushar 30 Sep 17 Zaheer 28 Yadav",
-  "source": "MAH-CET 2023 question paper, Q146"
+  "source": "MAH-CET 2023 question paper, Q146",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-153",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q153. In a fair, there are six types of rides viz. Roller Coaster, Ferris wheel, Fast Forward, Mad Bull, Big Beat and Loco Motion which are priced differently. Their prices ranged between Rs. 70 and Rs. 150. What is the price of the ride which is priced second lowest? Statement I : Loco Motion was priced 25 rupees higher than Big Beat. Roller Coaster was priced Rs. 110, which was not the highest price, but was higher than the price of Ferris Wheel. Statement II : Big Beat was priced Rs. 80, which is just lower than that of Ferris Wheel, whose price is a multiple of 5. Only two rides were priced below Rs. 100. Big Beat and Mad Bull share the maximum difference of prices. The price of Loco Motion was 10 rupees more than that of Ferris Wheel.",
   "options": [
@@ -690,16 +754,18 @@
   ],
   "answer": 4,
   "solution": "Answer: Option E. Correct Option: E In a fair, there are six types of rides viz. Roller Coaster, Ferris wheel, Fast Forward, Mad Bull, Big Beat and Loco Motion which are priced differently. Their prices ranged between Rs. 70 and Rs. 150. What is the price of the ride which is priced second lowest? Statement I: Loco Motion was priced 25 rupees higher than Big Beat. Roller Coaster was priced Rs. 110, which was not the highest price, but was higher than the price of Ferris Wheel. Statement II: Big Beat was priced Rs. 80, which is just lower than that of Ferris Wheel, whose price is a multiple of 5. Only two rides were priced below Rs. 100. Big Beat and Mad Bull share the maximum difference of prices. The price of Loco Motion was 10 rupees more than that of Ferris Wheel. Checking statement I: Loco Motion > Big Beat Thus, we cannot figure out the price of second lowest ride with the given hints. Hence data in ",
-  "source": "MAH-CET 2023 question paper, Q153"
+  "source": "MAH-CET 2023 question paper, Q153",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-154",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q154. Find the code for \"drive\"? Statement I : 'slow move road' is coded as 'ge hu ba' and 'traffic rules drive' is coded as 'to la se'. Statement II : 'road rules follow' is coded as 'hu ve la' and 'slow traffic change' is coded as 'to ba nu'.",
   "options": [
@@ -711,16 +777,18 @@
   ],
   "answer": 4,
   "solution": "Answer: Option E. Correct Option: E Find the code for \"drive\"? Statement I: 'slow move road' is coded as 'ge hu ba' and 'traffic rules drive' is coded as 'to la se'. Statement II: 'road rules follow' is coded as 'hu ve la' and 'slow traffic change' is coded as 'to ba nu'. Checking statement I: Code for the word drive cannot be found. Hence data in statement I alone is not sufficient. Checking statement II: Code for the word drive cannot be found because it is not mentioned in statement II. Hence data in statement II alone is not sufficient. Checking both statements I and II: Code for drive is 'se'. Hence data in both the statements together is necessary to answer the question. Hence option E is correct.",
-  "source": "MAH-CET 2023 question paper, Q154"
+  "source": "MAH-CET 2023 question paper, Q154",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-155",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q155. Point Z is in which direction from Point B? Statement I : Point X is towards 15m south of Point Y. Point Z is towards 5m west of Point X, which is 13m south-east of Point B. Statement II : Point B is 6m west of Point X. Point Y is 12m east of Point Z, which is 8m to the north of Point X.",
   "options": [
@@ -732,16 +800,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Correct Option: C Point Z is in which direction from Point B? Statement I: Point X is towards 15m south of Point Y. Point Z is towards 5m west of Point X, which is 13m south-east of Point B. Statement II: Point B is 6m west of Point X. Point Y is 12m east of Point Z, which is 8m to the north of Point X. Checking statement I: We can have the following arrangement: Thus, Point Z is in south from Point B. Hence data in statement I alone is sufficient. Checking statement II: We can have the following arrangement: Thus Point Z is in north-east from Point B. Hence data in statement II alone is sufficient. Hence data in either statement I or II is sufficient to answer the question. Hence option C is correct.",
-  "source": "MAH-CET 2023 question paper, Q155"
+  "source": "MAH-CET 2023 question paper, Q155",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-156",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q156. Find the code for \"river\"? Statement I : 'work never down' is coded as 'ge hu ba' and 'my river work' is coded as 'to la se'. Statement II : 'down river house' is coded as 'hu ve la' and 'work my friend' is coded as 'to ba nu'.",
   "options": [
@@ -753,16 +823,18 @@
   ],
   "answer": 4,
   "solution": "Answer: Option E. Correct Option: E Find the code for \"river\"? Statement I: 'work never down' is coded as 'ge hu ba' and 'my river work' is coded as 'to la se'. Statement II: 'down river house' is coded as 'hu ve la' and 'work my friend' is coded as 'to ba nu'. Checking statement I: Code for the word river cannot be found. Hence data in statement I alone is not sufficient. Checking statement II: Code for the word river cannot be found. Hence data in statement II alone is not sufficient. Checking both statements I and II: Code for river is 'la'. Hence data in both the statements together is necessary to answer the question. Hence option E is correct.",
-  "source": "MAH-CET 2023 question paper, Q156"
+  "source": "MAH-CET 2023 question paper, Q156",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-157",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Number system",
   "difficulty": "difficult",
   "question": "Q157. If one is subtracted from each odd number and two is added to each even number then how many numbers thus formed will be divisible by three?",
   "options": [
@@ -774,16 +846,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Given sequence: 645 172 843 241 463 571 New sequence: 644 174 842 240 462 570 We know that a number is divisible by 3 if the sum of its digits is also divisible by 3. Following this, we can observe that the numbers '174', '240', '462' and '570' are divisible by 3. Hence, Option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q157"
+  "source": "MAH-CET 2023 question paper, Q157",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-158",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Number system",
   "difficulty": "difficult",
   "question": "Q158. What will be the resultant number if the second digit of the second highest number is multiplied by the third digit of the highest number?",
   "options": [
@@ -795,16 +869,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Given sequence: 645 172 843 241 463 571 Second highest number: 645 Its 2nd digit = 4 Highest number: 843 Its 3rd digit = 3 Clearly, the resultant = 4 × 3 = 12 Hence, Option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q158"
+  "source": "MAH-CET 2023 question paper, Q158",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-159",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q159. What is the difference between the second digit of the third highest number and the third digit of the lowest number?",
   "options": [
@@ -816,16 +892,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Given sequence: 645 172 843 241 463 571 Third highest number: 571 Its 2nd digit = 7 Lowest number: 172 Its 3rd digit = 2 Clearly, the resultant difference = 7 – 2 = 5 Hence, Option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q159"
+  "source": "MAH-CET 2023 question paper, Q159",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-160",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q160. If all the digits in each of the numbers are arranged in descending order within the number, which of the following numbers given in the original sequence will become the lowest number in the new arrangement?",
   "options": [
@@ -837,16 +915,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Given sequence: 645 172 843 241 463 571 New sequence: 654 721 843 421 643 751 Clearly, 421 is the lowest here and its original number is 241. Hence, Option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q160"
+  "source": "MAH-CET 2023 question paper, Q160",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-161",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "difficult",
   "question": "Q161. If in each number the first and the third digits are interchanged then which originally given number will be the highest number in the new arrangement?",
   "options": [
@@ -858,16 +938,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Given sequence: 645 172 843 241 463 571 New sequence: 546 271 348 142 364 175 Clearly, 645 has become the highest number in the new sequence. Hence, Option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q161"
+  "source": "MAH-CET 2023 question paper, Q161",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-170",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "difficult",
   "question": "Q170. 1. Mother 2. Child 3. Milk 4. Cry 5. Smile",
   "options": [
@@ -879,16 +961,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B When a child feels hungry, it cries. The mother, then, feeds it with milk and it, then, smiles. So, the correct sequence is- Hence, the option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q170"
+  "source": "MAH-CET 2023 question paper, Q170",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-171",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "difficult",
   "question": "Q171. 1. Gold 2. Iron 3. Sand 4. Copper 5. Silver",
   "options": [
@@ -900,16 +984,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Correct Option: B Clearly, the given names when arranged in order of increasing value, i.e., from cheapest to the most expensive, form the sequence : Sand, Iron, Copper, Silver, Gold. Thus, the correct Sequence is 3, 2, 4, 5, 1. Hence, the option B is correct.",
-  "source": "MAH-CET 2023 question paper, Q171"
+  "source": "MAH-CET 2023 question paper, Q171",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-037",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Percentage",
   "difficulty": "easy",
   "question": "Q37. Number of students appeared from state B in 2009 is about what percent of total students appeared from state A?",
   "options": [
@@ -921,16 +1007,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. (d); Required percent = 760 2640 × 100 = 28.78% ≈ 28%",
-  "source": "MAH-CET 2023 question paper, Q37"
+  "source": "MAH-CET 2023 question paper, Q37",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-038",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q38. What is the difference between the total number of students from state A in 2004 and 2005 together and those of state B in 2008 and 2009 together?",
   "options": [
@@ -942,16 +1030,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. (c); Total students from state A in 2004 and 2005 = 260 + 320 = 580 Total students from state B in 2008 and 2009 = 440 + 760 = 1200 Difference = 1200 − 580 = 620",
-  "source": "MAH-CET 2023 question paper, Q38"
+  "source": "MAH-CET 2023 question paper, Q38",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-039",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ratio and proportion",
   "difficulty": "easy",
   "question": "Q39. What is the ratio of number of students appeared in examination from state B in 2004 ,2006 and 2008 to the number of students appeared from state A in 2005,2007 and 2009?",
   "options": [
@@ -963,16 +1053,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. (b); Required Ratio = 340+320+440 320+660+440 = 1100 1420 = 55 71",
-  "source": "MAH-CET 2023 question paper, Q39"
+  "source": "MAH-CET 2023 question paper, Q39",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-041",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Averages",
   "difficulty": "easy",
   "question": "Q41. What is the difference between average number of students from state A and state B?",
   "options": [
@@ -984,16 +1076,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. (c); Difference = 3120/ 6 – 2640/ 6 = 520 −440 = 80",
-  "source": "MAH-CET 2023 question paper, Q41"
+  "source": "MAH-CET 2023 question paper, Q41",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-075",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Pair Formation",
   "difficulty": "moderate",
   "question": "Q75. It is often better to try repairing an old vehicle than to junk it.",
   "options": [
@@ -1005,16 +1099,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q75"
+  "source": "MAH-CET 2023 question paper, Q75",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-076",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q76. Vijayendra eats faster than me.",
   "options": [
@@ -1026,16 +1122,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q76"
+  "source": "MAH-CET 2023 question paper, Q76",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-077",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Time and work",
   "difficulty": "moderate",
   "question": "Q77. I think everybody in this office works faster than me.",
   "options": [
@@ -1047,16 +1145,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. ANSWER B",
-  "source": "MAH-CET 2023 question paper, Q77"
+  "source": "MAH-CET 2023 question paper, Q77",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-078",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Number system",
   "difficulty": "moderate",
   "question": "Q78. Neither of the two boys’ explanations were satisfactory.",
   "options": [
@@ -1068,16 +1168,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. ANSWER C",
-  "source": "MAH-CET 2023 question paper, Q78"
+  "source": "MAH-CET 2023 question paper, Q78",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-079",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q79. Many people take spirituality very seriously and _____ about those who do not worrying about them and _____ them to believe.",
   "options": [
@@ -1089,16 +1191,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q79"
+  "source": "MAH-CET 2023 question paper, Q79",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-080",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q80. Unless new reserves are found soon, the world’s supply of coal is being ______ in such a way that with demand continuing to grow at present rates reserves will be ______ by the year 2050.",
   "options": [
@@ -1110,16 +1214,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. ANSWER B",
-  "source": "MAH-CET 2023 question paper, Q80"
+  "source": "MAH-CET 2023 question paper, Q80",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-081",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q81. If you are ______, you tend to respond to stressful situations, in a calm secure, steady and ______ way.",
   "options": [
@@ -1131,16 +1237,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. ANSWER A",
-  "source": "MAH-CET 2023 question paper, Q81"
+  "source": "MAH-CET 2023 question paper, Q81",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-082",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q82. Management can be defined as the process of _____ organizational goals and non-human resources to _____ improve value added to the world.",
   "options": [
@@ -1152,16 +1260,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q82"
+  "source": "MAH-CET 2023 question paper, Q82",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-083",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Time and work",
   "difficulty": "moderate",
   "question": "Q83. If you are an introvert, you _______ to prefer working alone and, if possible, will _______ towards projects where you can work by yourself or with as few people as possible.",
   "options": [
@@ -1173,16 +1283,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. ANSWER C Q.84 ANSWER C",
-  "source": "MAH-CET 2023 question paper, Q83"
+  "source": "MAH-CET 2023 question paper, Q83",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-085",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q85. Which of the following have the Chinese identified as their pitfall(s) from their past? A. Lack of orientation of Science and Technology towards economic growth. B. Lack of mechanisms in their economic activities to promote use of Science and Technology. C. Neglect of Science and Technology as a strategic measure for empowerment.",
   "options": [
@@ -1194,16 +1306,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q85"
+  "source": "MAH-CET 2023 question paper, Q85",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-086",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q86. Which of the following is/are the expected result/s of China’s new visions? A. To augment peoples’ standard of living. B. To tackle pressure effectively brought on by the population. C. To utilize modern technology for bringing the latent power under control.",
   "options": [
@@ -1215,16 +1329,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q86"
+  "source": "MAH-CET 2023 question paper, Q86",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-087",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q87. Which of the following is the essence of the contents of the passage?",
   "options": [
@@ -1236,16 +1352,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q87"
+  "source": "MAH-CET 2023 question paper, Q87",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-088",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Time and work",
   "difficulty": "moderate",
   "question": "Q88. Teenagers are best reached via their favourite pastimes and hobbies – internet, music, movies, peer groups, sports, etc. It is through these very formats they can be told of things that would be good for them in the long run – decency, patriotism, honesty, hard work, fair play, community feeling, harmony and tolerance. Being natural rebels, no teenager likes to be lectured. These values must be communicated to them in palatable ways of their own choice via their own favorite communication modes. Only then will the lessons stick. Which of these can be derived from the passage:",
   "options": [
@@ -1257,16 +1375,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. ANSWER D",
-  "source": "MAH-CET 2023 question paper, Q88"
+  "source": "MAH-CET 2023 question paper, Q88",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-089",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q89. Brushing your teeth regularly, no matter which toothpaste you use, will reduce your chances of tooth decay. Scientists have concluded that, when you brush, you reduce tooth decay by removing the film of plaque that forms on teeth and gums. So, you can forget about fluorides: brush your teeth carefully and say goodbye to cavities Which one of the following is a criticism of the reasoning in the argument?",
   "options": [
@@ -1278,16 +1398,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. ANSWER (b)",
-  "source": "MAH-CET 2023 question paper, Q89"
+  "source": "MAH-CET 2023 question paper, Q89",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-091",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q91. What is the main point of paragraph 4?",
   "options": [
@@ -1299,16 +1421,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. The 4th paragraph is suggesting that definitely the government should start interfering and the reasons are given for it. Hence, Option (b) is correct.",
-  "source": "MAH-CET 2023 question paper, Q91"
+  "source": "MAH-CET 2023 question paper, Q91",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-092",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q92. What is the writer's attitude to the role of government in the Hong Kong economy?",
   "options": [
@@ -1320,16 +1444,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. It is clearly written in the passage. Hence, Option (c) is correct.",
-  "source": "MAH-CET 2023 question paper, Q92"
+  "source": "MAH-CET 2023 question paper, Q92",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-093",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q93. In paragraph 4 'endure' could be replaced by which of the following?",
   "options": [
@@ -1341,16 +1467,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. \"It means to bear or to put up with\". Hence, Option (d) is correct.",
-  "source": "MAH-CET 2023 question paper, Q93"
+  "source": "MAH-CET 2023 question paper, Q93",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-103",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Spelling",
+  "topic": "Vocabulary",
   "difficulty": "moderate",
   "question": "Q103. Select the correctly spelt word.",
   "options": [
@@ -1362,16 +1490,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B (Surveillance) is the correctly spelt word.",
-  "source": "MAH-CET 2023 question paper, Q103"
+  "source": "MAH-CET 2023 question paper, Q103",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Spelling"
  },
  {
   "id": "MAH23-106",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q106. Tenacious…..",
   "options": [
@@ -1383,16 +1513,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. OPTION A",
-  "source": "MAH-CET 2023 question paper, Q106"
+  "source": "MAH-CET 2023 question paper, Q106",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-107",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q107. Terse……",
   "options": [
@@ -1404,16 +1536,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. OPTION A",
-  "source": "MAH-CET 2023 question paper, Q107"
+  "source": "MAH-CET 2023 question paper, Q107",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-108",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Time and work",
   "difficulty": "moderate",
   "question": "Q108. Maya Said to him, “You can do this work.”",
   "options": [
@@ -1425,16 +1559,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. OPTION A",
-  "source": "MAH-CET 2023 question paper, Q108"
+  "source": "MAH-CET 2023 question paper, Q108",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-109",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q109. Read the following passage and answer the given questions: Abraham Lincoln served as the 16th President of the United States. vet he never went to college. In fact, Lincoln had nearly no formal education whatsoever, attending schools for less than a vear throughout his childhood. Yet this should not be construed to mean that Lincoln was ignorant or unlearned; on the contrary, he was one of the most well-read leaders of the time. The fact is that Abraham Lincoln educated himself by studying books of religion, philosophy, and literature, and he continued his voracious reading throughout his life. A lack of public school education did not prevent Lincoln from becoming a great leader. He led the United States through four years of civil war, which threatened to divide the nation into two separate countries. He was a powerful opponent of slavery, and it was largely through his leadership that slavery was abolished in this country. Lincoln's determination to educate himself through diligent reading also led to his reputation as a great orator-and even today his speeches are quoted and studied worldwide. He serves as an example of a great leader and a great reader. His love of books and good literature enabled Abe Lincoln to rise to world renown. Identify the part of speech of the word \"renown\" in the context of the given passage.",
   "options": [
@@ -1446,16 +1582,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. OPTION 3",
-  "source": "MAH-CET 2023 question paper, Q109"
+  "source": "MAH-CET 2023 question paper, Q109",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-110",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "moderate",
   "question": "Q110. Directions: Read the passage given below and answer the questions that follow by choosing the correctmost appropriate options: On his way back from Tokyo, Chief Minister M.K. Stalin on Wednesday wrote to Union Minister for Civil Aviation Jyotiraditya Scindia, requesting him to re-introduce direct flight connectivity between Tokyo and Chennai. He also sought more flights between Singapore and Madurai. The Chief Minister visited Japan and Singapore to invite industrialists to the Global Investors' Meet in Chennai in January The direct flight between Chennai and Tokyo, launched in October 2019 by All Nippon Airways (ANA), was discontinued during the COVID-19 pandemic, he pointed out. The lack of direct flight connectivity more than doubles the travel time between these two destinations by about seven hours, which is significant. There have been persistent requests from the Japanese business community in Tamil Nadu to resume direct flight services between Chennai and Tokyo,\" he said. Several Japanese conglomerates such as Nissan, Toshiba, Yamaha, Komatsu, Mitsubishi and Hitachi had set up manufacturing facilities in Tamil Nadu. Of the 12 industrial townships established in India under the Japan-India Investment Promotion Partnership Program, three were in Tamil Nadu. With over 600 Japanese companies having establishments in the State for the past two decades, the influx of Japanese expatriates had gradually increased. Chennai was home to the largest Japanese community in India, Mr. Stalin said. Uitarature MCO Linguistics MCD \"At the same time, Japan also has a significant Tamil diaspora, particularly professionals in fields related to information Technology and finance. As a result, there has been a steady strengthening of economic and cultural relations between Tamil Nadu and Japan, and people- to-people relationships in the form of tourism are also growing the Chief Minister said. Singapore had nearly 4 lakh people of Tamil origin, who maintained links with their native towns and villages, predominantly in southern Tamil Nadu. Further, many people travelled from the southern districts of Tamil Nadu to Singapore for employment, the Chief Minister said. While there are multiple daily fights between Singapore and Chenna and Tiruchi and one daily fight between Singapore and Coimbatore, there is only a tri-weekly fight between Singapore and Madurai. This need for more flight services between Singapore and Madural was raised by the Minister for Home Affairs and Law of the Government of Singapore, K Shanmugam, when he met me,\" Mr. Stalin said. A similar request was made by many members of the Tamil diaspora in Singapore, Mr. Stalin said. Twould be grateful the request for permitting more fights between Singapore and Madural is favourably considered he added What is the main theme or focus of the passage?",
   "options": [
@@ -1467,16 +1605,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. OPTION 4",
-  "source": "MAH-CET 2023 question paper, Q110"
+  "source": "MAH-CET 2023 question paper, Q110",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-116",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q116. 5760 ÷ 45 × 15 = ?",
   "options": [
@@ -1488,16 +1628,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. OPTION C",
-  "source": "MAH-CET 2023 question paper, Q116"
+  "source": "MAH-CET 2023 question paper, Q116",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-117",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q117. 81% of 2300 – 34% of 550 = ?",
   "options": [
@@ -1509,16 +1651,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. OPTION B For Books Mocks or Classroom / Online Courses Contact Cetking: Thane – 09930028086, Vashi – 09820377380, Dadar – 09167917984, Andheri – 09833579791, Borivali – 082919 84030, Pune – 09167690141, Nashik – 08796489499, Nagpur - 7045725232, Aurangabad – 08796489499. Books and Online Programs: Books Mocks Shortcuts eClasses Workshops Call 09594938931, 07045094141. Or Buy online directly: https://www.cetking.in/shop/",
-  "source": "MAH-CET 2023 question paper, Q117"
+  "source": "MAH-CET 2023 question paper, Q117",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-118",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q118. 25639 – 5252 – 3232 = ?",
   "options": [
@@ -1530,16 +1674,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. OPTION C",
-  "source": "MAH-CET 2023 question paper, Q118"
+  "source": "MAH-CET 2023 question paper, Q118",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-002",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q2. In an election between two candidates, one got 55% of the total valid votes, 20% of the votes were invalid. If the total number of votes was 7500, the number of valid votes that the other candidate got, was :",
   "options": [
@@ -1551,16 +1697,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Valid votes = 80% of 7500 = 6000. The other candidate got 45% of valid votes: 6000 x 0.45 = 2700.",
-  "source": "MAH-CET 2023 question paper, Q2"
+  "source": "MAH-CET 2023 question paper, Q2",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-020",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Q20. Find the odd man out? 396, 462, 572, 427, 671, 264.",
   "options": [
@@ -1572,16 +1720,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Every number except 427 is divisible by 11 (396, 462, 572, 671, 264). 427 = 7 x 61 is not, so it is the odd one out.",
-  "source": "MAH-CET 2023 question paper, Q20"
+  "source": "MAH-CET 2023 question paper, Q20",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-025",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Number system",
   "difficulty": "easy",
   "question": "Q25. If (x - 6) is the HCF of x2 - 2x - 24 and x2 - kx - 6 then the value of k is",
   "options": [
@@ -1593,16 +1743,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. x-6 divides x^2-2x-24 = (x-6)(x+4). Substituting x=6 into x^2-kx-6 gives 36-6k-6=0, so k=5.",
-  "source": "MAH-CET 2023 question paper, Q25"
+  "source": "MAH-CET 2023 question paper, Q25",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-029",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q29. Which of the following should be added to make x4 + 64 a perfect square",
   "options": [
@@ -1614,16 +1766,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. x^4+64 + 16x^2 = (x^2+8)^2 is a perfect square, so 16x^2 must be added.",
-  "source": "MAH-CET 2023 question paper, Q29"
+  "source": "MAH-CET 2023 question paper, Q29",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-031",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q31. The values of a and b if 4x 4 − 24x 3 + 76x 2 + ax +b is a perfect square are",
   "options": [
@@ -1635,16 +1789,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Matching (2x^2+px+q)^2 with 4x^4-24x^3+76x^2+ax+b gives p=-6, q=10, a=2pq=-120, b=q^2=100.",
-  "source": "MAH-CET 2023 question paper, Q31"
+  "source": "MAH-CET 2023 question paper, Q31",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-032",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Algebra",
   "difficulty": "easy",
   "question": "Q32. If the roots of the equation q2x2 + p2x + r2 = 0 are the squares of the roots of the equation qx2 + px + r = 0 , then q, p, r are in _____",
   "options": [
@@ -1656,16 +1812,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Sum/product of squared roots gives p^2 = qr, so q, p, r are in G.P.",
-  "source": "MAH-CET 2023 question paper, Q32"
+  "source": "MAH-CET 2023 question paper, Q32",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-033",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Algebra",
   "difficulty": "easy",
   "question": "Q33. Graph of a linear polynomial is a",
   "options": [
@@ -1677,16 +1835,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. The graph of a linear polynomial is a straight line.",
-  "source": "MAH-CET 2023 question paper, Q33"
+  "source": "MAH-CET 2023 question paper, Q33",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-034",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Algebra",
   "difficulty": "easy",
   "question": "Q34. The number of points of intersection of the quadratic polynomial x2 + 4x + 4 with the X axis is",
   "options": [
@@ -1698,16 +1858,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. x^2+4x+4 = (x+2)^2 touches the X axis at one point.",
-  "source": "MAH-CET 2023 question paper, Q34"
+  "source": "MAH-CET 2023 question paper, Q34",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-036",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Arithmetic Reasoning",
   "difficulty": "easy",
   "question": "Q36. If A is a 2 ×3 matrix and B is a 3 ×4 matrix, how many columns does AB have",
   "options": [
@@ -1719,16 +1881,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. A (2x3) times B (3x4) gives a 2x4 matrix, so AB has 4 columns.",
-  "source": "MAH-CET 2023 question paper, Q36"
+  "source": "MAH-CET 2023 question paper, Q36",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-042",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Discount",
   "difficulty": "easy",
   "question": "Q42. A seller mark the price 50% above the cost price and give 10% discount on an item. While selling he cheats customer by giving 20% less in weight .Find his overall profit percent(approximate)?",
   "options": [
@@ -1740,16 +1904,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Marked price 1.5C, sells at 10% off = 1.35C. Customer gets only 80% of the weight, so cost per paid unit = 0.8C. Profit = (1.35C - 0.8C)/0.8C = 68.75%, about 68%.",
-  "source": "MAH-CET 2023 question paper, Q42"
+  "source": "MAH-CET 2023 question paper, Q42",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-043",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Mixtures and alligation",
   "difficulty": "easy",
   "question": "Q43. There are 81 liters pure milk in a container. One-third of milk is replaced by water in the container. Again one-third of mixture is extracted and equal amount of water is added. What is the ratio of milk to water in the new mixture?",
   "options": [
@@ -1761,16 +1927,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. Start: milk 81, water 0. Replace 1/3 with water: milk 54, water 27. Remove 27 L of mixture (milk 18, water 9): milk 36, water 18. Add 27 L water: milk 36, water 45. Ratio 4:5.",
-  "source": "MAH-CET 2023 question paper, Q43"
+  "source": "MAH-CET 2023 question paper, Q43",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-044",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ages",
   "difficulty": "easy",
   "question": "Q44. . A is 2 years older than B while B is 3 year younger than C. The ratio of age of A 6 years hence and B 2 years ago is 5:3. What was age of C 6 years ago?",
   "options": [
@@ -1782,16 +1950,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. A = B+2, C = B+3. (A+6)/(B-2) = 5/3 gives 3B+24 = 5B-10, so B=17 and C=20. C six years ago was 14.",
-  "source": "MAH-CET 2023 question paper, Q44"
+  "source": "MAH-CET 2023 question paper, Q44",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-046",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Averages",
   "difficulty": "easy",
   "question": "Q46. The average marks in Science subject of a class of 20 students is 68. If the marks of two students were misread as 48 and 65 of the actual marks 72 and 61 respectively, then what would be the correct average?",
   "options": [
@@ -1803,16 +1973,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Total of 20 marks = 1360. Corrections add (72-48)+(61-65) = 20, so the corrected total is 1380 and the average is 69.",
-  "source": "MAH-CET 2023 question paper, Q46"
+  "source": "MAH-CET 2023 question paper, Q46",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-048",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Q48. Which figure completes the series?",
   "options": [
@@ -1825,16 +1997,18 @@
   "answer": 1,
   "solution": "Answer: Option B. Within each square the 3 squares on the left move down one step and the 4 shapes on the right move down one step per frame.",
   "source": "MAH-CET 2023 question paper, Q48",
-  "image": "/questions/mah-cet-2023-shift1/p10.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p10.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Figure series"
  },
  {
   "id": "MAH23-049",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Q49. Which figure completes the series?",
   "options": [
@@ -1847,16 +2021,18 @@
   "answer": 3,
   "solution": "Answer: Option D. Within each square the 3 squares on the left move down one step and the 4 shapes on the right move down one step per frame.",
   "source": "MAH-CET 2023 question paper, Q49",
-  "image": "/questions/mah-cet-2023-shift1/p10.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p10.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Figure series"
  },
  {
   "id": "MAH23-050",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Q50. Which figure completes the series?",
   "options": [
@@ -1869,16 +2045,18 @@
   "answer": 2,
   "solution": "Answer: Option C. The 3 squares on the left move up one step and the 4 shapes on the right move down one step per frame.",
   "source": "MAH-CET 2023 question paper, Q50",
-  "image": "/questions/mah-cet-2023-shift1/p11.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p11.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Figure series"
  },
  {
   "id": "MAH23-051",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Q51. Which figure completes the series?",
   "options": [
@@ -1891,16 +2069,18 @@
   "answer": 0,
   "solution": "Answer: Option A. The 3 squares on the left move down one step and the 4 shapes on the right move up one step per frame.",
   "source": "MAH-CET 2023 question paper, Q51",
-  "image": "/questions/mah-cet-2023-shift1/p11.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p11.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Figure series"
  },
  {
   "id": "MAH23-052",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Q52. Which figure completes the series?",
   "options": [
@@ -1913,16 +2093,18 @@
   "answer": 3,
   "solution": "Answer: Option D. The 3 squares on the left move up one step and the 4 shapes on the right move up one step per frame.",
   "source": "MAH-CET 2023 question paper, Q52",
-  "image": "/questions/mah-cet-2023-shift1/p11.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p11.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Figure series"
  },
  {
   "id": "MAH23-053",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q53. Find the SI on rupees 10000 deposited for 3 years at 5% per annum.",
   "options": [
@@ -1934,16 +2116,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. SI = 10000 x 5 x 3 / 100 = 1500.",
-  "source": "MAH-CET 2023 question paper, Q53"
+  "source": "MAH-CET 2023 question paper, Q53",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-054",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q54. A person borrowed Rs 60,000 for 4 years at the rate of 2.5% per annum. Find the interest accumulated at the end of 4 years.",
   "options": [
@@ -1955,16 +2139,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. SI = 60000 x 2.5 x 4 / 100 = 6000.",
-  "source": "MAH-CET 2023 question paper, Q54"
+  "source": "MAH-CET 2023 question paper, Q54",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-055",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q55. a3-b3-3ab(a-b) is equal to which of the following expression?",
   "options": [
@@ -1976,16 +2162,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. (a-b)^3 = a^3 - b^3 - 3ab(a-b), so a^3 - b^3 - 3ab(a-b) = (a-b)^3.",
-  "source": "MAH-CET 2023 question paper, Q55"
+  "source": "MAH-CET 2023 question paper, Q55",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-056",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Simplification",
   "difficulty": "easy",
   "question": "Q56. Simplify (2x-3y)2+(2x+3y)2.",
   "options": [
@@ -1997,16 +2185,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. (2x-3y)^2 + (2x+3y)^2 = 8x^2 + 18y^2. The option text is printed as x^3 (typo); B is the intended match.",
-  "source": "MAH-CET 2023 question paper, Q56"
+  "source": "MAH-CET 2023 question paper, Q56",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-057",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q57. If X+Y=7 and XY=12, then find the value of X3 + Y3?",
   "options": [
@@ -2018,16 +2208,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. X^3+Y^3 = (X+Y)^3 - 3XY(X+Y) = 343 - 252 = 91.",
-  "source": "MAH-CET 2023 question paper, Q57"
+  "source": "MAH-CET 2023 question paper, Q57",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-058",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Mensuration",
   "difficulty": "easy",
   "question": "Q58. Find the area of the triangle whose vertices are A(2, 7), B(3, -1), and C(-5, 6).",
   "options": [
@@ -2039,16 +2231,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Area = 1/2 |2(-1-6) + 3(6-7) + (-5)(7+1)| = 1/2 |-14 - 3 - 40| = 57/2.",
-  "source": "MAH-CET 2023 question paper, Q58"
+  "source": "MAH-CET 2023 question paper, Q58",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-059",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Ratio and proportion",
   "difficulty": "easy",
   "question": "Q59. Find the coordinate of point O(x, y) which divides the line joining the points P(3, 4) and Q(1, 2) in the equal ratio.",
   "options": [
@@ -2060,16 +2254,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. Equal ratio division means the midpoint of P(3,4) and Q(1,2), which is (2,3).",
-  "source": "MAH-CET 2023 question paper, Q59"
+  "source": "MAH-CET 2023 question paper, Q59",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-060",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q60. If a pole 6 m high casts a shadow 2√3 m long on the ground, find the Sun’s elevation.",
   "options": [
@@ -2081,16 +2277,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. tan(theta) = 6 / (2 sqrt3) = sqrt3, so theta = 60 degrees.",
-  "source": "MAH-CET 2023 question paper, Q60"
+  "source": "MAH-CET 2023 question paper, Q60",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-061",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "easy",
   "question": "Q61. Hollow spheres melt into the same small hollow sphere. The inner and outer radii of the larger sphere are 5 cm and 7 cm, respectively. If the inner and outer radii of the small spheres are 3 cm and 4 cm, respectively, how many small spheres can be formed? (π=3.14)",
   "options": [
@@ -2102,16 +2300,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Volume of the large hollow sphere = (4/3)pi(7^3-5^3) = (4/3)pi x 218. Each small one = (4/3)pi(4^3-3^3) = (4/3)pi x 37. 218/37 = 5.9, so 5 whole spheres.",
-  "source": "MAH-CET 2023 question paper, Q61"
+  "source": "MAH-CET 2023 question paper, Q61",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-062",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Trigonometry",
   "difficulty": "easy",
   "question": "Q62. Find the diagonal of the rectangle whole length is 12 cm and height is 5 cm.",
   "options": [
@@ -2123,16 +2323,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Diagonal = sqrt(12^2+5^2) = 13.",
-  "source": "MAH-CET 2023 question paper, Q62"
+  "source": "MAH-CET 2023 question paper, Q62",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-063",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Logical Reasoning",
+  "topic": "Critical Reasoning",
   "difficulty": "easy",
   "question": "Q63. Find the side of a cube whose surface area is 384 cm2?",
   "options": [
@@ -2144,16 +2346,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D. 6a^2 = 384 gives a^2 = 64, so a = 8.",
-  "source": "MAH-CET 2023 question paper, Q63"
+  "source": "MAH-CET 2023 question paper, Q63",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Logical Reasoning"
  },
  {
   "id": "MAH23-064",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Trigonometry",
   "difficulty": "easy",
   "question": "Q64. Find the total surface area of a cuboid having dimensions as length = 4cm , width = 3cm , height = 2cm?",
   "options": [
@@ -2165,16 +2369,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. TSA = 2(lb + bh + hl) = 2(12+6+8) = 52.",
-  "source": "MAH-CET 2023 question paper, Q64"
+  "source": "MAH-CET 2023 question paper, Q64",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-065",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Trigonometry",
   "difficulty": "easy",
   "question": "Q65. Find the Lateral Surface area of the cuboid, if its length, breadth, and height are 8cm, 9cm, and 10cm respectively?",
   "options": [
@@ -2186,16 +2392,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Lateral area = 2h(l+b) = 2 x 10 x 17 = 340.",
-  "source": "MAH-CET 2023 question paper, Q65"
+  "source": "MAH-CET 2023 question paper, Q65",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-066",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Trigonometry",
   "difficulty": "easy",
   "question": "Q66. Find the volume and capacity of cylinder whose radius is 14 cm and height is 21cm.",
   "options": [
@@ -2207,16 +2415,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. Volume = pi r^2 h = (22/7) x 196 x 21 = 12936 cubic cm, closest to option A.",
-  "source": "MAH-CET 2023 question paper, Q66"
+  "source": "MAH-CET 2023 question paper, Q66",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-068",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Percentage",
   "difficulty": "moderate",
   "question": "Q68. Peter buys a bag at the price of Rs 27.50. After some days, he sells it at the price of Rs 28.90. What is the percentage of his gain?",
   "options": [
@@ -2228,16 +2438,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Gain = (28.90-27.50)/27.50 = 5.09%.",
-  "source": "MAH-CET 2023 question paper, Q68"
+  "source": "MAH-CET 2023 question paper, Q68",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-069",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Profit and loss",
   "difficulty": "moderate",
   "question": "Q69. A fruit seller sells all his bananas at the cost price but gives 15% less bananas as he should give. Find his profit percentage?",
   "options": [
@@ -2249,16 +2461,18 @@
   ],
   "answer": 0,
   "solution": "Answer: Option A. He gives 85% of the bananas he should, so profit = 1/0.85 - 1 = 17.64%.",
-  "source": "MAH-CET 2023 question paper, Q69"
+  "source": "MAH-CET 2023 question paper, Q69",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-070",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Letter strings",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "Q70. Which of the strings A, B, C, D or E is out of order? (Strings are shown in the figure.)",
   "options": [
@@ -2271,16 +2485,18 @@
   "answer": 4,
   "solution": "Answer: Option E. S-F-G-H-J repeats in a loop; strings A-D follow the loop order, but in E the letters are out of order.",
   "source": "MAH-CET 2023 question paper, Q70",
-  "image": "/questions/mah-cet-2023-shift1/p15.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p15.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Letter strings"
  },
  {
   "id": "MAH23-071",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Domino series",
+  "topic": "Number series",
   "difficulty": "moderate",
   "question": "Q71. Study the sequence of dominoes shown in the figure and choose the option that comes next.",
   "options": [
@@ -2293,16 +2509,18 @@
   "answer": 0,
   "solution": "Answer: Option A. Two patterns alternate: in dominoes 1, 3 and 5 the top number falls by 1 and the bottom rises by 1; in dominoes 2 and 4 the dots increase and decrease in a similar progression.",
   "source": "MAH-CET 2023 question paper, Q71",
-  "image": "/questions/mah-cet-2023-shift1/p15.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p15.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Domino series"
  },
  {
   "id": "MAH23-072",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "moderate",
   "question": "Q72. Choose the tile that completes the pattern shown in the figure.",
   "options": [
@@ -2315,16 +2533,18 @@
   "answer": 1,
   "solution": "Answer: Option B. Each tile has two overlapping shapes; the overlap creates a smaller shape inside the large one, and the next tile matches that new shape.",
   "source": "MAH-CET 2023 question paper, Q72",
-  "image": "/questions/mah-cet-2023-shift1/p16.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p16.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Figure series"
  },
  {
   "id": "MAH23-084",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Arithmetic Reasoning",
   "difficulty": "moderate",
   "question": "Q84. Comparison between two countries becomes difficult because A. the countries differ in their internal political systems. B. each country has its own culture and natural resources which differ from those of others. C. the countries with homogeneous backgrounds are many in number.",
   "options": [
@@ -2336,16 +2556,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C. Paper solution: answer C (A and B only).",
-  "source": "MAH-CET 2023 question paper, Q84"
+  "source": "MAH-CET 2023 question paper, Q84",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  },
  {
   "id": "MAH23-090",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Reading comprehension",
+  "topic": "Reading Comprehension",
   "difficulty": "moderate",
   "question": "Q90. Read the passage in the figure and answer: What is the writer's attitude to the new financial secretary Donald Tsang?",
   "options": [
@@ -2358,16 +2580,18 @@
   "answer": 1,
   "solution": "Answer: Option B (Critical). The writer says the Government should act against unemployment and that the new secretary's commitment to minimal intervention will not stem it, so the tone is critical.",
   "source": "MAH-CET 2023 question paper, Q90",
-  "image": "/questions/mah-cet-2023-shift1/p22.jpg"
+  "image": "/questions/mah-cet-2023-shift1/p22.jpg",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Reading comprehension"
  },
  {
   "id": "MAH23-102",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Spelling",
+  "topic": "Vocabulary",
   "difficulty": "moderate",
   "question": "Q102. Select the correctly spelt word.",
   "options": [
@@ -2379,16 +2603,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C (Synchronize) is the correctly spelt word.",
-  "source": "MAH-CET 2023 question paper, Q102"
+  "source": "MAH-CET 2023 question paper, Q102",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Spelling"
  },
  {
   "id": "MAH23-104",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Spelling",
+  "topic": "Vocabulary",
   "difficulty": "moderate",
   "question": "Q104. Select the correctly spelt word.",
   "options": [
@@ -2400,16 +2626,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B (Imminent) is the correctly spelt word.",
-  "source": "MAH-CET 2023 question paper, Q104"
+  "source": "MAH-CET 2023 question paper, Q104",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Spelling"
  },
  {
   "id": "MAH23-105",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Spelling",
+  "topic": "Vocabulary",
   "difficulty": "moderate",
   "question": "Q105. Select the correctly spelt word.",
   "options": [
@@ -2421,16 +2649,18 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C (Cheque) is the correctly spelt word.",
-  "source": "MAH-CET 2023 question paper, Q105"
+  "source": "MAH-CET 2023 question paper, Q105",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Spelling"
  },
  {
   "id": "MAH23-111",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Spelling and vocabulary",
+  "topic": "Vocabulary",
   "difficulty": "moderate",
   "question": "Q111. Only those who work hard will enjoy the later___.",
   "options": [
@@ -2442,11 +2672,13 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D (success) completes the sentence and is spelt correctly.",
-  "source": "MAH-CET 2023 question paper, Q111"
+  "source": "MAH-CET 2023 question paper, Q111",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Spelling and vocabulary"
  },
  {
   "id": "MAH23-112",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
@@ -2463,11 +2695,13 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C (car). Landlady, landlord and landslide are words; Land + car does not form one.",
-  "source": "MAH-CET 2023 question paper, Q112"
+  "source": "MAH-CET 2023 question paper, Q112",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Word formation"
  },
  {
   "id": "MAH23-113",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
@@ -2484,16 +2718,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D (erase). A pencil is used to write; an eraser is used to erase.",
-  "source": "MAH-CET 2023 question paper, Q113"
+  "source": "MAH-CET 2023 question paper, Q113",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Analogy"
  },
  {
   "id": "MAH23-114",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "VARC",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Synonyms",
+  "topic": "Vocabulary",
   "difficulty": "moderate",
   "question": "Q114. RAPID means ____.",
   "options": [
@@ -2505,16 +2741,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D (all of above). Rapid means quick, fast and speedy.",
-  "source": "MAH-CET 2023 question paper, Q114"
+  "source": "MAH-CET 2023 question paper, Q114",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Synonyms"
  },
  {
   "id": "MAH23-115",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Odd one out (word)",
+  "topic": "Odd one out",
   "difficulty": "moderate",
   "question": "Q115. Which word describes all other words? milk, rice, food, tomato, onion",
   "options": [
@@ -2526,11 +2764,13 @@
   ],
   "answer": 2,
   "solution": "Answer: Option C (food). Milk, rice, tomato and onion are all types of food.",
-  "source": "MAH-CET 2023 question paper, Q115"
+  "source": "MAH-CET 2023 question paper, Q115",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Odd one out (word)"
  },
  {
   "id": "MAH23-119",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
@@ -2547,16 +2787,18 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D (jibe). Content, consent, conman and converge are words; Conjibe is not.",
-  "source": "MAH-CET 2023 question paper, Q119"
+  "source": "MAH-CET 2023 question paper, Q119",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Word formation"
  },
  {
   "id": "MAH23-120",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "Logical Reasoning",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Odd one out (word)",
+  "topic": "Odd one out",
   "difficulty": "moderate",
   "question": "Q120. Which word describes all other words? Blue, Color, Green, Orange, black",
   "options": [
@@ -2568,16 +2810,18 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B (Color). Blue, Green, Orange and black are colours; Color is the general category.",
-  "source": "MAH-CET 2023 question paper, Q120"
+  "source": "MAH-CET 2023 question paper, Q120",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Odd one out (word)"
  },
  {
   "id": "MAH23-074",
-  "subject": "MAH-CET 2023 (mixed)",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "exam": "CET",
   "year": 2023,
   "set": "MAH-CET 2023 Shift 1 · Mar 25",
-  "topic": "Quant and DI",
+  "topic": "Other",
   "difficulty": "moderate",
   "question": "Q74. Amar, Binod, Chand and me were all cited for contempt of court.",
   "options": [
@@ -2589,6 +2833,8 @@
   ],
   "answer": 1,
   "solution": "Answer: Option B. Use the subject pronoun 'I' because it is part of the subject of the sentence.",
-  "source": "MAH-CET 2023 question paper, Q74"
+  "source": "MAH-CET 2023 question paper, Q74",
+  "originalSubject": "MAH-CET 2023 (mixed)",
+  "originalTopic": "Quant and DI"
  }
 ]

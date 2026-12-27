@@ -19,11 +19,13 @@
   "answer": 3,
   "solution": "Answer: Option D (4). 1. No consistent rule links BOOK = 8, TABLE = 7, BOTTLE = 1; answer follows the key.",
   "source": "CrossQ CET 2025 Slot 1, Q1",
-  "image": "/questions/cet-lr-25-s1/p01.jpg"
+  "image": "/questions/cet-lr-25-s1/p01.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-02",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -41,11 +43,13 @@
   "answer": 0,
   "solution": "Answer: Option A (7:3). 1. State 4 diesel = 2800 × 1/2 = 1400; State 3 electric = 2400 × 1/4 = 600. 2. 1400 : 600 = 7 : 3.",
   "source": "CrossQ CET 2025 Slot 1, Q2",
-  "image": "/questions/cet-lr-25-s1/p04.jpg"
+  "image": "/questions/cet-lr-25-s1/p04.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data interpretation"
  },
  {
   "id": "CLR25S1-03",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -63,7 +67,9 @@
   "answer": 1,
   "solution": "Answer: Option B (220). 1. State 4 electric = 400; non-AC 55% = 220.",
   "source": "CrossQ CET 2025 Slot 1, Q3",
-  "image": "/questions/cet-lr-25-s1/p05.jpg"
+  "image": "/questions/cet-lr-25-s1/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data interpretation"
  },
  {
   "id": "CLR25S1-04",
@@ -85,7 +91,9 @@
   "answer": 0,
   "solution": "Answer: Option A (A, D, H, E, C, G, F, B). 1. D 2nd from left, B at right end (5 between), C 4th from right, E between H and C, G next to F ✓.",
   "source": "CrossQ CET 2025 Slot 1, Q4",
-  "image": "/questions/cet-lr-25-s1/p05.jpg"
+  "image": "/questions/cet-lr-25-s1/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S1-05",
@@ -107,7 +115,9 @@
   "answer": 4,
   "solution": "Answer: Option E (C). 1. The printed clues contradict each other; Q5–10 follow the official key's arrangement. 2. Plumber = C.",
   "source": "CrossQ CET 2025 Slot 1, Q5",
-  "image": "/questions/cet-lr-25-s1/p06.jpg"
+  "image": "/questions/cet-lr-25-s1/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-06",
@@ -129,7 +139,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Blue). 1. Blue = Lawyer or Saturday cleaner; Saturday is the Hotelier ⇒ Lawyer likes Blue.",
   "source": "CrossQ CET 2025 Slot 1, Q6",
-  "image": "/questions/cet-lr-25-s1/p07.jpg"
+  "image": "/questions/cet-lr-25-s1/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-07",
@@ -151,7 +163,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Hotelier). 1. Stated directly: the Hotelier cleans on Saturday.",
   "source": "CrossQ CET 2025 Slot 1, Q7",
-  "image": "/questions/cet-lr-25-s1/p07.jpg"
+  "image": "/questions/cet-lr-25-s1/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-08",
@@ -173,7 +187,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Plumber). 1. The printed clues contradict each other; Q5–10 follow the official key's arrangement. 2. Plumber takes Sunday.",
   "source": "CrossQ CET 2025 Slot 1, Q8",
-  "image": "/questions/cet-lr-25-s1/p08.jpg"
+  "image": "/questions/cet-lr-25-s1/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-09",
@@ -195,7 +211,9 @@
   "answer": 2,
   "solution": "Answer: Option C (B). 1. The printed clues contradict each other; Q5–10 follow the official key's arrangement. 2. B likes Black and cleans on Thursday.",
   "source": "CrossQ CET 2025 Slot 1, Q9",
-  "image": "/questions/cet-lr-25-s1/p08.jpg"
+  "image": "/questions/cet-lr-25-s1/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-10",
@@ -217,7 +235,9 @@
   "answer": 3,
   "solution": "Answer: Option D (C likes White color and and is a Plumber). 1. The Plumber likes White (given); per the key the Plumber is C.",
   "source": "CrossQ CET 2025 Slot 1, Q10",
-  "image": "/questions/cet-lr-25-s1/p08.jpg"
+  "image": "/questions/cet-lr-25-s1/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-11",
@@ -239,16 +259,18 @@
   "answer": 0,
   "solution": "Answer: Option A (Sister). 1. Deepali's mother-in-law is Neena's mother ⇒ strictly Deepali is Neena's sister-in-law; the key marks 'Sister'.",
   "source": "CrossQ CET 2025 Slot 1, Q11",
-  "image": "/questions/cet-lr-25-s1/p09.jpg"
+  "image": "/questions/cet-lr-25-s1/p09.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S1-12",
-  "subject": "Logical Reasoning",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Dice",
+  "topic": "Dice and Cube",
   "difficulty": "easy",
   "question": "Arnav rolls an ordinary dice and gets a 3 on the face of the dice. What shall be the number if the number that is on the side that is exactly opposite to the face of the dice is multiplied by itself four times?",
   "options": [
@@ -261,7 +283,9 @@
   "answer": 2,
   "solution": "Answer: Option C (256). 1. Opposite faces sum to 7 ⇒ 4 opposite 3 ⇒ 4⁴ = 256.",
   "source": "CrossQ CET 2025 Slot 1, Q12",
-  "image": "/questions/cet-lr-25-s1/p11.jpg"
+  "image": "/questions/cet-lr-25-s1/p11.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Dice"
  },
  {
   "id": "CLR25S1-13",
@@ -283,7 +307,9 @@
   "answer": 1,
   "solution": "Answer: Option B (2). 1. 3 followed by a prime and not preceded by an even digit: the opening 3 and 7-3-2 ⇒ 2.",
   "source": "CrossQ CET 2025 Slot 1, Q13",
-  "image": "/questions/cet-lr-25-s1/p12.jpg"
+  "image": "/questions/cet-lr-25-s1/p12.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S1-14",
@@ -305,7 +331,9 @@
   "answer": 4,
   "solution": "Answer: Option E (17). 1. +5, −3 alternately: 8, 13, 10, 15, 12, 17.",
   "source": "CrossQ CET 2025 Slot 1, Q14",
-  "image": "/questions/cet-lr-25-s1/p12.jpg"
+  "image": "/questions/cet-lr-25-s1/p12.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S1-15",
@@ -327,7 +355,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Vihaaz and Pravesh). 1. Order: R/U, Tanaav, Smitha, Vihaaz, Wahaab, Pravesh, Quila, U/R. 2. Wahaab sits between Vihaaz and Pravesh.",
   "source": "CrossQ CET 2025 Slot 1, Q15",
-  "image": "/questions/cet-lr-25-s1/p13.jpg"
+  "image": "/questions/cet-lr-25-s1/p13.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S1-16",
@@ -349,7 +379,9 @@
   "answer": 3,
   "solution": "Answer: Option D (wife). 1. P is Q's father, R is Q's mother ⇒ R is P's wife.",
   "source": "CrossQ CET 2025 Slot 1, Q16",
-  "image": "/questions/cet-lr-25-s1/p14.jpg"
+  "image": "/questions/cet-lr-25-s1/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S1-17",
@@ -358,7 +390,7 @@
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Alphabet series",
+  "topic": "Alpha Series",
   "difficulty": "easy",
   "question": "Determine the alphabets that shall come in the blank space: UNR  ICF  LEI  OGL  RIO  ______",
   "options": [
@@ -371,7 +403,9 @@
   "answer": 1,
   "solution": "Answer: Option B (UKR). 1. Letters +3, +2, +3 per group: I L O R U; C E G I K; F I L O R ⇒ UKR.",
   "source": "CrossQ CET 2025 Slot 1, Q17",
-  "image": "/questions/cet-lr-25-s1/p15.jpg"
+  "image": "/questions/cet-lr-25-s1/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet series"
  },
  {
   "id": "CLR25S1-18",
@@ -393,7 +427,9 @@
   "answer": 0,
   "solution": "Answer: Option A (East). 1. East → left = North → round the island still North → right = East.",
   "source": "CrossQ CET 2025 Slot 1, Q18",
-  "image": "/questions/cet-lr-25-s1/p15.jpg"
+  "image": "/questions/cet-lr-25-s1/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S1-19",
@@ -415,7 +451,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Lion). 1. The pet is a dog, and 'dog' is called 'lion'.",
   "source": "CrossQ CET 2025 Slot 1, Q19",
-  "image": "/questions/cet-lr-25-s1/p16.jpg"
+  "image": "/questions/cet-lr-25-s1/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-20",
@@ -437,16 +475,18 @@
   "answer": 4,
   "solution": "Answer: Option E (Sony, Mony). 1. Order: Sony, Tony, Dony, Bony, Mony ⇒ ends Sony and Mony.",
   "source": "CrossQ CET 2025 Slot 1, Q20",
-  "image": "/questions/cet-lr-25-s1/p16.jpg"
+  "image": "/questions/cet-lr-25-s1/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S1-21",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Distance and direction",
+  "topic": "Speed, distance and time",
   "difficulty": "easy",
   "question": "Krishna walked 20 m towards the north. Then he turned right and walked 30 m. Then he turned right and walked 35 m. Then he turned left and walked 15 m. Finally he turns left and went 15 m. In which direction and how many meters is Krishna compared to from the starting position?",
   "options": [
@@ -459,16 +499,18 @@
   "answer": 4,
   "solution": "Answer: Option E (45 m East). 1. N–S: 20 − 35 + 15 = 0; E: 30 + 15 = 45 m.",
   "source": "CrossQ CET 2025 Slot 1, Q21",
-  "image": "/questions/cet-lr-25-s1/p17.jpg"
+  "image": "/questions/cet-lr-25-s1/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Distance and direction"
  },
  {
   "id": "CLR25S1-22",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Distance and direction",
+  "topic": "Speed, distance and time",
   "difficulty": "easy",
   "question": "J, K, L, M, N, O, P and R are eight huts. Further, L is 2 km east of K. J is 1 km north of K and Q is 2 km south of J. P is 1 km west of Q while M is 3 km east of P and O is 2 km north of P. R is situated right in the middle of K and L while N is just in the middle of Q and M.\n\nDetermine the distance between K and P?",
   "options": [
@@ -481,7 +523,9 @@
   "answer": 2,
   "solution": "Answer: Option C (1.41 km). 1. K(0,0), P(−1,−1) ⇒ √2 ≈ 1.41 km.",
   "source": "CrossQ CET 2025 Slot 1, Q22",
-  "image": "/questions/cet-lr-25-s1/p17.jpg"
+  "image": "/questions/cet-lr-25-s1/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Distance and direction"
  },
  {
   "id": "CLR25S1-23",
@@ -503,7 +547,9 @@
   "answer": 0,
   "solution": "Answer: Option A (350). 1. n³ + n: 6 → 222 ⇒ 7 → 350.",
   "source": "CrossQ CET 2025 Slot 1, Q23",
-  "image": "/questions/cet-lr-25-s1/p18.jpg"
+  "image": "/questions/cet-lr-25-s1/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR25S1-24",
@@ -525,7 +571,9 @@
   "answer": 4,
   "solution": "Answer: Option E (0.50, 1.50, 3.0, 0.25). 1. Others go ×1.5, ×2, ×2/3; 0.5 → 1.5 is ×3 ⇒ odd.",
   "source": "CrossQ CET 2025 Slot 1, Q24",
-  "image": "/questions/cet-lr-25-s1/p18.jpg"
+  "image": "/questions/cet-lr-25-s1/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR25S1-25",
@@ -547,7 +595,9 @@
   "answer": 2,
   "solution": "Answer: Option C (26). 1. Rimmi's place: 10th from left = 17th from right ⇒ 10 + 17 − 1 = 26.",
   "source": "CrossQ CET 2025 Slot 1, Q25",
-  "image": "/questions/cet-lr-25-s1/p19.jpg"
+  "image": "/questions/cet-lr-25-s1/p19.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR25S1-26",
@@ -569,7 +619,9 @@
   "answer": 2,
   "solution": "Answer: Option C (9728649). 1. A at start 9, F 7, D 2, Q 8, middle E 6, N 4, end vowel I 9.",
   "source": "CrossQ CET 2025 Slot 1, Q26",
-  "image": "/questions/cet-lr-25-s1/p20.jpg"
+  "image": "/questions/cet-lr-25-s1/p20.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-27",
@@ -591,7 +643,9 @@
   "answer": 3,
   "solution": "Answer: Option D (933281261). 1. O at start 9, L 3, S 3, W 2, Y 8, C 1, Z 2, middle I 6, T 1.",
   "source": "CrossQ CET 2025 Slot 1, Q27",
-  "image": "/questions/cet-lr-25-s1/p21.jpg"
+  "image": "/questions/cet-lr-25-s1/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-28",
@@ -613,7 +667,9 @@
   "answer": 4,
   "solution": "Answer: Option E (1561645879). 1. T 1, J 5, I 6, T 1, A 6, V 4, R 5, Q 8, X 7, end U 9.",
   "source": "CrossQ CET 2025 Slot 1, Q28",
-  "image": "/questions/cet-lr-25-s1/p21.jpg"
+  "image": "/questions/cet-lr-25-s1/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-29",
@@ -635,11 +691,13 @@
   "answer": 2,
   "solution": "Answer: Option C (7374581821). 1. X 7, L 3, P 7, V 4, R 5, Y 8, T 1, Q 8, D 2, C 1.",
   "source": "CrossQ CET 2025 Slot 1, Q29",
-  "image": "/questions/cet-lr-25-s1/p21.jpg"
+  "image": "/questions/cet-lr-25-s1/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-30",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -657,11 +715,13 @@
   "answer": 3,
   "solution": "Answer: Option D (10:58:45). 1. 1450 clock-min = 1440 true min ⇒ 180 × 1440/1450 = 178.76 min = 2 h 58 min 45 s. 2. 8 AM + that = 10:58:45.",
   "source": "CrossQ CET 2025 Slot 1, Q30",
-  "image": "/questions/cet-lr-25-s1/p22.jpg"
+  "image": "/questions/cet-lr-25-s1/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Clocks"
  },
  {
   "id": "CLR25S1-31",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -679,16 +739,18 @@
   "answer": 2,
   "solution": "Answer: Option C (7/36). 1. Sum 9: 4 ways; sum 10: 3 ways ⇒ 7/36.",
   "source": "CrossQ CET 2025 Slot 1, Q31",
-  "image": "/questions/cet-lr-25-s1/p22.jpg"
+  "image": "/questions/cet-lr-25-s1/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Probability"
  },
  {
   "id": "CLR25S1-32",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Ratio and average",
+  "topic": "Ratio and proportion",
   "difficulty": "moderate",
   "question": "The average age of three men is 50 years and their ages are in the proportion 3:5:7 respectively. Determine the age of the youngest man in the group?",
   "options": [
@@ -701,7 +763,9 @@
   "answer": 3,
   "solution": "Answer: Option D (30 years). 1. Total 150 in 3 : 5 : 7 ⇒ 1 part = 10 ⇒ youngest 30.",
   "source": "CrossQ CET 2025 Slot 1, Q32",
-  "image": "/questions/cet-lr-25-s1/p23.jpg"
+  "image": "/questions/cet-lr-25-s1/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ratio and average"
  },
  {
   "id": "CLR25S1-33",
@@ -723,7 +787,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Niece). 1. The granddaughter of Raj's paternal uncle – the key treats her as Raj's niece.",
   "source": "CrossQ CET 2025 Slot 1, Q33",
-  "image": "/questions/cet-lr-25-s1/p23.jpg"
+  "image": "/questions/cet-lr-25-s1/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S1-34",
@@ -745,7 +811,9 @@
   "answer": 3,
   "solution": "Answer: Option D (The same number of experts take sessions after school as during lunch). 1. After school ≥ 3 ⇒ lunch ≥ 3 leaves ≤ 1 before school, but ≥ 2 are needed ⇒ impossible.",
   "source": "CrossQ CET 2025 Slot 1, Q34",
-  "image": "/questions/cet-lr-25-s1/p24.jpg"
+  "image": "/questions/cet-lr-25-s1/p24.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR25S1-35",
@@ -767,7 +835,9 @@
   "answer": 2,
   "solution": "Answer: Option C (T). 1. B–V, E–W, D–U, C–S ⇒ per the key A's wife is T.",
   "source": "CrossQ CET 2025 Slot 1, Q35",
-  "image": "/questions/cet-lr-25-s1/p25.jpg"
+  "image": "/questions/cet-lr-25-s1/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S1-36",
@@ -789,7 +859,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Northeast). 1. SE → E and NW → W are 45° anticlockwise turns, which would make North → Northwest. 2. The key says Northeast – likely a key error.",
   "source": "CrossQ CET 2025 Slot 1, Q36",
-  "image": "/questions/cet-lr-25-s1/p25.jpg"
+  "image": "/questions/cet-lr-25-s1/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S1-37",
@@ -811,7 +883,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Mumbai). 1. C can't visit Mumbai, so Mumbai goes to B (allowed by all clues).",
   "source": "CrossQ CET 2025 Slot 1, Q37",
-  "image": "/questions/cet-lr-25-s1/p26.jpg"
+  "image": "/questions/cet-lr-25-s1/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-38",
@@ -833,7 +907,9 @@
   "answer": 2,
   "solution": "Answer: Option C (D-C-B-E-A). 1. B isn't followed by C and E isn't after A – only this order satisfies both.",
   "source": "CrossQ CET 2025 Slot 1, Q38",
-  "image": "/questions/cet-lr-25-s1/p26.jpg"
+  "image": "/questions/cet-lr-25-s1/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR25S1-39",
@@ -855,7 +931,9 @@
   "answer": 4,
   "solution": "Answer: Option E (D-E-A). 1. All honest are obese (D), all obese are good natured (E) ⇒ all honest are good natured (A).",
   "source": "CrossQ CET 2025 Slot 1, Q39",
-  "image": "/questions/cet-lr-25-s1/p27.jpg"
+  "image": "/questions/cet-lr-25-s1/p27.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR25S1-40",
@@ -877,7 +955,9 @@
   "answer": 0,
   "solution": "Answer: Option A (P & S). 1. B on Q–T with D, E beside it; A on P–R ⇒ C on P–S.",
   "source": "CrossQ CET 2025 Slot 1, Q40",
-  "image": "/questions/cet-lr-25-s1/p28.jpg"
+  "image": "/questions/cet-lr-25-s1/p28.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S1-41",
@@ -899,7 +979,9 @@
   "answer": 1,
   "solution": "Answer: Option B (The box which has the toys of Green and Red colours has 2 chocolates in it). 1. Green box: Blue + Red toys; Red box: Green + Blue; Blue box: Green + Red. 2. Green 7, Blue 2, Red 1 ⇒ Blue box (Green & Red toys) has 2.",
   "source": "CrossQ CET 2025 Slot 1, Q41",
-  "image": "/questions/cet-lr-25-s1/p29.jpg"
+  "image": "/questions/cet-lr-25-s1/p29.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-42",
@@ -921,7 +1003,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Q & U). 1. A buys R and T, B can't buy P or S ⇒ Q and U.",
   "source": "CrossQ CET 2025 Slot 1, Q42",
-  "image": "/questions/cet-lr-25-s1/p30.jpg"
+  "image": "/questions/cet-lr-25-s1/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-43",
@@ -943,11 +1027,13 @@
   "answer": 0,
   "solution": "Answer: Option A (S's Uncle). 1. R is Q's father; S is R's daughter; T is R's brother ⇒ S's uncle.",
   "source": "CrossQ CET 2025 Slot 1, Q43",
-  "image": "/questions/cet-lr-25-s1/p30.jpg"
+  "image": "/questions/cet-lr-25-s1/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S1-44",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -965,11 +1051,13 @@
   "answer": 2,
   "solution": "Answer: Option C (604765 Seconds). 1. 7 × 86400 = 604800; skipped 1 + 3 + 4 + 7 + 13 + 7 = 35. 2. 604800 − 35 = 604765.",
   "source": "CrossQ CET 2025 Slot 1, Q44",
-  "image": "/questions/cet-lr-25-s1/p31.jpg"
+  "image": "/questions/cet-lr-25-s1/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Clocks"
  },
  {
   "id": "CLR25S1-45",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -987,16 +1075,18 @@
   "answer": 0,
   "solution": "Answer: Option A (Saturday). 1. 15 Aug 1947 (Friday) → 26 Jan 1957 = 1 odd day ⇒ Saturday.",
   "source": "CrossQ CET 2025 Slot 1, Q45",
-  "image": "/questions/cet-lr-25-s1/p32.jpg"
+  "image": "/questions/cet-lr-25-s1/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Calendar"
  },
  {
   "id": "CLR25S1-46",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Equations",
+  "topic": "Algebra",
   "difficulty": "moderate",
   "question": "Neena purchased two oranges, three bananas and four apples which cost her Rs. 15. Had Neena purchased three oranges, two bananas and one apple, it would have cost her only Rs. 10. If Neena bought 3 oranges, 3 bananas and 3 apples, determine as to how much did she have to pay?",
   "options": [
@@ -1009,16 +1099,18 @@
   "answer": 4,
   "solution": "Answer: Option E (Rs. 15). 1. Adding: 5(O + B + A) = 25 ⇒ O + B + A = 5 ⇒ 3 of each = 15.",
   "source": "CrossQ CET 2025 Slot 1, Q46",
-  "image": "/questions/cet-lr-25-s1/p32.jpg"
+  "image": "/questions/cet-lr-25-s1/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Equations"
  },
  {
   "id": "CLR25S1-47",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Mixtures",
+  "topic": "Mixtures and alligation",
   "difficulty": "moderate",
   "question": "Cost of Type-I liquid is Rs. 32 per ltr; cost of Type-II liquid is Rs. 40 per ltr. If both types of liquids are mixed in the ratio 3:5 to create a new type of liquid (named Type-III), then determine the cost per ltr of the newly created Type-III liquid, considering that there have been no other costs involved in creation of the new liquid?",
   "options": [
@@ -1031,11 +1123,13 @@
   "answer": 0,
   "solution": "Answer: Option A (Rs. 37 per ltr). 1. (3 × 32 + 5 × 40)/8 = 296/8 = 37.",
   "source": "CrossQ CET 2025 Slot 1, Q47",
-  "image": "/questions/cet-lr-25-s1/p33.jpg"
+  "image": "/questions/cet-lr-25-s1/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Mixtures"
  },
  {
   "id": "CLR25S1-48",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -1053,16 +1147,18 @@
   "answer": 3,
   "solution": "Answer: Option D (5/6). 1. P(no sweater) = C(6,3)/C(10,3) = 1/6 ⇒ 5/6.",
   "source": "CrossQ CET 2025 Slot 1, Q48",
-  "image": "/questions/cet-lr-25-s1/p33.jpg"
+  "image": "/questions/cet-lr-25-s1/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Probability"
  },
  {
   "id": "CLR25S1-49",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Percentage and fractions",
+  "topic": "Percentage",
   "difficulty": "moderate",
   "question": "If one third of one-fourth of a number is 15, then three-tenth of that number will be:",
   "options": [
@@ -1075,16 +1171,18 @@
   "answer": 2,
   "solution": "Answer: Option C (54). 1. n/12 = 15 ⇒ n = 180 ⇒ 3/10 × 180 = 54.",
   "source": "CrossQ CET 2025 Slot 1, Q49",
-  "image": "/questions/cet-lr-25-s1/p34.jpg"
+  "image": "/questions/cet-lr-25-s1/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Percentage and fractions"
  },
  {
   "id": "CLR25S1-50",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Mixtures and averages",
+  "topic": "Mixtures and alligation",
   "difficulty": "moderate",
   "question": "Male and female students from a particular subject took a class test. The average score of male students was 70 and of female students was 83. The class average however was 76. Determine the ratio of males to females in the class?",
   "options": [
@@ -1097,11 +1195,13 @@
   "answer": 4,
   "solution": "Answer: Option E (7 : 6). 1. Alligation: (83 − 76) : (76 − 70) = 7 : 6.",
   "source": "CrossQ CET 2025 Slot 1, Q50",
-  "image": "/questions/cet-lr-25-s1/p34.jpg"
+  "image": "/questions/cet-lr-25-s1/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Mixtures and averages"
  },
  {
   "id": "CLR25S1-51",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -1119,7 +1219,9 @@
   "answer": 3,
   "solution": "Answer: Option D (66 times). 1. 22 overlaps a day × 3 days = 66.",
   "source": "CrossQ CET 2025 Slot 1, Q51",
-  "image": "/questions/cet-lr-25-s1/p35.jpg"
+  "image": "/questions/cet-lr-25-s1/p35.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Clocks"
  },
  {
   "id": "CLR25S1-52",
@@ -1141,16 +1243,18 @@
   "answer": 4,
   "solution": "Answer: Option E (9). 1. 3x + 6 = x + 20 ⇒ x = 7 ⇒ middle 9.",
   "source": "CrossQ CET 2025 Slot 1, Q52",
-  "image": "/questions/cet-lr-25-s1/p35.jpg"
+  "image": "/questions/cet-lr-25-s1/p35.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S1-53",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Time and distance",
+  "topic": "Speed, distance and time",
   "difficulty": "difficult",
   "question": "The speeds of 3 cars in the ratio 5 : 4 : 6. The ratio between the time taken by them to travel same distance shall be:",
   "options": [
@@ -1163,7 +1267,9 @@
   "answer": 4,
   "solution": "Answer: Option E (12 : 15 : 10). 1. Time ∝ 1/speed: 1/5 : 1/4 : 1/6 = 12 : 15 : 10.",
   "source": "CrossQ CET 2025 Slot 1, Q53",
-  "image": "/questions/cet-lr-25-s1/p36.jpg"
+  "image": "/questions/cet-lr-25-s1/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Time and distance"
  },
  {
   "id": "CLR25S1-54",
@@ -1185,11 +1291,13 @@
   "answer": 1,
   "solution": "Answer: Option B (Neem tree and Lemon tree). 1. Lemon, Coconut at the gate corners; Mango by the well, Neem by the cabin. 2. Neem is diagonally opposite Lemon.",
   "source": "CrossQ CET 2025 Slot 1, Q54",
-  "image": "/questions/cet-lr-25-s1/p36.jpg"
+  "image": "/questions/cet-lr-25-s1/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-55",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
@@ -1207,16 +1315,18 @@
   "answer": 2,
   "solution": "Answer: Option C (Statement I, II, & III). 1. III gives Deepali's age, II then Ananyaa's, I then Arnav's – all three needed.",
   "source": "CrossQ CET 2025 Slot 1, Q55",
-  "image": "/questions/cet-lr-25-s1/p37.jpg"
+  "image": "/questions/cet-lr-25-s1/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data sufficiency"
  },
  {
   "id": "CLR25S1-56",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Work and time",
+  "topic": "Time and work",
   "difficulty": "difficult",
   "question": "Rajesh can check the quality of 1000 items in 5 hours and Rakesh can complete 75% of the same job in 3 hours. How much time is required for both of them to check 1300 items, if Rakesh stops checking after 2 hours?",
   "options": [
@@ -1229,7 +1339,9 @@
   "answer": 0,
   "solution": "Answer: Option A (4 hours). 1. 200/h + 250/h for 2 h = 900; Rajesh does the last 400 in 2 h ⇒ 4 h.",
   "source": "CrossQ CET 2025 Slot 1, Q56",
-  "image": "/questions/cet-lr-25-s1/p37.jpg"
+  "image": "/questions/cet-lr-25-s1/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Work and time"
  },
  {
   "id": "CLR25S1-57",
@@ -1251,7 +1363,9 @@
   "answer": 1,
   "solution": "Answer: Option B (14). 1. Ajay 33 − 5 = 28th, Akshay 13th ⇒ 28 − 13 − 1 = 14.",
   "source": "CrossQ CET 2025 Slot 1, Q57",
-  "image": "/questions/cet-lr-25-s1/p38.jpg"
+  "image": "/questions/cet-lr-25-s1/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR25S1-58",
@@ -1260,7 +1374,7 @@
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Sets",
+  "topic": "Venn diagram",
   "difficulty": "difficult",
   "question": "A group of 200 people are chosen randomly at a conference. Later, it was found that 120 of them like blue pens and 140 like green pens while 70 like both green and blue pens. Determine the number of people thus chosen who do not like neither green nor blue pens?",
   "options": [
@@ -1273,7 +1387,9 @@
   "answer": 3,
   "solution": "Answer: Option D (10). 1. 120 + 140 − 70 = 190 ⇒ neither = 10.",
   "source": "CrossQ CET 2025 Slot 1, Q58",
-  "image": "/questions/cet-lr-25-s1/p38.jpg"
+  "image": "/questions/cet-lr-25-s1/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Sets"
  },
  {
   "id": "CLR25S1-59",
@@ -1295,16 +1411,18 @@
   "answer": 2,
   "solution": "Answer: Option C (South-West). 1. East → right = South → 45° clockwise = South-West.",
   "source": "CrossQ CET 2025 Slot 1, Q59",
-  "image": "/questions/cet-lr-25-s1/p39.jpg"
+  "image": "/questions/cet-lr-25-s1/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S1-60",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Clocks and direction",
+  "topic": "Clocks",
   "difficulty": "difficult",
   "question": "At 3 o'clock, if hour hand of an ordinary clock points towards West, then determine that in which direction will the minute hand point at 7.45 p.m. of the same clock?",
   "options": [
@@ -1317,7 +1435,9 @@
   "answer": 1,
   "solution": "Answer: Option B (East). 1. At 3:00 the hour hand (3) points West ⇒ 9 points East. 2. At 7:45 the minute hand is on 9 ⇒ East.",
   "source": "CrossQ CET 2025 Slot 1, Q60",
-  "image": "/questions/cet-lr-25-s1/p39.jpg"
+  "image": "/questions/cet-lr-25-s1/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Clocks and direction"
  },
  {
   "id": "CLR25S1-61",
@@ -1339,7 +1459,9 @@
   "answer": 0,
   "solution": "Answer: Option A (a^b^c). 1. a = b, c = d, c > b ⇒ a = b < c.",
   "source": "CrossQ CET 2025 Slot 1, Q61",
-  "image": "/questions/cet-lr-25-s1/p40.jpg"
+  "image": "/questions/cet-lr-25-s1/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S1-62",
@@ -1361,7 +1483,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Grandson). 1. C is the son of A's son B ⇒ grandson.",
   "source": "CrossQ CET 2025 Slot 1, Q62",
-  "image": "/questions/cet-lr-25-s1/p40.jpg"
+  "image": "/questions/cet-lr-25-s1/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S1-63",
@@ -1383,7 +1507,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Hi Lo Lo Hi). 1. Worked back from the scoring rules and totals (as per key). 2. Round 1: Arun Hi, Bankim Lo, Charu Lo, Dipak Hi.",
   "source": "CrossQ CET 2025 Slot 1, Q63",
-  "image": "/questions/cet-lr-25-s1/p41.jpg"
+  "image": "/questions/cet-lr-25-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-64",
@@ -1405,7 +1531,9 @@
   "answer": 4,
   "solution": "Answer: Option E (4). 1. Worked back from the scoring rules and totals (as per key). 2. Bankim bid Lo in 4 rounds.",
   "source": "CrossQ CET 2025 Slot 1, Q64",
-  "image": "/questions/cet-lr-25-s1/p41.jpg"
+  "image": "/questions/cet-lr-25-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-65",
@@ -1427,7 +1555,9 @@
   "answer": 2,
   "solution": "Answer: Option C (2). 1. Worked back from the scoring rules and totals (as per key). 2. All four bid the same way in 2 rounds.",
   "source": "CrossQ CET 2025 Slot 1, Q65",
-  "image": "/questions/cet-lr-25-s1/p41.jpg"
+  "image": "/questions/cet-lr-25-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-66",
@@ -1449,7 +1579,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Second). 1. Worked back from the scoring rules and totals (as per key). 2. Dipak's lowest score (round 2) happens when Arun alone bids Hi.",
   "source": "CrossQ CET 2025 Slot 1, Q66",
-  "image": "/questions/cet-lr-25-s1/p41.jpg"
+  "image": "/questions/cet-lr-25-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-67",
@@ -1471,7 +1603,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Dhenuka). 1. Chellamma (least) = 2517 − 1378 = 1139; Shahnaz 2517 (most); Dhenuka 1193 (3rd to arrive); Helen 1340 (4th); Archana 2234 (1st). 2. Dhenuka spent Rs. 1193.",
   "source": "CrossQ CET 2025 Slot 1, Q67",
-  "image": "/questions/cet-lr-25-s1/p43.jpg"
+  "image": "/questions/cet-lr-25-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-68",
@@ -1493,7 +1627,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Rs. 894). 1. Chellamma (least) = 2517 − 1378 = 1139; Shahnaz 2517 (most); Dhenuka 1193 (3rd to arrive); Helen 1340 (4th); Archana 2234 (1st). 2. 2234 − 1340 = 894.",
   "source": "CrossQ CET 2025 Slot 1, Q68",
-  "image": "/questions/cet-lr-25-s1/p43.jpg"
+  "image": "/questions/cet-lr-25-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-69",
@@ -1515,7 +1651,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Rs. 3574). 1. Chellamma (least) = 2517 − 1378 = 1139; Shahnaz 2517 (most); Dhenuka 1193 (3rd to arrive); Helen 1340 (4th); Archana 2234 (1st). 2. 1st (Archana 2234) + 4th (Helen 1340) = 3574.",
   "source": "CrossQ CET 2025 Slot 1, Q69",
-  "image": "/questions/cet-lr-25-s1/p43.jpg"
+  "image": "/questions/cet-lr-25-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-70",
@@ -1537,7 +1675,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Third). 1. Chellamma (least) = 2517 − 1378 = 1139; Shahnaz 2517 (most); Dhenuka 1193 (3rd to arrive); Helen 1340 (4th); Archana 2234 (1st). 2. Dhenuka (1193) arrived third.",
   "source": "CrossQ CET 2025 Slot 1, Q70",
-  "image": "/questions/cet-lr-25-s1/p43.jpg"
+  "image": "/questions/cet-lr-25-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-71",
@@ -1559,7 +1699,9 @@
   "answer": 1,
   "solution": "Answer: Option B (3). 1. c + w + u = 50, c − w/3 − u/6 = 32 ⇒ 7c − w = 242. 2. Smallest w = 3 (c = 35, u = 12).",
   "source": "CrossQ CET 2025 Slot 1, Q71",
-  "image": "/questions/cet-lr-25-s1/p46.jpg"
+  "image": "/questions/cet-lr-25-s1/p46.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S1-72",
@@ -1581,7 +1723,9 @@
   "answer": 0,
   "solution": "Answer: Option A (GSFHJ). 1. Others are rotations of F G H J S; GSFHJ breaks the cycle.",
   "source": "CrossQ CET 2025 Slot 1, Q72",
-  "image": "/questions/cet-lr-25-s1/p46.jpg"
+  "image": "/questions/cet-lr-25-s1/p46.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR25S1-73",
@@ -1603,16 +1747,18 @@
   "answer": 0,
   "solution": "Answer: Option A (x). 1. Letter k appears k times: 23 × 24/2 = 276 < 288 ≤ 300 ⇒ 24th letter = x.",
   "source": "CrossQ CET 2025 Slot 1, Q73",
-  "image": "/questions/cet-lr-25-s1/p47.jpg"
+  "image": "/questions/cet-lr-25-s1/p47.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S1-74",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 1",
-  "topic": "Relative speed",
+  "topic": "Speed, distance and time",
   "difficulty": "difficult",
   "question": "A friend is spotted by Lala at a distance of 200 m. When Lala starts to approach him, the friend also starts moving in the same direction as Lala. If the speed of his friend is 15 kmph, and that of Lala is 20 kmph, then how far will the friend have to walk before Lala meets him?",
   "options": [
@@ -1625,7 +1771,9 @@
   "answer": 0,
   "solution": "Answer: Option A (600 m). 1. Gap 0.2 km at 5 km/h ⇒ 0.04 h; friend walks 15 × 0.04 = 0.6 km.",
   "source": "CrossQ CET 2025 Slot 1, Q74",
-  "image": "/questions/cet-lr-25-s1/p47.jpg"
+  "image": "/questions/cet-lr-25-s1/p47.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Relative speed"
  },
  {
   "id": "CLR25S1-75",
@@ -1647,6 +1795,8 @@
   "answer": 3,
   "solution": "Answer: Option D (P x Q % R - T + S). 1. P wife of Q, Q father of R, R brother of T, T sister of S ⇒ T is P's daughter.",
   "source": "CrossQ CET 2025 Slot 1, Q75",
-  "image": "/questions/cet-lr-25-s1/p48.jpg"
+  "image": "/questions/cet-lr-25-s1/p48.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  }
 ]

@@ -6,7 +6,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Study the figure given below and find the figure that shall come in place of the question mark (?) from the series of five figures.",
   "options": [
@@ -19,7 +19,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. Each row: 3rd figure's circles = difference of the first two (6 − 0 = 6, 8 − 2 = 6). 2. Row 3 ⇒ 3 small circles inside the big circle = figure 3.",
   "source": "CrossQ CET 2026 Slot 2, Q1",
-  "image": "/questions/cet-ar-26-s2/p01.jpg"
+  "image": "/questions/cet-ar-26-s2/p01.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S2-02",
@@ -28,7 +30,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "easy",
   "question": "Select a suitable figure from the Answer Figures that would replace the question mark (?) from the problem figure.",
   "options": [
@@ -41,7 +43,9 @@
   "answer": 0,
   "solution": "Answer: Option A (1). 1. A → B: the nested (multi-outline) shape becomes single and the single shape becomes nested. 2. C ⇒ nested triangles with a single corner line = figure 1.",
   "source": "CrossQ CET 2026 Slot 2, Q2",
-  "image": "/questions/cet-ar-26-s2/p04.jpg"
+  "image": "/questions/cet-ar-26-s2/p04.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-03",
@@ -50,7 +54,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "easy",
   "question": "Select a suitable figure from the Answer Figures that would replace the question mark (?) as given in (D).",
   "options": [
@@ -63,7 +67,9 @@
   "answer": 0,
   "solution": "Answer: Option A (1). 1. B is the water image of A, so D is the water image of C. 2. The staircase flips to rise to the right, ending with a vertical rise = figure 1.",
   "source": "CrossQ CET 2026 Slot 2, Q3",
-  "image": "/questions/cet-ar-26-s2/p04.jpg"
+  "image": "/questions/cet-ar-26-s2/p04.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-04",
@@ -72,7 +78,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "easy",
   "question": "Select a suitable figure from the Answer Figures that would replace the question mark (?) as given in (D).",
   "options": [
@@ -85,7 +91,9 @@
   "answer": 1,
   "solution": "Answer: Option B (2). 1. A → B: the two elements swap corners; top-left loses its double line, bottom-right gains one. 2. C ⇒ single square top-left, double arc bottom-right = figure 2.",
   "source": "CrossQ CET 2026 Slot 2, Q4",
-  "image": "/questions/cet-ar-26-s2/p05.jpg"
+  "image": "/questions/cet-ar-26-s2/p05.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-05",
@@ -94,7 +102,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "easy",
   "question": "Select a suitable figure from the Answer Figures that would replace the question mark (?) as given in (D).",
   "options": [
@@ -107,7 +115,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. A → B: dots stay, the lines separate and flip (V → Λ). 2. C ⇒ 2 dots on the right with '>' = figure 3.",
   "source": "CrossQ CET 2026 Slot 2, Q5",
-  "image": "/questions/cet-ar-26-s2/p05.jpg"
+  "image": "/questions/cet-ar-26-s2/p05.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-06",
@@ -116,7 +126,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "easy",
   "question": "Select a suitable figure from the Answer Figures that would replace the question mark (?) as given in (D).",
   "options": [
@@ -129,7 +139,9 @@
   "answer": 1,
   "solution": "Answer: Option B (2). 1. A → B: top-left element moves to bottom-left; bottom-right element moves to top-right and flips. 2. Same change on C = figure 2.",
   "source": "CrossQ CET 2026 Slot 2, Q6",
-  "image": "/questions/cet-ar-26-s2/p06.jpg"
+  "image": "/questions/cet-ar-26-s2/p06.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-07",
@@ -138,7 +150,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Study the figure given below and answer the question: which option shall best complete the series shown by the question mark (?) in D.",
   "options": [
@@ -151,7 +163,9 @@
   "answer": 4,
   "solution": "Answer: Option E (5). 1. Shaded quarter moves clockwise (TL → TR → BR → BL); small circles alternate 2, 1, 2, 1. 2. D: bottom-left shaded, 1 circle = figure 5.",
   "source": "CrossQ CET 2026 Slot 2, Q7",
-  "image": "/questions/cet-ar-26-s2/p07.jpg"
+  "image": "/questions/cet-ar-26-s2/p07.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S2-08",
@@ -160,7 +174,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Counting rectangles",
+  "topic": "Figure Counting",
   "difficulty": "easy",
   "question": "How many rectangles are there in the figure below?",
   "options": [
@@ -173,7 +187,9 @@
   "answer": 4,
   "solution": "Answer: Option E (34). 1. Count the square's parts, the slanted arms and their combinations. 2. The scan is too small to list each one; total follows the key (34).",
   "source": "CrossQ CET 2026 Slot 2, Q8",
-  "image": "/questions/cet-ar-26-s2/p08.jpg"
+  "image": "/questions/cet-ar-26-s2/p08.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting rectangles"
  },
  {
   "id": "CAR26S2-09",
@@ -182,7 +198,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Minimum lines",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "How many minimum straight lines are needed to construct the below given figure?",
   "options": [
@@ -195,7 +211,9 @@
   "answer": 1,
   "solution": "Answer: Option B (13). 1. Join collinear pieces: 2 horizontal + 3 vertical + 4 + 4 slanting = 13.",
   "source": "CrossQ CET 2026 Slot 2, Q9",
-  "image": "/questions/cet-ar-26-s2/p09.jpg"
+  "image": "/questions/cet-ar-26-s2/p09.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Minimum lines"
  },
  {
   "id": "CAR26S2-10",
@@ -204,7 +222,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Counting squares",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Find the number of squares in the given figure.",
   "options": [
@@ -217,7 +235,9 @@
   "answer": 0,
   "solution": "Answer: Option A (12). 1. 4 identical units × (1 big + 2 small squares) = 12.",
   "source": "CrossQ CET 2026 Slot 2, Q10",
-  "image": "/questions/cet-ar-26-s2/p10.jpg"
+  "image": "/questions/cet-ar-26-s2/p10.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting squares"
  },
  {
   "id": "CAR26S2-11",
@@ -226,7 +246,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Counting triangles",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Find the number of triangles in the given figure.",
   "options": [
@@ -239,7 +259,9 @@
   "answer": 1,
   "solution": "Answer: Option B (12). 1. 3 diagonals make 6 small triangles in the inner hexagon + 6 larger ones to the outer hexagon = 12.",
   "source": "CrossQ CET 2026 Slot 2, Q11",
-  "image": "/questions/cet-ar-26-s2/p10.jpg"
+  "image": "/questions/cet-ar-26-s2/p10.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting triangles"
  },
  {
   "id": "CAR26S2-12",
@@ -248,7 +270,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Counting triangles",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Find the number of triangles in the given figure.",
   "options": [
@@ -261,7 +283,9 @@
   "answer": 3,
   "solution": "Answer: Option D (28). 1. Central square (diagonals + midline): 12; four split spikes: 4 × 3 = 12; side spikes with the centre: 4. 2. Total 28.",
   "source": "CrossQ CET 2026 Slot 2, Q12",
-  "image": "/questions/cet-ar-26-s2/p12.jpg"
+  "image": "/questions/cet-ar-26-s2/p12.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting triangles"
  },
  {
   "id": "CAR26S2-13",
@@ -270,7 +294,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Counting rectangles",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "How many rectangles are there in the following figure?",
   "options": [
@@ -283,7 +307,9 @@
   "answer": 1,
   "solution": "Answer: Option B (11). 1. 1 outer rectangle + 4 corner squares + 6 small squares = 11.",
   "source": "CrossQ CET 2026 Slot 2, Q13",
-  "image": "/questions/cet-ar-26-s2/p13.jpg"
+  "image": "/questions/cet-ar-26-s2/p13.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting rectangles"
  },
  {
   "id": "CAR26S2-14",
@@ -292,7 +318,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "moderate",
   "question": "Given below are five images named A, B, C, D and E that follow a certain pattern. Choose from the other series of five images named 1, 2, 3, 4 and 5 the image that correctly continues the pattern found in the first set.",
   "options": [
@@ -305,7 +331,9 @@
   "answer": 1,
   "solution": "Answer: Option B (2). 1. Arrowhead turns 45° clockwise: NW → N → NE → E → SE ⇒ next S (down) = figure 2.",
   "source": "CrossQ CET 2026 Slot 2, Q14",
-  "image": "/questions/cet-ar-26-s2/p14.jpg"
+  "image": "/questions/cet-ar-26-s2/p14.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S2-15",
@@ -314,7 +342,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Water image",
+  "topic": "Water Image",
   "difficulty": "moderate",
   "question": "Which of the given option represents the water image of the problem image correctly?",
   "options": [
@@ -327,7 +355,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Figure B). 1. Water image = top–bottom flip; left and right stay the same. 2. The hatched bands curve the other way with the '+' on the same side = figure 2.",
   "source": "CrossQ CET 2026 Slot 2, Q15",
-  "image": "/questions/cet-ar-26-s2/p15.jpg"
+  "image": "/questions/cet-ar-26-s2/p15.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Water image"
  },
  {
   "id": "CAR26S2-16",
@@ -336,7 +366,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "moderate",
   "question": "Select the option that shall correctly come in place of \"?\" as given in (D) of the problem figure.",
   "options": [
@@ -349,7 +379,9 @@
   "answer": 1,
   "solution": "Answer: Option B (2). 1. B is A turned 180°, so D is C turned 180°: triangle points up, hooked stem bottom-right = figure 2.",
   "source": "CrossQ CET 2026 Slot 2, Q16",
-  "image": "/questions/cet-ar-26-s2/p16.jpg"
+  "image": "/questions/cet-ar-26-s2/p16.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-17",
@@ -358,7 +390,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "moderate",
   "question": "Identify the correct option from the Answer Figures that shall come in place of \"?\".",
   "options": [
@@ -371,7 +403,9 @@
   "answer": 0,
   "solution": "Answer: Option A (1). 1. A → B: the triangle is reflected and its inner lines turn from vertical to horizontal. 2. Same on C = figure 1.",
   "source": "CrossQ CET 2026 Slot 2, Q17",
-  "image": "/questions/cet-ar-26-s2/p16.jpg"
+  "image": "/questions/cet-ar-26-s2/p16.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-18",
@@ -380,7 +414,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Water image",
+  "topic": "Water Image",
   "difficulty": "difficult",
   "question": "Choose the correct water image of the image given in the question.",
   "options": [
@@ -393,7 +427,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Figure D). 1. Water image = top–bottom flip; left and right stay the same. 2. Black sector stays right; arc segment moves bottom-left → top-left, hatched one top-left → bottom-left = option 4.",
   "source": "CrossQ CET 2026 Slot 2, Q18",
-  "image": "/questions/cet-ar-26-s2/p17.jpg"
+  "image": "/questions/cet-ar-26-s2/p17.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Water image"
  },
  {
   "id": "CAR26S2-19",
@@ -402,7 +438,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Water image",
+  "topic": "Water Image",
   "difficulty": "difficult",
   "question": "Identify the correct water image of the question figure.",
   "options": [
@@ -415,7 +451,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Figure E). 1. Water image = top–bottom flip; left and right stay the same. 2. Shaded tips top, bottom-left, bottom-right become bottom, top-left, top-right = option 5.",
   "source": "CrossQ CET 2026 Slot 2, Q19",
-  "image": "/questions/cet-ar-26-s2/p18.jpg"
+  "image": "/questions/cet-ar-26-s2/p18.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Water image"
  },
  {
   "id": "CAR26S2-20",
@@ -424,7 +462,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "difficult",
   "question": "Choose the correct option from the Answer Figure that shall come in place of \"?\" in the Problem Figure.",
   "options": [
@@ -437,7 +475,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. A → B: the shape turns 45° and sits inside a shape with one more side. 2. Triangle ⇒ tilted triangle inside a square = figure 3.",
   "source": "CrossQ CET 2026 Slot 2, Q20",
-  "image": "/questions/cet-ar-26-s2/p19.jpg"
+  "image": "/questions/cet-ar-26-s2/p19.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-21",
@@ -446,7 +486,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Cube and nets",
+  "topic": "Dice and Cube",
   "difficulty": "difficult",
   "question": "A cube is formed by folding the sheet of paper shown here. Find the alphabet that shall lie exactly opposite to the face on the cube that shows N.",
   "options": [
@@ -459,7 +499,9 @@
   "answer": 2,
   "solution": "Answer: Option C (L). 1. Column K–Q–M–J: K opposite M, Q opposite J. 2. L and N are left ⇒ opposite each other.",
   "source": "CrossQ CET 2026 Slot 2, Q21",
-  "image": "/questions/cet-ar-26-s2/p19.jpg"
+  "image": "/questions/cet-ar-26-s2/p19.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Cube and nets"
  },
  {
   "id": "CAR26S2-22",
@@ -468,7 +510,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "difficult",
   "question": "Choose the image that completes the pattern (from left to right).",
   "options": [
@@ -481,7 +523,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Figure D). 1. Both shaded sectors move one place clockwise ⇒ next (4, 6): bottom-left and top-left. 2. Symbols cycle plus → star → heart ⇒ hearts. B and D shade correctly; only D has hearts.",
   "source": "CrossQ CET 2026 Slot 2, Q22",
-  "image": "/questions/cet-ar-26-s2/p20.jpg"
+  "image": "/questions/cet-ar-26-s2/p20.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S2-23",
@@ -490,7 +534,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "difficult",
   "question": "Find the figure from the Answer Figure that will replace the question mark (?) from the Problem Figure.",
   "options": [
@@ -503,7 +547,9 @@
   "answer": 0,
   "solution": "Answer: Option A (1). 1. (a) → (b): small single shape becomes the large double outline; the double circle becomes a small single circle top-left. 2. Same for the pentagon = figure 1.",
   "source": "CrossQ CET 2026 Slot 2, Q23",
-  "image": "/questions/cet-ar-26-s2/p21.jpg"
+  "image": "/questions/cet-ar-26-s2/p21.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  },
  {
   "id": "CAR26S2-24",
@@ -512,7 +558,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Counting triangles",
+  "topic": "Figure Counting",
   "difficulty": "difficult",
   "question": "Count the number of triangles in the given image.",
   "options": [
@@ -525,7 +571,9 @@
   "answer": 0,
   "solution": "Answer: Option A (29). 1. Lines: the 3 sides, AM, PQ, PM, QM, BQ, CR (M, P, Q midpoints; R on QM). 2. Counting every set of 3 joined, non-collinear points gives 29.",
   "source": "CrossQ CET 2026 Slot 2, Q24",
-  "image": "/questions/cet-ar-26-s2/p22.jpg"
+  "image": "/questions/cet-ar-26-s2/p22.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting triangles"
  },
  {
   "id": "CAR26S2-25",
@@ -534,7 +582,7 @@
   "year": 2026,
   "slot": 2,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 2",
-  "topic": "Figure analogy",
+  "topic": "Figure Analogy",
   "difficulty": "difficult",
   "question": "Select a suitable figure from the Answer Figures that would replace the question mark (?) as given in (D).",
   "options": [
@@ -547,6 +595,8 @@
   "answer": 0,
   "solution": "Answer: Option A (1). 1. A → B: 4 lines through the centre make 8 spokes. 2. Diamond with 8 spokes = figure 1.",
   "source": "CrossQ CET 2026 Slot 2, Q25",
-  "image": "/questions/cet-ar-26-s2/p22.jpg"
+  "image": "/questions/cet-ar-26-s2/p22.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure analogy"
  }
 ]

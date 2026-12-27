@@ -19,7 +19,9 @@
   "answer": 1,
   "solution": "Answer: Option B (25). 1. Differences 1, 3, 6, 10, 15 (triangular) ⇒ 15 + 10 = 25 (then +15 = 40 ✓).",
   "source": "CrossQ CET 2025 Slot 3, Q1",
-  "image": "/questions/cet-lr-25-s3/p01.jpg"
+  "image": "/questions/cet-lr-25-s3/p01.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S3-02",
@@ -41,7 +43,9 @@
   "answer": 2,
   "solution": "Answer: Option C (50). 1. Each term = sum of the previous three ⇒ 8 + 15 + 27 = 50.",
   "source": "CrossQ CET 2025 Slot 3, Q2",
-  "image": "/questions/cet-lr-25-s3/p04.jpg"
+  "image": "/questions/cet-lr-25-s3/p04.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S3-03",
@@ -50,7 +54,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Alphabet series",
+  "topic": "Alpha Series",
   "difficulty": "easy",
   "question": "DIRECTIONS for the question: In the following question, an alphabet series is given with term/s missing. Choose the correct alternative to replace the question mark in the given series.\n\nA, CD, GHI, ?, UVWXY",
   "options": [
@@ -63,7 +67,9 @@
   "answer": 2,
   "solution": "Answer: Option C (MNOP). 1. Groups of 1, 2, 3, 4… letters, skipping 1, 2, 3… between ⇒ MNOP.",
   "source": "CrossQ CET 2025 Slot 3, Q3",
-  "image": "/questions/cet-lr-25-s3/p04.jpg"
+  "image": "/questions/cet-lr-25-s3/p04.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet series"
  },
  {
   "id": "CLR25S3-04",
@@ -72,7 +78,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Letter-number series",
+  "topic": "Number series",
   "difficulty": "easy",
   "question": "DIRECTIONS for the question: In the following question, a letter-number series is given, with one or more terms missing as shown by (?). Choose the missing term out of the given alternatives.\n\n2Z5, 7Y7, 14X9, 23W11, 34V13, ?",
   "options": [
@@ -85,7 +91,9 @@
   "answer": 2,
   "solution": "Answer: Option C (47U15). 1. 2, 7, 14, 23, 34 (+5, +7…) ⇒ 47; Z…V ⇒ U; 5…13 ⇒ 15.",
   "source": "CrossQ CET 2025 Slot 3, Q4",
-  "image": "/questions/cet-lr-25-s3/p05.jpg"
+  "image": "/questions/cet-lr-25-s3/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Letter-number series"
  },
  {
   "id": "CLR25S3-05",
@@ -107,7 +115,9 @@
   "answer": 0,
   "solution": "Answer: Option A (101). 1. 14², 13², 12², 11², 10² ⇒ 100, not 101.",
   "source": "CrossQ CET 2025 Slot 3, Q5",
-  "image": "/questions/cet-lr-25-s3/p05.jpg"
+  "image": "/questions/cet-lr-25-s3/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR25S3-06",
@@ -129,7 +139,9 @@
   "answer": 3,
   "solution": "Answer: Option D (WZWZ). 1. The example doesn't follow one clean rule; answer follows the key.",
   "source": "CrossQ CET 2025 Slot 3, Q6",
-  "image": "/questions/cet-lr-25-s3/p06.jpg"
+  "image": "/questions/cet-lr-25-s3/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR25S3-07",
@@ -151,7 +163,9 @@
   "answer": 2,
   "solution": "Answer: Option C (XVTR). 1. Each pair sums to 28 (E + W, G + U…) ⇒ D→X, F→V, H→T, J→R.",
   "source": "CrossQ CET 2025 Slot 3, Q7",
-  "image": "/questions/cet-lr-25-s3/p06.jpg"
+  "image": "/questions/cet-lr-25-s3/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR25S3-08",
@@ -173,7 +187,9 @@
   "answer": 2,
   "solution": "Answer: Option C (giK). 1. Each letter +1: ac E → bd F ⇒ fh J → gi K.",
   "source": "CrossQ CET 2025 Slot 3, Q8",
-  "image": "/questions/cet-lr-25-s3/p07.jpg"
+  "image": "/questions/cet-lr-25-s3/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR25S3-09",
@@ -182,7 +198,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Number analogy",
+  "topic": "Analogy",
   "difficulty": "easy",
   "question": "DIRECTIONS for the question: In the following question there is a certain relationship between two given numbers on one side of : : and one number is given on another side of : : while another number is to be found from the given alternatives, having the same relation with this number as the numbers of the given pair bear. Choose the correct alternative.\n\n3 : 11 :: 7 : ?",
   "options": [
@@ -195,7 +211,9 @@
   "answer": 3,
   "solution": "Answer: Option D (51). 1. n² + 2: 7² + 2 = 51.",
   "source": "CrossQ CET 2025 Slot 3, Q9",
-  "image": "/questions/cet-lr-25-s3/p08.jpg"
+  "image": "/questions/cet-lr-25-s3/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number analogy"
  },
  {
   "id": "CLR25S3-10",
@@ -204,7 +222,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Number analogy",
+  "topic": "Analogy",
   "difficulty": "easy",
   "question": "DIRECTIONS for the question: In the following question there is a certain relationship between two given numbers on one side of : : and one number is given on another side of : : while another number is to be found from the given alternatives, having the same relation with this number as the numbers of the given pair bear. Choose the correct alternative.\n\n121 : 12 :: 25 : ?",
   "options": [
@@ -217,7 +235,9 @@
   "answer": 2,
   "solution": "Answer: Option C (6). 1. √n + 1: √25 + 1 = 6.",
   "source": "CrossQ CET 2025 Slot 3, Q10",
-  "image": "/questions/cet-lr-25-s3/p09.jpg"
+  "image": "/questions/cet-lr-25-s3/p09.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number analogy"
  },
  {
   "id": "CLR25S3-11",
@@ -239,7 +259,9 @@
   "answer": 0,
   "solution": "Answer: Option A (7). 1. Shapes: rectangle = wheat, square = gram, circle = maize, triangle = rice. 2. Region 7 lies in all four.",
   "source": "CrossQ CET 2025 Slot 3, Q11",
-  "image": "/questions/cet-lr-25-s3/p10.jpg"
+  "image": "/questions/cet-lr-25-s3/p10.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagram"
  },
  {
   "id": "CLR25S3-12",
@@ -261,7 +283,9 @@
   "answer": 3,
   "solution": "Answer: Option D (4). 1. Shapes: rectangle = wheat, square = gram, circle = maize, triangle = rice. 2. Region 4: rectangle and circle only.",
   "source": "CrossQ CET 2025 Slot 3, Q12",
-  "image": "/questions/cet-lr-25-s3/p10.jpg"
+  "image": "/questions/cet-lr-25-s3/p10.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagram"
  },
  {
   "id": "CLR25S3-13",
@@ -283,7 +307,9 @@
   "answer": 1,
   "solution": "Answer: Option B (1). 1. Shapes: rectangle = wheat, square = gram, circle = maize, triangle = rice. 2. Region 1: triangle only.",
   "source": "CrossQ CET 2025 Slot 3, Q13",
-  "image": "/questions/cet-lr-25-s3/p10.jpg"
+  "image": "/questions/cet-lr-25-s3/p10.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagram"
  },
  {
   "id": "CLR25S3-14",
@@ -305,7 +331,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. Shapes: rectangle = wheat, square = gram, circle = maize, triangle = rice. 2. Region 3: circle only.",
   "source": "CrossQ CET 2025 Slot 3, Q14",
-  "image": "/questions/cet-lr-25-s3/p10.jpg"
+  "image": "/questions/cet-lr-25-s3/p10.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagram"
  },
  {
   "id": "CLR25S3-15",
@@ -327,7 +355,9 @@
   "answer": 3,
   "solution": "Answer: Option D (12M). 1. Number = letter position; M = 13, not 12.",
   "source": "CrossQ CET 2025 Slot 3, Q15",
-  "image": "/questions/cet-lr-25-s3/p14.jpg"
+  "image": "/questions/cet-lr-25-s3/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR25S3-16",
@@ -349,7 +379,9 @@
   "answer": 0,
   "solution": "Answer: Option A (TUMYNU). 1. Letter + code = 26: F→T, E→U, M→M, A→Y, L→N, E→U.",
   "source": "CrossQ CET 2025 Slot 3, Q16",
-  "image": "/questions/cet-lr-25-s3/p14.jpg"
+  "image": "/questions/cet-lr-25-s3/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-17",
@@ -371,7 +403,9 @@
   "answer": 1,
   "solution": "Answer: Option B (TKULGMC). 1. Code is −1, +1 alternately; decode with +1, −1: S→T, L→K, T→U, M→L, F→G, N→M, B→C.",
   "source": "CrossQ CET 2025 Slot 3, Q17",
-  "image": "/questions/cet-lr-25-s3/p15.jpg"
+  "image": "/questions/cet-lr-25-s3/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-18",
@@ -393,7 +427,9 @@
   "answer": 2,
   "solution": "Answer: Option C (8312436). 1. T8 E3 A1 C2 H4 E3 R6.",
   "source": "CrossQ CET 2025 Slot 3, Q18",
-  "image": "/questions/cet-lr-25-s3/p15.jpg"
+  "image": "/questions/cet-lr-25-s3/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-19",
@@ -415,7 +451,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Rogue). 1. A butler serves; 'butler' is called 'rogue'.",
   "source": "CrossQ CET 2025 Slot 3, Q19",
-  "image": "/questions/cet-lr-25-s3/p16.jpg"
+  "image": "/questions/cet-lr-25-s3/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-20",
@@ -437,7 +475,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Sky). 1. Clear sky is blue; 'blue' is called 'sky'.",
   "source": "CrossQ CET 2025 Slot 3, Q20",
-  "image": "/questions/cet-lr-25-s3/p16.jpg"
+  "image": "/questions/cet-lr-25-s3/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-21",
@@ -459,7 +499,9 @@
   "answer": 4,
   "solution": "Answer: Option E (AF). 1. A is C's son; F is A's wife; D and E are their daughters; B and C are A's parents. 2. The couple with children = A and F.",
   "source": "CrossQ CET 2025 Slot 3, Q21",
-  "image": "/questions/cet-lr-25-s3/p17.jpg"
+  "image": "/questions/cet-lr-25-s3/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S3-22",
@@ -481,7 +523,9 @@
   "answer": 1,
   "solution": "Answer: Option B (BC). 1. A is C's son; F is A's wife; D and E are their daughters; B and C are A's parents. 2. Parents of the couple = B and C.",
   "source": "CrossQ CET 2025 Slot 3, Q22",
-  "image": "/questions/cet-lr-25-s3/p17.jpg"
+  "image": "/questions/cet-lr-25-s3/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S3-23",
@@ -503,7 +547,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Four). 1. A is C's son; F is A's wife; D and E are their daughters; B and C are A's parents. 2. Females: F, D, E and A's mother ⇒ 4.",
   "source": "CrossQ CET 2025 Slot 3, Q23",
-  "image": "/questions/cet-lr-25-s3/p18.jpg"
+  "image": "/questions/cet-lr-25-s3/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S3-24",
@@ -525,7 +571,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Cousin). 1. Anil's mother's only brother's son = cousin.",
   "source": "CrossQ CET 2025 Slot 3, Q24",
-  "image": "/questions/cet-lr-25-s3/p18.jpg"
+  "image": "/questions/cet-lr-25-s3/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S3-25",
@@ -547,7 +595,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Grandson). 1. Anil is Prem's son; Bimal is Prem's father ⇒ grandson.",
   "source": "CrossQ CET 2025 Slot 3, Q25",
-  "image": "/questions/cet-lr-25-s3/p19.jpg"
+  "image": "/questions/cet-lr-25-s3/p19.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR25S3-26",
@@ -569,7 +619,9 @@
   "answer": 0,
   "solution": "Answer: Option A (A, B, S, P, Q). 1. Rules: A with S, P not with R, D not with Q, C with E, R not with B. 2. A with S, no R, D or C/E ⇒ all rules met.",
   "source": "CrossQ CET 2025 Slot 3, Q26",
-  "image": "/questions/cet-lr-25-s3/p20.jpg"
+  "image": "/questions/cet-lr-25-s3/p20.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-27",
@@ -591,7 +643,9 @@
   "answer": 3,
   "solution": "Answer: Option D (S, A, C, E). 1. Rules: A with S, P not with R, D not with Q, C with E, R not with B. 2. R in ⇒ P, B out; S needs A, C needs E.",
   "source": "CrossQ CET 2025 Slot 3, Q27",
-  "image": "/questions/cet-lr-25-s3/p20.jpg"
+  "image": "/questions/cet-lr-25-s3/p20.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-28",
@@ -613,7 +667,9 @@
   "answer": 2,
   "solution": "Answer: Option C (P, S, A, E). 1. Rules: A with S, P not with R, D not with Q, C with E, R not with B. 2. D in ⇒ Q out; girls S + P; S brings A ⇒ P, S, A, E (strictly E needs C; best choice per key).",
   "source": "CrossQ CET 2025 Slot 3, Q28",
-  "image": "/questions/cet-lr-25-s3/p20.jpg"
+  "image": "/questions/cet-lr-25-s3/p20.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-29",
@@ -635,7 +691,9 @@
   "answer": 3,
   "solution": "Answer: Option D (P, Q, E). 1. Rules: A with S, P not with R, D not with Q, C with E, R not with B. 2. A and C in ⇒ S and E must be in; 'P, Q, E' leaves out S ⇒ impossible.",
   "source": "CrossQ CET 2025 Slot 3, Q29",
-  "image": "/questions/cet-lr-25-s3/p21.jpg"
+  "image": "/questions/cet-lr-25-s3/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-30",
@@ -657,7 +715,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Rashi). 1. Monika 3rd, Rashi 2nd or 4th; Rashi's other neighbour can only be Anuradha.",
   "source": "CrossQ CET 2025 Slot 3, Q30",
-  "image": "/questions/cet-lr-25-s3/p21.jpg"
+  "image": "/questions/cet-lr-25-s3/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S3-31",
@@ -679,7 +739,9 @@
   "answer": 1,
   "solution": "Answer: Option B (L). 1. Runs (lowest → highest): N, M, K, O, L. Wickets (highest → lowest): L, M, N, K, O. 2. Most runs = L.",
   "source": "CrossQ CET 2025 Slot 3, Q31",
-  "image": "/questions/cet-lr-25-s3/p22.jpg"
+  "image": "/questions/cet-lr-25-s3/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR25S3-32",
@@ -701,7 +763,9 @@
   "answer": 4,
   "solution": "Answer: Option E (O). 1. Runs (lowest → highest): N, M, K, O, L. Wickets (highest → lowest): L, M, N, K, O. 2. Fewest wickets = O.",
   "source": "CrossQ CET 2025 Slot 3, Q32",
-  "image": "/questions/cet-lr-25-s3/p23.jpg"
+  "image": "/questions/cet-lr-25-s3/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR25S3-33",
@@ -723,7 +787,9 @@
   "answer": 0,
   "solution": "Answer: Option A (L). 1. Runs (lowest → highest): N, M, K, O, L. Wickets (highest → lowest): L, M, N, K, O. 2. Most wickets = L.",
   "source": "CrossQ CET 2025 Slot 3, Q33",
-  "image": "/questions/cet-lr-25-s3/p23.jpg"
+  "image": "/questions/cet-lr-25-s3/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR25S3-34",
@@ -745,7 +811,9 @@
   "answer": 3,
   "solution": "Answer: Option D (QNT). 1. Others go −3, +7; QNT goes −3, +6.",
   "source": "CrossQ CET 2025 Slot 3, Q34",
-  "image": "/questions/cet-lr-25-s3/p24.jpg"
+  "image": "/questions/cet-lr-25-s3/p24.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR25S3-35",
@@ -767,7 +835,9 @@
   "answer": 4,
   "solution": "Answer: Option E (7). 1. The others are multiples of 3.",
   "source": "CrossQ CET 2025 Slot 3, Q35",
-  "image": "/questions/cet-lr-25-s3/p24.jpg"
+  "image": "/questions/cet-lr-25-s3/p24.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR25S3-36",
@@ -789,7 +859,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Hindi). 1. A: Marathi, 20th c., poetry; C: Marathi; D: Hindi, 19th c.; B: Hindi; E: Tamil (novel, drama); F: Bengali (poetry). 2. B writes in Hindi.",
   "source": "CrossQ CET 2025 Slot 3, Q36",
-  "image": "/questions/cet-lr-25-s3/p25.jpg"
+  "image": "/questions/cet-lr-25-s3/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-37",
@@ -811,7 +883,9 @@
   "answer": 2,
   "solution": "Answer: Option C (E). 1. A: Marathi, 20th c., poetry; C: Marathi; D: Hindi, 19th c.; B: Hindi; E: Tamil (novel, drama); F: Bengali (poetry). 2. Tamil writer = E.",
   "source": "CrossQ CET 2025 Slot 3, Q37",
-  "image": "/questions/cet-lr-25-s3/p26.jpg"
+  "image": "/questions/cet-lr-25-s3/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-38",
@@ -833,7 +907,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Poetry). 1. A: Marathi, 20th c., poetry; C: Marathi; D: Hindi, 19th c.; B: Hindi; E: Tamil (novel, drama); F: Bengali (poetry). 2. A wrote poetry only.",
   "source": "CrossQ CET 2025 Slot 3, Q38",
-  "image": "/questions/cet-lr-25-s3/p26.jpg"
+  "image": "/questions/cet-lr-25-s3/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-39",
@@ -855,7 +931,9 @@
   "answer": 3,
   "solution": "Answer: Option D (F). 1. A: Marathi, 20th c., poetry; C: Marathi; D: Hindi, 19th c.; B: Hindi; E: Tamil (novel, drama); F: Bengali (poetry). 2. Bengali = F.",
   "source": "CrossQ CET 2025 Slot 3, Q39",
-  "image": "/questions/cet-lr-25-s3/p26.jpg"
+  "image": "/questions/cet-lr-25-s3/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-40",
@@ -877,7 +955,9 @@
   "answer": 0,
   "solution": "Answer: Option A (K and P). 1. Order R K S P T ⇒ S sits between K and P.",
   "source": "CrossQ CET 2025 Slot 3, Q40",
-  "image": "/questions/cet-lr-25-s3/p27.jpg"
+  "image": "/questions/cet-lr-25-s3/p27.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S3-41",
@@ -899,7 +979,9 @@
   "answer": 3,
   "solution": "Answer: Option D (45 metres East). 1. N–S cancels; East 30 + 15 = 45 m.",
   "source": "CrossQ CET 2025 Slot 3, Q41",
-  "image": "/questions/cet-lr-25-s3/p27.jpg"
+  "image": "/questions/cet-lr-25-s3/p27.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S3-42",
@@ -921,7 +1003,9 @@
   "answer": 1,
   "solution": "Answer: Option B (100 metres). 1. Ends at (60, 80) ⇒ √(60² + 80²) = 100 m.",
   "source": "CrossQ CET 2025 Slot 3, Q42",
-  "image": "/questions/cet-lr-25-s3/p28.jpg"
+  "image": "/questions/cet-lr-25-s3/p28.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S3-43",
@@ -943,7 +1027,9 @@
   "answer": 3,
   "solution": "Answer: Option D (South-west). 1. V North; clockwise W NE, P E, Q SE, R S, S SW.",
   "source": "CrossQ CET 2025 Slot 3, Q43",
-  "image": "/questions/cet-lr-25-s3/p28.jpg"
+  "image": "/questions/cet-lr-25-s3/p28.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR25S3-44",
@@ -965,7 +1051,9 @@
   "answer": 0,
   "solution": "Answer: Option A (North). 1. R faces West; his right is North ⇒ S on the North side; Q opposite faces North.",
   "source": "CrossQ CET 2025 Slot 3, Q44",
-  "image": "/questions/cet-lr-25-s3/p29.jpg"
+  "image": "/questions/cet-lr-25-s3/p29.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S3-45",
@@ -987,7 +1075,9 @@
   "answer": 2,
   "solution": "Answer: Option C (North-east). 1. Q is SW of P, and T lies on QP extended beyond P ⇒ NE.",
   "source": "CrossQ CET 2025 Slot 3, Q45",
-  "image": "/questions/cet-lr-25-s3/p29.jpg"
+  "image": "/questions/cet-lr-25-s3/p29.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR25S3-46",
@@ -1009,7 +1099,9 @@
   "answer": 0,
   "solution": "Answer: Option A (B and C). 1. Car of 4: A, D, E, F; car of 5: B, C, G, H. 2. H and G sit with B and C.",
   "source": "CrossQ CET 2025 Slot 3, Q46",
-  "image": "/questions/cet-lr-25-s3/p30.jpg"
+  "image": "/questions/cet-lr-25-s3/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-47",
@@ -1031,7 +1123,9 @@
   "answer": 3,
   "solution": "Answer: Option D (G is not sitting in the same car.). 1. Car of 4: A, D, E, F; car of 5: B, C, G, H. 2. G is in the other car.",
   "source": "CrossQ CET 2025 Slot 3, Q47",
-  "image": "/questions/cet-lr-25-s3/p31.jpg"
+  "image": "/questions/cet-lr-25-s3/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-48",
@@ -1053,7 +1147,9 @@
   "answer": 1,
   "solution": "Answer: Option B (B). 1. C = A; B > A > D; B + D = 2A. 2. Highest = B.",
   "source": "CrossQ CET 2025 Slot 3, Q48",
-  "image": "/questions/cet-lr-25-s3/p31.jpg"
+  "image": "/questions/cet-lr-25-s3/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-49",
@@ -1075,7 +1171,9 @@
   "answer": 0,
   "solution": "Answer: Option A (A earns more than B). 1. C = A; B > A > D; B + D = 2A. 2. B > A ⇒ false.",
   "source": "CrossQ CET 2025 Slot 3, Q49",
-  "image": "/questions/cet-lr-25-s3/p32.jpg"
+  "image": "/questions/cet-lr-25-s3/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-50",
@@ -1097,7 +1195,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Rs 1,20,000). 1. B + D = 1,60,000, B − D = 80,000 ⇒ B = 1,20,000.",
   "source": "CrossQ CET 2025 Slot 3, Q50",
-  "image": "/questions/cet-lr-25-s3/p32.jpg"
+  "image": "/questions/cet-lr-25-s3/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Puzzle"
  },
  {
   "id": "CLR25S3-51",
@@ -1106,7 +1206,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Alphabet series",
+  "topic": "Alpha Series",
   "difficulty": "difficult",
   "question": "Directions (Questions 51-52): DIRECTION for the questions: Following questions are based on the alphabet-series given below. A B C D E F G H I J K L M N O P Q R S T U V W X Y Z\n\nIf the above alphabet is written in the reverse order, which will be the eighth letter to the right of O?",
   "options": [
@@ -1119,7 +1219,9 @@
   "answer": 1,
   "solution": "Answer: Option B (G). 1. Reversed series: 8 right of O = 7th letter = G.",
   "source": "CrossQ CET 2025 Slot 3, Q51",
-  "image": "/questions/cet-lr-25-s3/p33.jpg"
+  "image": "/questions/cet-lr-25-s3/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet series"
  },
  {
   "id": "CLR25S3-52",
@@ -1128,7 +1230,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Alphabet series",
+  "topic": "Alpha Series",
   "difficulty": "difficult",
   "question": "Directions (Questions 51-52): The alphabet series is the same as in Q51.\n\nIf the above alphabet is written in the reverse order, which will be the fifth letter to the left of the ninth letter from the right?",
   "options": [
@@ -1141,7 +1243,9 @@
   "answer": 1,
   "solution": "Answer: Option B (N). 1. 9th from right = I; 5 to its left = N.",
   "source": "CrossQ CET 2025 Slot 3, Q52",
-  "image": "/questions/cet-lr-25-s3/p33.jpg"
+  "image": "/questions/cet-lr-25-s3/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet series"
  },
  {
   "id": "CLR25S3-53",
@@ -1150,7 +1254,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Word series",
+  "topic": "Logical Sequence of Words",
   "difficulty": "difficult",
   "question": "DIRECTIONS for the question: In the following question, an alphabet series is given with term/s missing. Choose the correct alternative to replace the question mark in the given series.\n\nADVENTURE, DVENTURE, DVENTUR, ?, VENTU",
   "options": [
@@ -1163,7 +1267,9 @@
   "answer": 2,
   "solution": "Answer: Option C (VENTUR). 1. Remove letters alternately from front and back: DVENTURE, DVENTUR, VENTUR.",
   "source": "CrossQ CET 2025 Slot 3, Q53",
-  "image": "/questions/cet-lr-25-s3/p34.jpg"
+  "image": "/questions/cet-lr-25-s3/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word series"
  },
  {
   "id": "CLR25S3-54",
@@ -1185,7 +1291,9 @@
   "answer": 0,
   "solution": "Answer: Option A (DIGITAL). 1. PRESIDENTIAL has no G.",
   "source": "CrossQ CET 2025 Slot 3, Q54",
-  "image": "/questions/cet-lr-25-s3/p34.jpg"
+  "image": "/questions/cet-lr-25-s3/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word formation"
  },
  {
   "id": "CLR25S3-55",
@@ -1207,7 +1315,9 @@
   "answer": 4,
   "solution": "Answer: Option E (1321). 1. Cubes of odd numbers; 11³ = 1331, so 1321 is wrong.",
   "source": "CrossQ CET 2025 Slot 3, Q55",
-  "image": "/questions/cet-lr-25-s3/p35.jpg"
+  "image": "/questions/cet-lr-25-s3/p35.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR25S3-56",
@@ -1216,7 +1326,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Counting",
+  "topic": "Arithmetic Reasoning",
   "difficulty": "difficult",
   "question": "DIRECTION for the question: Solve the following question and mark the best possible option.\n\nHow many times will you write even numerals if you write all the numbers from 291 to 300?",
   "options": [
@@ -1229,7 +1339,9 @@
   "answer": 1,
   "solution": "Answer: Option B (13). 1. Even digits in 291–299 = 13 (0 not counted; else 15).",
   "source": "CrossQ CET 2025 Slot 3, Q56",
-  "image": "/questions/cet-lr-25-s3/p35.jpg"
+  "image": "/questions/cet-lr-25-s3/p35.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Counting"
  },
  {
   "id": "CLR25S3-57",
@@ -1251,7 +1363,9 @@
   "answer": 3,
   "solution": "Answer: Option D (32). 1. 49 − 18 + 1 = 32.",
   "source": "CrossQ CET 2025 Slot 3, Q57",
-  "image": "/questions/cet-lr-25-s3/p36.jpg"
+  "image": "/questions/cet-lr-25-s3/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR25S3-58",
@@ -1260,7 +1374,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Time",
+  "topic": "Clock & Calendar",
   "difficulty": "difficult",
   "question": "DIRECTION for the question: Solve the following question and mark the best possible option.\n\nThe train for Lucknow leaves every two and a half hours from New Delhi Railway Station. An announcement was made at the station that the train for Lucknow had left 40 minutes ago and the next train will leave at 18:00 hrs. At what time was the announcement made?",
   "options": [
@@ -1273,11 +1387,13 @@
   "answer": 4,
   "solution": "Answer: Option E (16 : 10 hrs). 1. Previous train 15:30 + 40 min = 16:10.",
   "source": "CrossQ CET 2025 Slot 3, Q58",
-  "image": "/questions/cet-lr-25-s3/p36.jpg"
+  "image": "/questions/cet-lr-25-s3/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Time"
  },
  {
   "id": "CLR25S3-59",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
@@ -1295,11 +1411,13 @@
   "answer": 2,
   "solution": "Answer: Option C (Wednesday). 1. Today Monday ⇒ day after tomorrow Wednesday.",
   "source": "CrossQ CET 2025 Slot 3, Q59",
-  "image": "/questions/cet-lr-25-s3/p37.jpg"
+  "image": "/questions/cet-lr-25-s3/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Calendar"
  },
  {
   "id": "CLR25S3-60",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
@@ -1317,16 +1435,18 @@
   "answer": 1,
   "solution": "Answer: Option B (Saturday). 1. Thursday + 9 days (≡ 2) = Saturday.",
   "source": "CrossQ CET 2025 Slot 3, Q60",
-  "image": "/questions/cet-lr-25-s3/p37.jpg"
+  "image": "/questions/cet-lr-25-s3/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Calendar"
  },
  {
   "id": "CLR25S3-61",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Operations",
+  "topic": "Ratio and proportion",
   "difficulty": "difficult",
   "question": "DIRECTION for the question: In the following question, the given equation becomes correct due to the interchange of two signs. One of the five alternatives under it specifies the interchange of signs in the equation which, when made, will make the equation correct. Find the correct alternative.\n\n5 + 3 × 8 - 12 ÷ 4 = 3",
   "options": [
@@ -1339,16 +1459,18 @@
   "answer": 1,
   "solution": "Answer: Option B (- and +). 1. 5 + 3 × 8 ÷ 12 − 4 = 5 + 2 − 4 = 3 ✓ (option text unclear in the scan).",
   "source": "CrossQ CET 2025 Slot 3, Q61",
-  "image": "/questions/cet-lr-25-s3/p38.jpg"
+  "image": "/questions/cet-lr-25-s3/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Operations"
  },
  {
   "id": "CLR25S3-62",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Operations",
+  "topic": "Ratio and proportion",
   "difficulty": "difficult",
   "question": "DIRECTION for the question: In the following question, the given equation becomes correct due to the interchange of two signs. One of the five alternatives under it specifies the interchange of signs in the equation which, when made, will make the equation correct. Find the correct alternative.\n\n16 - 8 ÷ 4 + 5 × 2 = 8",
   "options": [
@@ -1361,16 +1483,18 @@
   "answer": 1,
   "solution": "Answer: Option B (- and ÷). 1. 16 ÷ 8 − 4 + 5 × 2 = 2 − 4 + 10 = 8 ✓.",
   "source": "CrossQ CET 2025 Slot 3, Q62",
-  "image": "/questions/cet-lr-25-s3/p38.jpg"
+  "image": "/questions/cet-lr-25-s3/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Operations"
  },
  {
   "id": "CLR25S3-63",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Operations",
+  "topic": "Ratio and proportion",
   "difficulty": "difficult",
   "question": "DIRECTION for the question: In the following question, the given equation becomes correct due to the interchange of two signs. One of the five alternatives under it specifies the interchange of signs in the equation which, when made, will make the equation correct. Find the correct alternative.\n\n9 + 5 ÷ 4 × 3 - 6 = 12",
   "options": [
@@ -1383,16 +1507,18 @@
   "answer": 2,
   "solution": "Answer: Option C (÷ and -). 1. 9 + 5 − 4 × 3 ÷ 6 = 14 − 2 = 12 ✓.",
   "source": "CrossQ CET 2025 Slot 3, Q63",
-  "image": "/questions/cet-lr-25-s3/p39.jpg"
+  "image": "/questions/cet-lr-25-s3/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Operations"
  },
  {
   "id": "CLR25S3-64",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Distance",
+  "topic": "Speed, distance and time",
   "difficulty": "difficult",
   "question": "DIRECTION for the question: Solve the following question and mark the best possible option.\n\nIn a garden, there are 10 rows and 12 columns of mango trees. The distance between the two trees is 2 meters and a distance of one metre is left from all sides of the boundary of the garden. What is the length of the garden?",
   "options": [
@@ -1405,11 +1531,13 @@
   "answer": 2,
   "solution": "Answer: Option C (24 m). 1. 11 gaps × 2 = 22 + 1 m each end = 24 m.",
   "source": "CrossQ CET 2025 Slot 3, Q64",
-  "image": "/questions/cet-lr-25-s3/p39.jpg"
+  "image": "/questions/cet-lr-25-s3/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Distance"
  },
  {
   "id": "CLR25S3-65",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
@@ -1427,7 +1555,9 @@
   "answer": 1,
   "solution": "Answer: Option B (15). 1. 3S − 5 = 4(S − 5) ⇒ S = 15.",
   "source": "CrossQ CET 2025 Slot 3, Q65",
-  "image": "/questions/cet-lr-25-s3/p40.jpg"
+  "image": "/questions/cet-lr-25-s3/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ages"
  },
  {
   "id": "CLR25S3-66",
@@ -1436,7 +1566,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Tournament",
+  "topic": "Direction sense",
   "difficulty": "difficult",
   "question": "DIRECTIONS for the question: Solve the following question and mark the best possible option.\n\nThe 30 members of a club decided to play a badminton singles tournament. Every time a member loses a game, he is out of the tournament. There are no ties. What is the minimum number of matches that must be played to determine the winner?",
   "options": [
@@ -1449,11 +1579,13 @@
   "answer": 1,
   "solution": "Answer: Option B (29). 1. Each match eliminates one ⇒ 30 − 1 = 29.",
   "source": "CrossQ CET 2025 Slot 3, Q66",
-  "image": "/questions/cet-lr-25-s3/p40.jpg"
+  "image": "/questions/cet-lr-25-s3/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Tournament"
  },
  {
   "id": "CLR25S3-67",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
@@ -1471,11 +1603,13 @@
   "answer": 0,
   "solution": "Answer: Option A (8). 1. n(n − 4) = 96 ⇒ n = 12 ⇒ 8 attended.",
   "source": "CrossQ CET 2025 Slot 3, Q67",
-  "image": "/questions/cet-lr-25-s3/p41.jpg"
+  "image": "/questions/cet-lr-25-s3/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Averages"
  },
  {
   "id": "CLR25S3-68",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
@@ -1493,16 +1627,18 @@
   "answer": 0,
   "solution": "Answer: Option A (13). 1. 36 = 2S ⇒ S = 18 ⇒ 5 years ago 13.",
   "source": "CrossQ CET 2025 Slot 3, Q68",
-  "image": "/questions/cet-lr-25-s3/p41.jpg"
+  "image": "/questions/cet-lr-25-s3/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ages"
  },
  {
   "id": "CLR25S3-69",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Sets and percentage",
+  "topic": "Percentage",
   "difficulty": "difficult",
   "question": "DIRECTIONS for the question: Solve the following question and mark the best possible option.\n\nIn a town, 65% of people watched the news on television, 40% read a newspaper and 255 read a newspaper and watched the news on television also. What percent of people neither watched the news on television nor read a newspaper?",
   "options": [
@@ -1515,7 +1651,9 @@
   "answer": 3,
   "solution": "Answer: Option D (20). 1. 65 + 40 − 25 = 80% ⇒ neither 20%.",
   "source": "CrossQ CET 2025 Slot 3, Q69",
-  "image": "/questions/cet-lr-25-s3/p42.jpg"
+  "image": "/questions/cet-lr-25-s3/p42.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Sets and percentage"
  },
  {
   "id": "CLR25S3-70",
@@ -1524,7 +1662,7 @@
   "year": 2025,
   "slot": 3,
   "set": "Logical Reasoning · CET PYQ 2025 · Slot 3",
-  "topic": "Sets",
+  "topic": "Venn diagram",
   "difficulty": "difficult",
   "question": "DIRECTIONS for the question: Solve the following question and mark the best possible option.\n\nIn a group of 15 people, 7 read French, 8 read English while 3 of them read none of these two. How many of them read French and English both?",
   "options": [
@@ -1537,7 +1675,9 @@
   "answer": 1,
   "solution": "Answer: Option B (3). 1. At least one = 12 ⇒ both = 7 + 8 − 12 = 3.",
   "source": "CrossQ CET 2025 Slot 3, Q70",
-  "image": "/questions/cet-lr-25-s3/p42.jpg"
+  "image": "/questions/cet-lr-25-s3/p42.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Sets"
  },
  {
   "id": "CLR25S3-71",
@@ -1559,7 +1699,9 @@
   "answer": 1,
   "solution": "Answer: Option B (fin cin din). 1. gin = always, cin = drivers, bin = trains, fin = late, din = were, vin = all; hin = punished, kin = passengers, min = are. 2. Drivers were late = cin din fin.",
   "source": "CrossQ CET 2025 Slot 3, Q71",
-  "image": "/questions/cet-lr-25-s3/p43.jpg"
+  "image": "/questions/cet-lr-25-s3/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-72",
@@ -1581,7 +1723,9 @@
   "answer": 0,
   "solution": "Answer: Option A (all). 1. gin = always, cin = drivers, bin = trains, fin = late, din = were, vin = all; hin = punished, kin = passengers, min = are. 2. vin = all.",
   "source": "CrossQ CET 2025 Slot 3, Q72",
-  "image": "/questions/cet-lr-25-s3/p43.jpg"
+  "image": "/questions/cet-lr-25-s3/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-73",
@@ -1603,7 +1747,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Passengers are punished). 1. gin = always, cin = drivers, bin = trains, fin = late, din = were, vin = all; hin = punished, kin = passengers, min = are. 2. hin min kin = punished are passengers.",
   "source": "CrossQ CET 2025 Slot 3, Q73",
-  "image": "/questions/cet-lr-25-s3/p44.jpg"
+  "image": "/questions/cet-lr-25-s3/p44.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR25S3-74",
@@ -1625,11 +1771,13 @@
   "answer": 0,
   "solution": "Answer: Option A (None follows). 1. 'Tigers' aren't mentioned; hills link only through 'some' ⇒ none follows.",
   "source": "CrossQ CET 2025 Slot 3, Q74",
-  "image": "/questions/cet-lr-25-s3/p45.jpg"
+  "image": "/questions/cet-lr-25-s3/p45.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR25S3-75",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2025,
   "slot": 3,
@@ -1647,6 +1795,8 @@
   "answer": 3,
   "solution": "Answer: Option D (Sunday). 1. 17 Dec 2003 Sunday; 2004 (leap) +2 ⇒ Tuesday; 22 Dec = +5 ⇒ Sunday.",
   "source": "CrossQ CET 2025 Slot 3, Q75",
-  "image": "/questions/cet-lr-25-s3/p46.jpg"
+  "image": "/questions/cet-lr-25-s3/p46.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Calendar"
  }
 ]

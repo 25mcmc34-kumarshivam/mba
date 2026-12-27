@@ -19,7 +19,9 @@
   "answer": 1,
   "solution": "Answer: Option B (54). Two interleaved series. 13, 24, 35, 46, 57 and 32, 43, ?, 65, 76 each rise by 11. So ? = 43 + 11 = 54.",
   "source": "CrossQ CET 2024 Slot 1, Q1",
-  "image": "/questions/cet-lr-24-s1/p01.jpg"
+  "image": "/questions/cet-lr-24-s1/p01.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR24S1-02",
@@ -41,7 +43,9 @@
   "answer": 0,
   "solution": "Answer: Option A (TOOT). Positions 1, 3 and 4 move forward one letter (G to H, L to M, D to E; C to D, R to S, D to E) and position 2 stays the same (O to O). So S to T, O to O, N to O, S to T gives TOOT.",
   "source": "CrossQ CET 2024 Slot 1, Q2",
-  "image": "/questions/cet-lr-24-s1/p04.jpg"
+  "image": "/questions/cet-lr-24-s1/p04.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR24S1-03",
@@ -50,7 +54,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "easy",
   "question": "Choose the Venn diagram which best illustrates the three given classes in the following question. Diseases, Leprosy, Scurvy",
   "options": [
@@ -63,7 +67,9 @@
   "answer": 0,
   "solution": "Answer: Option A ((b)). Leprosy and scurvy are two different diseases, so they are two separate circles inside the class of diseases. This is diagram (b).",
   "source": "CrossQ CET 2024 Slot 1, Q3",
-  "image": "/questions/cet-lr-24-s1/p04.jpg"
+  "image": "/questions/cet-lr-24-s1/p04.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-04",
@@ -85,7 +91,9 @@
   "answer": 1,
   "solution": "Answer: Option B (10 metres West). Start at P (0, 0) and walk south 20, giving (0, -20). Turning left (east) for 30 gives (30, -20). Turning left (north) for 20 gives (30, 0). Turning left (west) for 40 gives (-10, 0). Q is 10 m west of P.",
   "source": "CrossQ CET 2024 Slot 1, Q4",
-  "image": "/questions/cet-lr-24-s1/p05.jpg"
+  "image": "/questions/cet-lr-24-s1/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR24S1-05",
@@ -107,7 +115,9 @@
   "answer": 3,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q5",
-  "image": "/questions/cet-lr-24-s1/p05.jpg"
+  "image": "/questions/cet-lr-24-s1/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR24S1-06",
@@ -129,7 +139,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Grandson). X is the brother of Y's grandson (the son of Y's son), so X is also a son of Y's son. That makes X the grandson of Y.",
   "source": "CrossQ CET 2024 Slot 1, Q6",
-  "image": "/questions/cet-lr-24-s1/p06.jpg"
+  "image": "/questions/cet-lr-24-s1/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR24S1-07",
@@ -138,7 +150,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Classification",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "In the following question, three words are given below, which have something in common among themselves. Choose one out of the four given alternatives, which mentions the quality common to the three given words.\n\nCouplet : Sonnet : Limerick",
   "options": [
@@ -151,7 +163,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Poetry). Couplet, sonnet and limerick are all forms of poetry.",
   "source": "CrossQ CET 2024 Slot 1, Q7",
-  "image": "/questions/cet-lr-24-s1/p06.jpg"
+  "image": "/questions/cet-lr-24-s1/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Classification"
  },
  {
   "id": "CLR24S1-08",
@@ -173,7 +187,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Plankton). Cattle eat fodder, so the food of fish is plankton. The relation is animal : its food.",
   "source": "CrossQ CET 2024 Slot 1, Q8",
-  "image": "/questions/cet-lr-24-s1/p07.jpg"
+  "image": "/questions/cet-lr-24-s1/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR24S1-09",
@@ -195,7 +211,9 @@
   "answer": 2,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q9",
-  "image": "/questions/cet-lr-24-s1/p07.jpg"
+  "image": "/questions/cet-lr-24-s1/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR24S1-10",
@@ -217,7 +235,9 @@
   "answer": 0,
   "solution": "Answer: Option A (2). Some men are educated and educated persons prefer small families, so some men prefer small families (II follows). Not all small families are educated, so I does not follow.",
   "source": "CrossQ CET 2024 Slot 1, Q10",
-  "image": "/questions/cet-lr-24-s1/p08.jpg"
+  "image": "/questions/cet-lr-24-s1/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR24S1-11",
@@ -239,7 +259,9 @@
   "answer": 0,
   "solution": "Answer: Option A (24). Rajan is 6th from the left and Vinay is 10th from the right. Eight boys lie between them, so their positions differ by 9. Vinay is at position 6 + 9 = 15 from the left, and with 10 boys to his right the row has 15 + 9 = 24 boys.",
   "source": "CrossQ CET 2024 Slot 1, Q11",
-  "image": "/questions/cet-lr-24-s1/p09.jpg"
+  "image": "/questions/cet-lr-24-s1/p09.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR24S1-12",
@@ -248,7 +270,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Alphabetical order",
+  "topic": "Alpha Series",
   "difficulty": "easy",
   "question": "Arrange the given words in alphabetical order and choose the one that comes at the second place.",
   "options": [
@@ -261,16 +283,18 @@
   "answer": 2,
   "solution": "Answer: Option C (Shrub). Alphabetical order: Shroud, Shrub, Shudder, Shuffle, Shuttle. The second word is Shrub.",
   "source": "CrossQ CET 2024 Slot 1, Q12",
-  "image": "/questions/cet-lr-24-s1/p11.jpg"
+  "image": "/questions/cet-lr-24-s1/p11.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabetical order"
  },
  {
   "id": "CLR24S1-13",
-  "subject": "Logical Reasoning",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Figure-based coding",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "In the following question, a set of figures carrying certain characters is given. Assuming that the characters in each set follow a similar pattern, find the missing character (?).",
   "options": [
@@ -283,7 +307,9 @@
   "answer": 3,
   "solution": "Answer: Option D (89). In each figure, centre = (top x right) + (bottom x left). Figure 1: 5 x 15 + 3 x 6 = 93. Figure 3: 18 x 1 + 8 x 4 = 50. For the missing figure: 7 x 5 + 6 x 9 = 35 + 54 = 89.",
   "source": "CrossQ CET 2024 Slot 1, Q13",
-  "image": "/questions/cet-lr-24-s1/p12.jpg"
+  "image": "/questions/cet-lr-24-s1/p12.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Figure-based coding"
  },
  {
   "id": "CLR24S1-14",
@@ -305,7 +331,9 @@
   "answer": 3,
   "solution": "Answer: Option D (4). The 8s that satisfy the condition are the 8 after 2 (followed by 4), the 8 after 4 (followed by 4), the 8 after 2 (followed by 2) and the 8 after 2 (followed by 4). The 8 after 9, the 8 after 4 followed by 3, and the 8 after 1 followed by 3 fail. Count = 4.",
   "source": "CrossQ CET 2024 Slot 1, Q14",
-  "image": "/questions/cet-lr-24-s1/p12.jpg"
+  "image": "/questions/cet-lr-24-s1/p12.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR24S1-15",
@@ -327,7 +355,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Father-in-law). Arun's mother's grandson is Arun's son. The girl is his wife, so she is Arun's daughter-in-law, and Arun is her father-in-law.",
   "source": "CrossQ CET 2024 Slot 1, Q15",
-  "image": "/questions/cet-lr-24-s1/p13.jpg"
+  "image": "/questions/cet-lr-24-s1/p13.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR24S1-16",
@@ -336,7 +366,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Letter series",
+  "topic": "Alpha Series",
   "difficulty": "easy",
   "question": "In the following letter series, some of the letters are missing which are given in that order as one of the alternatives below it. Choose the correct alternative.\n\nc_ bbb _ _ abbbb _ abbb_",
   "options": [
@@ -349,7 +379,9 @@
   "answer": 0,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q16",
-  "image": "/questions/cet-lr-24-s1/p13.jpg"
+  "image": "/questions/cet-lr-24-s1/p13.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Letter series"
  },
  {
   "id": "CLR24S1-17",
@@ -358,7 +390,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Alphabetical order",
+  "topic": "Alpha Series",
   "difficulty": "easy",
   "question": "Arrange the given words in alphabetical order and choose the one that comes last.",
   "options": [
@@ -371,7 +403,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Illustrate). Alphabetical order: Illiteracy, Illiterate, Illuminate, Illusion, Illustrate. The last word is Illustrate.",
   "source": "CrossQ CET 2024 Slot 1, Q17",
-  "image": "/questions/cet-lr-24-s1/p14.jpg"
+  "image": "/questions/cet-lr-24-s1/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabetical order"
  },
  {
   "id": "CLR24S1-18",
@@ -393,7 +427,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Niece). The elder brother of the man's father is his uncle. The girl is the uncle's granddaughter, so she is the daughter of the man's cousin. In the answer key she is his niece.",
   "source": "CrossQ CET 2024 Slot 1, Q18",
-  "image": "/questions/cet-lr-24-s1/p14.jpg"
+  "image": "/questions/cet-lr-24-s1/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR24S1-19",
@@ -415,16 +451,18 @@
   "answer": 1,
   "solution": "Answer: Option B (8251896). Letter codes: D=7, E=3, L=5, H=4, I=1, C=8, A=2, U=9, T=6. CALICUT = C A L I C U T = 8 2 5 1 8 9 6 = 8251896.",
   "source": "CrossQ CET 2024 Slot 1, Q19",
-  "image": "/questions/cet-lr-24-s1/p15.jpg"
+  "image": "/questions/cet-lr-24-s1/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR24S1-20",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Distance and direction",
+  "topic": "Speed, distance and time",
   "difficulty": "easy",
   "question": "Solve the following question and mark the best possible option. Laxman went 15 km to the west from his house, then turned left and walked 20 km. He then turned East and walked 25 km and finally turning left covered 20 km. How far was he from his house?",
   "options": [
@@ -437,16 +475,18 @@
   "answer": 0,
   "solution": "Answer: Option A (10 kms). Start at (0, 0). West 15 gives (-15, 0). Left turn (south) 20 gives (-15, -20). East 25 gives (10, -20). Left turn (north) 20 gives (10, 0). He is 10 km from his house.",
   "source": "CrossQ CET 2024 Slot 1, Q20",
-  "image": "/questions/cet-lr-24-s1/p15.jpg"
+  "image": "/questions/cet-lr-24-s1/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Distance and direction"
  },
  {
   "id": "CLR24S1-21",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Distance and direction",
+  "topic": "Speed, distance and time",
   "difficulty": "easy",
   "question": "Solve the following question and mark the best possible option. Rohit walked 25 metres towards South. Then he turned to his left and walked 20 metres. He then turned to his left and walked 25 metres. He again turned to his right and walked 15 metres. At what distance is he from the starting point and in which direction?",
   "options": [
@@ -459,7 +499,9 @@
   "answer": 2,
   "solution": "Answer: Option C (35 meters East). South 25 gives (0, -25). Left turn (east) 20 gives (20, -25). Left turn (north) 25 gives (20, 0). Right turn (east) 15 gives (35, 0). He is 35 m East of the start.",
   "source": "CrossQ CET 2024 Slot 1, Q21",
-  "image": "/questions/cet-lr-24-s1/p16.jpg"
+  "image": "/questions/cet-lr-24-s1/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Distance and direction"
  },
  {
   "id": "CLR24S1-22",
@@ -468,7 +510,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "easy",
   "question": "Choose the Venn diagram which best illustrates the three given classes in the following question. Citizens, Educated, Men",
   "options": [
@@ -481,7 +523,9 @@
   "answer": 1,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q22",
-  "image": "/questions/cet-lr-24-s1/p16.jpg"
+  "image": "/questions/cet-lr-24-s1/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-23",
@@ -503,7 +547,9 @@
   "answer": 3,
   "solution": "Answer: Option D (MQN). Each group goes +3 then -2 in alphabetical positions: HKI (8, 11, 9), UXV (21, 24, 22), CFD (3, 6, 4), GJH (7, 10, 8). MQN (13, 17, 14) goes +4 then -3, so it is the odd one.",
   "source": "CrossQ CET 2024 Slot 1, Q23",
-  "image": "/questions/cet-lr-24-s1/p17.jpg"
+  "image": "/questions/cet-lr-24-s1/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR24S1-24",
@@ -512,7 +558,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Letter analogy",
+  "topic": "Analogy",
   "difficulty": "easy",
   "question": "In the following question, there is a particular relationship given, similar relationship has to be identified from the alternatives provided.\n\nDWH is related to WDS in the same way as FUL is related to ?",
   "options": [
@@ -525,7 +571,9 @@
   "answer": 2,
   "solution": "Answer: Option C (UFO). Each letter is replaced by its mirror letter in the alphabet (A and Z, B and Y, ..., D and W, H and S). So DWH becomes WDS. FUL becomes UFO (F to U, U to F, L to O).",
   "source": "CrossQ CET 2024 Slot 1, Q24",
-  "image": "/questions/cet-lr-24-s1/p17.jpg"
+  "image": "/questions/cet-lr-24-s1/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Letter analogy"
  },
  {
   "id": "CLR24S1-25",
@@ -547,7 +595,9 @@
   "answer": 4,
   "solution": "Answer: Option E (5). All windows are doors and no door is a wall, so no window is a wall (I follows). No door is a wall, so no wall is a door (II follows). Both follow.",
   "source": "CrossQ CET 2024 Slot 1, Q25",
-  "image": "/questions/cet-lr-24-s1/p18.jpg"
+  "image": "/questions/cet-lr-24-s1/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR24S1-26",
@@ -569,7 +619,9 @@
   "answer": 1,
   "solution": "Answer: Option B (25th). Divya is 26th from the top, so Bharati is 18th from the top. From the bottom: 42 - 18 + 1 = 25th.",
   "source": "CrossQ CET 2024 Slot 1, Q26",
-  "image": "/questions/cet-lr-24-s1/p19.jpg"
+  "image": "/questions/cet-lr-24-s1/p19.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR24S1-27",
@@ -591,7 +643,9 @@
   "answer": 3,
   "solution": "Answer: Option D (4). All gentlemen are rich, and no gentleman is poor. Nothing is said about rich men who are not gentlemen, so neither conclusion follows.",
   "source": "CrossQ CET 2024 Slot 1, Q27",
-  "image": "/questions/cet-lr-24-s1/p20.jpg"
+  "image": "/questions/cet-lr-24-s1/p20.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR24S1-28",
@@ -613,7 +667,9 @@
   "answer": 2,
   "solution": "Answer: Option C (101). Two interleaved series. 10, 100, 1000 multiply by 10. 11, ?, 1001, 10001 insert a zero each time (11, 101, 1001, 10001). So ? = 101.",
   "source": "CrossQ CET 2024 Slot 1, Q28",
-  "image": "/questions/cet-lr-24-s1/p21.jpg"
+  "image": "/questions/cet-lr-24-s1/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR24S1-29",
@@ -635,7 +691,9 @@
   "answer": 3,
   "solution": "Answer: Option D (TwXz). Each group has an upper-case then lower-case letter pattern with gaps of 2, 1, 2 in the alphabet. TwXz (20, 23, 24, 26) has gaps of 3, 1, 2, so it is the odd one.",
   "source": "CrossQ CET 2024 Slot 1, Q29",
-  "image": "/questions/cet-lr-24-s1/p21.jpg"
+  "image": "/questions/cet-lr-24-s1/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR24S1-30",
@@ -657,7 +715,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Mother). The girl's father's only son is her brother. His grandmother is the girl's grandmother, whose daughter-in-law is the girl's mother. So the lady is the girl's mother.",
   "source": "CrossQ CET 2024 Slot 1, Q30",
-  "image": "/questions/cet-lr-24-s1/p22.jpg"
+  "image": "/questions/cet-lr-24-s1/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR24S1-31",
@@ -666,7 +726,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "moderate",
   "question": "Choose the Venn diagram which best illustrates the three given classes in the following question. Sun, Moon, Stars",
   "options": [
@@ -679,7 +739,9 @@
   "answer": 4,
   "solution": "Answer: Option E ((e)). The Sun is a star, so it lies inside the class of stars. The Moon is not a star, so it is a separate circle. This is diagram (e).",
   "source": "CrossQ CET 2024 Slot 1, Q31",
-  "image": "/questions/cet-lr-24-s1/p22.jpg"
+  "image": "/questions/cet-lr-24-s1/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-32",
@@ -688,7 +750,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Alphabetical order",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "In the following question, five words are given, which of them will come in the middle position if all of them are arranged alphabetically as in a dictionary?",
   "options": [
@@ -701,7 +763,9 @@
   "answer": 1,
   "solution": "Answer: Option B (First). Alphabetical order: Finish, Firmament, First, Fiscal, Fissure. The middle word (3rd) is First.",
   "source": "CrossQ CET 2024 Slot 1, Q32",
-  "image": "/questions/cet-lr-24-s1/p23.jpg"
+  "image": "/questions/cet-lr-24-s1/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabetical order"
  },
  {
   "id": "CLR24S1-33",
@@ -723,16 +787,18 @@
   "answer": 3,
   "solution": "Answer: Option D (4). The second statement covers only open-minded men, not all scientists or all young people. Neither conclusion follows.",
   "source": "CrossQ CET 2024 Slot 1, Q33",
-  "image": "/questions/cet-lr-24-s1/p24.jpg"
+  "image": "/questions/cet-lr-24-s1/p24.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR24S1-34",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Simple arithmetic",
+  "topic": "Simplification",
   "difficulty": "moderate",
   "question": "Solve the following question and mark the best possible option. Find the number which when added to itself 13 times, gives 112.",
   "options": [
@@ -745,7 +811,9 @@
   "answer": 1,
   "solution": "Answer: Option B (8). The number added to itself 13 times gives 14 x, so 14x = 112 and x = 8.",
   "source": "CrossQ CET 2024 Slot 1, Q34",
-  "image": "/questions/cet-lr-24-s1/p25.jpg"
+  "image": "/questions/cet-lr-24-s1/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Simple arithmetic"
  },
  {
   "id": "CLR24S1-35",
@@ -767,7 +835,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Island). Water is drawn from a well. In the code, 'well' is called 'island', so a woman draws water from the island.",
   "source": "CrossQ CET 2024 Slot 1, Q35",
-  "image": "/questions/cet-lr-24-s1/p25.jpg"
+  "image": "/questions/cet-lr-24-s1/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR24S1-36",
@@ -776,7 +846,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "moderate",
   "question": "Choose the Venn diagram which best illustrates the three given classes in the following question. Protons, Electrons, Atoms",
   "options": [
@@ -789,16 +859,18 @@
   "answer": 0,
   "solution": "Answer: Option A ((b)). Protons and electrons are both parts of atoms, but they are different from each other. So they are two separate circles inside the atom circle: diagram (b).",
   "source": "CrossQ CET 2024 Slot 1, Q36",
-  "image": "/questions/cet-lr-24-s1/p26.jpg"
+  "image": "/questions/cet-lr-24-s1/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-37",
-  "subject": "Logical Reasoning",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Figure-based coding",
+  "topic": "Figure Series",
   "difficulty": "moderate",
   "question": "Find the missing character (?) in the following figure.",
   "options": [
@@ -811,16 +883,18 @@
   "answer": 1,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q37",
-  "image": "/questions/cet-lr-24-s1/p27.jpg"
+  "image": "/questions/cet-lr-24-s1/p27.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Figure-based coding"
  },
  {
   "id": "CLR24S1-38",
-  "subject": "Logical Reasoning",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Figure-based coding",
+  "topic": "Figure Series",
   "difficulty": "moderate",
   "question": "In following question, a set of figures carrying certain characters is given. Assuming that the characters in each set follow a similar pattern, find the missing character (?).",
   "options": [
@@ -833,7 +907,9 @@
   "answer": 2,
   "solution": "Answer: Option C (16). In each figure, the top number equals the product of the two bottom numbers divided by 2: 14 x 12 / 2 = 84, 18 x 9 / 2 = 81. For the missing figure: ? x 11 / 2 = 88, so ? = 16.",
   "source": "CrossQ CET 2024 Slot 1, Q38",
-  "image": "/questions/cet-lr-24-s1/p28.jpg"
+  "image": "/questions/cet-lr-24-s1/p28.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Figure-based coding"
  },
  {
   "id": "CLR24S1-39",
@@ -855,7 +931,9 @@
   "answer": 1,
   "solution": "Answer: Option D (4). Caps are cameras and no magazine is a cap. Nothing says whether any camera is a magazine, so neither conclusion follows.",
   "source": "CrossQ CET 2024 Slot 1, Q39",
-  "image": "/questions/cet-lr-24-s1/p29.jpg"
+  "image": "/questions/cet-lr-24-s1/p29.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism"
  },
  {
   "id": "CLR24S1-40",
@@ -877,7 +955,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Sea). Aeroplanes fly in the sky. In the code, 'sky' is called 'sea', so aeroplanes fly in the sea.",
   "source": "CrossQ CET 2024 Slot 1, Q40",
-  "image": "/questions/cet-lr-24-s1/p30.jpg"
+  "image": "/questions/cet-lr-24-s1/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR24S1-41",
@@ -899,7 +979,9 @@
   "answer": 0,
   "solution": "Answer: Option A (4). The sequence has 27 numbers, so the middle one is the 14th, which is 9. The numbers to its left are 8, 6, 4, so the third to the left is 4.",
   "source": "CrossQ CET 2024 Slot 1, Q41",
-  "image": "/questions/cet-lr-24-s1/p30.jpg"
+  "image": "/questions/cet-lr-24-s1/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR24S1-42",
@@ -908,7 +990,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Alphabet series",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "In the following question, an alphabet series is given with term/s missing. Choose the correct alternative to replace the question mark in the given series.\n\nejo  tyd  ins  xch  ?",
   "options": [
@@ -921,7 +1003,9 @@
   "answer": 0,
   "solution": "Answer: Option A (mrw). Each group rises by 5 letters inside the group (e j o, t y d, i n s, x c h). The starting letter moves by +15 from group to group (e to t, t to i, i to x, so x to m). The next group is m, r, w.",
   "source": "CrossQ CET 2024 Slot 1, Q42",
-  "image": "/questions/cet-lr-24-s1/p31.jpg"
+  "image": "/questions/cet-lr-24-s1/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet series"
  },
  {
   "id": "CLR24S1-43",
@@ -930,7 +1014,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Alphabetical order",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "In following question, five words are given, which of them will come in the middle position if all of them are arranged alphabetically as in a dictionary?",
   "options": [
@@ -943,7 +1027,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Spouse). Alphabetical order: Sporadic, Sport, Spouse, Sprout, Squash. The middle word (3rd) is Spouse.",
   "source": "CrossQ CET 2024 Slot 1, Q43",
-  "image": "/questions/cet-lr-24-s1/p31.jpg"
+  "image": "/questions/cet-lr-24-s1/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabetical order"
  },
  {
   "id": "CLR24S1-44",
@@ -952,7 +1038,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Letter series",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "In the following letter series, some of the letters are missing which are given in that order as one of the alternatives below it. Choose the correct alternative.\n\nccbab _ caa _ bccc _ a _",
   "options": [
@@ -965,7 +1051,9 @@
   "answer": 2,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q44",
-  "image": "/questions/cet-lr-24-s1/p32.jpg"
+  "image": "/questions/cet-lr-24-s1/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Letter series"
  },
  {
   "id": "CLR24S1-45",
@@ -987,7 +1075,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Shout). Mew, Howl, Bark and Grunt are all sounds made by animals. Shout is a sound made by people, so it is the odd one.",
   "source": "CrossQ CET 2024 Slot 1, Q45",
-  "image": "/questions/cet-lr-24-s1/p32.jpg"
+  "image": "/questions/cet-lr-24-s1/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR24S1-46",
@@ -1009,7 +1099,9 @@
   "answer": 3,
   "solution": "Answer: Option E (North-west). Walking north, a right turn makes him face east, then a small left turn brings him to north-east. A left turn from north-east faces him north-west.",
   "source": "CrossQ CET 2024 Slot 1, Q46",
-  "image": "/questions/cet-lr-24-s1/p33.jpg"
+  "image": "/questions/cet-lr-24-s1/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR24S1-47",
@@ -1018,7 +1110,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Alphabetical order",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "In following question, five words are given, which of them will come in the middle position if all of them are arranged alphabetically as in a dictionary?",
   "options": [
@@ -1031,7 +1123,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Hillock). Alphabetical order: Hawker, Heaven, Hillock, Hilt, History. The middle word (3rd) is Hillock.",
   "source": "CrossQ CET 2024 Slot 1, Q47",
-  "image": "/questions/cet-lr-24-s1/p33.jpg"
+  "image": "/questions/cet-lr-24-s1/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabetical order"
  },
  {
   "id": "CLR24S1-48",
@@ -1053,11 +1147,13 @@
   "answer": 3,
   "solution": "Answer: Option B (290). 120, 168, 380 and 728 are all divisible by 4, while 290 is not (290 = 2 x 145). So 290 is different.",
   "source": "CrossQ CET 2024 Slot 1, Q48",
-  "image": "/questions/cet-lr-24-s1/p34.jpg"
+  "image": "/questions/cet-lr-24-s1/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR24S1-49",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
@@ -1075,7 +1171,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Wednesday). From 3 December to 3 January there are 31 days. 31 mod 7 = 3, so Sunday + 3 days = Wednesday.",
   "source": "CrossQ CET 2024 Slot 1, Q49",
-  "image": "/questions/cet-lr-24-s1/p34.jpg"
+  "image": "/questions/cet-lr-24-s1/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Calendar"
  },
  {
   "id": "CLR24S1-50",
@@ -1084,7 +1182,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Matrix pattern",
+  "topic": "Arithmetic Reasoning",
   "difficulty": "moderate",
   "question": "In following question, a matrix of certain characters is given. These characters follow a certain trend, row-wise or column-wise. Find out this trend and choose the missing character (?) from the given alternatives.",
   "options": [
@@ -1097,7 +1195,9 @@
   "answer": 3,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q50",
-  "image": "/questions/cet-lr-24-s1/p35.jpg"
+  "image": "/questions/cet-lr-24-s1/p35.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Matrix pattern"
  },
  {
   "id": "CLR24S1-51",
@@ -1106,7 +1206,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Legs and animals",
+  "topic": "Arithmetic Reasoning",
   "difficulty": "difficult",
   "question": "Solve the following question and mark the best possible option. A certain number of horses and an equal number of men are going somewhere. Half of the owners are on their horses' back while the remaining ones are walking along leading their horses. If the number of legs walking on the ground is 70, how many horses are there?",
   "options": [
@@ -1119,7 +1219,9 @@
   "answer": 1,
   "solution": "Answer: Option B (14). Let there be H horses and H men. H/2 men ride and H/2 walk while leading horses. All H horses are on the ground (4H legs) and the H/2 walking men contribute H legs. Total 5H = 70, so H = 14.",
   "source": "CrossQ CET 2024 Slot 1, Q51",
-  "image": "/questions/cet-lr-24-s1/p36.jpg"
+  "image": "/questions/cet-lr-24-s1/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Legs and animals"
  },
  {
   "id": "CLR24S1-52",
@@ -1128,7 +1230,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "difficult",
   "question": "In the following question, three words are related in some way. The relationship among the words in the question can best be represented by one of the five diagrams (a), (b), (c), (d) and (e) given below. Choose the correct answer.\n\nMen, Rodents, Living beings",
   "options": [
@@ -1141,7 +1243,9 @@
   "answer": 0,
   "solution": "Answer: Option A ((b)). Men and rodents are both living beings, and men and rodents are different from each other. So they are two separate circles inside the living beings circle: diagram (b).",
   "source": "CrossQ CET 2024 Slot 1, Q52",
-  "image": "/questions/cet-lr-24-s1/p37.jpg"
+  "image": "/questions/cet-lr-24-s1/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-53",
@@ -1163,16 +1267,18 @@
   "answer": 3,
   "solution": "Answer: Option D (BNLOKZHM). The code swaps each pair of letters (1-2, 3-4, 5-6): BLEACH becomes LBAEHC. Swapping the pairs of BNLOKZHM gives NBOLZKMH.",
   "source": "CrossQ CET 2024 Slot 1, Q53",
-  "image": "/questions/cet-lr-24-s1/p37.jpg"
+  "image": "/questions/cet-lr-24-s1/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR24S1-54",
-  "subject": "Logical Reasoning",
+  "subject": "Abstract Reasoning",
   "origin": "CET PYQ",
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Figure-based coding",
+  "topic": "Figure Series",
   "difficulty": "difficult",
   "question": "In following question, a set of figures carrying certain characters is given. Assuming that the characters in each set follow a similar pattern, find the missing character (?).",
   "options": [
@@ -1185,7 +1291,9 @@
   "answer": 0,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q54",
-  "image": "/questions/cet-lr-24-s1/p38.jpg"
+  "image": "/questions/cet-lr-24-s1/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Figure-based coding"
  },
  {
   "id": "CLR24S1-55",
@@ -1207,7 +1315,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Hireling). Calf, cub, piglet and duckling are all young animals. A hireling is a hired worker, not a young animal.",
   "source": "CrossQ CET 2024 Slot 1, Q55",
-  "image": "/questions/cet-lr-24-s1/p38.jpg"
+  "image": "/questions/cet-lr-24-s1/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out"
  },
  {
   "id": "CLR24S1-56",
@@ -1229,7 +1339,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Husband). The only daughter of the woman's father is the woman herself. So the man's wife is the woman, which makes the man her husband.",
   "source": "CrossQ CET 2024 Slot 1, Q56",
-  "image": "/questions/cet-lr-24-s1/p39.jpg"
+  "image": "/questions/cet-lr-24-s1/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR24S1-57",
@@ -1251,7 +1363,9 @@
   "answer": 0,
   "solution": "Answer: Option A (West). North-west is 315 degrees. Clockwise 90 degrees gives 45 degrees (north-east). Anticlockwise 135 degrees gives -90 degrees = 270 degrees, which is west.",
   "source": "CrossQ CET 2024 Slot 1, Q57",
-  "image": "/questions/cet-lr-24-s1/p39.jpg"
+  "image": "/questions/cet-lr-24-s1/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR24S1-58",
@@ -1273,7 +1387,9 @@
   "answer": 4,
   "solution": "Answer: Option E (M). M must come in the first two places, since it must precede N and R. So M can never come immediately after P, which is third. Q, R, S and N are all possible after P.",
   "source": "CrossQ CET 2024 Slot 1, Q58",
-  "image": "/questions/cet-lr-24-s1/p40.jpg"
+  "image": "/questions/cet-lr-24-s1/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR24S1-59",
@@ -1295,7 +1411,9 @@
   "answer": 2,
   "solution": "Answer: Option C (She visits M before Q.). M is always in the first two places and P is third, so P cannot come before M. N must precede Q, and M must precede N, so M always comes before Q.",
   "source": "CrossQ CET 2024 Slot 1, Q59",
-  "image": "/questions/cet-lr-24-s1/p40.jpg"
+  "image": "/questions/cet-lr-24-s1/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR24S1-60",
@@ -1317,7 +1435,9 @@
   "answer": 3,
   "solution": "Answer: Option D (fifth). S, Q, R must be consecutive, and P is third, so S-Q-R occupy places 4, 5 and 6. The order is M, N, P, S, Q, R, so Q is fifth.",
   "source": "CrossQ CET 2024 Slot 1, Q60",
-  "image": "/questions/cet-lr-24-s1/p41.jpg"
+  "image": "/questions/cet-lr-24-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR24S1-61",
@@ -1339,7 +1459,9 @@
   "answer": 2,
   "solution": "Answer: Option C (M, S, P, N, R, Q). M, S, P, N, R, Q has P third, M before N and R, and N before Q, so it satisfies every condition.",
   "source": "CrossQ CET 2024 Slot 1, Q61",
-  "image": "/questions/cet-lr-24-s1/p41.jpg"
+  "image": "/questions/cet-lr-24-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR24S1-62",
@@ -1361,7 +1483,9 @@
   "answer": 2,
   "solution": "Answer: Option C (M). With S first and P third, the second company must be M. N, Q and R all need M earlier, and N must precede Q.",
   "source": "CrossQ CET 2024 Slot 1, Q62",
-  "image": "/questions/cet-lr-24-s1/p41.jpg"
+  "image": "/questions/cet-lr-24-s1/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR24S1-63",
@@ -1370,7 +1494,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Family tree",
+  "topic": "Blood relations",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. P, Q, R, S, T and U are six members of a family with two married couples. T, a teacher, is married to the doctor who is the mother of R and U. Q, the lawyer, is married to P. P has one son and one grandson. Of the two married ladies one is a housewife. There is also one student and one male engineer in the family.\n\nHow is P related to R?",
   "options": [
@@ -1383,7 +1507,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Grandmother). S is the female doctor, the wife of T and the mother of R and U. T is the son of P, so R is P's granddaughter. P is R's grandmother.",
   "source": "CrossQ CET 2024 Slot 1, Q63",
-  "image": "/questions/cet-lr-24-s1/p42.jpg"
+  "image": "/questions/cet-lr-24-s1/p42.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Family tree"
  },
  {
   "id": "CLR24S1-64",
@@ -1392,7 +1518,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Family tree",
+  "topic": "Blood relations",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. P, Q, R, S, T and U are six members of a family with two married couples. T, a teacher, is married to the doctor who is the mother of R and U. Q, the lawyer, is married to P. P has one son and one grandson. Of the two married ladies one is a housewife. There is also one student and one male engineer in the family.\n\nHow is R related to U?",
   "options": [
@@ -1405,7 +1531,9 @@
   "answer": 1,
   "solution": "Answer: Option A (Sister). R and U are children of T and S, so they are siblings. R is female, so R is U's sister.",
   "source": "CrossQ CET 2024 Slot 1, Q64",
-  "image": "/questions/cet-lr-24-s1/p42.jpg"
+  "image": "/questions/cet-lr-24-s1/p42.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Family tree"
  },
  {
   "id": "CLR24S1-65",
@@ -1414,7 +1542,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Family tree",
+  "topic": "Blood relations",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. P, Q, R, S, T and U are six members of a family with two married couples. T, a teacher, is married to the doctor who is the mother of R and U. Q, the lawyer, is married to P. P has one son and one grandson. Of the two married ladies one is a housewife. There is also one student and one male engineer in the family.\n\nWho among the following is the female doctor?",
   "options": [
@@ -1427,7 +1555,9 @@
   "answer": 3,
   "solution": "Answer: Option D (S). S is the doctor, married to T and mother of R and U.",
   "source": "CrossQ CET 2024 Slot 1, Q65",
-  "image": "/questions/cet-lr-24-s1/p43.jpg"
+  "image": "/questions/cet-lr-24-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Family tree"
  },
  {
   "id": "CLR24S1-66",
@@ -1436,7 +1566,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Family tree",
+  "topic": "Blood relations",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. P, Q, R, S, T and U are six members of a family with two married couples. T, a teacher, is married to the doctor who is the mother of R and U. Q, the lawyer, is married to P. P has one son and one grandson. Of the two married ladies one is a housewife. There is also one student and one male engineer in the family.\n\nWhich of the following is true about the granddaughter in the family?",
   "options": [
@@ -1449,7 +1579,9 @@
   "answer": 0,
   "solution": "Answer: Option A (She is a student). R is the granddaughter. U is the male engineer and R is the student.",
   "source": "CrossQ CET 2024 Slot 1, Q66",
-  "image": "/questions/cet-lr-24-s1/p43.jpg"
+  "image": "/questions/cet-lr-24-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Family tree"
  },
  {
   "id": "CLR24S1-67",
@@ -1458,7 +1590,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Family tree",
+  "topic": "Blood relations",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. P, Q, R, S, T and U are six members of a family with two married couples. T, a teacher, is married to the doctor who is the mother of R and U. Q, the lawyer, is married to P. P has one son and one grandson. Of the two married ladies one is a housewife. There is also one student and one male engineer in the family.\n\nWho among the following is the housewife?",
   "options": [
@@ -1471,7 +1603,9 @@
   "answer": 2,
   "solution": "Answer: Option C (P). S is the doctor, so the married lady who is a housewife is P.",
   "source": "CrossQ CET 2024 Slot 1, Q67",
-  "image": "/questions/cet-lr-24-s1/p43.jpg"
+  "image": "/questions/cet-lr-24-s1/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Family tree"
  },
  {
   "id": "CLR24S1-68",
@@ -1493,7 +1627,9 @@
   "answer": 1,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q68",
-  "image": "/questions/cet-lr-24-s1/p44.jpg"
+  "image": "/questions/cet-lr-24-s1/p44.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR24S1-69",
@@ -1515,7 +1651,9 @@
   "answer": 3,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q69",
-  "image": "/questions/cet-lr-24-s1/p44.jpg"
+  "image": "/questions/cet-lr-24-s1/p44.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR24S1-70",
@@ -1537,7 +1675,9 @@
   "answer": 0,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q70",
-  "image": "/questions/cet-lr-24-s1/p45.jpg"
+  "image": "/questions/cet-lr-24-s1/p45.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR24S1-71",
@@ -1559,7 +1699,9 @@
   "answer": 2,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q71",
-  "image": "/questions/cet-lr-24-s1/p45.jpg"
+  "image": "/questions/cet-lr-24-s1/p45.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR24S1-72",
@@ -1581,7 +1723,9 @@
   "answer": 2,
   "solution": "Answer key not verified: the printed question is garbled or the key is unclear. Please check on another platform.",
   "source": "CrossQ CET 2024 Slot 1, Q72",
-  "image": "/questions/cet-lr-24-s1/p45.jpg"
+  "image": "/questions/cet-lr-24-s1/p45.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR24S1-73",
@@ -1590,7 +1734,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. The diagram shows the number of students who got distinction in three subjects (Physics, Chemistry and Mathematics) out of 500 students. Physics only 42, Physics and Chemistry only 12, Physics and Mathematics only 15, all three 11, Chemistry only 47, Chemistry and Mathematics only 13, Mathematics only 50.\n\nWhat is the percentage of students who got distinction?",
   "options": [
@@ -1603,7 +1747,9 @@
   "answer": 3,
   "solution": "Answer: Option D (38%). Total distinctions = 42 + 12 + 15 + 11 + 47 + 13 + 50 = 190. 190 / 500 = 38%.",
   "source": "CrossQ CET 2024 Slot 1, Q73",
-  "image": "/questions/cet-lr-24-s1/p46.jpg"
+  "image": "/questions/cet-lr-24-s1/p46.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-74",
@@ -1612,7 +1758,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. The diagram shows the number of students who got distinction in three subjects (Physics, Chemistry and Mathematics) out of 500 students. Physics only 42, Physics and Chemistry only 12, Physics and Mathematics only 15, all three 11, Chemistry only 47, Chemistry and Mathematics only 13, Mathematics only 50.\n\nWhat is the percentage of students who got distinction in two subjects?",
   "options": [
@@ -1625,7 +1771,9 @@
   "answer": 1,
   "solution": "Answer: Option B (8%). Exactly two subjects: 12 + 15 + 13 = 40. 40 / 500 = 8%.",
   "source": "CrossQ CET 2024 Slot 1, Q74",
-  "image": "/questions/cet-lr-24-s1/p47.jpg"
+  "image": "/questions/cet-lr-24-s1/p47.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  },
  {
   "id": "CLR24S1-75",
@@ -1634,7 +1782,7 @@
   "year": 2024,
   "slot": 1,
   "set": "Logical Reasoning · CET PYQ 2024 · Slot 1",
-  "topic": "Venn diagrams",
+  "topic": "Venn diagram",
   "difficulty": "difficult",
   "question": "Study the following information carefully and answer the questions given below it. The diagram shows the number of students who got distinction in three subjects (Physics, Chemistry and Mathematics) out of 500 students. Physics only 42, Physics and Chemistry only 12, Physics and Mathematics only 15, all three 11, Chemistry only 47, Chemistry and Mathematics only 13, Mathematics only 50.\n\nThe percentage of students with distinction marks in Mathematics is?",
   "options": [
@@ -1647,6 +1795,8 @@
   "answer": 2,
   "solution": "Answer: Option C (17.8%). Mathematics: 50 + 15 + 13 + 11 = 89 students. 89 / 500 = 17.8%.",
   "source": "CrossQ CET 2024 Slot 1, Q75",
-  "image": "/questions/cet-lr-24-s1/p47.jpg"
+  "image": "/questions/cet-lr-24-s1/p47.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Venn diagrams"
  }
 ]

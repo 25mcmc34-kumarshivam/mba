@@ -19,7 +19,9 @@
   "answer": 1,
   "solution": "Answer: Option B (126). 1. ×2 + 2: 62 → 126.",
   "source": "CrossQ CET 2026 Slot 4, Q1",
-  "image": "/questions/cet-lr-26-s4/p01.jpg"
+  "image": "/questions/cet-lr-26-s4/p01.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR26S4-02",
@@ -41,7 +43,9 @@
   "answer": 1,
   "solution": "Answer: Option B (365). 1. ×3 − 1: 122 → 365.",
   "source": "CrossQ CET 2026 Slot 4, Q2",
-  "image": "/questions/cet-lr-26-s4/p04.jpg"
+  "image": "/questions/cet-lr-26-s4/p04.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR26S4-03",
@@ -63,7 +67,9 @@
   "answer": 0,
   "solution": "Answer: Option A (272). 1. Second differences +6: next difference 105 ⇒ 167 + 105 = 272.",
   "source": "CrossQ CET 2026 Slot 4, Q3",
-  "image": "/questions/cet-lr-26-s4/p05.jpg"
+  "image": "/questions/cet-lr-26-s4/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR26S4-04",
@@ -85,7 +91,9 @@
   "answer": 2,
   "solution": "Answer: Option C (180). 1. n²(n − 1): 6² × 5 = 180.",
   "source": "CrossQ CET 2026 Slot 4, Q4",
-  "image": "/questions/cet-lr-26-s4/p05.jpg"
+  "image": "/questions/cet-lr-26-s4/p05.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR26S4-05",
@@ -107,7 +115,9 @@
   "answer": 0,
   "solution": "Answer: Option A (336). 1. Products of three consecutive numbers: 6 × 7 × 8 = 336.",
   "source": "CrossQ CET 2026 Slot 4, Q5",
-  "image": "/questions/cet-lr-26-s4/p06.jpg"
+  "image": "/questions/cet-lr-26-s4/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Number series"
  },
  {
   "id": "CLR26S4-06",
@@ -129,7 +139,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Law). 1. Prologue : novel :: preamble : law.",
   "source": "CrossQ CET 2026 Slot 4, Q6",
-  "image": "/questions/cet-lr-26-s4/p06.jpg"
+  "image": "/questions/cet-lr-26-s4/p06.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR26S4-07",
@@ -151,7 +163,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Pessimistic). 1. Opposites: optimistic ↔ pessimistic.",
   "source": "CrossQ CET 2026 Slot 4, Q7",
-  "image": "/questions/cet-lr-26-s4/p07.jpg"
+  "image": "/questions/cet-lr-26-s4/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR26S4-08",
@@ -173,7 +187,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Dictionary). 1. Cartography – maps; lexicography – dictionaries.",
   "source": "CrossQ CET 2026 Slot 4, Q8",
-  "image": "/questions/cet-lr-26-s4/p07.jpg"
+  "image": "/questions/cet-lr-26-s4/p07.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR26S4-09",
@@ -195,7 +211,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Specific). 1. Panacea is universal; antidote is specific.",
   "source": "CrossQ CET 2026 Slot 4, Q9",
-  "image": "/questions/cet-lr-26-s4/p08.jpg"
+  "image": "/questions/cet-lr-26-s4/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR26S4-10",
@@ -217,7 +235,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Obvious). 1. Cryptic ↔ obvious.",
   "source": "CrossQ CET 2026 Slot 4, Q10",
-  "image": "/questions/cet-lr-26-s4/p08.jpg"
+  "image": "/questions/cet-lr-26-s4/p08.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Analogy"
  },
  {
   "id": "CLR26S4-11",
@@ -226,7 +246,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Odd one out (words)",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Which word does not belong to the group? A. Cello B. Violin C. Guitar D. Harp E. Flute",
   "options": [
@@ -239,7 +259,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Flute). 1. Others are string instruments.",
   "source": "CrossQ CET 2026 Slot 4, Q11",
-  "image": "/questions/cet-lr-26-s4/p09.jpg"
+  "image": "/questions/cet-lr-26-s4/p09.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out (words)"
  },
  {
   "id": "CLR26S4-12",
@@ -248,7 +270,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Odd one out (numbers)",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Find the odd one out. A. 121 B. 169 C. 289 D. 361 E. 441",
   "options": [
@@ -261,7 +283,9 @@
   "answer": 4,
   "solution": "Answer: Option E (441). 1. Others are squares of primes; 21 isn't prime.",
   "source": "CrossQ CET 2026 Slot 4, Q12",
-  "image": "/questions/cet-lr-26-s4/p11.jpg"
+  "image": "/questions/cet-lr-26-s4/p11.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out (numbers)"
  },
  {
   "id": "CLR26S4-13",
@@ -283,7 +307,9 @@
   "answer": 0,
   "solution": "Answer: Option A (# @ % * $ + ?). 1. Code each digit, then reverse.",
   "source": "CrossQ CET 2026 Slot 4, Q13",
-  "image": "/questions/cet-lr-26-s4/p12.jpg"
+  "image": "/questions/cet-lr-26-s4/p12.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR26S4-14",
@@ -292,7 +318,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Odd one out (numbers)",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Which is different from the rest? A. 6 B. 28 C. 496 D. 8128 E. 1024",
   "options": [
@@ -305,7 +331,9 @@
   "answer": 4,
   "solution": "Answer: Option E (1024). 1. Others are perfect numbers; 1024 = 2¹⁰ isn't.",
   "source": "CrossQ CET 2026 Slot 4, Q14",
-  "image": "/questions/cet-lr-26-s4/p13.jpg"
+  "image": "/questions/cet-lr-26-s4/p13.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out (numbers)"
  },
  {
   "id": "CLR26S4-15",
@@ -314,7 +342,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Odd one out (numbers)",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Find the odd one out. A. 135 B. 357 C. 579 D. 579 E. 791",
   "options": [
@@ -327,7 +355,9 @@
   "answer": 4,
   "solution": "Answer: Option E (791). 1. Others are three consecutive odd digits ascending.",
   "source": "CrossQ CET 2026 Slot 4, Q15",
-  "image": "/questions/cet-lr-26-s4/p13.jpg"
+  "image": "/questions/cet-lr-26-s4/p13.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out (numbers)"
  },
  {
   "id": "CLR26S4-16",
@@ -349,7 +379,9 @@
   "answer": 0,
   "solution": "Answer: Option A (RSBQ). 1. Consonants −1, vowels +1 (from SUN → RVM): STAR ⇒ RSBQ (MOON example unclear).",
   "source": "CrossQ CET 2026 Slot 4, Q16",
-  "image": "/questions/cet-lr-26-s4/p14.jpg"
+  "image": "/questions/cet-lr-26-s4/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR26S4-17",
@@ -371,7 +403,9 @@
   "answer": 1,
   "solution": "Answer: Option B (NBSLFS). 1. Each letter +1.",
   "source": "CrossQ CET 2026 Slot 4, Q17",
-  "image": "/questions/cet-lr-26-s4/p14.jpg"
+  "image": "/questions/cet-lr-26-s4/p14.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR26S4-18",
@@ -393,7 +427,9 @@
   "answer": 0,
   "solution": "Answer: Option A (OMVMT). 1. +2, −2 alternately.",
   "source": "CrossQ CET 2026 Slot 4, Q18",
-  "image": "/questions/cet-lr-26-s4/p15.jpg"
+  "image": "/questions/cet-lr-26-s4/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding"
  },
  {
   "id": "CLR26S4-19",
@@ -402,7 +438,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding-decoding (numbers)",
+  "topic": "Coding-decoding",
   "difficulty": "easy",
   "question": "In a certain language, if CHAIR = 49 and TABLE = 50 then BENCH = ?",
   "options": [
@@ -415,7 +451,9 @@
   "answer": 4,
   "solution": "Answer: Option E (42). 1. Sum of positions + 10: 32 + 10 = 42.",
   "source": "CrossQ CET 2026 Slot 4, Q19",
-  "image": "/questions/cet-lr-26-s4/p15.jpg"
+  "image": "/questions/cet-lr-26-s4/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding (numbers)"
  },
  {
   "id": "CLR26S4-20",
@@ -424,7 +462,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding-decoding (numbers)",
+  "topic": "Coding-decoding",
   "difficulty": "easy",
   "question": "In a certain language, if MILK = 47, then TEA = ?",
   "options": [
@@ -437,7 +475,9 @@
   "answer": 2,
   "solution": "Answer: Option C (28). 1. Sum of positions + 2: 26 + 2 = 28.",
   "source": "CrossQ CET 2026 Slot 4, Q20",
-  "image": "/questions/cet-lr-26-s4/p15.jpg"
+  "image": "/questions/cet-lr-26-s4/p15.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding (numbers)"
  },
  {
   "id": "CLR26S4-21",
@@ -459,7 +499,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Aunt). 1. Father's sister = aunt.",
   "source": "CrossQ CET 2026 Slot 4, Q21",
-  "image": "/questions/cet-lr-26-s4/p16.jpg"
+  "image": "/questions/cet-lr-26-s4/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR26S4-22",
@@ -481,7 +523,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Aunt). 1. The mother of the aunt's only son is the aunt.",
   "source": "CrossQ CET 2026 Slot 4, Q22",
-  "image": "/questions/cet-lr-26-s4/p16.jpg"
+  "image": "/questions/cet-lr-26-s4/p16.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR26S4-23",
@@ -503,7 +547,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Mother). 1. His sister's mother is his mother.",
   "source": "CrossQ CET 2026 Slot 4, Q23",
-  "image": "/questions/cet-lr-26-s4/p17.jpg"
+  "image": "/questions/cet-lr-26-s4/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR26S4-24",
@@ -525,7 +571,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Uncle). 1. D is B's son; A is B's brother.",
   "source": "CrossQ CET 2026 Slot 4, Q24",
-  "image": "/questions/cet-lr-26-s4/p17.jpg"
+  "image": "/questions/cet-lr-26-s4/p17.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR26S4-25",
@@ -547,7 +595,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Cousin). 1. Son of his father's sister = cousin.",
   "source": "CrossQ CET 2026 Slot 4, Q25",
-  "image": "/questions/cet-lr-26-s4/p18.jpg"
+  "image": "/questions/cet-lr-26-s4/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Blood relations"
  },
  {
   "id": "CLR26S4-26",
@@ -556,7 +606,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Seating / ordering",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "Seven books P, Q, R, S, T, U, V are to be placed on a shelf. P is placed immediately to the right of Q. R is placed immediately to the left of S. T is placed at the extreme left. V is placed immediately to the right of R. Which book is in the middle?",
   "options": [
@@ -569,7 +619,9 @@
   "answer": 2,
   "solution": "Answer: Option C (R). 1. T U S R V Q P ⇒ R in the middle (clues slightly ambiguous).",
   "source": "CrossQ CET 2026 Slot 4, Q26",
-  "image": "/questions/cet-lr-26-s4/p18.jpg"
+  "image": "/questions/cet-lr-26-s4/p18.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating / ordering"
  },
  {
   "id": "CLR26S4-27",
@@ -591,7 +643,9 @@
   "answer": 2,
   "solution": "Answer: Option C (G). 1. A 3rd, B 4th, C 5th; F D G in 6–8; key puts G 6th.",
   "source": "CrossQ CET 2026 Slot 4, Q27",
-  "image": "/questions/cet-lr-26-s4/p19.jpg"
+  "image": "/questions/cet-lr-26-s4/p19.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR26S4-28",
@@ -613,7 +667,9 @@
   "answer": 3,
   "solution": "Answer: Option D (E). 1. B 0, F 1, A 2, E 3, D 4, C 5 ⇒ E opposite B.",
   "source": "CrossQ CET 2026 Slot 4, Q28",
-  "image": "/questions/cet-lr-26-s4/p20.jpg"
+  "image": "/questions/cet-lr-26-s4/p20.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR26S4-29",
@@ -635,7 +691,9 @@
   "answer": 1,
   "solution": "Answer: Option B (V). 1. Circle (facing centre): Q 0, U 1, T 2, W/S 3, R 4, V 5, P 6, S/W 7. 2. Right of P = V.",
   "source": "CrossQ CET 2026 Slot 4, Q29",
-  "image": "/questions/cet-lr-26-s4/p21.jpg"
+  "image": "/questions/cet-lr-26-s4/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR26S4-30",
@@ -657,7 +715,9 @@
   "answer": 2,
   "solution": "Answer: Option C (P). 1. Circle (facing centre): Q 0, U 1, T 2, W/S 3, R 4, V 5, P 6, S/W 7. 2. Opposite T = P.",
   "source": "CrossQ CET 2026 Slot 4, Q30",
-  "image": "/questions/cet-lr-26-s4/p21.jpg"
+  "image": "/questions/cet-lr-26-s4/p21.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Seating arrangement"
  },
  {
   "id": "CLR26S4-31",
@@ -679,7 +739,9 @@
   "answer": 1,
   "solution": "Answer: Option B (South). 1. South, right (West), left (South).",
   "source": "CrossQ CET 2026 Slot 4, Q31",
-  "image": "/questions/cet-lr-26-s4/p22.jpg"
+  "image": "/questions/cet-lr-26-s4/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR26S4-32",
@@ -701,7 +763,9 @@
   "answer": 0,
   "solution": "Answer: Option A (North). 1. North → East → West → North.",
   "source": "CrossQ CET 2026 Slot 4, Q32",
-  "image": "/questions/cet-lr-26-s4/p22.jpg"
+  "image": "/questions/cet-lr-26-s4/p22.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR26S4-33",
@@ -723,16 +787,18 @@
   "answer": 0,
   "solution": "Answer: Option A (East). 1. NE then SE equally ⇒ due East.",
   "source": "CrossQ CET 2026 Slot 4, Q33",
-  "image": "/questions/cet-lr-26-s4/p23.jpg"
+  "image": "/questions/cet-lr-26-s4/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR26S4-34",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Distance",
+  "topic": "Speed, distance and time",
   "difficulty": "moderate",
   "question": "Amol decides to explore his surroundings. First, he walks 5 km north, passing a small grove of trees. Then, he changes direction and walks 3 km east, reaching an open meadow. From there, he moves 2 km south towards a small pond, and finally, he heads 3 km west, arriving at another spot. How far is Amol from where he originally started?",
   "options": [
@@ -745,7 +811,9 @@
   "answer": 0,
   "solution": "Answer: Option A (3 km). 1. North 5 − 2 = 3; East cancels.",
   "source": "CrossQ CET 2026 Slot 4, Q34",
-  "image": "/questions/cet-lr-26-s4/p23.jpg"
+  "image": "/questions/cet-lr-26-s4/p23.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Distance"
  },
  {
   "id": "CLR26S4-35",
@@ -767,7 +835,9 @@
   "answer": 0,
   "solution": "Answer: Option A (North-East). 1. South-West behind her ⇒ facing North-East.",
   "source": "CrossQ CET 2026 Slot 4, Q35",
-  "image": "/questions/cet-lr-26-s4/p24.jpg"
+  "image": "/questions/cet-lr-26-s4/p24.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Direction sense"
  },
  {
   "id": "CLR26S4-36",
@@ -776,7 +846,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Alphabet pairs",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "How many such pairs of letters are there in the word \"SEPARATION\" which have as many letters between them in the word as in the English alphabetical series?",
   "options": [
@@ -789,7 +859,9 @@
   "answer": 4,
   "solution": "Answer: Option E (5). 1. E–A, P–R, P–T, R–T, O–N.",
   "source": "CrossQ CET 2026 Slot 4, Q36",
-  "image": "/questions/cet-lr-26-s4/p24.jpg"
+  "image": "/questions/cet-lr-26-s4/p24.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet pairs"
  },
  {
   "id": "CLR26S4-37",
@@ -798,7 +870,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Alphabet arrangement",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "If all the letters of \"SATELLITE\" are arranged in alphabetical order, how many letters keep their original positions?",
   "options": [
@@ -811,7 +883,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. SATELLITE vs AEEILLSTT: L, L, T stay ⇒ 3.",
   "source": "CrossQ CET 2026 Slot 4, Q37",
-  "image": "/questions/cet-lr-26-s4/p25.jpg"
+  "image": "/questions/cet-lr-26-s4/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet arrangement"
  },
  {
   "id": "CLR26S4-38",
@@ -820,7 +894,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Alphabet arrangement",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "If the letters of the words 'FUTURISTIC' are arranged in alphabetic order from left to right then what would be the third letter of the meaningful English word formed using third, fifth, sixth and eighth letter of the word formed after arranging?",
   "options": [
@@ -833,7 +907,9 @@
   "answer": 0,
   "solution": "Answer: Option A (I). 1. Letters I, R, S, T ⇒ STIR ⇒ 3rd letter I.",
   "source": "CrossQ CET 2026 Slot 4, Q38",
-  "image": "/questions/cet-lr-26-s4/p25.jpg"
+  "image": "/questions/cet-lr-26-s4/p25.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet arrangement"
  },
  {
   "id": "CLR26S4-39",
@@ -842,7 +918,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Alphabet arrangement",
+  "topic": "Alpha Series",
   "difficulty": "moderate",
   "question": "Each consonant of the word \"EDUCATION\" is changed to the previous letter and each vowel to the next letter in the English alphabetical series. After arranging the new letters alphabetically, which letter will be the 4th from the left?",
   "options": [
@@ -855,7 +931,9 @@
   "answer": 4,
   "solution": "Answer: Option E (F). 1. Vowels +1, consonants −1 ⇒ sorted B B C F … ⇒ 4th F.",
   "source": "CrossQ CET 2026 Slot 4, Q39",
-  "image": "/questions/cet-lr-26-s4/p26.jpg"
+  "image": "/questions/cet-lr-26-s4/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet arrangement"
  },
  {
   "id": "CLR26S4-40",
@@ -864,7 +942,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Alphabet coding",
+  "topic": "Coding-decoding",
   "difficulty": "moderate",
   "question": "If all the consonants of the word \"CONGRATULATE\" are changed to second succeeding letter in the English alphabet and all the vowels are changed to their next nearest vowel, then how many letters are there in the alphabet series between the 4th and 9th letters of the newly formed word?",
   "options": [
@@ -877,7 +955,9 @@
   "answer": 3,
   "solution": "Answer: Option D (4). 1. New word EUPITEVANEVI: 4th I, 9th N ⇒ J, K, L, M = 4.",
   "source": "CrossQ CET 2026 Slot 4, Q40",
-  "image": "/questions/cet-lr-26-s4/p26.jpg"
+  "image": "/questions/cet-lr-26-s4/p26.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Alphabet coding"
  },
  {
   "id": "CLR26S4-41",
@@ -886,7 +966,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Element arrangement",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "Directions (Questions 41–45): The question is based on the following alphabet and digit series: D5PKU8ZMCI6OQUE1TNR4GBA9FSO2HJV7YX3. How many vowels are there in the above arrangement which is immediately followed by a digit?",
   "options": [
@@ -899,7 +979,9 @@
   "answer": 4,
   "solution": "Answer: Option E (5). 1. Series (35 elements); work from the given positions. 2. U8, I6, E1, A9, O2 ⇒ 5.",
   "source": "CrossQ CET 2026 Slot 4, Q41",
-  "image": "/questions/cet-lr-26-s4/p27.jpg"
+  "image": "/questions/cet-lr-26-s4/p27.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Element arrangement"
  },
  {
   "id": "CLR26S4-42",
@@ -908,7 +990,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Element arrangement",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "Directions (Questions 41–45): Using the series D5PKU8ZMCI6OQUE1TNR4GBA9FSO2HJV7YX3. If all the vowels are deleted from the above arrangement, then which of the following letters/digits is 10th to from left?",
   "options": [
@@ -921,7 +1003,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Q). 1. Series (35 elements); work from the given positions. 2. Without vowels, 10th = Q.",
   "source": "CrossQ CET 2026 Slot 4, Q42",
-  "image": "/questions/cet-lr-26-s4/p27.jpg"
+  "image": "/questions/cet-lr-26-s4/p27.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Element arrangement"
  },
  {
   "id": "CLR26S4-43",
@@ -930,7 +1014,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Element arrangement",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "Directions (Questions 41–45): Using the series D5PKU8ZMCI6OQUE1TNR4GBA9FSO2HJV7YX3. Which of the following letters/digits is 7th to the right of 13th from the right end?",
   "options": [
@@ -943,7 +1027,9 @@
   "answer": 0,
   "solution": "Answer: Option A (J). 1. Series (35 elements); work from the given positions. 2. 13th from right = 23rd = A; 7 right = 30th = J.",
   "source": "CrossQ CET 2026 Slot 4, Q43",
-  "image": "/questions/cet-lr-26-s4/p28.jpg"
+  "image": "/questions/cet-lr-26-s4/p28.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Element arrangement"
  },
  {
   "id": "CLR26S4-44",
@@ -952,7 +1038,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Element arrangement",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "Directions (Questions 41–45): Using the series D5PKU8ZMCI6OQUE1TNR4GBA9FSO2HJV7YX3. How many consonants are there in the above arrangement which is immediately preceded by a consonant and immediately followed by a vowel?",
   "options": [
@@ -965,7 +1051,9 @@
   "answer": 2,
   "solution": "Answer: Option C (4). 1. Series (35 elements); work from the given positions. 2. PKU, MCI, GBA, FSO ⇒ 4.",
   "source": "CrossQ CET 2026 Slot 4, Q44",
-  "image": "/questions/cet-lr-26-s4/p28.jpg"
+  "image": "/questions/cet-lr-26-s4/p28.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Element arrangement"
  },
  {
   "id": "CLR26S4-45",
@@ -974,7 +1062,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Element arrangement",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "Directions (Questions 41–45): Using the series D5PKU8ZMCI6OQUE1TNR4GBA9FSO2HJV7YX3. What will be the sum of all even numbers in the given arrangement?",
   "options": [
@@ -987,7 +1075,9 @@
   "answer": 4,
   "solution": "Answer: Option E (20). 1. Series (35 elements); work from the given positions. 2. 8 + 6 + 4 + 2 = 20.",
   "source": "CrossQ CET 2026 Slot 4, Q45",
-  "image": "/questions/cet-lr-26-s4/p29.jpg"
+  "image": "/questions/cet-lr-26-s4/p29.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Element arrangement"
  },
  {
   "id": "CLR26S4-46",
@@ -996,7 +1086,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Ranking / position",
+  "topic": "Seating arrangement",
   "difficulty": "moderate",
   "question": "In a row of boys, Amar is 8th from the left and 15th from the right. How many boys are there in the row?",
   "options": [
@@ -1009,7 +1099,9 @@
   "answer": 3,
   "solution": "Answer: Option D (22). 1. 8 + 15 − 1 = 22.",
   "source": "CrossQ CET 2026 Slot 4, Q46",
-  "image": "/questions/cet-lr-26-s4/p29.jpg"
+  "image": "/questions/cet-lr-26-s4/p29.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking / position"
  },
  {
   "id": "CLR26S4-47",
@@ -1031,7 +1123,9 @@
   "answer": 3,
   "solution": "Answer: Option D (C). 1. D Tue, B Wed, A not Mon, C before E ⇒ C on Monday.",
   "source": "CrossQ CET 2026 Slot 4, Q47",
-  "image": "/questions/cet-lr-26-s4/p30.jpg"
+  "image": "/questions/cet-lr-26-s4/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Scheduling"
  },
  {
   "id": "CLR26S4-48",
@@ -1053,16 +1147,18 @@
   "answer": 0,
   "solution": "Answer: Option A (P). 1. Order: R > P > Q > S > T. 2. P is 2nd.",
   "source": "CrossQ CET 2026 Slot 4, Q48",
-  "image": "/questions/cet-lr-26-s4/p30.jpg"
+  "image": "/questions/cet-lr-26-s4/p30.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR26S4-49",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Ranking / inequality",
+  "topic": "Algebra",
   "difficulty": "moderate",
   "question": "Among A, B, C, D, E: A is taller than B but shorter than D. C is taller than E but shorter than A. Who is the tallest?",
   "options": [
@@ -1075,7 +1171,9 @@
   "answer": 0,
   "solution": "Answer: Option A (D). 1. D > A > B, A > C > E ⇒ D tallest.",
   "source": "CrossQ CET 2026 Slot 4, Q49",
-  "image": "/questions/cet-lr-26-s4/p31.jpg"
+  "image": "/questions/cet-lr-26-s4/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking / inequality"
  },
  {
   "id": "CLR26S4-50",
@@ -1097,7 +1195,9 @@
   "answer": 3,
   "solution": "Answer: Option D (Q). 1. Order: R > P > Q > S > T. 2. Q is 3rd.",
   "source": "CrossQ CET 2026 Slot 4, Q50",
-  "image": "/questions/cet-lr-26-s4/p31.jpg"
+  "image": "/questions/cet-lr-26-s4/p31.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Ranking"
  },
  {
   "id": "CLR26S4-51",
@@ -1106,7 +1206,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Word ordering",
+  "topic": "Logical Sequence of Words",
   "difficulty": "difficult",
   "question": "Arrange the given words in a meaningful and logical sequence. Then, choose the correct sequence from the options. 1. Novice 2. Advanced Beginner 3. Intermediate 4. Expert 5. Master",
   "options": [
@@ -1119,7 +1219,9 @@
   "answer": 1,
   "solution": "Answer: Option B (1-2-3-4-5). 1. Novice → Advanced Beginner → Intermediate → Expert → Master.",
   "source": "CrossQ CET 2026 Slot 4, Q51",
-  "image": "/questions/cet-lr-26-s4/p32.jpg"
+  "image": "/questions/cet-lr-26-s4/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word ordering"
  },
  {
   "id": "CLR26S4-52",
@@ -1128,7 +1230,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Word ordering",
+  "topic": "Logical Sequence of Words",
   "difficulty": "difficult",
   "question": "Arrange the given words in a meaningful and logical sequence. Then, choose the correct sequence from the options. 1. Thought 2. Concept 3. Theory 4. Hypothesis 5. Law",
   "options": [
@@ -1141,7 +1243,9 @@
   "answer": 0,
   "solution": "Answer: Option A (1-2-4-3-5). 1. Thought → Concept → Hypothesis → Theory → Law.",
   "source": "CrossQ CET 2026 Slot 4, Q52",
-  "image": "/questions/cet-lr-26-s4/p32.jpg"
+  "image": "/questions/cet-lr-26-s4/p32.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word ordering"
  },
  {
   "id": "CLR26S4-53",
@@ -1150,7 +1254,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Word ordering",
+  "topic": "Logical Sequence of Words",
   "difficulty": "difficult",
   "question": "Which one would be a meaningful order of the following? 1. Consultation 2. Illness 3. Doctor 4. Treatment 5. Recovery",
   "options": [
@@ -1163,7 +1267,9 @@
   "answer": 3,
   "solution": "Answer: Option D (2 3 1 4 5). 1. Illness → Doctor → Consultation → Treatment → Recovery.",
   "source": "CrossQ CET 2026 Slot 4, Q53",
-  "image": "/questions/cet-lr-26-s4/p33.jpg"
+  "image": "/questions/cet-lr-26-s4/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word ordering"
  },
  {
   "id": "CLR26S4-54",
@@ -1172,7 +1278,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Word ordering",
+  "topic": "Logical Sequence of Words",
   "difficulty": "difficult",
   "question": "Arrange the given words in a meaningful and logical sequence. Then, choose the correct sequence from the options. 1. Inflation 2. Demand 3. Reduced Purchasing Power 4. Price Rise 5. Consumption",
   "options": [
@@ -1185,7 +1291,9 @@
   "answer": 2,
   "solution": "Answer: Option C (2-5-4-1-3). 1. Demand → Consumption → Price rise → Inflation → Reduced purchasing power.",
   "source": "CrossQ CET 2026 Slot 4, Q54",
-  "image": "/questions/cet-lr-26-s4/p33.jpg"
+  "image": "/questions/cet-lr-26-s4/p33.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word ordering"
  },
  {
   "id": "CLR26S4-55",
@@ -1194,7 +1302,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Word ordering",
+  "topic": "Logical Sequence of Words",
   "difficulty": "difficult",
   "question": "Arrange the given words in a meaningful and logical sequence. Then, choose the correct sequence from the options. 1. Assumption 2. Validation 3. Observation 4. Inference 5. Conclusion",
   "options": [
@@ -1207,7 +1315,9 @@
   "answer": 1,
   "solution": "Answer: Option B (3-1-2-4-5). 1. Observation → Assumption → Validation → Inference → Conclusion.",
   "source": "CrossQ CET 2026 Slot 4, Q55",
-  "image": "/questions/cet-lr-26-s4/p34.jpg"
+  "image": "/questions/cet-lr-26-s4/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Word ordering"
  },
  {
   "id": "CLR26S4-56",
@@ -1216,7 +1326,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding / symbol substitution",
+  "topic": "Coding-decoding",
   "difficulty": "difficult",
   "question": "In the question, certain mathematical operations are redefined. Find the value of the given expression using the new meanings of the symbols. If + means ×, × means –, ÷ means + & – means ÷, then find 200 – 20 ÷ 5 + 20 × 3 + 10 = ?",
   "options": [
@@ -1229,7 +1339,9 @@
   "answer": 4,
   "solution": "Answer: Option E (80). 1. 200 ÷ 20 + 5 × 20 − 3 × 10 = 80.",
   "source": "CrossQ CET 2026 Slot 4, Q56",
-  "image": "/questions/cet-lr-26-s4/p34.jpg"
+  "image": "/questions/cet-lr-26-s4/p34.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding / symbol substitution"
  },
  {
   "id": "CLR26S4-57",
@@ -1238,7 +1350,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding / symbol substitution",
+  "topic": "Coding-decoding",
   "difficulty": "difficult",
   "question": "If 'when' means 'x', 'you' means '÷', 'come' means '-' and 'will' means '+', then what will be the value of \"8 when 12 will 16 you 2 come 10\"?",
   "options": [
@@ -1251,7 +1363,9 @@
   "answer": 3,
   "solution": "Answer: Option D (94). 1. 8 × 12 + 16 ÷ 2 − 10 = 94.",
   "source": "CrossQ CET 2026 Slot 4, Q57",
-  "image": "/questions/cet-lr-26-s4/p35.jpg"
+  "image": "/questions/cet-lr-26-s4/p35.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding / symbol substitution"
  },
  {
   "id": "CLR26S4-58",
@@ -1260,7 +1374,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding / symbol substitution",
+  "topic": "Coding-decoding",
   "difficulty": "difficult",
   "question": "Which of the following equation will be correct if ÷ & +, 12 & 18 are interchanged with each other?",
   "options": [
@@ -1272,7 +1386,9 @@
   ],
   "answer": 3,
   "solution": "Answer: Option D ((12 + 6) × 18 = 36). 1. Swap gives (18 ÷ 6) × 12 = 36 ✓.",
-  "source": "CrossQ CET 2026 Slot 4, Q58"
+  "source": "CrossQ CET 2026 Slot 4, Q58",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding / symbol substitution"
  },
  {
   "id": "CLR26S4-59",
@@ -1281,7 +1397,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding / symbol substitution",
+  "topic": "Coding-decoding",
   "difficulty": "difficult",
   "question": "If P means –, Q means ×, R means ÷ & S means +, then what will be the value of given equation? 14 Q 3 P 12 S 4 R 2 = ?",
   "options": [
@@ -1294,7 +1410,9 @@
   "answer": 2,
   "solution": "Answer: Option C (32). 1. 14 × 3 − 12 + 4 ÷ 2 = 32.",
   "source": "CrossQ CET 2026 Slot 4, Q59",
-  "image": "/questions/cet-lr-26-s4/p36.jpg"
+  "image": "/questions/cet-lr-26-s4/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding / symbol substitution"
  },
  {
   "id": "CLR26S4-60",
@@ -1303,7 +1421,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding / symbol substitution",
+  "topic": "Coding-decoding",
   "difficulty": "difficult",
   "question": "If P $ Q means divide, P # Q means subtract, P % Q means add, P @ Q means multiply, then 70 # 30 % 80 $ 20 @ 10 = ?",
   "options": [
@@ -1316,7 +1434,9 @@
   "answer": 2,
   "solution": "Answer: Option C (80). 1. 70 − 30 + 80 ÷ 20 × 10 = 80.",
   "source": "CrossQ CET 2026 Slot 4, Q60",
-  "image": "/questions/cet-lr-26-s4/p36.jpg"
+  "image": "/questions/cet-lr-26-s4/p36.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding / symbol substitution"
  },
  {
   "id": "CLR26S4-61",
@@ -1325,7 +1445,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Coding-decoding (numbers)",
+  "topic": "Coding-decoding",
   "difficulty": "difficult",
   "question": "In a certain language, if CAKE = 24, then BREAD = ?",
   "options": [
@@ -1338,11 +1458,13 @@
   "answer": 1,
   "solution": "Answer: Option B (35). 1. Sum of positions + letter count: 30 + 5 = 35.",
   "source": "CrossQ CET 2026 Slot 4, Q61",
-  "image": "/questions/cet-lr-26-s4/p37.jpg"
+  "image": "/questions/cet-lr-26-s4/p37.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Coding-decoding (numbers)"
  },
  {
   "id": "CLR26S4-62",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
@@ -1360,11 +1482,13 @@
   "answer": 4,
   "solution": "Answer: Option E (The data in all the statements I, II and III together are necessary to answer the question.). 1. I + II give r = 10%; III adds nothing (strictly I + II suffice).",
   "source": "CrossQ CET 2026 Slot 4, Q62",
-  "image": "/questions/cet-lr-26-s4/p38.jpg"
+  "image": "/questions/cet-lr-26-s4/p38.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data sufficiency"
  },
  {
   "id": "CLR26S4-63",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
@@ -1382,11 +1506,13 @@
   "answer": 1,
   "solution": "Answer: Option B (The data in statements II alone is sufficient to answer the question, while the data in statement I alone is not sufficient to answer the question.). 1. A + odd = even ⇒ A odd; I says nothing.",
   "source": "CrossQ CET 2026 Slot 4, Q63",
-  "image": "/questions/cet-lr-26-s4/p39.jpg"
+  "image": "/questions/cet-lr-26-s4/p39.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data sufficiency"
  },
  {
   "id": "CLR26S4-64",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
@@ -1404,11 +1530,13 @@
   "answer": 0,
   "solution": "Answer: Option A (The data in statements I alone is sufficient to answer the question, while the data in statement II alone is not sufficient to answer the question.). 1. I gives A + B; add C's 1/15.",
   "source": "CrossQ CET 2026 Slot 4, Q64",
-  "image": "/questions/cet-lr-26-s4/p40.jpg"
+  "image": "/questions/cet-lr-26-s4/p40.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data sufficiency"
  },
  {
   "id": "CLR26S4-65",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
@@ -1426,7 +1554,9 @@
   "answer": 3,
   "solution": "Answer: Option D (The data in both the statements I and II is not sufficient to answer the question.). 1. The fifth colour's count is unknown.",
   "source": "CrossQ CET 2026 Slot 4, Q65",
-  "image": "/questions/cet-lr-26-s4/p41.jpg"
+  "image": "/questions/cet-lr-26-s4/p41.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Data sufficiency"
  },
  {
   "id": "CLR26S4-66",
@@ -1435,7 +1565,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Letter series",
+  "topic": "Alpha Series",
   "difficulty": "difficult",
   "question": "In the following letter series, one letter is missing and is represented by (?). Choose the correct letter from the given options that will complete the series. C, H, P, (?), O, F",
   "options": [
@@ -1448,7 +1578,9 @@
   "answer": 3,
   "solution": "Answer: Option D (A). 1. Steps +5, +8, +11…: 16 + 11 = 27 → A.",
   "source": "CrossQ CET 2026 Slot 4, Q66",
-  "image": "/questions/cet-lr-26-s4/p42.jpg"
+  "image": "/questions/cet-lr-26-s4/p42.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Letter series"
  },
  {
   "id": "CLR26S4-67",
@@ -1457,7 +1589,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Letter series",
+  "topic": "Alpha Series",
   "difficulty": "difficult",
   "question": "In the following letter series, one letter is missing and is represented by (?). Choose the correct letter from the given options. Z, T, M, (?), V, L",
   "options": [
@@ -1470,7 +1602,9 @@
   "answer": 0,
   "solution": "Answer: Option A (E). 1. Steps −6, −7, −8: 13 − 8 = 5 = E.",
   "source": "CrossQ CET 2026 Slot 4, Q67",
-  "image": "/questions/cet-lr-26-s4/p42.jpg"
+  "image": "/questions/cet-lr-26-s4/p42.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Letter series"
  },
  {
   "id": "CLR26S4-68",
@@ -1479,7 +1613,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Figure / number puzzle",
+  "topic": "Puzzle",
   "difficulty": "difficult",
   "question": "Observe the pattern given below. Find the missing number. (Three figures, each with four outer numbers around a central number: 11, 44, 22, 33 with centre 110; 16, 40, 24, 32 with centre 112; ?, 12, 23, 34 with centre 114.)",
   "options": [
@@ -1492,7 +1626,9 @@
   "answer": 3,
   "solution": "Answer: Option D (45). 1. Centre = sum of outer four ⇒ ? = 114 − 69 = 45.",
   "source": "CrossQ CET 2026 Slot 4, Q68",
-  "image": "/questions/cet-lr-26-s4/p43.jpg"
+  "image": "/questions/cet-lr-26-s4/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Figure / number puzzle"
  },
  {
   "id": "CLR26S4-69",
@@ -1501,7 +1637,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Grid letter pattern",
+  "topic": "Arithmetic Reasoning",
   "difficulty": "difficult",
   "question": "In the following question find the missing letter? Grid: F I O / A J K / E M ?",
   "options": [
@@ -1514,16 +1650,18 @@
   "answer": 1,
   "solution": "Answer: Option B (R). 1. 1st + 2nd = 3rd: 5 + 13 = 18 = R.",
   "source": "CrossQ CET 2026 Slot 4, Q69",
-  "image": "/questions/cet-lr-26-s4/p43.jpg"
+  "image": "/questions/cet-lr-26-s4/p43.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Grid letter pattern"
  },
  {
   "id": "CLR26S4-70",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Table pattern",
+  "topic": "Data interpretation",
   "difficulty": "difficult",
   "question": "In the following question find the missing number? Grid: 18 24 32 / 12 14 16 / 3 ? 4 / 72 112 128",
   "options": [
@@ -1536,7 +1674,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. 1st × 2nd ÷ 3rd = 4th ⇒ 24 × 14 ÷ ? = 112 ⇒ 3.",
   "source": "CrossQ CET 2026 Slot 4, Q70",
-  "image": "/questions/cet-lr-26-s4/p44.jpg"
+  "image": "/questions/cet-lr-26-s4/p44.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Table pattern"
  },
  {
   "id": "CLR26S4-71",
@@ -1545,7 +1685,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Odd one out (numbers)",
+  "topic": "Odd one out",
   "difficulty": "difficult",
   "question": "Find the odd one out. A. 49 B. 16 C. 4 D. 36 E. 100",
   "options": [
@@ -1558,7 +1698,9 @@
   "answer": 0,
   "solution": "Answer: Option A (49). 1. Others are squares of even numbers.",
   "source": "CrossQ CET 2026 Slot 4, Q71",
-  "image": "/questions/cet-lr-26-s4/p45.jpg"
+  "image": "/questions/cet-lr-26-s4/p45.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Odd one out (numbers)"
  },
  {
   "id": "CLR26S4-72",
@@ -1567,7 +1709,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Syllogism / inference",
+  "topic": "Syllogism",
   "difficulty": "difficult",
   "question": "Below are two statements, followed by two conclusions. Assume both statements are true, even if they contradict common knowledge. Read the conclusions and choose which one logically follows from the two statements. Statements: 1. All pens are pencils. 2. Some pens are erasers. Conclusions: I. Some pencils are erasers. II. Some erasers are pencils.",
   "options": [
@@ -1580,7 +1722,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Both I and II follow). 1. Some pens are erasers and all pens are pencils ⇒ some pencils are erasers; II is its converse.",
   "source": "CrossQ CET 2026 Slot 4, Q72",
-  "image": "/questions/cet-lr-26-s4/p46.jpg"
+  "image": "/questions/cet-lr-26-s4/p46.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism / inference"
  },
  {
   "id": "CLR26S4-73",
@@ -1589,7 +1733,7 @@
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Syllogism / inference",
+  "topic": "Syllogism",
   "difficulty": "difficult",
   "question": "Below are two statements, followed by two conclusions. Assume both statements are true, even if they contradict common knowledge. Read the conclusions and choose which one logically follows from the two statements. Statements: 1. Some books are pens. 2. Some pens are erasers. Conclusions: I. All books are erasers. II. Some erasers are books.",
   "options": [
@@ -1602,16 +1746,18 @@
   "answer": 3,
   "solution": "Answer: Option D (Neither I nor II follows). 1. 'Some… some' gives no definite link.",
   "source": "CrossQ CET 2026 Slot 4, Q73",
-  "image": "/questions/cet-lr-26-s4/p47.jpg"
+  "image": "/questions/cet-lr-26-s4/p47.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Syllogism / inference"
  },
  {
   "id": "CLR26S4-74",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Counting / handshakes",
+  "topic": "Permutation and combination",
   "difficulty": "difficult",
   "question": "At the end of a business conference all the 16 people present, shake hands with each other only once. How many handshakes were there altogether?",
   "options": [
@@ -1624,16 +1770,18 @@
   "answer": 1,
   "solution": "Answer: Option B (120). 1. 16C2 = 120.",
   "source": "CrossQ CET 2026 Slot 4, Q74",
-  "image": "/questions/cet-lr-26-s4/p47.jpg"
+  "image": "/questions/cet-lr-26-s4/p47.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Counting / handshakes"
  },
  {
   "id": "CLR26S4-75",
-  "subject": "Logical Reasoning",
+  "subject": "DI and Quant",
   "origin": "CET PYQ",
   "year": 2026,
   "slot": 4,
   "set": "Logical Reasoning · CET PYQ 2026 · Slot 4",
-  "topic": "Linear equations",
+  "topic": "Algebra",
   "difficulty": "difficult",
   "question": "Two bus tickets from city A to B and three tickets from city A to C cost Rs. 77 but three tickets from city A to B and two tickets from city A to C cost Rs. 73. What are the fares for cities B and C from A?",
   "options": [
@@ -1646,6 +1794,8 @@
   "answer": 1,
   "solution": "Answer: Option B (Rs. 13, Rs. 17). 1. B + C = 30, C − B = 4 ⇒ 13, 17.",
   "source": "CrossQ CET 2026 Slot 4, Q75",
-  "image": "/questions/cet-lr-26-s4/p48.jpg"
+  "image": "/questions/cet-lr-26-s4/p48.jpg",
+  "originalSubject": "Logical Reasoning",
+  "originalTopic": "Linear equations"
  }
 ]

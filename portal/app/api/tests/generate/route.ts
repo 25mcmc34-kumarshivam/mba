@@ -28,7 +28,7 @@ export async function POST(req: Request) {
   const slots = pick("slots");
 
   const exam = await currentExam();
-  const pool = await findQuestions({ topics, difficulties, sets, subjects, origins, years, slots, exam });
+  const pool = await findQuestions({ topics, difficulties, sets, subjects, origins, years, slots, exam, forTest: true });
   if (pool.length === 0) {
     return NextResponse.json({ error: "No questions match these filters yet." }, { status: 400 });
   }

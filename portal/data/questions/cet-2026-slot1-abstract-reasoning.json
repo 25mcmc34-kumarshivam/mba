@@ -6,7 +6,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Odd one out (figure)",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Identify the odd one out. (The five figures are labelled A to E in the image.)",
   "options": [
@@ -19,7 +19,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Figure C). 1. In A, B, D, E the two black dots are never joined directly. 2. In C they are joined by a line ⇒ odd one.",
   "source": "CrossQ CET 2026 Slot 1, Q1",
-  "image": "/questions/cet-ar-26-s1/p01.jpg"
+  "image": "/questions/cet-ar-26-s1/p01.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Odd one out (figure)"
  },
  {
   "id": "CAR26S1-02",
@@ -28,7 +30,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "Identify the figure that shall complete the series correctly. (The series and the figures A to E are shown in the image.)",
   "options": [
@@ -41,7 +43,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Figure C). 1. The black half-disc turns 90° anticlockwise each step (up → left → down → right → up); the dot ring alternates wide/tight. 2. Next: half-disc facing left with the other ring spacing = C (E faces left but has the wrong ring).",
   "source": "CrossQ CET 2026 Slot 1, Q2",
-  "image": "/questions/cet-ar-26-s1/p04.jpg"
+  "image": "/questions/cet-ar-26-s1/p04.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S1-03",
@@ -50,7 +54,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Figure classification",
+  "topic": "Figure Grouping",
   "difficulty": "easy",
   "question": "In the following set of six figures, four figures share similar features, while two figures are different from the rest. Which are the two figures that are different?",
   "options": [
@@ -63,7 +67,9 @@
   "answer": 3,
   "solution": "Answer: Option D (4 and 6). 1. Check where the dot sits relative to the L's arms as the figure rotates; per the key, 4 and 6 break the rule. 2. Note: in the scan, figures 1 and 4 look identical, so this can't be fully confirmed.",
   "source": "CrossQ CET 2026 Slot 1, Q3",
-  "image": "/questions/cet-ar-26-s1/p05.jpg"
+  "image": "/questions/cet-ar-26-s1/p05.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure classification"
  },
  {
   "id": "CAR26S1-04",
@@ -72,7 +78,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Figure classification",
+  "topic": "Figure Grouping",
   "difficulty": "easy",
   "question": "Two among the following figures in the question are out of place. Identify those figures from the given set of figures.",
   "options": [
@@ -85,7 +91,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3 and 4). 1. Hatch lines in the top-left corner: 2, 3, 5, 4, 6, 7 – should rise by 1. 2. Figures 3 and 4 are swapped.",
   "source": "CrossQ CET 2026 Slot 1, Q4",
-  "image": "/questions/cet-ar-26-s1/p06.jpg"
+  "image": "/questions/cet-ar-26-s1/p06.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure classification"
  },
  {
   "id": "CAR26S1-05",
@@ -94,7 +102,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "easy",
   "question": "The figure at extreme left starts the series and the figure at the extreme right is the last figure of the series. In between there are five figures; A, B, C, D and E, out of which only one does not fit into the series. Select the figure which does not fit into the series.",
   "options": [
@@ -107,7 +115,9 @@
   "answer": 3,
   "solution": "Answer: Option D (D). 1. Arrow up ⇒ triangle–circle; arrow down ⇒ circle–triangle (the arrow alternates). 2. D has an up arrow with circle–triangle ⇒ breaks the series.",
   "source": "CrossQ CET 2026 Slot 1, Q5",
-  "image": "/questions/cet-ar-26-s1/p07.jpg"
+  "image": "/questions/cet-ar-26-s1/p07.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S1-06",
@@ -116,7 +126,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Odd one out (figure)",
+  "topic": "Odd one out",
   "difficulty": "easy",
   "question": "Choose the odd one out. (The five figures are labelled I to V in the image.)",
   "options": [
@@ -129,7 +139,9 @@
   "answer": 4,
   "solution": "Answer: Option E (V). 1. I–IV are rotations of one cross: three hooks curl one way, one the other. 2. In V all four hooks curl the same way ⇒ odd one.",
   "source": "CrossQ CET 2026 Slot 1, Q6",
-  "image": "/questions/cet-ar-26-s1/p08.jpg"
+  "image": "/questions/cet-ar-26-s1/p08.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Odd one out (figure)"
  },
  {
   "id": "CAR26S1-07",
@@ -138,7 +150,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Embedded figure",
+  "topic": "Embedded Figure",
   "difficulty": "easy",
   "question": "Given here is a figure which is embedded in one of the answer figures. Choose the figure which has the given figure embedded in it.",
   "options": [
@@ -151,7 +163,9 @@
   "answer": 2,
   "solution": "Answer: Option C (Figure C). 1. The two saw-teeth (gentle slope down, steep rise up) are hidden in figure 3: slopes in the top stripe, rises in the long diagonals. 2. Others have wrong-shaped or missing teeth.",
   "source": "CrossQ CET 2026 Slot 1, Q7",
-  "image": "/questions/cet-ar-26-s1/p09.jpg"
+  "image": "/questions/cet-ar-26-s1/p09.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Embedded figure"
  },
  {
   "id": "CAR26S1-08",
@@ -160,7 +174,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting triangles",
+  "topic": "Figure Counting",
   "difficulty": "easy",
   "question": "Count the exact number of triangles in the given figure.",
   "options": [
@@ -173,7 +187,9 @@
   "answer": 1,
   "solution": "Answer: Option B (10). 1. Label points on the circle and the chord crossing X; arcs are never sides. 2. 7 small/medium + 3 large triangles = 10.",
   "source": "CrossQ CET 2026 Slot 1, Q8",
-  "image": "/questions/cet-ar-26-s1/p10.jpg"
+  "image": "/questions/cet-ar-26-s1/p10.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting triangles"
  },
  {
   "id": "CAR26S1-09",
@@ -182,7 +198,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting triangles",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Find the number of triangles in the given figure.",
   "options": [
@@ -195,7 +211,9 @@
   "answer": 3,
   "solution": "Answer: Option D (10). 1. 5 small triangles at the star's points + 5 large ones (a tip plus the adjoining pentagon part) = 10.",
   "source": "CrossQ CET 2026 Slot 1, Q9",
-  "image": "/questions/cet-ar-26-s1/p11.jpg"
+  "image": "/questions/cet-ar-26-s1/p11.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting triangles"
  },
  {
   "id": "CAR26S1-10",
@@ -204,7 +222,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting squares",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Count the number of squares in the given figure.",
   "options": [
@@ -217,7 +235,9 @@
   "answer": 4,
   "solution": "Answer: Option E (27). 1. By size: 13 smallest + 8 + 5 + 1 outer square = 27.",
   "source": "CrossQ CET 2026 Slot 1, Q10",
-  "image": "/questions/cet-ar-26-s1/p12.jpg"
+  "image": "/questions/cet-ar-26-s1/p12.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting squares"
  },
  {
   "id": "CAR26S1-11",
@@ -226,7 +246,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Odd one out (figure)",
+  "topic": "Odd one out",
   "difficulty": "moderate",
   "question": "Which figure is the odd one out? (The five figures are labelled A to E in the image.)",
   "options": [
@@ -239,7 +259,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Figure E). 1. A–D are radial: four arms from a central dot, each ending in a dot (B, D curved but still radial). 2. E has an L-bent arm ⇒ not radial.",
   "source": "CrossQ CET 2026 Slot 1, Q11",
-  "image": "/questions/cet-ar-26-s1/p13.jpg"
+  "image": "/questions/cet-ar-26-s1/p13.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Odd one out (figure)"
  },
  {
   "id": "CAR26S1-12",
@@ -248,7 +270,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Analogy (figure)",
+  "topic": "Figure Analogy",
   "difficulty": "moderate",
   "question": "Given below is a set of pictures, the first of which is named A, B, C and D respectively. Pictures A and B share a certain relationship. Ascertain from the second set of pictures that are numbered 1, 2, 3, 4 and 5, which image when put in place of box D, will continue the same relationship between C and D as is seen between A and B.",
   "options": [
@@ -261,7 +283,9 @@
   "answer": 2,
   "solution": "Answer: Option C (3). 1. A → B: mirror the half-shape into the full figure, turn it 90° and shade the top half. 2. Σ → upright hourglass with the top half shaded = figure 3.",
   "source": "CrossQ CET 2026 Slot 1, Q12",
-  "image": "/questions/cet-ar-26-s1/p15.jpg"
+  "image": "/questions/cet-ar-26-s1/p15.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Analogy (figure)"
  },
  {
   "id": "CAR26S1-13",
@@ -270,7 +294,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Figure series",
+  "topic": "Figure Series",
   "difficulty": "moderate",
   "question": "Select a figure from among the Answer Figures which will continue the same series as established by the five Problem Figures.",
   "options": [
@@ -283,7 +307,9 @@
   "answer": 4,
   "solution": "Answer: Option E (5). 1. In each pair the big and small symbols swap places and sizes (1/S → S/1). 2. Big L + small trapezoid → big trapezoid (left) + small upright L (right) = figure 5.",
   "source": "CrossQ CET 2026 Slot 1, Q13",
-  "image": "/questions/cet-ar-26-s1/p16.jpg"
+  "image": "/questions/cet-ar-26-s1/p16.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure series"
  },
  {
   "id": "CAR26S1-14",
@@ -292,7 +318,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Dice and nets",
+  "topic": "Dice and Cube",
   "difficulty": "moderate",
   "question": "A sheet of paper with numbers as marked in the front and nothing on the reverse is folded into a dice in such a way that the numbers appear on the outside. Find which of the following pairs of numbers shall surely lie on the two opposite end of each other of the dice so formed?",
   "options": [
@@ -305,7 +331,9 @@
   "answer": 3,
   "solution": "Answer: Option D (1 and 5). 1. In a straight strip of 4 faces, 1st is opposite 3rd and 2nd opposite 4th: strip 4–3–6–2 ⇒ 4–6, 3–2. 2. Remaining 1 and 5 are opposite.",
   "source": "CrossQ CET 2026 Slot 1, Q14",
-  "image": "/questions/cet-ar-26-s1/p17.jpg"
+  "image": "/questions/cet-ar-26-s1/p17.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Dice and nets"
  },
  {
   "id": "CAR26S1-15",
@@ -314,7 +342,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting triangles",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Count the number of triangles in the figure given below.",
   "options": [
@@ -327,7 +355,9 @@
   "answer": 4,
   "solution": "Answer: Option E (28). 1. 3 crossed boxes × 8 triangles = 24, plus 2 large triangles per neighbouring pair × 2 = 4. 2. Total 28 (shortcut: 10n − 2).",
   "source": "CrossQ CET 2026 Slot 1, Q15",
-  "image": "/questions/cet-ar-26-s1/p18.jpg"
+  "image": "/questions/cet-ar-26-s1/p18.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting triangles"
  },
  {
   "id": "CAR26S1-16",
@@ -336,7 +366,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting shapes",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Count the number of rhombus in the given figure.",
   "options": [
@@ -349,7 +379,9 @@
   "answer": 2,
   "solution": "Answer: Option C (14). 1. Count rhombuses by size: smallest, then 4-in-1, then the outer one, keeping only 4-equal-sided shapes. 2. Total = 14.",
   "source": "CrossQ CET 2026 Slot 1, Q16",
-  "image": "/questions/cet-ar-26-s1/p19.jpg"
+  "image": "/questions/cet-ar-26-s1/p19.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting shapes"
  },
  {
   "id": "CAR26S1-17",
@@ -358,7 +390,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting shapes",
+  "topic": "Figure Counting",
   "difficulty": "moderate",
   "question": "Count the number of circles in the given figure.",
   "options": [
@@ -371,7 +403,9 @@
   "answer": 1,
   "solution": "Answer: Option B (13). 1. 1 central circle + 6 in the inner ring + 6 in the outer ring = 13.",
   "source": "CrossQ CET 2026 Slot 1, Q17",
-  "image": "/questions/cet-ar-26-s1/p20.jpg"
+  "image": "/questions/cet-ar-26-s1/p20.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting shapes"
  },
  {
   "id": "CAR26S1-18",
@@ -380,7 +414,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Dot grid series",
+  "topic": "Figure Series",
   "difficulty": "difficult",
   "question": "Identify the figure that shall come in place of the box marked as '?'.",
   "options": [
@@ -393,7 +427,9 @@
   "answer": 4,
   "solution": "Answer: Option E (Figure E). 1. The 5 dots alternate: top row → left column → top row → left column.",
   "source": "CrossQ CET 2026 Slot 1, Q18",
-  "image": "/questions/cet-ar-26-s1/p21.jpg"
+  "image": "/questions/cet-ar-26-s1/p21.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Dot grid series"
  },
  {
   "id": "CAR26S1-19",
@@ -402,7 +438,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Dot grid series",
+  "topic": "Figure Series",
   "difficulty": "difficult",
   "question": "Identify the figure that shall come in place of the box marked as '?'.",
   "options": [
@@ -415,7 +451,9 @@
   "answer": 1,
   "solution": "Answer: Option B (Figure B). 1. The line of 5 dots turns 45° each step: vertical → / → horizontal → \\. 2. B shows the \\ diagonal.",
   "source": "CrossQ CET 2026 Slot 1, Q19",
-  "image": "/questions/cet-ar-26-s1/p23.jpg"
+  "image": "/questions/cet-ar-26-s1/p23.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Dot grid series"
  },
  {
   "id": "CAR26S1-20",
@@ -424,7 +462,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Dot grid series",
+  "topic": "Figure Series",
   "difficulty": "difficult",
   "question": "Identify the figure that shall come in place of the box marked as '?'.",
   "options": [
@@ -437,7 +475,9 @@
   "answer": 0,
   "solution": "Answer: Option A (Figure A). 1. Upper dots alternate between (1,1)+(2,2) and (1,2)+(2,1); the 3-dot block in row 3 moves one column right (wrapping). 2. 4th figure: upper dots (1,2)+(2,1), row-3 dots in columns 3–5 = A.",
   "source": "CrossQ CET 2026 Slot 1, Q20",
-  "image": "/questions/cet-ar-26-s1/p25.jpg"
+  "image": "/questions/cet-ar-26-s1/p25.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Dot grid series"
  },
  {
   "id": "CAR26S1-21",
@@ -446,7 +486,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting lines",
+  "topic": "Figure Counting",
   "difficulty": "difficult",
   "question": "Determine the number of lines in the figure given below.",
   "options": [
@@ -459,7 +499,9 @@
   "answer": 1,
   "solution": "Answer: Option B (14). 1. Full lines: 3 horizontal + 5 vertical + 3 down-sloping + 3 up-sloping = 14.",
   "source": "CrossQ CET 2026 Slot 1, Q21",
-  "image": "/questions/cet-ar-26-s1/p26.jpg"
+  "image": "/questions/cet-ar-26-s1/p26.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting lines"
  },
  {
   "id": "CAR26S1-22",
@@ -468,7 +510,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Counting lines",
+  "topic": "Figure Counting",
   "difficulty": "difficult",
   "question": "How many minimum straight lines will be needed to make the figure shown below?",
   "options": [
@@ -481,7 +523,9 @@
   "answer": 2,
   "solution": "Answer: Option C (13). 1. Join collinear segments: 2 horizontal + 3 vertical + 4 up-sloping + 4 down-sloping = 13.",
   "source": "CrossQ CET 2026 Slot 1, Q22",
-  "image": "/questions/cet-ar-26-s1/p27.jpg"
+  "image": "/questions/cet-ar-26-s1/p27.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Counting lines"
  },
  {
   "id": "CAR26S1-23",
@@ -490,7 +534,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Figure composition",
+  "topic": "Figure Series",
   "difficulty": "difficult",
   "question": "Given below are five figures, one of which does not fit into the others to make a square. Identify the figure that does not fit into the other figures.",
   "options": [
@@ -503,7 +547,9 @@
   "answer": 2,
   "solution": "Answer: Option C (C). 1. A + E and B + D interlock to form rectangles. 2. C's notch fits no remaining edge ⇒ C is left out.",
   "source": "CrossQ CET 2026 Slot 1, Q23",
-  "image": "/questions/cet-ar-26-s1/p27.jpg"
+  "image": "/questions/cet-ar-26-s1/p27.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Figure composition"
  },
  {
   "id": "CAR26S1-24",
@@ -512,7 +558,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Odd one out (figure)",
+  "topic": "Odd one out",
   "difficulty": "difficult",
   "question": "Identify the Odd One Out.",
   "options": [
@@ -525,7 +571,9 @@
   "answer": 0,
   "solution": "Answer: Option A ((a)). 1. In (b)–(e) the bottom half mirrors the top half across the middle line. 2. (a)'s parallelogram slants the same way above and below ⇒ odd one.",
   "source": "CrossQ CET 2026 Slot 1, Q24",
-  "image": "/questions/cet-ar-26-s1/p28.jpg"
+  "image": "/questions/cet-ar-26-s1/p28.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Odd one out (figure)"
  },
  {
   "id": "CAR26S1-25",
@@ -534,7 +582,7 @@
   "year": 2026,
   "slot": 1,
   "set": "Abstract Reasoning · CET PYQ 2026 · Slot 1",
-  "topic": "Dice and nets",
+  "topic": "Dice and Cube",
   "difficulty": "difficult",
   "question": "Two images of the same dice are shown in the figure below. Find out the number that shall be on the top of the dice when the number 4 is at the bottom of the dice?",
   "options": [
@@ -547,6 +595,8 @@
   "answer": 3,
   "solution": "Answer: Option D (1). 1. 1 touches 2, 3 (view 1) and 5, 6 (view 2). 2. So 4 is opposite 1.",
   "source": "CrossQ CET 2026 Slot 1, Q25",
-  "image": "/questions/cet-ar-26-s1/p28.jpg"
+  "image": "/questions/cet-ar-26-s1/p28.jpg",
+  "originalSubject": "Abstract Reasoning",
+  "originalTopic": "Dice and nets"
  }
 ]
