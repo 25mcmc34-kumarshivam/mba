@@ -25,7 +25,8 @@ export default function PracticePage() {
   const [subject, setSubject] = useState("");
   const [topic, setTopic] = useState("");
   const [level, setLevel] = useState("");
-  const [count, setCount] = useState(20);
+  const [count, setCount] = useState(50);
+  const [perTopic, setPerTopic] = useState(20);
   const [mode, setMode] = useState<"practice" | "timed">("practice");
   const [timeLimitMin, setTimeLimitMin] = useState(30);
   const [error, setError] = useState<string | null>(null);
@@ -156,7 +157,18 @@ export default function PracticePage() {
       </section>
 
       <section className="space-y-4">
-        <h2 className="text-lg font-semibold">Topic practice (all papers)</h2>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-lg font-semibold">Topic practice (all papers)</h2>
+          <label className="space-y-1 text-sm">
+            <span className="text-slate-600">Questions per topic</span>
+            <select value={perTopic} onChange={(e) => setPerTopic(Number(e.target.value))} className="block rounded border px-3 py-2">
+              <option value={20}>20</option>
+              <option value={50}>50</option>
+              <option value={100}>100</option>
+              <option value={0}>All in the topic</option>
+            </select>
+          </label>
+        </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {topicCards.map((t) => (
             <div key={`${t.subject}|${t.topic}`} className="flex items-center justify-between gap-3 rounded-xl bg-white p-4 shadow-sm">
@@ -165,9 +177,9 @@ export default function PracticePage() {
                 <p className="text-xs text-slate-500">{t.subject} · {t.count} questions</p>
               </div>
               <button type="button" disabled={busy}
-                onClick={() => start({ subjects: [t.subject], topics: [t.topic], count: Math.min(20, t.count), mode: "practice", unseenFirst: true })}
+                onClick={() => start({ subjects: [t.subject], topics: [t.topic], count: perTopic === 0 ? t.count : Math.min(perTopic, t.count), mode: "practice", unseenFirst: true })}
                 className="rounded border px-3 py-1.5 text-sm hover:bg-slate-50 disabled:opacity-40">
-                Practise 20
+                Practise {perTopic === 0 ? "all" : Math.min(perTopic, t.count)}
               </button>
             </div>
           ))}
@@ -224,7 +236,7 @@ export default function PracticePage() {
         <div className="flex flex-wrap items-end gap-4">
           <label className="space-y-1 text-sm">
             <span className="text-slate-600">Questions</span>
-            <input type="number" min={1} max={200} value={count} onChange={(e) => setCount(Math.min(200, Math.max(1, Number(e.target.value) || 1)))} className="w-24 rounded border px-3 py-2" />
+            <input type="number" min={1} max={5000} value={count} onChange={(e) => setCount(Math.min(5000, Math.max(1, Number(e.target.value) || 1)))} className="w-24 rounded border px-3 py-2" />
           </label>
           <label className="space-y-1 text-sm">
             <span className="text-slate-600">Mode</span>

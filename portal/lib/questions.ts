@@ -27,7 +27,8 @@ export type Question = {
 };
 
 // Rows that are not official papers and are kept out of the test portal.
-export const NOT_FOR_TESTS = ["Self-made", "Slot practice", "CrossQ practice"];
+// Self-made and CrossQ material stay out of tests; slot-practice questions can be used in tests.
+export const NOT_FOR_TESTS = ["Self-made", "CrossQ practice"];
 
 export type Filters = {
   forTest?: boolean;

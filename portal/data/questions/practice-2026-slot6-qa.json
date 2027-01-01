@@ -97,7 +97,7 @@
    "9"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (9).\n2.25 ÷ x = 0.25, so x = 2.25 ÷ 0.25 = 9.\nWhy not the others:\n(A) 0.56: multiplied by the square of 0.5\n(B) 90: slipped the decimal point\n(C) 3: took the root of 2.25 and did not square the result\n(D) 4.5: forgot to square 0.5\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Decimals).",
+  "solution": "Answer: Option E (9).\n2.25 ÷ x = 0.25, so x = 2.25 ÷ 0.25 = 9.\nWhy not the others:\n(A) 0.56: multiplied by the square of 0.5\n(B) 90: slipped the decimal point\n(C) 3: took the root of 2.25 and did not square the result\n(D) 4.5: forgot to square 0.5\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Place of the decimal point).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q3",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -107,8 +107,8 @@
    "section": "Quant & DI",
    "question": 33,
    "id": "CQA25S3-33",
-   "topic": "Decimals",
-   "concept": "",
+   "topic": "Simplification",
+   "concept": "Place of the decimal point",
    "match": "similar"
   },
   "whyNot": {
@@ -321,7 +321,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Fractions"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -340,7 +340,7 @@
    "90"
   ],
   "answer": 3,
-  "solution": "Answer: Option D (9).\n0.81 ÷ x = 0.09, so x = 0.81 ÷ 0.09 = 9.\nWhy not the others:\n(A) 2.7: forgot to square 0.3\n(B) 0.07: multiplied by the square of 0.3\n(C) 3: took the root of 0.81 and did not square the result\n(E) 90: slipped the decimal point\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Decimals).",
+  "solution": "Answer: Option D (9).\n0.81 ÷ x = 0.09, so x = 0.81 ÷ 0.09 = 9.\nWhy not the others:\n(A) 2.7: forgot to square 0.3\n(B) 0.07: multiplied by the square of 0.3\n(C) 3: took the root of 0.81 and did not square the result\n(E) 90: slipped the decimal point\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Place of the decimal point).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q9",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -350,8 +350,8 @@
    "section": "Quant & DI",
    "question": 33,
    "id": "CQA25S3-33",
-   "topic": "Decimals",
-   "concept": "",
+   "topic": "Simplification",
+   "concept": "Place of the decimal point",
    "match": "similar"
   },
   "whyNot": {
@@ -400,7 +400,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Fractions"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -498,18 +498,18 @@
    "35 2/5"
   ],
   "answer": 1,
-  "solution": "Answer: Option B (36 2/5).\nWhole parts 34, fractions 1/3 + 3/5 + 4/5 + 2/3 = 2 2/5: together 36 2/5.\nWhy not the others:\n(A) 34: added the whole parts only\n(C) 30 2/5: took 7 as the whole part of each weight\n(D) 36 13/20: slipped by a quarter in the fractions\n(E) 35 2/5: lost 1 when the fractions were added\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q8 (Square of a sum with decimals).",
+  "solution": "Answer: Option B (36 2/5).\nWhole parts 34, fractions 1/3 + 3/5 + 4/5 + 2/3 = 2 2/5: together 36 2/5.\nWhy not the others:\n(A) 34: added the whole parts only\n(C) 30 2/5: took 7 as the whole part of each weight\n(D) 36 13/20: slipped by a quarter in the fractions\n(E) 35 2/5: lost 1 when the fractions were added\nPast question on this topic: CET 2025 Slot 6, Quant & DI, Q40 (Sum of squares with a factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q13",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Sum of halves, thirds and so on",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2025 Slot 6",
    "section": "Quant & DI",
-   "question": 8,
-   "id": "CQA26S4-08",
+   "question": 40,
+   "id": null,
    "topic": "Simplification",
-   "concept": "Square of a sum with decimals",
+   "concept": "Sum of squares with a factor",
    "match": "same topic"
   },
   "whyNot": {
@@ -536,19 +536,19 @@
    "1"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (6.76).\n√(1.69/y) = 0.5, so 1.69/y = 0.25 and y = 6.76.\nWhy not the others:\n(B) 0.42: multiplied by the square\n(C) 2.6: squared the two numbers one by one\n(D) 3.38: forgot to square\n(E) 1: added 0.4 instead of taking it away\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q41 (Root equation with decimals).",
+  "solution": "Answer: Option A (6.76).\n√(1.69/y) = 0.5, so 1.69/y = 0.25 and y = 6.76.\nWhy not the others:\n(B) 0.42: multiplied by the square\n(C) 2.6: squared the two numbers one by one\n(D) 3.38: forgot to square\n(E) 1: added 0.4 instead of taking it away\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q8 (Missing factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q14",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Missing number under a root",
   "pyqRef": {
-   "paper": "CET 2026 Slot 6",
+   "paper": "CET 2025 Slot 3",
    "section": "Quant & DI",
-   "question": 41,
-   "id": "CQA26S6-41",
+   "question": 8,
+   "id": "CQA25S3-08",
    "topic": "Simplification",
-   "concept": "Root equation with decimals",
-   "match": "same topic"
+   "concept": "Missing factor",
+   "match": "similar"
   },
   "whyNot": {
    "B": "multiplied by the square",
@@ -556,10 +556,7 @@
    "D": "forgot to square",
    "E": "added 0.4 instead of taking it away"
   },
-  "timeSec": 50,
-  "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds and roots"
-  ]
+  "timeSec": 50
  },
  {
   "id": "TT26S6-QA-01-15",
@@ -618,7 +615,7 @@
    "87/89 and 65/67"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (98/100 and 43/45).\nTop and bottom always differ by 2. The larger the bottom number, the smaller the gap to 1.\nWhy not the others:\n(B) 87/89 and 43/45: took the second fullest tank\n(C) 43/45 and 98/100: exchanged the two tanks\n(D) 98/100 and 65/67: took the second emptiest tank\n(E) 87/89 and 65/67: looked at the two fractions in the middle\nPast question on this topic: CET 2025 Slot 1, Quant & DI, Q43 (Simplification).",
+  "solution": "Answer: Option A (98/100 and 43/45).\nTop and bottom always differ by 2. The larger the bottom number, the smaller the gap to 1.\nWhy not the others:\n(B) 87/89 and 43/45: took the second fullest tank\n(C) 43/45 and 98/100: exchanged the two tanks\n(D) 98/100 and 65/67: took the second emptiest tank\n(E) 87/89 and 65/67: looked at the two fractions in the middle\nPast question on this topic: CET 2025 Slot 1, Quant & DI, Q43 (Signs with a new meaning).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q16",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -629,7 +626,7 @@
    "question": 43,
    "id": "CQA25S1-43",
    "topic": "Simplification",
-   "concept": "",
+   "concept": "Signs with a new meaning",
    "match": "same topic"
   },
   "whyNot": {
@@ -697,7 +694,7 @@
    "0.93"
   ],
   "answer": 2,
-  "solution": "Answer: Option C (0.72).\n0.13 × 1.8 + 0.49 = 0.724.\nWhy not the others:\n(A) 2.42: added the two roots\n(B) 2.83: slipped the decimal point in the first root\n(D) 1.63: {'subtracted the square' if a>F(5,100) else 'doubled 0.7 instead of squaring it'}\n(E) 0.93: forgot to square 0.7\nSimilar past question: CET 2026 Slot 3, Quant & DI, Q11 (Roots and the decimal point).",
+  "solution": "Answer: Option C (0.72).\n0.13 × 1.8 + 0.49 = 0.724.\nWhy not the others:\n(A) 2.42: added the two roots\n(B) 2.83: slipped the decimal point in the first root\n(D) 1.63: doubled 0.7 instead of squaring it\n(E) 0.93: forgot to square 0.7\nSimilar past question: CET 2026 Slot 3, Quant & DI, Q11 (Roots and the decimal point).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q18",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -714,7 +711,7 @@
   "whyNot": {
    "A": "added the two roots",
    "B": "slipped the decimal point in the first root",
-   "D": "{'subtracted the square' if a>F(5,100) else 'doubled 0.7 instead of squaring it'}",
+   "D": "doubled 0.7 instead of squaring it",
    "E": "forgot to square 0.7"
   },
   "timeSec": 50
@@ -773,19 +770,19 @@
    "1 1/6"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (5 1/6).\n3/4 × 2 2/3 = 2; 1 1/6 − 2 = -1 1/6; 4 1/3 − (-1 1/6) = 5 1/6.\nWhy not the others:\n(B) 3 2/9: multiplied the whole bracket\n(C) 3 1/2: added 1 1/6\n(D) 3 1/6: left out the product\n(E) 1 1/6: did not change the sign of the inner bracket\nPast question on this topic: CET 2026 Slot 1, Quant & DI, Q11 (Mixed BODMAS with powers, root and fractions).",
+  "solution": "Answer: Option A (5 1/6).\n3/4 × 2 2/3 = 2; 1 1/6 − 2 = -1 1/6; 4 1/3 − (-1 1/6) = 5 1/6.\nWhy not the others:\n(B) 3 2/9: multiplied the whole bracket\n(C) 3 1/2: added 1 1/6\n(D) 3 1/6: left out the product\n(E) 1 1/6: did not change the sign of the inner bracket\nSimilar past question: CET 2025 Slot 6, Quant & DI, Q26 (Nested brackets).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q20",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Bracket inside a bracket",
   "pyqRef": {
-   "paper": "CET 2026 Slot 1",
+   "paper": "CET 2025 Slot 6",
    "section": "Quant & DI",
-   "question": 11,
-   "id": null,
+   "question": 26,
+   "id": "CQA25S6-26",
    "topic": "Simplification",
-   "concept": "Mixed BODMAS with powers, root and fractions",
-   "match": "same topic"
+   "concept": "Nested brackets",
+   "match": "similar"
   },
   "whyNot": {
    "B": "multiplied the whole bracket",
@@ -852,18 +849,18 @@
    "28 3/4"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (28 3/4).\nWhole parts 26, fractions 1/2 + 2/3 + 3/4 + 5/6 = 2 3/4: together 28 3/4.\nWhy not the others:\n(A) 27 3/4: lost 1 when the fractions were added\n(B) 26: added the whole parts only\n(C) 22 3/4: took 5 as the whole part of each weight\n(D) 29: slipped by a quarter in the fractions\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q8 (Square of a sum with decimals).",
+  "solution": "Answer: Option E (28 3/4).\nWhole parts 26, fractions 1/2 + 2/3 + 3/4 + 5/6 = 2 3/4: together 28 3/4.\nWhy not the others:\n(A) 27 3/4: lost 1 when the fractions were added\n(B) 26: added the whole parts only\n(C) 22 3/4: took 5 as the whole part of each weight\n(D) 29: slipped by a quarter in the fractions\nPast question on this topic: CET 2025 Slot 6, Quant & DI, Q40 (Sum of squares with a factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q22",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Sum of halves, thirds and so on",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2025 Slot 6",
    "section": "Quant & DI",
-   "question": 8,
-   "id": "CQA26S4-08",
+   "question": 40,
+   "id": null,
    "topic": "Simplification",
-   "concept": "Square of a sum with decimals",
+   "concept": "Sum of squares with a factor",
    "match": "same topic"
   },
   "whyNot": {
@@ -953,7 +950,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Fractions"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -972,18 +969,18 @@
    "18% of 245"
   ],
   "answer": 2,
-  "solution": "Answer: Option C (0.8 × 54).\n60% of 75 = 45, 5/7 of 64 = 45.71, 0.8 × 54 = 43.2, 18% of 245 = 44.1, 0.6 × 73 = 43.8.\nWhy not the others:\n(A) 60% of 75: compared the second numbers only\n(B) 0.6 × 73: took the second smallest value\n(D) 5/7 of 64: took the largest value\n(E) 18% of 245: stopped the comparison too early\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q7 (Sum of two percentages).",
+  "solution": "Answer: Option C (0.8 × 54).\n60% of 75 = 45, 5/7 of 64 = 45.71, 0.8 × 54 = 43.2, 18% of 245 = 44.1, 0.6 × 73 = 43.8.\nWhy not the others:\n(A) 60% of 75: compared the second numbers only\n(B) 0.6 × 73: took the second smallest value\n(D) 5/7 of 64: took the largest value\n(E) 18% of 245: stopped the comparison too early\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q25",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Lowest of five terms with per cents",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 7,
-   "id": "CQA26S4-07",
+   "question": 27,
+   "id": "CQA26S6-27",
    "topic": "Simplification",
-   "concept": "Sum of two percentages",
+   "concept": "Percentage of a percentage",
    "match": "same topic"
   },
   "whyNot": {
@@ -992,7 +989,10 @@
    "D": "took the largest value",
    "E": "stopped the comparison too early"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "TT26S6-QA-01-26",
@@ -1051,19 +1051,19 @@
    "0.45 × 20"
   ],
   "answer": 3,
-  "solution": "Answer: Option D (1.8 ÷ 0.02).\nThe four others give 9; 1.8 ÷ 0.02 = 90.\nWhy not the others:\n(A) √0.81 × 10: took the wrong root\n(B) 15% of 60: worked out the per cent wrongly\n(C) 3/8 of 24: divided by the wrong number\n(E) 0.45 × 20: slipped the decimal point in the product\nSimilar past question: CET 2024 Slot 3, Quant & DI, Q30 (Simplification).",
+  "solution": "Answer: Option D (1.8 ÷ 0.02).\nThe four others give 9; 1.8 ÷ 0.02 = 90.\nWhy not the others:\n(A) √0.81 × 10: took the wrong root\n(B) 15% of 60: worked out the per cent wrongly\n(C) 3/8 of 24: divided by the wrong number\n(E) 0.45 × 20: slipped the decimal point in the product\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q27",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Which value is not equal to the others",
   "pyqRef": {
-   "paper": "CET 2024 Slot 3",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 30,
-   "id": "CQA24S3-30",
+   "question": 27,
+   "id": "CQA26S6-27",
    "topic": "Simplification",
-   "concept": "",
-   "match": "similar"
+   "concept": "Percentage of a percentage",
+   "match": "same topic"
   },
   "whyNot": {
    "A": "took the wrong root",
@@ -1071,7 +1071,10 @@
    "C": "divided by the wrong number",
    "E": "slipped the decimal point in the product"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "TT26S6-QA-01-28",
@@ -1111,7 +1114,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Fractions"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -1130,19 +1133,19 @@
    "162"
   ],
   "answer": 3,
-  "solution": "Answer: Option D (225).\n3/5 of 270 = 162; the number is 450, half of it 225.\nWhy not the others:\n(A) 450: gave the whole number\n(B) 81: halved the value on the right side\n(C) 58.32: took 36% of the right side\n(E) 162: stopped at 3/5 of 270\nSimilar past question: CET 2024 Slot 3, Quant & DI, Q30 (Simplification).",
+  "solution": "Answer: Option D (225).\n3/5 of 270 = 162; the number is 450, half of it 225.\nWhy not the others:\n(A) 450: gave the whole number\n(B) 81: halved the value on the right side\n(C) 58.32: took 36% of the right side\n(E) 162: stopped at 3/5 of 270\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q29",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Equal parts of different numbers",
   "pyqRef": {
-   "paper": "CET 2024 Slot 3",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 30,
-   "id": "CQA24S3-30",
+   "question": 27,
+   "id": "CQA26S6-27",
    "topic": "Simplification",
-   "concept": "",
-   "match": "similar"
+   "concept": "Percentage of a percentage",
+   "match": "same topic"
   },
   "whyNot": {
    "A": "gave the whole number",
@@ -1150,7 +1153,10 @@
    "C": "took 36% of the right side",
    "E": "stopped at 3/5 of 270"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "TT26S6-QA-01-30",
@@ -1168,7 +1174,7 @@
    "94/99 and 35/40"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (94/99 and 35/40).\nTop and bottom always differ by 5. The larger the bottom number, the smaller the gap to 1.\nWhy not the others:\n(A) 35/40 and 94/99: exchanged the two tanks\n(B) 94/99 and 56/61: took the second emptiest tank\n(C) 77/82 and 56/61: looked at the two fractions in the middle\n(D) 77/82 and 35/40: took the second fullest tank\nPast question on this topic: CET 2025 Slot 1, Quant & DI, Q43 (Simplification).",
+  "solution": "Answer: Option E (94/99 and 35/40).\nTop and bottom always differ by 5. The larger the bottom number, the smaller the gap to 1.\nWhy not the others:\n(A) 35/40 and 94/99: exchanged the two tanks\n(B) 94/99 and 56/61: took the second emptiest tank\n(C) 77/82 and 56/61: looked at the two fractions in the middle\n(D) 77/82 and 35/40: took the second fullest tank\nPast question on this topic: CET 2025 Slot 1, Quant & DI, Q43 (Signs with a new meaning).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q30",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -1179,7 +1185,7 @@
    "question": 43,
    "id": "CQA25S1-43",
    "topic": "Simplification",
-   "concept": "",
+   "concept": "Signs with a new meaning",
    "match": "same topic"
   },
   "whyNot": {
@@ -1206,19 +1212,19 @@
    "7/9 of 18"
   ],
   "answer": 1,
-  "solution": "Answer: Option B (4.2 ÷ 3).\nThe four others give 14; 4.2 ÷ 3 = 1.4.\nWhy not the others:\n(A) √1.96 × 10: took the wrong root\n(C) 0.28 × 50: slipped the decimal point in the product\n(D) 35% of 40: worked out the per cent wrongly\n(E) 7/9 of 18: divided by the wrong number\nSimilar past question: CET 2024 Slot 3, Quant & DI, Q30 (Simplification).",
+  "solution": "Answer: Option B (4.2 ÷ 3).\nThe four others give 14; 4.2 ÷ 3 = 1.4.\nWhy not the others:\n(A) √1.96 × 10: took the wrong root\n(C) 0.28 × 50: slipped the decimal point in the product\n(D) 35% of 40: worked out the per cent wrongly\n(E) 7/9 of 18: divided by the wrong number\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q31",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Which value is not equal to the others",
   "pyqRef": {
-   "paper": "CET 2024 Slot 3",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 30,
-   "id": "CQA24S3-30",
+   "question": 27,
+   "id": "CQA26S6-27",
    "topic": "Simplification",
-   "concept": "",
-   "match": "similar"
+   "concept": "Percentage of a percentage",
+   "match": "same topic"
   },
   "whyNot": {
    "A": "took the wrong root",
@@ -1226,7 +1232,10 @@
    "D": "worked out the per cent wrongly",
    "E": "divided by the wrong number"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "TT26S6-QA-01-32",
@@ -1244,18 +1253,18 @@
    "8.4"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (6).\n0.81 + 1.44 = 2.25; its root is 1.5; × 4 = 6.\nWhy not the others:\n(B) 5.5: added 4\n(C) 60: slipped the decimal point\n(D) 9: forgot the root\n(E) 8.4: took the root of each square alone\nSimilar past question: CET 2026 Slot 4, Quant & DI, Q8 (Square of a sum with decimals).",
+  "solution": "Answer: Option A (6).\n0.81 + 1.44 = 2.25; its root is 1.5; × 4 = 6.\nWhy not the others:\n(B) 5.5: added 4\n(C) 60: slipped the decimal point\n(D) 9: forgot the root\n(E) 8.4: took the root of each square alone\nSimilar past question: CET 2025 Slot 6, Quant & DI, Q40 (Sum of squares with a factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q32",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Square root of a sum of squares in decimals",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2025 Slot 6",
    "section": "Quant & DI",
-   "question": 8,
-   "id": "CQA26S4-08",
+   "question": 40,
+   "id": null,
    "topic": "Simplification",
-   "concept": "Square of a sum with decimals",
+   "concept": "Sum of squares with a factor",
    "match": "similar"
   },
   "whyNot": {
@@ -1282,7 +1291,7 @@
    "0.35 times"
   ],
   "answer": 3,
-  "solution": "Answer: Option D (3 times).\n0.84 ÷ 0.14 = 6 and 0.35 ÷ 0.7 = 0.5; the product is 3.\nWhy not the others:\n(A) 12 times: exchanged the two widths\n(B) 30 times: slipped the decimal point\n(C) 6 times: compared the lengths only\n(E) 0.35 times: added the sides of the stamp\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Decimals).",
+  "solution": "Answer: Option D (3 times).\n0.84 ÷ 0.14 = 6 and 0.35 ÷ 0.7 = 0.5; the product is 3.\nWhy not the others:\n(A) 12 times: exchanged the two widths\n(B) 30 times: slipped the decimal point\n(C) 6 times: compared the lengths only\n(E) 0.35 times: added the sides of the stamp\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Place of the decimal point).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q33",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -1292,8 +1301,8 @@
    "section": "Quant & DI",
    "question": 33,
    "id": "CQA25S3-33",
-   "topic": "Decimals",
-   "concept": "",
+   "topic": "Simplification",
+   "concept": "Place of the decimal point",
    "match": "similar"
   },
   "whyNot": {
@@ -1320,19 +1329,19 @@
    "16"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (16).\n√(0.64/y) = 0.2, so 0.64/y = 0.04 and y = 16.\nWhy not the others:\n(A) 0.03: multiplied by the square\n(B) 3.2: forgot to square\n(C) 1: added 0.3 instead of taking it away\n(D) 4: squared the two numbers one by one\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q41 (Root equation with decimals).",
+  "solution": "Answer: Option E (16).\n√(0.64/y) = 0.2, so 0.64/y = 0.04 and y = 16.\nWhy not the others:\n(A) 0.03: multiplied by the square\n(B) 3.2: forgot to square\n(C) 1: added 0.3 instead of taking it away\n(D) 4: squared the two numbers one by one\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q8 (Missing factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q34",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Missing number under a root",
   "pyqRef": {
-   "paper": "CET 2026 Slot 6",
+   "paper": "CET 2025 Slot 3",
    "section": "Quant & DI",
-   "question": 41,
-   "id": "CQA26S6-41",
+   "question": 8,
+   "id": "CQA25S3-08",
    "topic": "Simplification",
-   "concept": "Root equation with decimals",
-   "match": "same topic"
+   "concept": "Missing factor",
+   "match": "similar"
   },
   "whyNot": {
    "A": "multiplied by the square",
@@ -1340,10 +1349,7 @@
    "C": "added 0.3 instead of taking it away",
    "D": "squared the two numbers one by one"
   },
-  "timeSec": 50,
-  "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds and roots"
-  ]
+  "timeSec": 50
  },
  {
   "id": "TT26S6-QA-01-35",
@@ -1424,7 +1430,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Fractions"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -1443,7 +1449,7 @@
    "4 times"
   ],
   "answer": 1,
-  "solution": "Answer: Option B (3 times).\n2.52 ÷ 0.63 = 4 and 0.45 ÷ 0.6 = 0.75; the product is 3.\nWhy not the others:\n(A) 5.33 times: exchanged the two widths\n(C) 30 times: slipped the decimal point\n(D) 0.92 times: added the sides of the stamp\n(E) 4 times: compared the lengths only\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Decimals).",
+  "solution": "Answer: Option B (3 times).\n2.52 ÷ 0.63 = 4 and 0.45 ÷ 0.6 = 0.75; the product is 3.\nWhy not the others:\n(A) 5.33 times: exchanged the two widths\n(C) 30 times: slipped the decimal point\n(D) 0.92 times: added the sides of the stamp\n(E) 4 times: compared the lengths only\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q33 (Place of the decimal point).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q37",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -1453,8 +1459,8 @@
    "section": "Quant & DI",
    "question": 33,
    "id": "CQA25S3-33",
-   "topic": "Decimals",
-   "concept": "",
+   "topic": "Simplification",
+   "concept": "Place of the decimal point",
    "match": "similar"
   },
   "whyNot": {
@@ -1481,7 +1487,7 @@
    "3.59"
   ],
   "answer": 3,
-  "solution": "Answer: Option D (0.44).\n0.25 × 1.4 + 0.09 = 0.44.\nWhy not the others:\n(A) 1.74: added the two roots\n(B) 0.65: forgot to square 0.3\n(C) 0.26: {'subtracted the square' if a>F(5,100) else 'doubled 0.3 instead of squaring it'}\n(E) 3.59: slipped the decimal point in the first root\nSimilar past question: CET 2026 Slot 3, Quant & DI, Q11 (Roots and the decimal point).",
+  "solution": "Answer: Option D (0.44).\n0.25 × 1.4 + 0.09 = 0.44.\nWhy not the others:\n(A) 1.74: added the two roots\n(B) 0.65: forgot to square 0.3\n(C) 0.26: subtracted the square\n(E) 3.59: slipped the decimal point in the first root\nSimilar past question: CET 2026 Slot 3, Quant & DI, Q11 (Roots and the decimal point).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q38",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
@@ -1498,7 +1504,7 @@
   "whyNot": {
    "A": "added the two roots",
    "B": "forgot to square 0.3",
-   "C": "{'subtracted the square' if a>F(5,100) else 'doubled 0.3 instead of squaring it'}",
+   "C": "subtracted the square",
    "E": "slipped the decimal point in the first root"
   },
   "timeSec": 50
@@ -1519,19 +1525,19 @@
    "35%"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (35%).\n45% of 2400 = 1080; 378 ÷ 1080 = 35%.\nWhy not the others:\n(A) 65%: gave the rest up to 100%\n(B) 7.09%: multiplied by 45% instead of dividing\n(C) 25%: slipped by 10 in the division\n(D) 15.75%: forgot the 45%\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
+  "solution": "Answer: Option E (35%).\n45% of 2400 = 1080; 378 ÷ 1080 = 35%.\nWhy not the others:\n(A) 65%: gave the rest up to 100%\n(B) 7.09%: multiplied by 45% instead of dividing\n(C) 25%: slipped by 10 in the division\n(D) 15.75%: forgot the 45%\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q8 (Missing factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q39",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Missing per cent in a chain",
   "pyqRef": {
-   "paper": "CET 2026 Slot 6",
+   "paper": "CET 2025 Slot 3",
    "section": "Quant & DI",
-   "question": 27,
-   "id": "CQA26S6-27",
+   "question": 8,
+   "id": "CQA25S3-08",
    "topic": "Simplification",
-   "concept": "Percentage of a percentage",
-   "match": "same topic"
+   "concept": "Missing factor",
+   "match": "similar"
   },
   "whyNot": {
    "A": "gave the rest up to 100%",
@@ -1539,10 +1545,7 @@
    "C": "slipped by 10 in the division",
    "D": "forgot the 45%"
   },
-  "timeSec": 50,
-  "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Percentage"
-  ]
+  "timeSec": 50
  },
  {
   "id": "TT26S6-QA-01-40",
@@ -1601,18 +1604,18 @@
    "1107"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (1108.5).\n1110 − 3 + 1.5 = 1108.5.\nWhy not the others:\n(B) 1110: took off nothing after rounding up\n(C) 1105.5: subtracted the fractions\n(D) 1107.5: lost 1 when the fractions were added\n(E) 1107: left out the fractions\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q14 (Comparing fractions).",
+  "solution": "Answer: Option A (1108.5).\n1110 − 3 + 1.5 = 1108.5.\nWhy not the others:\n(B) 1110: took off nothing after rounding up\n(C) 1105.5: subtracted the fractions\n(D) 1107.5: lost 1 when the fractions were added\n(E) 1107: left out the fractions\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q30 (Ordering fractions close to 1).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q41",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Sum with nines and fractions",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 14,
-   "id": "CQA26S4-14",
+   "question": 30,
+   "id": "CQA26S6-30",
    "topic": "Simplification",
-   "concept": "Comparing fractions",
+   "concept": "Ordering fractions close to 1",
    "match": "same topic"
   },
   "whyNot": {
@@ -1621,7 +1624,10 @@
    "D": "lost 1 when the fractions were added",
    "E": "left out the fractions"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "TT26S6-QA-01-42",
@@ -1648,7 +1654,7 @@
    "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
    "question": 27,
-   "id": "CQA26S6-27",
+   "id": "CLR26S6-27",
    "topic": "Simplification",
    "concept": "Percentage of a percentage",
    "match": "same topic"
@@ -1680,19 +1686,19 @@
    "550"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (550).\n7/10 of 440 = 308; the number is 1100, half of it 550.\nWhy not the others:\n(A) 308: stopped at 7/10 of 440\n(B) 154: halved the value on the right side\n(C) 1100: gave the whole number\n(D) 86.24: took 28% of the right side\nSimilar past question: CET 2024 Slot 3, Quant & DI, Q30 (Simplification).",
+  "solution": "Answer: Option E (550).\n7/10 of 440 = 308; the number is 1100, half of it 550.\nWhy not the others:\n(A) 308: stopped at 7/10 of 440\n(B) 154: halved the value on the right side\n(C) 1100: gave the whole number\n(D) 86.24: took 28% of the right side\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q43",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Equal parts of different numbers",
   "pyqRef": {
-   "paper": "CET 2024 Slot 3",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 30,
-   "id": "CQA24S3-30",
+   "question": 27,
+   "id": "CQA26S6-27",
    "topic": "Simplification",
-   "concept": "",
-   "match": "similar"
+   "concept": "Percentage of a percentage",
+   "match": "same topic"
   },
   "whyNot": {
    "A": "stopped at 7/10 of 440",
@@ -1700,7 +1706,10 @@
    "C": "gave the whole number",
    "D": "took 28% of the right side"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Percentage"
+  ]
  },
  {
   "id": "TT26S6-QA-01-44",
@@ -1759,18 +1768,18 @@
    "2218.5"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (2218.5).\n2220 − 3 + 1.5 = 2218.5.\nWhy not the others:\n(A) 2217: left out the fractions\n(B) 2220: took off nothing after rounding up\n(C) 2217.5: lost 1 when the fractions were added\n(D) 2215.5: subtracted the fractions\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q14 (Comparing fractions).",
+  "solution": "Answer: Option E (2218.5).\n2220 − 3 + 1.5 = 2218.5.\nWhy not the others:\n(A) 2217: left out the fractions\n(B) 2220: took off nothing after rounding up\n(C) 2217.5: lost 1 when the fractions were added\n(D) 2215.5: subtracted the fractions\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q30 (Ordering fractions close to 1).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q45",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Sum with nines and fractions",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 14,
-   "id": "CQA26S4-14",
+   "question": 30,
+   "id": "CQA26S6-30",
    "topic": "Simplification",
-   "concept": "Comparing fractions",
+   "concept": "Ordering fractions close to 1",
    "match": "same topic"
   },
   "whyNot": {
@@ -1779,7 +1788,10 @@
    "C": "lost 1 when the fractions were added",
    "D": "subtracted the fractions"
   },
-  "timeSec": 50
+  "timeSec": 50,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "TT26S6-QA-01-46",
@@ -1797,18 +1809,18 @@
    "18.6"
   ],
   "answer": 3,
-  "solution": "Answer: Option D (15).\n0.49 + 5.76 = 6.25; its root is 2.5; × 6 = 15.\nWhy not the others:\n(A) 150: slipped the decimal point\n(B) 8.5: added 6\n(C) 37.5: forgot the root\n(E) 18.6: took the root of each square alone\nSimilar past question: CET 2026 Slot 4, Quant & DI, Q8 (Square of a sum with decimals).",
+  "solution": "Answer: Option D (15).\n0.49 + 5.76 = 6.25; its root is 2.5; × 6 = 15.\nWhy not the others:\n(A) 150: slipped the decimal point\n(B) 8.5: added 6\n(C) 37.5: forgot the root\n(E) 18.6: took the root of each square alone\nSimilar past question: CET 2025 Slot 6, Quant & DI, Q40 (Sum of squares with a factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q46",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Square root of a sum of squares in decimals",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2025 Slot 6",
    "section": "Quant & DI",
-   "question": 8,
-   "id": "CQA26S4-08",
+   "question": 40,
+   "id": null,
    "topic": "Simplification",
-   "concept": "Square of a sum with decimals",
+   "concept": "Sum of squares with a factor",
    "match": "similar"
   },
   "whyNot": {
@@ -1857,7 +1869,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Fractions"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -1876,19 +1888,19 @@
    "18%"
   ],
   "answer": 2,
-  "solution": "Answer: Option C (30%).\n60% of 1500 = 900; 270 ÷ 900 = 30%.\nWhy not the others:\n(A) 70%: gave the rest up to 100%\n(B) 20%: slipped by 10 in the division\n(D) 10.8%: multiplied by 60% instead of dividing\n(E) 18%: forgot the 60%\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q27 (Percentage of a percentage).",
+  "solution": "Answer: Option C (30%).\n60% of 1500 = 900; 270 ÷ 900 = 30%.\nWhy not the others:\n(A) 70%: gave the rest up to 100%\n(B) 20%: slipped by 10 in the division\n(D) 10.8%: multiplied by 60% instead of dividing\n(E) 18%: forgot the 60%\nSimilar past question: CET 2025 Slot 3, Quant & DI, Q8 (Missing factor).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q48",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Missing per cent in a chain",
   "pyqRef": {
-   "paper": "CET 2026 Slot 6",
+   "paper": "CET 2025 Slot 3",
    "section": "Quant & DI",
-   "question": 27,
-   "id": "CQA26S6-27",
+   "question": 8,
+   "id": "CQA25S3-08",
    "topic": "Simplification",
-   "concept": "Percentage of a percentage",
-   "match": "same topic"
+   "concept": "Missing factor",
+   "match": "similar"
   },
   "whyNot": {
    "A": "gave the rest up to 100%",
@@ -1896,10 +1908,7 @@
    "D": "multiplied by 60% instead of dividing",
    "E": "forgot the 60%"
   },
-  "timeSec": 50,
-  "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Percentage"
-  ]
+  "timeSec": 50
  },
  {
   "id": "TT26S6-QA-01-49",
@@ -1917,19 +1926,19 @@
    "4"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (3).\n2/3 × 1 1/8 = 3/4; 1 1/4 − 3/4 = 1/2; 3 1/2 − (1/2) = 3.\nWhy not the others:\n(B) 2 1/4: left out the product\n(C) 2 27/32: multiplied the whole bracket\n(D) 1 1/2: did not change the sign of the inner bracket\n(E) 4: added 1 1/4\nPast question on this topic: CET 2026 Slot 1, Quant & DI, Q11 (Mixed BODMAS with powers, root and fractions).",
+  "solution": "Answer: Option A (3).\n2/3 × 1 1/8 = 3/4; 1 1/4 − 3/4 = 1/2; 3 1/2 − (1/2) = 3.\nWhy not the others:\n(B) 2 1/4: left out the product\n(C) 2 27/32: multiplied the whole bracket\n(D) 1 1/2: did not change the sign of the inner bracket\n(E) 4: added 1 1/4\nSimilar past question: CET 2025 Slot 6, Quant & DI, Q26 (Nested brackets).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q49",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Bracket inside a bracket",
   "pyqRef": {
-   "paper": "CET 2026 Slot 1",
+   "paper": "CET 2025 Slot 6",
    "section": "Quant & DI",
-   "question": 11,
-   "id": null,
+   "question": 26,
+   "id": "CQA25S6-26",
    "topic": "Simplification",
-   "concept": "Mixed BODMAS with powers, root and fractions",
-   "match": "same topic"
+   "concept": "Nested brackets",
+   "match": "similar"
   },
   "whyNot": {
    "B": "left out the product",
@@ -1964,7 +1973,7 @@
    "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
    "question": 27,
-   "id": "CQA26S6-27",
+   "id": "CLR26S6-27",
    "topic": "Simplification",
    "concept": "Percentage of a percentage",
    "match": "same topic"
@@ -1996,18 +2005,18 @@
    "895"
   ],
   "answer": 0,
-  "solution": "Answer: Option A (796).\nThe second product is 495 + 4. In all: 8 × 99 + 4 = 796.\nWhy not the others:\n(B) 792.8: did not multiply the fraction by 5\n(C) 797: took the fraction as 1\n(D) 792: lost the fraction in the second product\n(E) 895: left out the last number\nSimilar past question: CET 2026 Slot 6, Quant & DI, Q40 (Mixed numbers in a pattern).",
+  "solution": "Answer: Option A (796).\nThe second product is 495 + 4. In all: 8 × 99 + 4 = 796.\nWhy not the others:\n(B) 792.8: did not multiply the fraction by 5\n(C) 797: took the fraction as 1\n(D) 792: lost the fraction in the second product\n(E) 895: left out the last number\nSimilar past question: CET 2024 Slot 2, Quant & DI, Q33 (Number with a pattern in the product).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q51",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Pattern of products",
   "pyqRef": {
-   "paper": "CET 2026 Slot 6",
+   "paper": "CET 2024 Slot 2",
    "section": "Quant & DI",
-   "question": 40,
-   "id": "CQA26S6-40",
+   "question": 33,
+   "id": "CQA24S2-33",
    "topic": "Simplification",
-   "concept": "Mixed numbers in a pattern",
+   "concept": "Number with a pattern in the product",
    "match": "similar"
   },
   "whyNot": {
@@ -2016,10 +2025,7 @@
    "D": "lost the fraction in the second product",
    "E": "left out the last number"
   },
-  "timeSec": 80,
-  "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Simplification"
-  ]
+  "timeSec": 80
  },
  {
   "id": "TT26S6-QA-01-52",
@@ -2037,18 +2043,18 @@
    "39/41"
   ],
   "answer": 4,
-  "solution": "Answer: Option E (39/41).\nThe gap to 1 is 2 ÷ bottom number; it must be below 0.05, so the bottom number is above 40.\nWhy not the others:\n(A) 95/97: used the per cent as the top number\n(B) 38/40: took the fraction that is equal to 0.95\n(C) 20/22: worked with a difference of 1\n(D) 37/39: took a fraction just below\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q14 (Comparing fractions).",
+  "solution": "Answer: Option E (39/41).\nThe gap to 1 is 2 ÷ bottom number; it must be below 0.05, so the bottom number is above 40.\nWhy not the others:\n(A) 95/97: used the per cent as the top number\n(B) 38/40: took the fraction that is equal to 0.95\n(C) 20/22: worked with a difference of 1\n(D) 37/39: took a fraction just below\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q30 (Ordering fractions close to 1).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q52",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "How many fractions beat a limit",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 14,
-   "id": "CQA26S4-14",
+   "question": 30,
+   "id": "CQA26S6-30",
    "topic": "Simplification",
-   "concept": "Comparing fractions",
+   "concept": "Ordering fractions close to 1",
    "match": "same topic"
   },
   "whyNot": {
@@ -2057,7 +2063,10 @@
    "C": "worked with a difference of 1",
    "D": "took a fraction just below"
   },
-  "timeSec": 80
+  "timeSec": 80,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "TT26S6-QA-01-53",
@@ -2097,7 +2106,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds and roots"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -2195,18 +2204,18 @@
    "47/49"
   ],
   "answer": 1,
-  "solution": "Answer: Option B (49/51).\nThe gap to 1 is 2 ÷ bottom number; it must be below 0.04, so the bottom number is above 50.\nWhy not the others:\n(A) 48/50: took the fraction that is equal to 0.96\n(C) 25/27: worked with a difference of 1\n(D) 96/98: used the per cent as the top number\n(E) 47/49: took a fraction just below\nPast question on this topic: CET 2026 Slot 4, Quant & DI, Q14 (Comparing fractions).",
+  "solution": "Answer: Option B (49/51).\nThe gap to 1 is 2 ÷ bottom number; it must be below 0.04, so the bottom number is above 50.\nWhy not the others:\n(A) 48/50: took the fraction that is equal to 0.96\n(C) 25/27: worked with a difference of 1\n(D) 96/98: used the per cent as the top number\n(E) 47/49: took a fraction just below\nPast question on this topic: CET 2026 Slot 6, Quant & DI, Q30 (Ordering fractions close to 1).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q56",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "How many fractions beat a limit",
   "pyqRef": {
-   "paper": "CET 2026 Slot 4",
+   "paper": "CET 2026 Slot 6",
    "section": "Quant & DI",
-   "question": 14,
-   "id": "CQA26S4-14",
+   "question": 30,
+   "id": "CQA26S6-30",
    "topic": "Simplification",
-   "concept": "Comparing fractions",
+   "concept": "Ordering fractions close to 1",
    "match": "same topic"
   },
   "whyNot": {
@@ -2215,7 +2224,10 @@
    "D": "used the per cent as the top number",
    "E": "took a fraction just below"
   },
-  "timeSec": 80
+  "timeSec": 80,
+  "slotTypes": [
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
+  ]
  },
  {
   "id": "TT26S6-QA-01-57",
@@ -2255,7 +2267,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds and roots"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -2274,18 +2286,18 @@
    "6996"
   ],
   "answer": 2,
-  "solution": "Answer: Option C (5997).\nThe second product is 3996 + 3. In all: 6 × 999 + 3 = 5997.\nWhy not the others:\n(A) 5994: lost the fraction in the second product\n(B) 5998: took the fraction as 1\n(D) 5994.75: did not multiply the fraction by 4\n(E) 6996: left out the last number\nSimilar past question: CET 2026 Slot 6, Quant & DI, Q40 (Mixed numbers in a pattern).",
+  "solution": "Answer: Option C (5997).\nThe second product is 3996 + 3. In all: 6 × 999 + 3 = 5997.\nWhy not the others:\n(A) 5994: lost the fraction in the second product\n(B) 5998: took the fraction as 1\n(D) 5994.75: did not multiply the fraction by 4\n(E) 6996: left out the last number\nSimilar past question: CET 2024 Slot 2, Quant & DI, Q33 (Number with a pattern in the product).",
   "source": "Own practice set, CET 2026 Slot 6 pattern, Simplification, Q58",
   "paper": "CET 2026 Slot 6",
   "setTopic": "Simplification",
   "concept": "Pattern of products",
   "pyqRef": {
-   "paper": "CET 2026 Slot 6",
+   "paper": "CET 2024 Slot 2",
    "section": "Quant & DI",
-   "question": 40,
-   "id": "CQA26S6-40",
+   "question": 33,
+   "id": "CQA24S2-33",
    "topic": "Simplification",
-   "concept": "Mixed numbers in a pattern",
+   "concept": "Number with a pattern in the product",
    "match": "similar"
   },
   "whyNot": {
@@ -2294,10 +2306,7 @@
    "D": "did not multiply the fraction by 4",
    "E": "left out the last number"
   },
-  "timeSec": 80,
-  "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Simplification"
-  ]
+  "timeSec": 80
  },
  {
   "id": "TT26S6-QA-01-59",
@@ -9450,7 +9459,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -9725,7 +9734,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -9930,7 +9939,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10012,7 +10021,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10094,7 +10103,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10258,7 +10267,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10337,7 +10346,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10583,7 +10592,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10662,7 +10671,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10782,7 +10791,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -10981,7 +10990,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11098,7 +11107,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11139,7 +11148,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11338,7 +11347,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11417,7 +11426,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11537,7 +11546,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11701,7 +11710,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -11742,7 +11751,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Shares and dividends"
+   "CET 2026 Slot 6 · Quant & DI · Partnership"
   ]
  },
  {
@@ -24771,7 +24780,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Alligation"
+   "CET 2026 Slot 6 · Quant & DI · Mixtures and alligation"
   ]
  },
  {
@@ -24888,7 +24897,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Alligation"
+   "CET 2026 Slot 6 · Quant & DI · Mixtures and alligation"
   ]
  },
  {
@@ -30701,7 +30710,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Races"
+   "CET 2026 Slot 6 · Quant & DI · Speed, distance and time"
   ]
  },
  {
@@ -30780,7 +30789,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Races"
+   "CET 2026 Slot 6 · Quant & DI · Speed, distance and time"
   ]
  },
  {
@@ -30859,7 +30868,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Races"
+   "CET 2026 Slot 6 · Quant & DI · Speed, distance and time"
   ]
  },
  {
@@ -31222,7 +31231,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Races"
+   "CET 2026 Slot 6 · Quant & DI · Speed, distance and time"
   ]
  },
  {
@@ -31848,7 +31857,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Races"
+   "CET 2026 Slot 6 · Quant & DI · Speed, distance and time"
   ]
  },
  {
@@ -32126,7 +32135,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Races"
+   "CET 2026 Slot 6 · Quant & DI · Speed, distance and time"
   ]
  },
  {
@@ -42260,7 +42269,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -42418,7 +42427,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -42728,7 +42737,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -43038,7 +43047,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -43310,7 +43319,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -43541,7 +43550,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -43582,7 +43591,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -43851,7 +43860,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -44047,7 +44056,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -44164,7 +44173,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · LCM and HCF"
+   "CET 2026 Slot 6 · Quant & DI · Number system"
   ]
  },
  {
@@ -44471,7 +44480,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -44588,7 +44597,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -44781,7 +44790,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -44822,7 +44831,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -44863,7 +44872,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -44904,7 +44913,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -44983,7 +44992,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45024,7 +45033,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -45217,7 +45226,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -45258,7 +45267,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45375,7 +45384,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -45454,7 +45463,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -45495,7 +45504,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45536,7 +45545,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -45577,7 +45586,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45618,7 +45627,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45697,7 +45706,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45776,7 +45785,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Averages and distribution"
+   "CET 2026 Slot 6 · Quant & DI · Averages"
   ]
  },
  {
@@ -45817,7 +45826,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45858,7 +45867,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -45899,7 +45908,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -45978,7 +45987,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -46095,7 +46104,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -46136,7 +46145,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Surds"
+   "CET 2026 Slot 6 · Quant & DI · Simplification"
   ]
  },
  {
@@ -46215,7 +46224,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Averages and distribution"
+   "CET 2026 Slot 6 · Quant & DI · Averages"
   ]
  },
  {
@@ -46294,7 +46303,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -46411,7 +46420,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -46452,7 +46461,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -46531,7 +46540,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -46610,7 +46619,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -46689,7 +46698,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Arithmetic progression"
+   "CET 2026 Slot 6 · Quant & DI · Number series"
   ]
  },
  {
@@ -46730,7 +46739,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Family relations"
+   "CET 2026 Slot 6 · Quant & DI · Blood relations"
   ]
  },
  {
@@ -46885,7 +46894,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -46926,7 +46935,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47005,7 +47014,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47122,7 +47131,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47201,7 +47210,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47318,7 +47327,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47359,7 +47368,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47438,7 +47447,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47631,7 +47640,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47710,7 +47719,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47865,7 +47874,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47944,7 +47953,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -47985,7 +47994,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48102,7 +48111,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48143,7 +48152,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48184,7 +48193,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48225,7 +48234,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48304,7 +48313,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48497,7 +48506,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48614,7 +48623,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48769,7 +48778,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48810,7 +48819,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -48965,7 +48974,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -49006,7 +49015,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Geometry"
+   "CET 2026 Slot 6 · Quant & DI · Mensuration"
   ]
  },
  {
@@ -49123,7 +49132,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49164,7 +49173,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49319,7 +49328,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49360,7 +49369,7 @@
   },
   "timeSec": 30,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49553,7 +49562,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49594,7 +49603,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49635,7 +49644,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49714,7 +49723,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49793,7 +49802,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49872,7 +49881,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49951,7 +49960,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -49992,7 +50001,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50071,7 +50080,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50112,7 +50121,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50191,7 +50200,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50270,7 +50279,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50311,7 +50320,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50352,7 +50361,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50545,7 +50554,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50586,7 +50595,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50627,7 +50636,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50668,7 +50677,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50709,7 +50718,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50750,7 +50759,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50791,7 +50800,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50832,7 +50841,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -50987,7 +50996,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51028,7 +51037,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51069,7 +51078,7 @@
   },
   "timeSec": 50,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51110,7 +51119,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51151,7 +51160,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51192,7 +51201,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51233,7 +51242,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51274,7 +51283,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51315,7 +51324,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51356,7 +51365,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51397,7 +51406,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51438,7 +51447,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
@@ -51479,7 +51488,7 @@
   },
   "timeSec": 80,
   "slotTypes": [
-   "CET 2026 Slot 6 · Quant & DI · Mensuration"
+   "CET 2026 Slot 6 · Quant & DI · Ratio and proportion"
   ]
  },
  {
