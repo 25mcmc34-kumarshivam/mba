@@ -33,3 +33,10 @@ export async function closeStaleSessions(db: Db, userId: string) {
     }
   }
 }
+
+// Profile photos in /public/profiles.
+export function avatarFor(person: string): string | null {
+  if (person === "Shivam") return "/profiles/shivam.jpg";
+  if (person === "Minakshi") return "/profiles/minakshi.webp";
+  return null;
+}

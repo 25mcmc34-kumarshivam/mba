@@ -47,12 +47,16 @@ export default function ChatNotifier() {
   const [perm, setPerm] = useState<NotificationPermission | "unsupported">("unsupported");
   const [sound, setSound] = useState(true);
   const me = useRef<string | null>(null);
+  const notifyOn = useRef(true);
   const pathRef = useRef(pathname);
   pathRef.current = pathname;
 
   useEffect(() => {
     if ("Notification" in window) setPerm(Notification.permission);
     setSound(localStorage.getItem("chatSound") !== "off");
+    fetch("/api/auth/me").then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (d) notifyOn.current = d.notifications !== false;
+    });
     const unlock = () => unlockAudio();
     window.addEventListener("pointerdown", unlock, { once: true });
     window.addEventListener("keydown", unlock, { once: true });
@@ -94,7 +98,7 @@ export default function ChatNotifier() {
             localStorage.setItem(LAST_SEEN, fresh[fresh.length - 1].id);
             if (last) {
               for (const m of fresh) {
-                if (m.person !== d.me && pathRef.current !== "/chat") show(`${m.person} sent a message`, preview(m), m.id);
+                if (notifyOn.current && m.person !== d.me && pathRef.current !== "/chat") show(`${m.person} sent a message`, preview(m), m.id);
               }
             }
           }
