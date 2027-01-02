@@ -13,6 +13,9 @@ const links = [
   { href: "/slot-practice", label: "Slot practice" },
   { href: "/targets", label: "Targets" },
   { href: "/syllabus", label: "Syllabus" },
+  { href: "/leaderboard", label: "Leaderboard" },
+  { href: "/study-analytics", label: "Study analytics" },
+  { href: "/chat", label: "Chat" },
 ];
 
 export default function Nav() {
