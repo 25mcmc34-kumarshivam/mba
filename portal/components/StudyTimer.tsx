@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import TodayList from "@/components/TodayList";
 
 const CATEGORIES = ["Self-study", "Lecture", "Doubt solving"];
 
@@ -28,6 +29,7 @@ export default function StudyTimer() {
   const [busy, setBusy] = useState(false);
   const [pos, setPos] = useState<Pos | null>(null);
   const [minimised, setMinimised] = useState(false);
+  const [tab, setTab] = useState<"timer" | "list">("timer");
   const [pip, setPip] = useState<Window | null>(null);
   const [pipOk, setPipOk] = useState(false);
   const lastTrack = useRef<number>(0);
@@ -186,7 +188,7 @@ export default function StudyTimer() {
   }
 
   return (
-    <div ref={card} style={place} className="fixed bottom-4 right-4 z-40 w-64 rounded-2xl bg-slate-900 p-4 text-white shadow-2xl">
+    <div ref={card} style={place} className={`fixed bottom-4 right-4 z-40 rounded-2xl bg-slate-900 p-4 text-white shadow-2xl ${tab === "list" ? "w-80" : "w-64"}`}>
       <div className="flex items-center justify-between gap-2">
         <div onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} className="flex min-w-0 flex-1 cursor-move select-none items-center gap-2" title="Drag to move">
           <span className="text-slate-400">⠿</span>
@@ -195,7 +197,15 @@ export default function StudyTimer() {
         </div>
         <button onClick={toggleMin} aria-label="Minimise timer" className="rounded bg-white/10 px-2 py-0.5 text-sm hover:bg-white/20">–</button>
       </div>
-      <p className="mt-1 font-mono text-4xl font-bold tabular-nums">{fmt(elapsed)}</p>
+      <div className="mt-2 grid grid-cols-2 gap-1 rounded-lg bg-white/5 p-1 text-xs font-semibold">
+        <button onClick={() => setTab("timer")} className={`rounded-md py-1 ${tab === "timer" ? "bg-white text-slate-900" : "text-slate-300"}`}>⏱ Timer</button>
+        <button onClick={() => setTab("list")} className={`rounded-md py-1 ${tab === "list" ? "bg-white text-slate-900" : "text-slate-300"}`}>📋 Today's list</button>
+      </div>
+      {tab === "list" ? (
+        <div className="mt-3"><TodayList compact /></div>
+      ) : (
+      <>
+      <p className="mt-2 font-mono text-4xl font-bold tabular-nums">{fmt(elapsed)}</p>
       {!open && (
         <select value={category} onChange={(e) => setCategory(e.target.value)} className="mt-2 w-full rounded bg-slate-800 px-2 py-1 text-sm">
           {CATEGORIES.map((c) => <option key={c}>{c}</option>)}
@@ -212,6 +222,8 @@ export default function StudyTimer() {
         <button onClick={popOut} className="mt-2 w-full rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10">Pop out (float over other windows)</button>
       )}
       {pip && <p className="mt-2 text-center text-xs text-emerald-300">Floating timer is open</p>}
+      </>
+      )}
     </div>
   );
 }

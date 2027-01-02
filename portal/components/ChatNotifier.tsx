@@ -7,6 +7,31 @@ type Msg = { id: string; person: string; text: string; media: { kind: string } |
 
 const LAST_SEEN = "chatLastSeen";
 
+// Two short rising tones. Browsers only allow sound after the user has clicked or pressed a key on the page.
+let audioCtx: AudioContext | null = null;
+function unlockAudio() {
+  if (audioCtx) return;
+  const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+  if (Ctor) audioCtx = new Ctor();
+  audioCtx?.resume();
+}
+function chime() {
+  if (!audioCtx || localStorage.getItem("chatSound") === "off") return;
+  const t0 = audioCtx.currentTime;
+  [660, 880].forEach((freq, i) => {
+    const osc = audioCtx!.createOscillator();
+    const gain = audioCtx!.createGain();
+    osc.type = "sine";
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.0001, t0 + i * 0.18);
+    gain.gain.exponentialRampToValueAtTime(0.25, t0 + i * 0.18 + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t0 + i * 0.18 + 0.35);
+    osc.connect(gain).connect(audioCtx!.destination);
+    osc.start(t0 + i * 0.18);
+    osc.stop(t0 + i * 0.18 + 0.4);
+  });
+}
+
 function preview(m: Msg) {
   if (m.text) return m.text.length > 90 ? `${m.text.slice(0, 90)}…` : m.text;
   const k = m.media?.kind;
@@ -20,12 +45,21 @@ export default function ChatNotifier() {
   const router = useRouter();
   const [toasts, setToasts] = useState<{ id: string; title: string; body: string }[]>([]);
   const [perm, setPerm] = useState<NotificationPermission | "unsupported">("unsupported");
+  const [sound, setSound] = useState(true);
   const me = useRef<string | null>(null);
   const pathRef = useRef(pathname);
   pathRef.current = pathname;
 
   useEffect(() => {
     if ("Notification" in window) setPerm(Notification.permission);
+    setSound(localStorage.getItem("chatSound") !== "off");
+    const unlock = () => unlockAudio();
+    window.addEventListener("pointerdown", unlock, { once: true });
+    window.addEventListener("keydown", unlock, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", unlock);
+      window.removeEventListener("keydown", unlock);
+    };
   }, []);
 
   useEffect(() => {
@@ -35,6 +69,7 @@ export default function ChatNotifier() {
     const show = (title: string, body: string, id: string) => {
       setToasts((t) => [...t.slice(-2), { id, title, body }]);
       setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), 8000);
+      chime();
       if ("Notification" in window && Notification.permission === "granted" && document.hidden) {
         const n = new Notification(title, { body, tag: "chat" });
         n.onclick = () => {
@@ -83,8 +118,21 @@ export default function ChatNotifier() {
 
   return (
     <>
+      <button
+        onClick={() => {
+          const next = !sound;
+          setSound(next);
+          localStorage.setItem("chatSound", next ? "on" : "off");
+          if (next) unlockAudio();
+        }}
+        aria-label={sound ? "Mute message sound" : "Turn message sound on"}
+        className="fixed bottom-4 left-4 z-40 rounded-full bg-white px-3 py-2 text-sm shadow-lg ring-1 ring-slate-200 hover:bg-slate-50"
+        style={{ marginLeft: perm === "default" ? 0 : 0 }}
+      >
+        {sound ? "🔊" : "🔇"}
+      </button>
       {perm === "default" && (
-        <button onClick={enable} className="fixed bottom-4 left-4 z-40 rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-800 shadow-lg ring-1 ring-slate-200 hover:bg-slate-50">
+        <button onClick={enable} className="fixed bottom-4 left-20 z-40 rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-800 shadow-lg ring-1 ring-slate-200 hover:bg-slate-50">
           🔔 Turn on message alerts
         </button>
       )}
