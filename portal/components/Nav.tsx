@@ -15,6 +15,8 @@ const links = [
   { href: "/syllabus", label: "Syllabus" },
   { href: "/leaderboard", label: "Leaderboard" },
   { href: "/study-analytics", label: "Study analytics" },
+  { href: "/today", label: "Today" },
+  { href: "/checklist", label: "Checklist" },
   { href: "/chat", label: "Chat" },
 ];
 

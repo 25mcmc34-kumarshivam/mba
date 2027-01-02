@@ -16,26 +16,77 @@ function fmt(sec: number) {
   return h > 0 ? `${h}:${m}:${s}` : `${m}:${s}`;
 }
 
-// Floating study timer on every page, plus time tracking: portal time and test time, every 30 seconds while the tab is visible.
+type Pos = { x: number; y: number };
+
+// Floating study timer on every page. It can be dragged anywhere, minimised to a pill, and popped out.
+// Time tracking: portal time and test time, sent every 30 seconds while the tab is visible.
 export default function StudyTimer() {
   const pathname = usePathname();
   const [open, setOpen] = useState<{ startedAt: string; category: string } | null>(null);
   const [now, setNow] = useState(0);
   const [category, setCategory] = useState(CATEGORIES[0]);
   const [busy, setBusy] = useState(false);
-  const lastTrack = useRef<number>(0);
+  const [pos, setPos] = useState<Pos | null>(null);
+  const [minimised, setMinimised] = useState(false);
   const [pip, setPip] = useState<Window | null>(null);
   const [pipOk, setPipOk] = useState(false);
-  const stopRef = useRef<() => void>(() => {});
+  const lastTrack = useRef<number>(0);
   const pathRef = useRef(pathname);
   pathRef.current = pathname;
+  const stopRef = useRef<() => void>(() => {});
+  const drag = useRef<{ dx: number; dy: number } | null>(null);
+  const card = useRef<HTMLDivElement>(null);
 
-  // Load any timer that is already running (e.g. started before a refresh).
+  // Restore the saved position and minimised state; load a timer that is already running.
   useEffect(() => {
+    try {
+      const p = JSON.parse(localStorage.getItem("timerPos") || "null");
+      if (p && typeof p.x === "number") setPos(p);
+      setMinimised(localStorage.getItem("timerMin") === "1");
+    } catch {
+      /* ignore a bad saved value */
+    }
     setPipOk(Boolean(pipApi()));
+    lastTrack.current = Date.now();
+    fetch("/api/study/state").then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (d?.open) {
+        setOpen(d.open);
+        setCategory(d.open.category);
+      }
+    });
   }, []);
 
-  // Keep the floating window's time in step with the running timer; close it when the timer stops.
+  // Clock tick and heartbeat while the timer runs.
+  useEffect(() => {
+    if (!open) return;
+    setNow(Date.now());
+    const tick = setInterval(() => setNow(Date.now()), 1000);
+    const beat = setInterval(() => fetch("/api/study/beat", { method: "POST" }), 30_000);
+    return () => {
+      clearInterval(tick);
+      clearInterval(beat);
+    };
+  }, [open]);
+
+  // Portal and test time.
+  useEffect(() => {
+    const send = () => {
+      const seconds = Math.round((Date.now() - lastTrack.current) / 1000);
+      lastTrack.current = Date.now();
+      if (document.visibilityState !== "visible" || seconds <= 0) return;
+      const area = pathRef.current?.startsWith("/test") ? "test" : "portal";
+      fetch("/api/track", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ area, seconds: Math.min(seconds, 60) }) });
+    };
+    const id = setInterval(send, 30_000);
+    document.addEventListener("visibilitychange", send);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener("visibilitychange", send);
+      send();
+    };
+  }, []);
+
+  // Floating window: keep its time in step; close it when the timer stops.
   useEffect(() => {
     if (!pip) return;
     if (!open) {
@@ -52,13 +103,11 @@ export default function StudyTimer() {
       </div>`;
     const lab = doc.getElementById("lab");
     const t = doc.getElementById("t");
-    const btn = doc.getElementById("s");
+    doc.getElementById("s")?.addEventListener("click", () => stopRef.current());
     if (lab) lab.textContent = open.category;
-    btn?.addEventListener("click", () => stopRef.current());
     const paint = () => {
       const sec = Math.max(0, Math.floor((Date.now() - new Date(open.startedAt).getTime()) / 1000));
-      const h = Math.floor(sec / 3600), m = String(Math.floor((sec % 3600) / 60)).padStart(2, "0"), ss = String(sec % 60).padStart(2, "0");
-      if (t) t.textContent = h > 0 ? `${h}:${m}:${ss}` : `${m}:${ss}`;
+      if (t) t.textContent = fmt(sec);
     };
     paint();
     const id = setInterval(paint, 1000);
@@ -73,49 +122,8 @@ export default function StudyTimer() {
   async function popOut() {
     const api = pipApi();
     if (!api) return;
-    const w = await api.requestWindow({ width: 300, height: 200 });
-    setPip(w);
+    setPip(await api.requestWindow({ width: 300, height: 200 }));
   }
-
-  useEffect(() => {
-    lastTrack.current = Date.now();
-    fetch("/api/study/state").then((r) => (r.ok ? r.json() : null)).then((d) => {
-      if (d?.open) {
-        setOpen(d.open);
-        setCategory(d.open.category);
-      }
-    });
-  }, []);
-
-  // Clock tick and heartbeat while the timer runs.
-  useEffect(() => {
-    if (!open) return;
-    const tick = setInterval(() => setNow(Date.now()), 1000);
-    const beat = setInterval(() => fetch("/api/study/beat", { method: "POST" }), 30_000);
-    return () => {
-      clearInterval(tick);
-      clearInterval(beat);
-    };
-  }, [open]);
-
-  // Portal and test time: add up visible time and send it every 30 seconds.
-  useEffect(() => {
-    const send = () => {
-      const seconds = Math.round((Date.now() - lastTrack.current) / 1000);
-      lastTrack.current = Date.now();
-      if (document.visibilityState !== "visible" || seconds <= 0) return;
-      const area = pathRef.current?.startsWith("/test") ? "test" : "portal";
-      fetch("/api/track", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ area, seconds: Math.min(seconds, 60) }) });
-    };
-    const id = setInterval(send, 30_000);
-    const onHide = () => send();
-    document.addEventListener("visibilitychange", onHide);
-    return () => {
-      clearInterval(id);
-      document.removeEventListener("visibilitychange", onHide);
-      send();
-    };
-  }, []);
 
   async function start() {
     setBusy(true);
@@ -136,15 +144,56 @@ export default function StudyTimer() {
     setOpen(null);
     setBusy(false);
   }
-
   stopRef.current = () => stop();
+
+  // Drag by the header. The position is kept on screen and remembered between visits.
+  function onDown(e: React.PointerEvent) {
+    const rect = card.current?.getBoundingClientRect();
+    if (!rect) return;
+    drag.current = { dx: e.clientX - rect.left, dy: e.clientY - rect.top };
+    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+  }
+  function onMove(e: React.PointerEvent) {
+    if (!drag.current || !card.current) return;
+    const w = card.current.offsetWidth;
+    const h = card.current.offsetHeight;
+    const x = Math.max(0, Math.min(window.innerWidth - w, e.clientX - drag.current.dx));
+    const y = Math.max(0, Math.min(window.innerHeight - h, e.clientY - drag.current.dy));
+    setPos({ x, y });
+    localStorage.setItem("timerPos", JSON.stringify({ x, y }));
+  }
+  function onUp() {
+    drag.current = null;
+  }
+  function toggleMin() {
+    setMinimised((m) => {
+      localStorage.setItem("timerMin", m ? "0" : "1");
+      return !m;
+    });
+  }
+
   const elapsed = open ? Math.max(0, Math.floor((now - new Date(open.startedAt).getTime()) / 1000)) : 0;
+  const place = pos ? { left: pos.x, top: pos.y, right: "auto", bottom: "auto" } : undefined;
+
+  if (minimised) {
+    return (
+      <div ref={card} style={place} className="fixed bottom-4 right-4 z-40 flex items-center gap-2 rounded-full bg-slate-900 py-2 pl-3 pr-2 text-white shadow-2xl">
+        <span onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} className="cursor-move select-none text-slate-400">⠿</span>
+        <span className="font-mono text-sm font-bold tabular-nums">{open ? fmt(elapsed) : "Timer"}</span>
+        <button onClick={toggleMin} aria-label="Maximise timer" className="rounded-full bg-white/10 px-2 py-0.5 text-sm hover:bg-white/20">▢</button>
+      </div>
+    );
+  }
 
   return (
-    <div className="fixed bottom-4 right-4 z-40 w-64 rounded-2xl bg-slate-900 p-4 text-white shadow-2xl">
-      <div className="flex items-center justify-between">
-        <p className="text-xs uppercase tracking-wide text-slate-300">{open ? open.category : "Study timer"}</p>
-        {open && <span className="inline-flex h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-400" />}
+    <div ref={card} style={place} className="fixed bottom-4 right-4 z-40 w-64 rounded-2xl bg-slate-900 p-4 text-white shadow-2xl">
+      <div className="flex items-center justify-between gap-2">
+        <div onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} className="flex min-w-0 flex-1 cursor-move select-none items-center gap-2" title="Drag to move">
+          <span className="text-slate-400">⠿</span>
+          <p className="truncate text-xs uppercase tracking-wide text-slate-300">{open ? open.category : "Study timer"}</p>
+          {open && <span className="inline-flex h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-400" />}
+        </div>
+        <button onClick={toggleMin} aria-label="Minimise timer" className="rounded bg-white/10 px-2 py-0.5 text-sm hover:bg-white/20">–</button>
       </div>
       <p className="mt-1 font-mono text-4xl font-bold tabular-nums">{fmt(elapsed)}</p>
       {!open && (
@@ -160,9 +209,7 @@ export default function StudyTimer() {
         )}
       </div>
       {open && pipOk && !pip && (
-        <button onClick={popOut} className="mt-2 w-full rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10">
-          Pop out (float over other windows)
-        </button>
+        <button onClick={popOut} className="mt-2 w-full rounded-lg border border-white/20 px-3 py-2 text-sm hover:bg-white/10">Pop out (float over other windows)</button>
       )}
       {pip && <p className="mt-2 text-center text-xs text-emerald-300">Floating timer is open</p>}
     </div>
