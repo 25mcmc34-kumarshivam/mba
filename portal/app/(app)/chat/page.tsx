@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
+type Status = { me: string; partner: string; partnerOnline: boolean; partnerLastSeen: string | null; partnerReadId: string | null };
+
 type Msg = { id: string; person: string; text: string; createdAt: string; media: { url: string; kind: "image" | "audio" | "video" | "file"; name: string } | null };
 
 // Turns web addresses in a message into clickable links.
@@ -28,6 +30,32 @@ export default function ChatPage() {
   const [error, setError] = useState<string | null>(null);
   const endRef = useRef<HTMLDivElement>(null);
   const lastId = useRef<string | null>(null);
+  const [status, setStatus] = useState<Status | null>(null);
+  const latestPartnerId = useRef<string | null>(null);
+
+  // The newest message from the other person is what I have read (while this page is open and visible).
+  useEffect(() => {
+    const mine = me;
+    const fromOther = [...messages].reverse().find((m) => m.person !== mine);
+    if (fromOther) latestPartnerId.current = fromOther.id;
+  }, [messages, me]);
+
+  // Every 4 seconds: I am online, I have read up to the latest message, and fetch the other person's status.
+  useEffect(() => {
+    let alive = true;
+    async function beat() {
+      const body = latestPartnerId.current && document.visibilityState === "visible" ? { read: latestPartnerId.current } : {};
+      await fetch("/api/chat/state", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).catch(() => null);
+      const r = await fetch("/api/chat/state").catch(() => null);
+      if (alive && r?.ok) setStatus(await r.json());
+    }
+    beat();
+    const t = setInterval(beat, 4000);
+    return () => {
+      alive = false;
+      clearInterval(t);
+    };
+  }, []);
 
   // Load the latest messages, then check for new ones every 2 seconds.
   useEffect(() => {
@@ -106,7 +134,19 @@ export default function ChatPage() {
       <header className="flex items-center justify-between border-b px-5 py-3">
         <div>
           <h1 className="text-lg font-bold">Shivam & Minakshi</h1>
-          <p className="text-xs text-slate-500">Share doubts, links, images, audio and video. New messages arrive within 2 seconds.</p>
+          <p className="text-xs text-slate-500">
+            {status ? (
+              status.partnerOnline ? (
+                <span className="font-semibold text-emerald-600">● {status.partner} is online</span>
+              ) : status.partnerLastSeen ? (
+                <>● {status.partner} offline · last seen {new Date(status.partnerLastSeen).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" })}</>
+              ) : (
+                <>● {status.partner} has not opened the portal yet</>
+              )
+            ) : (
+              "Share doubts, links, images, audio and video."
+            )}
+          </p>
         </div>
       </header>
 
@@ -115,7 +155,7 @@ export default function ChatPage() {
         {messages.map((m) => {
           const mine = m.person === me;
           return (
-            <div key={m.id} className={`flex ${mine ? "justify-end" : "justify-start"}`}>
+            <div key={m.id} className={`flex items-end gap-1 ${mine ? "justify-end" : "justify-start"}`}>
               <div className={`max-w-[80%] rounded-2xl px-4 py-2 shadow-sm ${mine ? "bg-indigo-600 text-white" : "bg-white text-slate-900"}`}>
                 <p className={`text-xs font-semibold ${mine ? "text-indigo-100" : "text-slate-500"}`}>{m.person} · {new Date(m.createdAt).toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit" })}</p>
                 {m.text && <p className="whitespace-pre-wrap break-words"><Linkified text={m.text} /></p>}
@@ -124,6 +164,11 @@ export default function ChatPage() {
                 {m.media?.kind === "video" && <video src={m.media.url} controls className="mt-2 max-h-72 w-full rounded-lg" />}
                 {m.media?.kind === "file" && <a href={m.media.url} target="_blank" rel="noreferrer" className="mt-2 block underline">{m.media.name}</a>}
               </div>
+              {mine && (
+                <span className={`ml-1 mt-auto self-end text-[11px] ${status?.partnerReadId && status.partnerReadId >= m.id ? "font-semibold text-sky-600" : "text-slate-400"}`}>
+                  {status?.partnerReadId && status.partnerReadId >= m.id ? "✓✓ Seen" : "✓ Sent"}
+                </span>
+              )}
             </div>
           );
         })}

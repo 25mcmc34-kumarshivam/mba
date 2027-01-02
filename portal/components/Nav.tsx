@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import ChatBell from "@/components/ChatBell";
 import { useEffect, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 
@@ -85,7 +86,8 @@ export default function Nav() {
             );
           })}
         </nav>
-        <div className="ml-auto flex gap-4 text-sm">
+        <div className="ml-auto flex items-center gap-4 text-sm">
+          {me && <ChatBell />}
           <Link href="/" className={`rounded px-2 py-0.5 font-semibold text-white ${exam ? accentActive : "bg-slate-500"}`}>{exam ?? "Choose exam"}</Link>
           {me && (
             <Link href="/profile" className="flex items-center gap-2 rounded-full bg-slate-50 py-1 pl-1 pr-3 ring-1 ring-slate-200 hover:bg-slate-100" title="My profile">
