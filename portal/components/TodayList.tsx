@@ -55,7 +55,7 @@ export default function TodayList({ compact = false }: { compact?: boolean }) {
 
       <form onSubmit={(e) => { e.preventDefault(); if (text.trim()) { call("/api/todos", { method: "POST", body: JSON.stringify({ text }) }); setText(""); } }} className="flex gap-2">
         <input value={text} onChange={(e) => setText(e.target.value)} placeholder="e.g. English: 1 hour lecture"
-          className={`min-w-0 flex-1 rounded-lg border px-2 py-1.5 text-sm ${dark ? "border-white/20 bg-slate-800 text-white placeholder:text-slate-500" : "border-slate-300 text-slate-900"}`} />
+          className={`min-w-0 flex-1 rounded-lg border px-2 py-1.5 text-sm ${dark ? "border-white/20 bg-slate-800 text-white placeholder:text-slate-500" : "border-slate-300 bg-white text-slate-900 placeholder:text-slate-400"}`} />
         <button className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${dark ? "bg-white text-slate-900" : "bg-slate-900 text-white"}`}>Add</button>
       </form>
 
