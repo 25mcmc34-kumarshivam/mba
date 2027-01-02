@@ -1,5 +1,7 @@
 import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
+import { ObjectId } from "mongodb";
+import { getDb } from "@/lib/db";
 
 export const SESSION_COOKIE = "session";
 const MAX_AGE_SECONDS = 30 * 24 * 60 * 60; // stay signed in for 30 days
@@ -44,10 +46,17 @@ export async function getSession(): Promise<Session | null> {
   if (!token) return null;
   try {
     const { payload } = await jwtVerify(token, secretKey());
+    const userId = String(payload.sub);
+    // Name and role come from the database, so a login made before a rename still shows the right person.
+    const fallback = { userId, name: String(payload.name ?? ""), role: (payload.role === "admin" ? "admin" : "student") as Role };
+    if (!ObjectId.isValid(userId)) return fallback;
+    const db = await getDb();
+    const user = await db.collection("users").findOne({ _id: new ObjectId(userId) }, { projection: { name: 1, role: 1 } });
+    if (!user) return fallback;
     return {
-      userId: String(payload.sub),
-      name: String(payload.name ?? ""),
-      role: payload.role === "admin" ? "admin" : "student",
+      userId,
+      name: String(user.name ?? fallback.name),
+      role: user.role === "admin" ? "admin" : "student",
     };
   } catch {
     return null;
