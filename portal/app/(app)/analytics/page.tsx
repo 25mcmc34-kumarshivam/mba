@@ -91,9 +91,14 @@ async function AnalyticsBody() {
   const flags: string[] = [];
   for (const s of slots) {
     const total = Object.values(s.counts).reduce((a, b) => a + b, 0);
-    const bad = SECTIONS.filter((sec) => s.counts[sec] !== BLUEPRINT[sec]).map(
-      (sec) => `${sec} ${s.counts[sec]} (expected ${BLUEPRINT[sec]})`,
-    );
+    // Too many: the bank does not say which are extra (coaching additions or duplicates), so only the count is shown.
+    // Too few: those questions are missing from the bank.
+    const bad = SECTIONS.filter((sec) => s.counts[sec] !== BLUEPRINT[sec]).map((sec) => {
+      const diff = s.counts[sec] - BLUEPRINT[sec];
+      return diff > 0
+        ? `${sec}: ${diff} more than the paper has (which ones are extra is not known)`
+        : `${sec}: ${-diff} missing`;
+    });
     if (bad.length) flags.push(`${s.year} Slot ${s.slot}: ${bad.join("; ")}; total ${total} of 200.`);
   }
 
@@ -142,7 +147,12 @@ async function AnalyticsBody() {
         <h2 className="text-lg font-semibold">How the paper is divided</h2>
         <p className="mt-1 text-sm text-slate-600">
           Share of all PYQ questions by section. A full CET paper has 200 questions: Logical Reasoning 75, Quant and DI 50,
-          VARC 50 and Abstract Reasoning 25.
+          VARC 50 and Abstract Reasoning 25. The paper is 200 marks, 150 minutes, five options per question, +1 per correct
+          answer and no negative marking. There is no time limit per section.
+        </p>
+        <p className="mt-2 text-xs text-slate-500">
+          Sources differ on the exact split. Coaching sites list Logical Reasoning at 70 to 85 in some sessions, and a session
+          may have 50 instead of 75. Check the official CET Cell notice for each year.
         </p>
         <div className="mt-5 flex flex-col items-center gap-6 md:flex-row md:items-center">
           <svg viewBox="0 0 100 100" className="h-48 w-48 shrink-0">
