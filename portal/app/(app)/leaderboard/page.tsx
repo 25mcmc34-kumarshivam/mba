@@ -112,9 +112,9 @@ export default function LeaderboardPage() {
 
               <div>
                 <p className="mb-2 font-semibold">Study sessions</p>
-                {d.sessions.length === 0 && <p className="text-sm text-slate-500">No study recorded on this day.</p>}
+                {d.sessions.filter((x) => x.durationSec >= 60).length === 0 && <p className="text-sm text-slate-500">No study recorded on this day.</p>}
                 <ul className="space-y-2">
-                  {d.sessions.map((x, i) => (
+                  {d.sessions.filter((x) => x.durationSec >= 60).map((x, i) => (
                     <li key={i} className="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2 text-sm">
                       <span>{clock(x.startedAt)} – {clock(x.endedAt)} · {x.category}</span>
                       <span className="font-semibold">{dur(x.durationSec)}</span>
