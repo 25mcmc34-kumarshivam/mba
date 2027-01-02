@@ -166,7 +166,7 @@ export default function StudyAnalyticsPage() {
                   <div className="flex h-5 overflow-hidden rounded-full bg-slate-100">
                     <div style={{ width: `${(totals[p].study / total) * 100}%`, background: COLORS[p] }} />
                   </div>
-                  <p className="mt-1 text-xs text-slate-500">{parts.map((x) => `${x.label}: ${hours(x.v * 3600)}h`).join(" · ")}{other ? "" : ""}</p>
+                  <p className="mt-1 text-xs text-slate-500">{parts.map((x) => `${x.label}: ${hours(x.v)}h`).join(" · ")}{other ? "" : ""}</p>
                 </div>
               );
             })}
