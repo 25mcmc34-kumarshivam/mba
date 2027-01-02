@@ -33,6 +33,15 @@ function entries(): Entry[] {
       role: "student",
     });
   }
+  // Shivam also plays as a student: a second login with his own number.
+  if (process.env.STUDENT2_PASSWORD && process.env.STUDENT2_MOBILE) {
+    list.push({
+      name: process.env.STUDENT2_NAME || "Shivam",
+      mobile: normalizeMobile(process.env.STUDENT2_MOBILE),
+      password: process.env.STUDENT2_PASSWORD,
+      role: "student",
+    });
+  }
   return list;
 }
 
@@ -50,17 +59,21 @@ async function main() {
 
     for (const e of list) {
       const or = [...(e.email ? [{ email: e.email }] : []), ...(e.mobile ? [{ mobile: e.mobile }] : [])];
+      // Missing email/mobile are unset, not stored as null (unique indexes allow only one null).
+      const set: Record<string, unknown> = {
+        name: e.name,
+        role: e.role,
+        passwordHash: await bcrypt.hash(e.password, 10),
+        updatedAt: new Date(),
+      };
+      const unset: Record<string, ""> = {};
+      if (e.email) set.email = e.email; else unset.email = "";
+      if (e.mobile) set.mobile = e.mobile; else unset.mobile = "";
       await users.updateOne(
         { $or: or },
         {
-          $set: {
-            name: e.name,
-            email: e.email ?? null,
-            mobile: e.mobile ?? null,
-            role: e.role,
-            passwordHash: await bcrypt.hash(e.password, 10),
-            updatedAt: new Date(),
-          },
+          $set: set,
+          ...(Object.keys(unset).length ? { $unset: unset } : {}),
           $setOnInsert: { createdAt: new Date() },
         },
         { upsert: true },
