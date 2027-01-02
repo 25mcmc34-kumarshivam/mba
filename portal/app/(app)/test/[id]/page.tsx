@@ -130,13 +130,26 @@ function TakeTestPageInner() {
   async function submit() {
     if (submitting) return;
     setSubmitting(true);
-    const res = await fetch(`/api/tests/${id}/submit`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ answers, timeTakenSec: Math.round((Date.now() - startedAt.current) / 1000) }),
-    });
-    const data = await res.json();
-    if (!res.ok) {
+    // Give up after 30 seconds so the button never sits on "Submitting..." forever.
+    const ctrl = new AbortController();
+    const timeout = setTimeout(() => ctrl.abort(), 30000);
+    let data: { attemptId?: string; error?: string } = {};
+    let ok = false;
+    try {
+      const res = await fetch(`/api/tests/${id}/submit`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ answers, timeTakenSec: Math.round((Date.now() - startedAt.current) / 1000) }),
+        signal: ctrl.signal,
+      });
+      ok = res.ok;
+      data = await res.json().catch(() => ({}));
+    } catch {
+      data = { error: "The submit took too long or the connection dropped. Your answers are saved; press Submit again." };
+    } finally {
+      clearTimeout(timeout);
+    }
+    if (!ok || !data.attemptId) {
       setSubmitting(false);
       setError(data.error ?? "Submit failed. Your answers are saved; try again.");
       return;

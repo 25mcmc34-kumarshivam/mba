@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { ObjectId } from "mongodb";
 import { getSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
-import { findQuestions, scoreAnswers } from "@/lib/questions";
+import { scoreAnswers, type Question } from "@/lib/questions";
 
 // Scores a test and stores it permanently as an attempt. Submitting twice returns the same attempt.
 export async function POST(req: Request, { params }: { params: Promise<{ id: string }> }) {
@@ -25,9 +25,14 @@ export async function POST(req: Request, { params }: { params: Promise<{ id: str
     return NextResponse.json({ attemptId: test.attemptId, alreadySubmitted: true });
   }
 
-  const all = await findQuestions({});
-  const byId = new Map(all.map((q) => [q.id, q]));
-  const questions = (test.questionIds as string[]).map((qid) => byId.get(qid)).filter(Boolean) as typeof all;
+  // Load only this test's questions. Loading the whole bank on every submit was slow and made submit hang.
+  const ids = (test.questionIds as string[]) ?? [];
+  const docs = (await db
+    .collection("questions")
+    .find({ id: { $in: ids } }, { projection: { _id: 0, sourceFile: 0, updatedAt: 0 } })
+    .toArray()) as unknown as Question[];
+  const byId = new Map(docs.map((q) => [q.id, q]));
+  const questions = ids.map((qid) => byId.get(qid)).filter(Boolean) as Question[];
   const scored = scoreAnswers(questions, answers);
 
   const now = new Date();
